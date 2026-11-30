@@ -1,16 +1,18 @@
-import React, { useState } from "react";
-import AirportMap from "./maps/AirportMap";
-import AccommodationMap from "./maps/AccommodationMap";
+import { useState } from "react";
 import "./map-explorer.css";
-import { accommodations, airports } from "./map-data";
+import { accommodations, accommodationsPL, airports } from "./map-data";
+import HistoryMap from "../history/map/HistoryMap";
+import { allWordHeritageSites } from "./wordHeritageSites";
+import type { Point } from "../types";
 
 interface MapItem {
   id: string;
   label: string;
   description: string;
   icon: string;
-  count: number;
-  component: React.ComponentType;
+  points: Point[];
+  zoom?: number;
+  count?: true;
 }
 
 const MAP_VIEWS: MapItem[] = [
@@ -19,25 +21,38 @@ const MAP_VIEWS: MapItem[] = [
     label: "Lotniska",
     description: "Odwiedzone porty lotnicze i przesiadki",
     icon: "✈️",
-    count: airports.length,
-    component: AirportMap,
+    points: airports,
   },
   {
     id: "accommodations",
     label: "Noclegi",
-    description: "Hotele, apartamenty i bazy wypadowe",
+    description: "Hotele, apartamenty itp. Świat",
     icon: "🏨",
-    count: accommodations.length,
-    component: AccommodationMap,
+    points: accommodations,
   },
-  // Tutaj łatwo dopiszesz kolejne mapy, np.:
   // {
-  //   id: "attractions",
-  //   label: "Atrakcje",
-  //   description: "Punkty widokowe i zabytki",
-  //   icon: "📍",
-  //   component: AttractionsMap,
+  //   id: "whs",
+  //   label: "World Heritage Sites",
+  //   description: "Obiekty dziedzictwa światowego UNESCO",
+  //   icon: "🏛️",
+  //   points: wordHeritageSites,
   // },
+  {
+    id: "attractionsPL",
+    label: "Noclegi PL",
+    description: "Hotele, apartamenty itp. Polska",
+    icon: "🏨",
+    points: accommodationsPL,
+    zoom: 6,
+  },
+  {
+    id: "whs",
+    label: "World Heritage Sites",
+    description: "Obiekty dziedzictwa światowego UNESCO",
+    icon: "🏛️",
+    points: allWordHeritageSites,
+    count: true,
+  },
 ];
 
 export default function MapExplorer() {
@@ -46,7 +61,6 @@ export default function MapExplorer() {
 
   const activeMap =
     MAP_VIEWS.find((item) => item.id === activeMapId) ?? MAP_VIEWS[0];
-  const ActiveMapComponent = activeMap.component;
 
   return (
     <div className="map-explorer">
@@ -88,7 +102,9 @@ export default function MapExplorer() {
                 <span className="map-explorer-option-text">
                   <span className="map-explorer-option-label">
                     {mapItem.label}
-                    {` (${mapItem.count})`}
+                    {mapItem.count
+                      ? ` (${mapItem.points.filter((p) => p.typ === "d").length}/${mapItem.points.length})`
+                      : ` (${mapItem.points.length})`}
                   </span>
                   <span className="map-explorer-option-desc">
                     {mapItem.description}
@@ -115,9 +131,16 @@ export default function MapExplorer() {
         </button>
       )}
 
-      {/* KONTENER MAPY NA CAŁY EKRAN */}
       <main className="map-explorer-canvas">
-        <ActiveMapComponent />
+        <div style={{ width: "100%", height: "100%" }}>
+          <HistoryMap
+            gestureHandling={true}
+            position={{
+              points: activeMap.points,
+              zoom: activeMap.zoom ? activeMap.zoom : 1,
+            }}
+          />
+        </div>
       </main>
     </div>
   );

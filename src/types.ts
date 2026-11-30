@@ -31,7 +31,7 @@ export type Point = {
   lat: number;
   lng: number;
   cap: string;
-  typ?: "l" | "n" | "x";
+  typ?: "l" | "n" | "x" | "d";
   imgs?: number[];
 };
 export type Position = {
