@@ -1,3 +1,7 @@
+/* ==========================================================================
+   1. KONTENER I GŁÓWNA TABELA
+   ========================================================================== */
+
 .travel-table-scroll {
   position: relative;
 }
@@ -17,45 +21,57 @@
   color: #ffffff;
 }
 
+/* ==========================================================================
+   2. NAGŁÓWKI KOLUMN (THEAD)
+   ========================================================================== */
+
 .travel-th {
   position: sticky;
   top: 0;
   z-index: 20;
-  background-color: #333333;
   padding: 0.75rem 1rem;
+  background-color: #333333;
 }
 
 .travel-th--relative {
   z-index: 25;
 }
 
-.travel-th--center {
-  text-align: center;
-}
-
+/* Szerokości i wyrównanie kolumn */
 .travel-th--flag {
   width: 64px;
 }
 
-.travel-th--season,
-.travel-th--danger {
-  width: 150px;
+.travel-th--destination {
+  width: 190px;
 }
 
-.travel-th--risk {
-  width: 140px;
+.travel-th--season {
+  width: 225px;
 }
+
+.travel-th--danger {
+  width: 88px;
+  text-align: center;
+}
+
 .travel-th--visa {
   width: 120px;
-}
-.travel-th--type {
-  width: 80px;
 }
 
 .travel-th--vaccinate {
   width: 200px;
 }
 
+.travel-th--risk {
+  width: 140px;
+}
+
+.travel-th--type {
+  width: 80px;
+}
+
+/* Kontener sterowania w nagłówku */
 .travel-th-controls {
   display: inline-flex;
   align-items: center;
@@ -74,17 +90,73 @@
   gap: 0.4rem;
 }
 
-.travel-sort-btn {
-  background: transparent;
-  border: none;
-  color: inherit;
+/* ==========================================================================
+   3. WYSZUKIWARKA KIERUNKU
+   ========================================================================== */
+
+.travel-search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.travel-search-input {
+  width: 100%;
+  padding: 0.3rem 1.5rem 0.3rem 0.55rem;
+  border: 1px solid #666666;
+  border-radius: 6px;
+  background-color: #444444;
+  color: #ffffff;
   font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.travel-search-input::placeholder {
+  color: #d4d4d4;
   font-weight: 700;
+}
+
+.travel-search-input:focus {
+  border-color: #60a5fa;
+  background-color: #262626;
+}
+
+.travel-search-clear {
+  position: absolute;
+  right: 0.4rem;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #a3a3a3;
+  font-size: 1rem;
+  line-height: 1;
   cursor: pointer;
+}
+
+.travel-search-clear:hover {
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   4. SORTOWANIE I PRZYCISKI FILTRÓW
+   ========================================================================== */
+
+.travel-sort-btn {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
   padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
   transition: color 0.15s ease;
 }
 
@@ -110,18 +182,17 @@
 }
 
 .travel-filter-btn {
-  background: #444444;
-  border: 1px solid #666666;
-  border: none;
-  color: #ffffff;
-  border-radius: 4px;
-  padding: 0.15rem 0.4rem;
-  font-size: 0.75rem;
-  cursor: pointer;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
+  padding: 0.15rem 0.4rem;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  background: #444444;
+  color: #ffffff;
+  font-size: 0.75rem;
   line-height: 1.2;
+  cursor: pointer;
 }
 
 .travel-filter-btn--open {
@@ -129,52 +200,63 @@
 }
 
 .travel-filter-btn--active {
-  background: #2563eb;
   border-color: #60a5fa;
+  background: #2563eb;
 }
 
 .travel-filter-count {
   font-weight: 700;
 }
 
-/* Dropdowny filtrów */
+/* ==========================================================================
+   5. DROPDOWNY FILTRÓW
+   ========================================================================== */
+
 .travel-dropdown {
   position: absolute;
   top: calc(100% + 6px);
   left: 0;
   z-index: 50;
   min-width: 220px;
-  background-color: #262626;
-  color: #f5f5f5;
+  padding: 0.6rem;
   border: 1px solid #525252;
   border-radius: 8px;
+  background-color: #262626;
+  color: #f5f5f5;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
-  padding: 0.6rem;
-  text-align: left;
-  font-weight: 400;
   font-size: 0.85rem;
+  font-weight: 400;
+  text-align: left;
+}
+
+.travel-dropdown--region {
+  min-width: 240px;
 }
 
 .travel-dropdown--season {
   min-width: 215px;
 }
 
+.travel-dropdown--price {
+  min-width: 260px;
+}
+
 .travel-dropdown--risk {
-  left: auto;
   right: 0;
+  left: auto;
   min-width: 245px;
 }
 
 .travel-dropdown--type {
-  left: auto;
   right: 0;
+  left: auto;
   min-width: 210px;
 }
 
 .travel-dropdown-header {
   display: flex;
-  justify-content: space-between;
   align-items: center;
+  justify-content: space-between;
   padding-bottom: 0.45rem;
   margin-bottom: 0.45rem;
   border-bottom: 1px solid #404040;
@@ -184,60 +266,39 @@
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  cursor: pointer;
   font-weight: 600;
+  cursor: pointer;
 }
 
 .travel-dropdown-clear {
-  background: transparent;
+  padding: 0;
   border: none;
+  background: transparent;
   color: #60a5fa;
   font-size: 0.78rem;
   cursor: pointer;
-  padding: 0;
 }
 
-.travel-months-grid {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.3rem 0.5rem;
-}
-
-.travel-month-option {
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  cursor: pointer;
-  padding: 0.2rem 0.3rem;
-  border-radius: 4px;
-  background-color: transparent;
-}
-
-.travel-month-option--checked {
-  background-color: #374151;
-}
-
-.travel-season-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  flex-shrink: 0;
-}
-
+/* Lista opcji w dropdownach */
 .travel-options-list {
   display: flex;
   flex-direction: column;
   gap: 0.35rem;
 }
 
+.travel-dropdown--region .travel-options-list {
+  max-height: 280px;
+  overflow-y: auto;
+}
+
 .travel-option-row {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  cursor: pointer;
   padding: 0.25rem 0.35rem;
   border-radius: 4px;
   background-color: transparent;
+  cursor: pointer;
 }
 
 .travel-option-row--between {
@@ -263,20 +324,50 @@
 
 .travel-risk-dot {
   display: inline-block;
+  flex-shrink: 0;
   width: 10px;
   height: 10px;
   border-radius: 9999px;
-  flex-shrink: 0;
 }
 
-/* Wiersze i komórki danych */
+/* Siatka miesięcy w filtrze sezonu */
+.travel-months-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.3rem 0.5rem;
+}
+
+.travel-month-option {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.3rem;
+  border-radius: 4px;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.travel-month-option--checked {
+  background-color: #374151;
+}
+
+.travel-season-dot {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+/* ==========================================================================
+   6. WIERSZE I KOMÓRKI DANYCH (TBODY)
+   ========================================================================== */
+
 .travel-row {
   border-bottom: 1px solid #555555;
 }
 
 .travel-td {
   padding: 0.75rem 1rem;
-  /* border-left: solid #fff 1px; */
 }
 
 .travel-td--center {
@@ -285,23 +376,24 @@
 
 .travel-td--empty {
   padding: 2rem 1rem;
-  text-align: center;
   color: #9ca3af;
+  text-align: center;
 }
 
+/* Flaga, kierunek, region */
 .travel-flag-img {
+  display: block;
   width: 36px;
   height: 24px;
-  object-fit: cover;
   border-radius: 4px;
-  display: block;
+  object-fit: cover;
 }
 
 .travel-flag-placeholder {
   width: 36px;
   height: 24px;
-  background-color: #f3f4f6;
   border-radius: 4px;
+  background-color: #f3f4f6;
 }
 
 .travel-destination-name {
@@ -312,36 +404,70 @@
   color: #666666;
 }
 
-.travel-season-range {
-  display: inline-flex;
+/* Mini-siatka sezonów (6x2) */
+.travel-months-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2px;
+  width: 196px;
+}
+
+.travel-month-cell {
+  display: flex;
   align-items: center;
-  gap: 0.35rem;
-  white-space: nowrap;
+  justify-content: center;
+  padding: 2px 0;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 3px;
+  background-color: rgba(148, 163, 184, 0.12);
+  color: #6b7280;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.2;
+  user-select: none;
 }
 
-.travel-season-pill {
-  padding: 0.2rem 0.5rem;
-  border-radius: 6px;
-  font-size: 0.82rem;
-  font-weight: 500;
+.travel-month-cell--best {
+  border-color: #86efac;
+  background-color: #dcfce7;
+  color: #15803d;
 }
 
-.travel-season-sep {
-  color: #9ca3af;
-  font-weight: 500;
+.travel-month-cell--danger {
+  border-color: #fca5a5;
+  background-color: #fee2e2;
+  color: #b91c1c;
 }
 
+.travel-month-cell--done {
+  font-weight: 800;
+  box-shadow: 0 0 0 1.5px currentColor;
+}
+
+.travel-month-cell--done:not(.travel-month-cell--best):not(
+    .travel-month-cell--danger
+  ) {
+  border-color: #ffffff;
+  background-color: #ffffff;
+  color: #111827;
+}
+
+.travel-month-cell--dimmed {
+  opacity: 0.3;
+}
+
+/* Zagrożenia / ostrzeżenia */
 .travel-danger-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
   padding: 0.2rem 0.55rem;
+  border: 1px solid #fecaca;
   border-radius: 6px;
+  background-color: #fee2e2;
+  color: #b91c1c;
   font-size: 0.82rem;
   font-weight: 600;
-  color: #b91c1c;
-  background-color: #fee2e2;
-  border: 1px solid #fecaca;
   white-space: nowrap;
 }
 
@@ -349,6 +475,7 @@
   color: #6b7280;
 }
 
+/* Koszt dzienny */
 .travel-price-cell {
   display: inline-flex;
   align-items: center;
@@ -364,64 +491,90 @@
   min-width: 4.25rem;
   padding: 0.22rem 0.55rem;
   border-radius: 6px;
-  font-weight: 700;
   font-size: 0.85rem;
+  font-weight: 700;
   letter-spacing: 0.03em;
 }
 
 .travel-price-breakdown {
-  font-size: 0.8rem;
   color: #9ca3af;
+  font-size: 0.8rem;
   font-variant-numeric: tabular-nums;
 }
 
+/* Wiza i szczepienia */
+.travel-vaccines-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.travel-vaccine-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  border-radius: 6px;
+  background-color: rgba(148, 163, 184, 0.14);
+  font-size: 0.85rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: help;
+}
+
+/* Ryzyko i typ wyjazdu */
 .travel-risk-badge {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   padding: 0.25rem 0.65rem;
   border-radius: 9999px;
-  font-weight: 600;
   font-size: 0.85rem;
+  font-weight: 600;
   white-space: nowrap;
+}
+
+.travel-stay-emoji {
+  display: inline-block;
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: help;
 }
 
 .travel-no-data {
   color: #9ca3af;
 }
 
-.travel-stay-emoji {
-  font-size: 1.25rem;
-  cursor: help;
-  display: inline-block;
-  line-height: 1;
-}
+/* ==========================================================================
+   7. PŁYWAJĄCA NAWIGACJA ŹRÓDŁA DANYCH
+   ========================================================================== */
 
-/* Nawigacja źródła danych */
 .travel-source-nav {
   position: fixed;
-  bottom: 1rem;
   right: 1rem;
+  bottom: 1rem;
   z-index: 40;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
-  background-color: #262626;
   padding: 0.5rem;
-  border-radius: 12px;
   border: 1px solid #404040;
+  border-radius: 12px;
+  background-color: #262626;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 .travel-source-btn {
   padding: 0.35rem 0.75rem;
-  border-radius: 6px;
   border: none;
+  border-radius: 6px;
+  background-color: transparent;
+  color: #a3a3a3;
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
-  background-color: transparent;
-  color: #a3a3a3;
   transition: all 0.15s ease;
 }
 
@@ -433,166 +586,4 @@
 .travel-source-btn--done-active {
   background-color: #16a34a;
   color: #ffffff;
-}
-
-.travel-vaccines-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-}
-
-.travel-vaccine-tile {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 2px 6px;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  background-color: rgba(148, 163, 184, 0.14);
-  border: 1px solid rgba(148, 163, 184, 0.3);
-  cursor: help;
-  line-height: 1.2;
-}
-
-.travel-vaccine-tile {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 4px;
-  padding: 2px 6px;
-  border-radius: 6px;
-  font-size: 0.85rem;
-  background-color: rgba(148, 163, 184, 0.14);
-  border: 1px solid rgba(148, 163, 184, 0.3);
-  cursor: help;
-  line-height: 1.2;
-  white-space: nowrap;
-}
-
-.travel-th--season {
-  width: 225px;
-}
-
-.travel-months-mini-grid {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: 2px;
-  width: 196px;
-}
-
-.travel-month-cell {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 2px 0;
-  border-radius: 3px;
-  font-size: 0.68rem;
-  font-weight: 600;
-  line-height: 1.2;
-  color: #6b7280;
-  background-color: rgba(148, 163, 184, 0.12);
-  border: 1px solid rgba(148, 163, 184, 0.22);
-  user-select: none;
-}
-
-.travel-month-cell--best {
-  color: #15803d;
-  background-color: #dcfce7;
-  border-color: #86efac;
-}
-
-.travel-month-cell--danger {
-  color: #b91c1c;
-  background-color: #fee2e2;
-  border-color: #fca5a5;
-}
-
-.travel-th--danger {
-  width: 88px;
-  text-align: center;
-}
-
-.travel-td--center {
-  text-align: center;
-}
-
-.travel-th--destination {
-  width: 190px;
-}
-
-.travel-search-wrapper {
-  position: relative;
-  display: flex;
-  align-items: center;
-}
-
-.travel-search-input {
-  width: 100%;
-  background-color: #444444;
-  border: 1px solid #666666;
-  border-radius: 6px;
-  color: #ffffff;
-  font: inherit;
-  font-size: 0.85rem;
-  font-weight: 500;
-  padding: 0.3rem 1.5rem 0.3rem 0.55rem;
-  outline: none;
-  transition:
-    border-color 0.15s ease,
-    background-color 0.15s ease;
-}
-
-.travel-search-input::placeholder {
-  color: #d4d4d4;
-  font-weight: 700;
-}
-
-.travel-search-input:focus {
-  background-color: #262626;
-  border-color: #60a5fa;
-}
-
-.travel-search-clear {
-  position: absolute;
-  right: 0.4rem;
-  background: transparent;
-  border: none;
-  color: #a3a3a3;
-  font-size: 1rem;
-  line-height: 1;
-  cursor: pointer;
-  padding: 0;
-}
-
-.travel-search-clear:hover {
-  color: #ffffff;
-}
-
-.travel-dropdown--region {
-  min-width: 240px;
-}
-.travel-dropdown--price {
-  min-width: 260px;
-}
-
-.travel-dropdown--region .travel-options-list {
-  max-height: 280px;
-  overflow-y: auto;
-}
-
-.travel-month-cell--done {
-  font-weight: 800;
-  box-shadow: 0 0 0 1.5px currentColor;
-}
-
-.travel-month-cell--done:not(.travel-month-cell--best):not(
-    .travel-month-cell--danger
-  ) {
-  color: #111827;
-  background-color: #ffffff;
-  border-color: #ffffff;
-}
-
-.travel-month-cell--dimmed {
-  opacity: 0.3;
 }

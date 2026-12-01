@@ -276,9 +276,17 @@ function TravelOptionsList() {
     );
   };
 
-  const renderPriceCell = (dailyCostZL: number, tooltip: string) => {
+  const renderPriceCell = (
+    dailyCostZL: number,
+    tooltip: string,
+    stay: number,
+  ) => {
     const badge = getDailyPriceBadge(dailyCostZL);
     const formattedPrice = `${dailyCostZL.toLocaleString("pl-PL", {
+      minimumFractionDigits: 0,
+      maximumFractionDigits: 0,
+    })} zł`;
+    const formattedStayPrice = `${stay.toLocaleString("pl-PL", {
       minimumFractionDigits: 0,
       maximumFractionDigits: 0,
     })} zł`;
@@ -293,7 +301,7 @@ function TravelOptionsList() {
             border: `1px solid ${badge.border}`,
           }}
         >
-          {formattedPrice}
+          {formattedPrice} ({formattedStayPrice})
         </span>
         <span className="travel-price-breakdown">/ dzień</span>
       </div>
@@ -902,6 +910,7 @@ function TravelOptionsList() {
                       {renderPriceCell(
                         item.estimatedDailyCostZL,
                         `Całkowity koszt (${item.estimatedDays} dni): ${item.estimatedTotalCostZL.toLocaleString("pl-PL")} zł (Loty: ${item.pricePlaneZL} zł + ${item.estimatedDays} × ${item.priceStayZL} zł${item.visaPriceZL > 0 ? ` + wiza: ${item.visaPriceZL} zł` : ""})`,
+                        item.priceStayZL,
                       )}
                     </td>
 
