@@ -1,4 +1,11 @@
-import type { DangerType, StayOption, TravelOption } from "../types";
+import type {
+  DangerType,
+  MonthCode,
+  StayOption,
+  TravelOption,
+  VaccineCode,
+  VisaType,
+} from "../types";
 
 // Mapowanie kodów ISO-3 (z CSV / TRAVEL_OPTIONS) na ISO-2 wymagane przez FlagCDN
 export const ISO3_TO_ISO2: Record<string, string> = {
@@ -93,34 +100,123 @@ export const ISO3_TO_ISO2: Record<string, string> = {
   SAU: "sa",
   UZB: "uz",
   EUR: "eu",
+  LAO: "la",
+  TKM: "tm",
+  GTM: "gt",
+  AZE: "az",
+  GRD: "gd",
+  BRB: "bb",
+  CUW: "cw",
+  BOL: "bo",
+  KWT: "kw",
+  ISR: "il",
 };
 
-export type RiskLevel = 1 | 2 | 3 | 4;
-export interface EnrichedTravelOption extends TravelOption {
-  compositeRiskScore: number | null; // skala 0 - 100
-  riskLevel: RiskLevel | null; // 1 - 4
-  avgPrice: number; // dokładna średnia z pricePlane oraz priceStay (1 - 5)
-  avgPriceLevel: number; // zaokrąglony poziom 1 - 5 odpowiadający znakom $ - $$$$$
-  estimatedDays: number;
-  estimatedTotalCostZL: number; // pricePlaneZL + estimatedDays * priceStayZL
-}
-
-export const STAY_OPT_DAYS: Record<StayOption, number> = {
-  HOTEL: 7,
-  SIGHTSEEING: 14,
-  STOPOVER: 2,
+export const ISO3_TO_COUNTRY_NAME: Record<string, string> = {
+  THA: "Tajlandia",
+  VNM: "Wietnam",
+  PER: "Peru",
+  JPN: "Japonia",
+  KOR: "Korea Południowa",
+  CRI: "Kostaryka",
+  PHL: "Filipiny",
+  CPV: "Wyspy Zielonego Przylądka",
+  PRT: "Portugalia",
+  BHS: "Bahamy",
+  ISL: "Islandia",
+  TTO: "Trynidad i Tobago",
+  KGZ: "Kirgistan",
+  CHN: "Chiny",
+  GEO: "Gruzja",
+  ESP: "Hiszpania",
+  MEX: "Meksyk",
+  NZL: "Nowa Zelandia",
+  AUS: "Australia",
+  MDV: "Malediwy",
+  BRN: "Brunei",
+  TWN: "Tajwan",
+  HKG: "Hongkong",
+  SGP: "Singapur",
+  MAR: "Maroko",
+  TUN: "Tunezja",
+  MLT: "Malta",
+  USA: "USA Stany Zjednoczone",
+  CAN: "Kanada",
+  BRA: "Brazylia",
+  ARG: "Argentyna",
+  ALB: "Albania",
+  GBR: "Wielka Brytania",
+  NLD: "Holandia",
+  SYC: "Seszele",
+  PLW: "Palau",
+  FJI: "Fidżi",
+  MYS: "Malezja",
+  YEM: "Jemen",
+  TZA: "Tanzania",
+  MDG: "Madagaskar",
+  REU: "Reunion",
+  ABW: "Aruba",
+  ZAF: "RPA Republika Południowej Afryki",
+  OMN: "Oman",
+  IND: "Indie",
+  NPL: "Nepal",
+  KEN: "Kenia",
+  TUR: "Turcja",
+  SVN: "Słowenia",
+  KAZ: "Kazachstan",
+  MNG: "Mongolia",
+  MUS: "Mauritius",
+  HRV: "Chorwacja",
+  GRC: "Grecja",
+  CYP: "Cypr",
+  NOR: "Norwegia",
+  ITA: "Włochy",
+  LKA: "Sri Lanka",
+  ARE: "Zjednoczone Emiraty Arabskie ZEA",
+  QAT: "Katar",
+  IDN: "Indonezja",
+  FRA: "Francja",
+  CZE: "Czechy",
+  AUT: "Austria",
+  CHE: "Szwajcaria",
+  EGY: "Egipt",
+  BGR: "Bułgaria",
+  STP: "Wyspy Świętego Tomasza i Książęca",
+  DEU: "Niemcy",
+  HUN: "Węgry",
+  ROU: "Rumunia",
+  MNE: "Czarnogóra",
+  BIH: "Bośnia i Hercegowina",
+  DNK: "Dania",
+  SWE: "Szwecja",
+  FIN: "Finlandia",
+  BEL: "Belgia",
+  IRL: "Irlandia",
+  DOM: "Dominikana",
+  CUB: "Kuba",
+  JAM: "Jamajka",
+  COL: "Kolumbia",
+  CHL: "Chile",
+  PAN: "Panama",
+  ECU: "Ekwador",
+  KHM: "Kambodża",
+  JOR: "Jordania",
+  SAU: "Arabia Saudyjska",
+  UZB: "Uzbekistan",
+  LAO: "Laos",
+  EUR: "Europa",
+  TKM: "Turkmenistan",
+  GTM: "Gwatemala",
+  AZE: "Azerbejdżan",
+  GRD: "Grenada",
+  BRB: "Barbados",
+  CUW: "Curaçao",
+  BOL: "Boliwia",
+  KWT: "Kuwejt",
+  ISR: "Izrael",
 };
 
-export type SortField = "season" | "risk" | "avgPrice";
-export type SortDirection = "asc" | "desc";
-export type FilterColumn = "season" | "avgPrice" | "risk" | "stayOpt";
-
-export interface SortState {
-  field: SortField;
-  direction: SortDirection;
-}
-
-export const ALL_MONTHS = [
+export const ALL_MONTHS: readonly MonthCode[] = [
   "Sty",
   "Lut",
   "Mar",
@@ -133,7 +229,42 @@ export const ALL_MONTHS = [
   "Paź",
   "Lis",
   "Gru",
-] as const;
+];
+
+export type RiskLevel = 1 | 2 | 3 | 4;
+export type PriceLevel = 1 | 2 | 3 | 4 | 5;
+export interface EnrichedTravelOption extends TravelOption {
+  compositeRiskScore: number | null; // skala 0 - 100
+  riskLevel: RiskLevel | null; // 1 - 4
+  priceLevel: PriceLevel; // próg cenowy 1 - 5 na podstawie estimatedDailyCostZL
+  estimatedDays: number;
+  estimatedTotalCostZL: number; // pricePlaneZL + 10 * priceStayZL + visaPriceZL
+  estimatedDailyCostZL: number; // estimatedTotalCostZL / 10
+}
+
+export const DEFAULT_TRIP_DAYS = 10;
+
+export const STAY_OPT_DAYS: Record<StayOption, number> = {
+  HOTEL: 7,
+  SIGHTSEEING: 14,
+  STOPOVER: 2,
+};
+
+export type SortField = "season" | "risk" | "avgPrice";
+export type SortDirection = "asc" | "desc";
+export type FilterColumn =
+  | "region"
+  | "season"
+  | "avgPrice"
+  | "risk"
+  | "stayOpt"
+  | "visa"
+  | "vaccines";
+
+export interface SortState {
+  field: SortField;
+  direction: SortDirection;
+}
 
 export const MONTH_ORDER: Record<string, number> = {
   sty: 1,
@@ -339,59 +470,125 @@ export const STAY_OPT_META: Record<
 
 export const STAY_OPT_LIST: StayOption[] = ["HOTEL", "SIGHTSEEING", "STOPOVER"];
 
-export function getPriceBadge(level: number): {
-  symbols: string;
+// export function getPriceBadge(level: number): {
+//   symbols: string;
+//   label: string;
+//   color: string;
+//   bg: string;
+//   border: string;
+// } {
+//   const clamped = Math.min(5, Math.max(1, Math.round(level)));
+//   const symbols = "$".repeat(clamped);
+
+//   switch (clamped) {
+//     case 1:
+//       return {
+//         symbols,
+//         label: "Bardzo tanio",
+//         color: "#15803d",
+//         bg: "#dcfce7",
+//         border: "#bbf7d0",
+//       };
+//     case 2:
+//       return {
+//         symbols,
+//         label: "Tanio",
+//         color: "#0f766e",
+//         bg: "#ccfbf1",
+//         border: "#99f6e4",
+//       };
+//     case 3:
+//       return {
+//         symbols,
+//         label: "Umiarkowanie",
+//         color: "#a16207",
+//         bg: "#fef9c3",
+//         border: "#fde047",
+//       };
+//     case 4:
+//       return {
+//         symbols,
+//         label: "Drogo",
+//         color: "#c2410c",
+//         bg: "#ffedd5",
+//         border: "#fed7aa",
+//       };
+//     case 5:
+//     default:
+//       return {
+//         symbols,
+//         label: "Bardzo drogo",
+//         color: "#b91c1c",
+//         bg: "#fee2e2",
+//         border: "#fecaca",
+//       };
+//   }
+// }
+
+export function getDailyPriceLevel(dailyCostZL: number): PriceLevel {
+  if (dailyCostZL <= 400) return 1;
+  if (dailyCostZL <= 600) return 2;
+  if (dailyCostZL <= 800) return 3;
+  if (dailyCostZL <= 1050) return 4;
+  return 5;
+}
+
+export const PRICE_FILTER_OPTIONS: {
+  level: PriceLevel;
   label: string;
+  rangeLabel: string;
   color: string;
   bg: string;
   border: string;
-} {
-  const clamped = Math.min(5, Math.max(1, Math.round(level)));
-  const symbols = "$".repeat(clamped);
+}[] = [
+  {
+    level: 1,
+    label: "Bardzo tanio",
+    rangeLabel: "≤ 400 zł",
+    color: "#15803d",
+    bg: "#dcfce7",
+    border: "#bbf7d0",
+  },
+  {
+    level: 2,
+    label: "Tanio",
+    rangeLabel: "401–600 zł",
+    color: "#0f766e",
+    bg: "#ccfbf1",
+    border: "#99f6e4",
+  },
+  {
+    level: 3,
+    label: "Umiarkowanie",
+    rangeLabel: "601–800 zł",
+    color: "#a16207",
+    bg: "#fef9c3",
+    border: "#fde047",
+  },
+  {
+    level: 4,
+    label: "Drogo",
+    rangeLabel: "801–1050 zł",
+    color: "#c2410c",
+    bg: "#ffedd5",
+    border: "#fed7aa",
+  },
+  {
+    level: 5,
+    label: "Bardzo drogo",
+    rangeLabel: "> 1050 zł",
+    color: "#b91c1c",
+    bg: "#fee2e2",
+    border: "#fecaca",
+  },
+];
 
-  switch (clamped) {
-    case 1:
-      return {
-        symbols,
-        label: "Bardzo tanio",
-        color: "#15803d",
-        bg: "#dcfce7",
-        border: "#bbf7d0",
-      };
-    case 2:
-      return {
-        symbols,
-        label: "Tanio",
-        color: "#0f766e",
-        bg: "#ccfbf1",
-        border: "#99f6e4",
-      };
-    case 3:
-      return {
-        symbols,
-        label: "Umiarkowanie",
-        color: "#a16207",
-        bg: "#fef9c3",
-        border: "#fde047",
-      };
-    case 4:
-      return {
-        symbols,
-        label: "Drogo",
-        color: "#c2410c",
-        bg: "#ffedd5",
-        border: "#fed7aa",
-      };
-    case 5:
-    default:
-      return {
-        symbols,
-        label: "Bardzo drogo",
-        color: "#b91c1c",
-        bg: "#fee2e2",
-        border: "#fecaca",
-      };
-  }
+export function getDailyPriceBadge(dailyCostZL: number) {
+  const level = getDailyPriceLevel(dailyCostZL);
+  return (
+    PRICE_FILTER_OPTIONS.find((opt) => opt.level === level) ??
+    PRICE_FILTER_OPTIONS[2]
+  );
 }
 
 export const DANGER_CONFIG: Record<
@@ -404,4 +601,48 @@ export const DANGER_CONFIG: Record<
   EXTREME_HEAT: { icon: "🔥", label: "Ekstremalne upały" },
   EXTREME_COLD: { icon: "❄️", label: "Ekstremalne mrozy" },
   ROUGH_SEAS: { icon: "🌊", label: "Silne wiatry i wzburzone morze" },
+};
+
+export const VISA_TYPE_LIST: VisaType[] = ["NONE", "ONLINE", "ON_ARRIVAL"];
+
+export const VISA_META: Record<
+  VisaType,
+  { label: string; shortLabel: string; emoji: string }
+> = {
+  NONE: { label: "Bez wizy", shortLabel: "Brak", emoji: "🟢" },
+  ONLINE: { label: "Z domu (e-Visa / ETA)", shortLabel: "Z domu", emoji: "💻" },
+  ON_ARRIVAL: {
+    label: "Na miejscu (VOA)",
+    shortLabel: "Na miejscu",
+    emoji: "🛂",
+  },
+};
+
+export const VACCINE_LIST: VaccineCode[] = [
+  "YEL",
+  "HPA",
+  "HPB",
+  "TYP",
+  "TET",
+  "RAB",
+  "JAE",
+  "CHO",
+  "TBE",
+  "MEN",
+];
+
+export const VACCINE_CONFIG: Record<
+  VaccineCode,
+  { icon: string; label: string }
+> = {
+  YEL: { icon: "🦟", label: "Żółta gorączka " },
+  HPA: { icon: "🍽️", label: "WZW A" },
+  HPB: { icon: "🩸", label: "WZW B" },
+  TYP: { icon: "💧", label: "Dur brzuszny" },
+  TET: { icon: "🩹", label: "Tężec, błonica, krztusiec" },
+  RAB: { icon: "🐕", label: "Wścieklizna" },
+  JAE: { icon: "🧠", label: "Japońskie zapalenie mózgu" },
+  CHO: { icon: "🦠", label: "Cholera" },
+  TBE: { icon: "🕷️", label: "Kleszczowe zapalenie mózgu" },
+  MEN: { icon: "🛡️", label: "Meningokoki" },
 };

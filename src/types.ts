@@ -91,6 +91,20 @@ export type YearRecord = {
   coverCount?: number;
 };
 
+export type MonthCode =
+  | "Sty"
+  | "Lut"
+  | "Mar"
+  | "Kwi"
+  | "Maj"
+  | "Cze"
+  | "Lip"
+  | "Sie"
+  | "Wrz"
+  | "Paź"
+  | "Lis"
+  | "Gru";
+
 export type DangerType =
   | "CYCLONES"
   | "MONSOON"
@@ -99,23 +113,45 @@ export type DangerType =
   | "EXTREME_COLD"
   | "ROUGH_SEAS";
 
-type Price = 1 | 2 | 3 | 4 | 5;
+// export type VaccineCode =
+//   | "YF" // Żółta gorączka (Yellow Fever)
+//   | "HEP_A" // WZW A
+//   | "HEP_B" // WZW B
+//   | "TYPHOID" // Dur brzuszny
+//   | "TETANUS" // Tężec / błonica / krztusiec (dawka przypominająca)
+//   | "RABIES" // Wścieklizna (szczególnie przy trekkingu / zwierzętach)
+//   | "JE" // Japońskie zapalenie mózgu
+//   | "CHOLERA" // Cholera / biegunka podróżnych
+//   | "TBE" // Kleszczowe zapalenie mózgu
+//   | "MENINGO"; // Meningokoki
+export type VaccineCode =
+  | "YEL" // Żółta gorączka
+  | "HPA" // WZW A
+  | "HPB" // WZW B
+  | "TYP" // Dur brzuszny
+  | "TET" // Tężec / błonica / krztusiec
+  | "RAB" // Wścieklizna
+  | "JAE" // Japońskie zapalenie mózgu
+  | "CHO" // Cholera
+  | "TBE" // Kleszczowe zapalenie mózgu
+  | "MEN"; // Meningokoki
+
 export type StayOption = "HOTEL" | "SIGHTSEEING" | "STOPOVER";
+export type VisaType = "NONE" | "ONLINE" | "ON_ARRIVAL";
 export interface TravelOption {
   code: string;
   name: string;
-  place?: string;
-  region?: string;
-  monthF: string;
-  monthT: string;
-  dangerF?: string;
-  dangerT?: string;
+  region: string;
+  bestMonths: MonthCode[];
+  monthDone?: MonthCode[];
+  dangerMonths: MonthCode[];
   dangerType?: DangerType;
-  pricePlane: Price;
-  priceStay: Price;
   pricePlaneZL: number;
   priceStayZL: number;
   stayOpt: StayOption;
+  visaType: VisaType;
+  visaPriceZL: number;
+  recommendedVaccines: VaccineCode[];
 }
 
 export interface CountrySafetyMetrics {

@@ -18,11 +18,15 @@
 }
 
 .travel-th {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background-color: #333333;
   padding: 0.75rem 1rem;
 }
 
 .travel-th--relative {
-  position: relative;
+  z-index: 25;
 }
 
 .travel-th--center {
@@ -35,11 +39,21 @@
 
 .travel-th--season,
 .travel-th--danger {
-  width: 128px;
+  width: 150px;
 }
 
+.travel-th--risk {
+  width: 140px;
+}
+.travel-th--visa {
+  width: 120px;
+}
 .travel-th--type {
-  width: 92px;
+  width: 80px;
+}
+
+.travel-th--vaccinate {
+  width: 200px;
 }
 
 .travel-th-controls {
@@ -71,6 +85,11 @@
   align-items: center;
   gap: 0.35rem;
   padding: 0;
+  transition: color 0.15s ease;
+}
+
+.travel-sort-btn--active {
+  color: #2563eb;
 }
 
 .travel-sort-btn--center {
@@ -93,6 +112,7 @@
 .travel-filter-btn {
   background: #444444;
   border: 1px solid #666666;
+  border: none;
   color: #ffffff;
   border-radius: 4px;
   padding: 0.15rem 0.4rem;
@@ -256,6 +276,7 @@
 
 .travel-td {
   padding: 0.75rem 1rem;
+  /* border-left: solid #fff 1px; */
 }
 
 .travel-td--center {
@@ -412,4 +433,166 @@
 .travel-source-btn--done-active {
   background-color: #16a34a;
   color: #ffffff;
+}
+
+.travel-vaccines-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.travel-vaccine-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background-color: rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  cursor: help;
+  line-height: 1.2;
+}
+
+.travel-vaccine-tile {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  background-color: rgba(148, 163, 184, 0.14);
+  border: 1px solid rgba(148, 163, 184, 0.3);
+  cursor: help;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.travel-th--season {
+  width: 225px;
+}
+
+.travel-months-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 2px;
+  width: 196px;
+}
+
+.travel-month-cell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 0;
+  border-radius: 3px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #6b7280;
+  background-color: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  user-select: none;
+}
+
+.travel-month-cell--best {
+  color: #15803d;
+  background-color: #dcfce7;
+  border-color: #86efac;
+}
+
+.travel-month-cell--danger {
+  color: #b91c1c;
+  background-color: #fee2e2;
+  border-color: #fca5a5;
+}
+
+.travel-th--danger {
+  width: 88px;
+  text-align: center;
+}
+
+.travel-td--center {
+  text-align: center;
+}
+
+.travel-th--destination {
+  width: 190px;
+}
+
+.travel-search-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.travel-search-input {
+  width: 100%;
+  background-color: #444444;
+  border: 1px solid #666666;
+  border-radius: 6px;
+  color: #ffffff;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.3rem 1.5rem 0.3rem 0.55rem;
+  outline: none;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.travel-search-input::placeholder {
+  color: #d4d4d4;
+  font-weight: 700;
+}
+
+.travel-search-input:focus {
+  background-color: #262626;
+  border-color: #60a5fa;
+}
+
+.travel-search-clear {
+  position: absolute;
+  right: 0.4rem;
+  background: transparent;
+  border: none;
+  color: #a3a3a3;
+  font-size: 1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+}
+
+.travel-search-clear:hover {
+  color: #ffffff;
+}
+
+.travel-dropdown--region {
+  min-width: 240px;
+}
+.travel-dropdown--price {
+  min-width: 260px;
+}
+
+.travel-dropdown--region .travel-options-list {
+  max-height: 280px;
+  overflow-y: auto;
+}
+
+.travel-month-cell--done {
+  font-weight: 800;
+  box-shadow: 0 0 0 1.5px currentColor;
+}
+
+.travel-month-cell--done:not(.travel-month-cell--best):not(
+    .travel-month-cell--danger
+  ) {
+  color: #111827;
+  background-color: #ffffff;
+  border-color: #ffffff;
+}
+
+.travel-month-cell--dimmed {
+  opacity: 0.3;
 }
