@@ -1,5 +1,7 @@
 import type { ComponentType, CSSProperties, JSX } from "react";
 
+export type ViewType = "table" | "images" | "map";
+
 export type Transit =
   | "plane"
   | "car"
@@ -27,11 +29,19 @@ export type CountryRecord = {
   };
 };
 
+
+
 export type Point = {
   lat: number;
   lng: number;
   cap: string;
-  typ?: "l" | "n" | "x" | "d";
+  // undefined - default, red mark
+  // l - airports, stations - blue mark
+  // n - hotels, apartments - yellow makr
+  // d - done places - green mark
+  // x - invisible mark
+  // b - grey, low opacity mark
+  typ?: "l" | "n" | "x" | "d" | "b";
   imgs?: number[];
 };
 export type Position = {

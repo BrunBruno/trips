@@ -25,17 +25,46 @@ function getMinZoomForHeight(heightPx: number): number {
   return Math.max(2, minZoom);
 }
 
+// Wylicza skalę znacznika: zoom 1 -> 0.2, +0.1 na każdy poziom, max 1.0 (od zoom 9)
+function getMarkerScale(zoom: number): number {
+  const scale = 0.2 + (zoom - 1) * 0.1;
+  return Math.min(1, Math.max(0.4, Number(scale.toFixed(2))));
+}
+
 function MapController({
   position,
   hoveredMarker,
   isFromPhoto,
+  onZoomChange,
 }: {
   position: Position;
   hoveredMarker: number | null;
   isFromPhoto?: boolean;
+  onZoomChange?: (zoom: number) => void;
 }) {
   const map = useMap();
   const wasFromPhotoRef = useRef<boolean>(false);
+
+  // Nasłuchiwanie zmian przybliżenia (zoom_changed)
+  useEffect(() => {
+    if (!map || !onZoomChange) return;
+
+    const initialZoom = map.getZoom();
+    if (initialZoom !== undefined) {
+      onZoomChange(initialZoom);
+    }
+
+    const listener = map.addListener("zoom_changed", () => {
+      const z = map.getZoom();
+      if (z !== undefined) {
+        onZoomChange(z);
+      }
+    });
+
+    return () => {
+      listener.remove();
+    };
+  }, [map, onZoomChange]);
 
   useEffect(() => {
     if (!map) return;
@@ -85,6 +114,15 @@ function HistoryMap({
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
 
+  const initialZoom = gestureHandling
+    ? Math.max(position.zoom, minZoom)
+    : position.zoom;
+
+  const [currentZoom, setCurrentZoom] = useState<number>(initialZoom);
+  const [localHoveredMarker, setLocalHoveredMarker] = useState<number | null>(
+    null,
+  );
+
   // Aktualizacja minZoom przy zmianie rozmiaru okna (np. F11 / resize)
   useEffect(() => {
     if (!gestureHandling) return;
@@ -108,13 +146,16 @@ function HistoryMap({
       position.points.length,
   };
 
+  const markerScale = gestureHandling ? getMarkerScale(currentZoom) : 1;
+  const activeHoveredIndex = gestureHandling
+    ? localHoveredMarker
+    : (hoveredMarker ?? null);
+
   return (
     <APIProvider apiKey={API_KEY}>
       <GoogleMap
         defaultCenter={defaultCenter}
-        defaultZoom={
-          gestureHandling ? Math.max(position.zoom, minZoom) : position.zoom
-        }
+        defaultZoom={initialZoom}
         minZoom={gestureHandling ? minZoom : undefined}
         restriction={
           gestureHandling
@@ -137,12 +178,13 @@ function HistoryMap({
       >
         <MapController
           position={position}
-          hoveredMarker={hoveredMarker === undefined ? null : hoveredMarker}
+          hoveredMarker={gestureHandling ? null : (hoveredMarker ?? null)}
           isFromPhoto={isFromPhoto}
+          onZoomChange={gestureHandling ? setCurrentZoom : undefined}
         />
 
         {position.points.map((point, index) => {
-          const isCurrentHovered = hoveredMarker === index;
+          const isCurrentHovered = activeHoveredIndex === index;
 
           return (
             <AdvancedMarker
@@ -150,20 +192,38 @@ function HistoryMap({
               position={{ lat: point.lat, lng: point.lng }}
               zIndex={isCurrentHovered ? 1000 : index}
               onMouseEnter={() => {
-                if (setHoveredMarker !== undefined) setHoveredMarker(index);
+                if (gestureHandling) {
+                  setLocalHoveredMarker(index);
+                } else if (setHoveredMarker !== undefined) {
+                  setHoveredMarker(index);
+                }
               }}
               onMouseLeave={() => {
-                if (setHoveredMarker !== undefined) setHoveredMarker(null);
+                if (gestureHandling) {
+                  setLocalHoveredMarker(null);
+                } else if (setHoveredMarker !== undefined) {
+                  setHoveredMarker(null);
+                }
               }}
             >
               <div
                 className={`map-marker-label${isCurrentHovered ? " active" : ""}`}
-                style={point.typ === "x" ? { display: "none" } : {}}
+                style={{
+                  ...(point.typ === "x" ? { display: "none" } : {}),
+                  ...(gestureHandling
+                    ? {
+                        transform: `scale(${markerScale})`,
+                        transformOrigin: "bottom center",
+                        transition: "transform 0.15s ease-out",
+                      }
+                    : {}),
+                }}
               >
                 <svg
                   viewBox="-4 0 36 36"
                   version="1.1"
                   xmlns="http://www.w3.org/2000/svg"
+                  style={point.typ === "b" ? { filter: "brightness(50%)" } : {}}
                 >
                   <g stroke="none" fill="none">
                     <g

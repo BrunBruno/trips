@@ -1,23 +1,65 @@
-import { useState } from "react";
+import { useState, type Dispatch, type SetStateAction } from "react";
 import "./map-explorer.css";
-import { accommodations, accommodationsPL, airports } from "./map-data";
+import {
+  accommodations,
+  airports,
+  citiesMap,
+  countriesAreas,
+} from "./map-data";
 import HistoryMap from "../history/map/HistoryMap";
 import { allWordHeritageSites } from "./wordHeritageSites";
-import type { Point } from "../types";
+import type { Point, ViewType } from "../types";
+import {
+  RegionsMap,
+  type BoundaryFeatureType,
+  type RegionPoint,
+} from "../history/map/RegionMap";
 
-interface MapItem {
+type BaseMapItem = {
   id: string;
   label: string;
   description: string;
   icon: string;
-  points: Point[];
   zoom?: number;
-  count?: true;
-}
+  scale?: number;
+  count?: "d" | "n" | "l" | "b";
+};
+
+type RegionMapItem = BaseMapItem & {
+  mode: "regions";
+  regions: RegionPoint[];
+  featureType: BoundaryFeatureType;
+};
+
+type PointMapItem = BaseMapItem & {
+  mode: "points";
+  points: Point[];
+};
+
+type MapItem = RegionMapItem | PointMapItem;
 
 const MAP_VIEWS: MapItem[] = [
   {
+    id: "countries",
+    mode: "regions",
+    label: "Państwa",
+    description: "Odwiedzone państwa i przejazdem",
+    icon: "🌍",
+    regions: countriesAreas,
+    featureType: "COUNTRY",
+    count: "l",
+  },
+  {
+    id: "cities",
+    mode: "points",
+    label: "Miasta",
+    description: "Odwiedzone miasta i miejscowości",
+    icon: "🏢",
+    points: citiesMap,
+  },
+  {
     id: "airports",
+    mode: "points",
     label: "Lotniska",
     description: "Odwiedzone porty lotnicze i przesiadki",
     icon: "✈️",
@@ -25,37 +67,41 @@ const MAP_VIEWS: MapItem[] = [
   },
   {
     id: "accommodations",
+    mode: "points",
     label: "Noclegi",
-    description: "Hotele, apartamenty itp. Świat",
+    description: "Hotele, apartamenty, domki letniskowe",
     icon: "🏨",
     points: accommodations,
   },
-  // {
-  //   id: "whs",
-  //   label: "World Heritage Sites",
-  //   description: "Obiekty dziedzictwa światowego UNESCO",
-  //   icon: "🏛️",
-  //   points: wordHeritageSites,
-  // },
   {
-    id: "attractionsPL",
-    label: "Noclegi PL",
-    description: "Hotele, apartamenty itp. Polska",
-    icon: "🏨",
-    points: accommodationsPL,
-    zoom: 6,
-  },
-  {
-    id: "whs",
+    id: "world-heritage-sites",
+    mode: "points",
     label: "World Heritage Sites",
     description: "Obiekty dziedzictwa światowego UNESCO",
     icon: "🏛️",
     points: allWordHeritageSites,
-    count: true,
+    count: "b",
+    scale: 0.2,
   },
 ];
 
-export default function MapExplorer() {
+type MapExplorerProps = {
+  setView: Dispatch<SetStateAction<ViewType | null>>;
+};
+
+function formatMapCount(mapItem: MapItem): string {
+  const items = mapItem.mode === "regions" ? mapItem.regions : mapItem.points;
+
+  if (mapItem.count === "b") {
+    return ` (${items.filter((p) => p.typ !== "b").length}/${items.length})`;
+  }
+  if (mapItem.count === "l") {
+    return ` (${items.filter((p) => p.typ !== "l").length}/${items.filter((p) => p.typ === "l").length})`;
+  }
+  return ` (${items.length})`;
+}
+
+export default function MapExplorer({ setView }: MapExplorerProps) {
   const [activeMapId, setActiveMapId] = useState<string>(MAP_VIEWS[0].id);
   const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(true);
 
@@ -64,7 +110,6 @@ export default function MapExplorer() {
 
   return (
     <div className="map-explorer">
-      {/* PŁYWAJĄCY PANEL BOCZNY PO LEWEJ (STYL GOOGLE MAPS) */}
       <aside
         className={`map-explorer-sidebar ${
           isSidebarOpen ? "" : "map-explorer-sidebar--collapsed"
@@ -76,14 +121,24 @@ export default function MapExplorer() {
             <h2 className="map-explorer-title">Eksplorator map</h2>
             <p className="map-explorer-subtitle">Wybierz kategorię punktów</p>
           </div>
-          <button
-            type="button"
-            onClick={() => setIsSidebarOpen(false)}
-            className="map-explorer-collapse-btn"
-            title="Zwiń panel"
-          >
-            ✕
-          </button>
+          <div className="map-explorer-btns">
+            <button
+              type="button"
+              onClick={() => setIsSidebarOpen(false)}
+              className="map-explorer-collapse-btn"
+              title="Zwiń panel"
+            >
+              ⮜
+            </button>
+            <button
+              type="button"
+              onClick={() => setView(null)}
+              className="map-explorer-collapse-btn"
+              title="Zamknij okno"
+            >
+              ✕
+            </button>
+          </div>
         </div>
 
         <nav className="map-explorer-nav">
@@ -102,9 +157,7 @@ export default function MapExplorer() {
                 <span className="map-explorer-option-text">
                   <span className="map-explorer-option-label">
                     {mapItem.label}
-                    {mapItem.count
-                      ? ` (${mapItem.points.filter((p) => p.typ === "d").length}/${mapItem.points.length})`
-                      : ` (${mapItem.points.length})`}
+                    {formatMapCount(mapItem)}
                   </span>
                   <span className="map-explorer-option-desc">
                     {mapItem.description}
@@ -133,13 +186,20 @@ export default function MapExplorer() {
 
       <main className="map-explorer-canvas">
         <div style={{ width: "100%", height: "100%" }}>
-          <HistoryMap
-            gestureHandling={true}
-            position={{
-              points: activeMap.points,
-              zoom: activeMap.zoom ? activeMap.zoom : 1,
-            }}
-          />
+          {activeMap.mode === "regions" ? (
+            <RegionsMap
+              regions={activeMap.regions}
+              featureType={activeMap.featureType}
+            />
+          ) : (
+            <HistoryMap
+              gestureHandling={true}
+              position={{
+                points: activeMap.points,
+                zoom: activeMap.zoom ? activeMap.zoom : 1,
+              }}
+            />
+          )}
         </div>
       </main>
     </div>

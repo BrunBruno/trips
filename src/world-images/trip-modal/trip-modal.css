@@ -1181,7 +1181,7 @@
 
 .map-marker-label:hover,
 .map-marker-label.active {
-  transform: scale(1.2);
+  transform: scale(1.2) !important;
 }
 
 .map-marker-label svg {

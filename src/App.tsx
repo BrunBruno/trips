@@ -5,8 +5,7 @@ import TravelOptionsList from "./travel-options/TravelOptionsList";
 import MapSvg from "./svg/svg/map";
 import TableSvg from "./svg/svg/table";
 import MapExplorer from "./global-maps/MapExplorer";
-
-type ViewType = "table" | "images" | "map";
+import type { ViewType } from "./types";
 
 function App() {
   const [view, setView] = useState<ViewType | null>(null);
@@ -28,7 +27,7 @@ function App() {
   const renderContent = (opt: ViewType | null) => {
     switch (opt) {
       case "map":
-        return <MapExplorer />;
+        return <MapExplorer setView={setView} />;
       case "images":
         return <World />;
       case "table":
