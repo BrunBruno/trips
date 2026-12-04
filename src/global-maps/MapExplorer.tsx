@@ -3,6 +3,7 @@ import "./map-explorer.css";
 import {
   accommodations,
   airports,
+  citiesAreas,
   citiesMap,
   countriesAreas,
 } from "./map-data";
@@ -47,6 +48,16 @@ const MAP_VIEWS: MapItem[] = [
     icon: "🌍",
     regions: countriesAreas,
     featureType: "COUNTRY",
+    count: "l",
+  },
+  {
+    id: "cities-a",
+    mode: "regions",
+    label: "Miasta",
+    description: "",
+    icon: "🏢",
+    regions: citiesAreas,
+    featureType: "ADMINISTRATIVE_AREA_LEVEL_1",
     count: "l",
   },
   {
