@@ -29,8 +29,6 @@ export type CountryRecord = {
   };
 };
 
-
-
 export type Point = {
   lat: number;
   lng: number;
@@ -41,7 +39,7 @@ export type Point = {
   // d - done places - green mark
   // x - invisible mark
   // b - grey, low opacity mark
-  typ?: "l" | "n" | "x" | "d" | "b";
+  typ?: "l" | "n" | "x" | "d" | "b" | "c";
   imgs?: number[];
 };
 export type Position = {

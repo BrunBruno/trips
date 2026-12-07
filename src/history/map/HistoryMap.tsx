@@ -242,24 +242,28 @@ function HistoryMap({
                             <path
                               d="M14,0 C21.732,0 28,5.641 28,12.6 C28,23.963 14,36 14,36 C14,36 0,24.064 0,12.6 C0,5.641 6.268,0 14,0 Z"
                               fill={
-                                point.typ === "d"
-                                  ? "#12b886"
-                                  : point.typ === "n"
-                                    ? "#ff922b"
-                                    : point.typ === "l"
-                                      ? "#4c6ef5"
-                                      : "#fa5252"
+                                point.typ === "c"
+                                  ? "#be4bdb"
+                                  : point.typ === "d"
+                                    ? "#12b886"
+                                    : point.typ === "n"
+                                      ? "#ff922b"
+                                      : point.typ === "l"
+                                        ? "#4c6ef5"
+                                        : "#fa5252"
                               }
                             ></path>
                             <circle
                               fill={
-                                point.typ === "d"
-                                  ? "#087f5b"
-                                  : point.typ === "n"
-                                    ? "#e8590c"
-                                    : point.typ === "l"
-                                      ? "#364fc7"
-                                      : "#c92a2a"
+                                point.typ === "c"
+                                  ? "#862e9c"
+                                  : point.typ === "d"
+                                    ? "#087f5b"
+                                    : point.typ === "n"
+                                      ? "#e8590c"
+                                      : point.typ === "l"
+                                        ? "#364fc7"
+                                        : "#c92a2a"
                               }
                               fillRule="nonzero"
                               cx="14"

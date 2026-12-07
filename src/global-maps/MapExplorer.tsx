@@ -1,9 +1,8 @@
-import { useState, type Dispatch, type SetStateAction } from "react";
+import { useMemo, useState, type Dispatch, type SetStateAction } from "react";
 import "./map-explorer.css";
 import {
   accommodations,
   airports,
-  citiesAreas,
   citiesMap,
   countriesAreas,
 } from "./map-data";
@@ -16,6 +15,13 @@ import {
   type RegionPoint,
 } from "../history/map/RegionMap";
 
+type LegendItem = {
+  /** Wartość pola `typ`; `undefined` oznacza brak pola `typ` */
+  typ?: Point["typ"];
+  label: string;
+  color: string;
+};
+
 type BaseMapItem = {
   id: string;
   label: string;
@@ -24,6 +30,7 @@ type BaseMapItem = {
   zoom?: number;
   scale?: number;
   count?: "d" | "n" | "l" | "b";
+  legend?: LegendItem[];
 };
 
 type RegionMapItem = BaseMapItem & {
@@ -49,16 +56,11 @@ const MAP_VIEWS: MapItem[] = [
     regions: countriesAreas,
     featureType: "COUNTRY",
     count: "l",
-  },
-  {
-    id: "cities-a",
-    mode: "regions",
-    label: "Miasta",
-    description: "",
-    icon: "🏢",
-    regions: citiesAreas,
-    featureType: "ADMINISTRATIVE_AREA_LEVEL_1",
-    count: "l",
+    legend: [
+      { typ: "n", label: "Państwo zamieszkania", color: "#ff922b" },
+      { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
+      { typ: "l", label: "Przelotem / przejazdem", color: "#4c6ef5" },
+    ],
   },
   {
     id: "cities",
@@ -67,6 +69,12 @@ const MAP_VIEWS: MapItem[] = [
     description: "Odwiedzone miasta i miejscowości",
     icon: "🏢",
     points: citiesMap,
+    legend: [
+      { typ: "c", label: "Metropolia (1 000 000+)", color: "#be4bdb" },
+      { typ: "l", label: "Duże miasto (100 000 – 999 999)", color: "#4c6ef5" },
+      { typ: undefined, label: "Miasto (10 000 – 99 999)", color: "#fa5252" },
+      { typ: "n", label: "Miejscowość / wieś (< 10 000)", color: "#ff922b" },
+    ],
   },
   {
     id: "airports",
@@ -83,6 +91,10 @@ const MAP_VIEWS: MapItem[] = [
     description: "Hotele, apartamenty, domki letniskowe",
     icon: "🏨",
     points: accommodations,
+    legend: [
+      { typ: "n", label: "Nocleg (znany obiekt)", color: "#ff922b" },
+      { typ: undefined, label: "Nieznany nocleg", color: "#fa5252" },
+    ],
   },
   {
     id: "world-heritage-sites",
@@ -93,12 +105,27 @@ const MAP_VIEWS: MapItem[] = [
     points: allWordHeritageSites,
     count: "b",
     scale: 0.2,
+    legend: [
+      { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
+      { typ: "b", label: "Nieodwiedzone", color: "#7d2929" },
+    ],
   },
 ];
 
 type MapExplorerProps = {
   setView: Dispatch<SetStateAction<ViewType | null>>;
 };
+
+type FilterValue = "DEFAULT" | NonNullable<Point["typ"]>;
+
+function toFilterValue(typ?: Point["typ"]): FilterValue {
+  return typ ?? "DEFAULT";
+}
+
+function getAllFilterValues(mapItem: MapItem): FilterValue[] {
+  if (!mapItem.legend) return [];
+  return mapItem.legend.map((item) => toFilterValue(item.typ));
+}
 
 function formatMapCount(mapItem: MapItem): string {
   const items = mapItem.mode === "regions" ? mapItem.regions : mapItem.points;
@@ -115,9 +142,71 @@ function formatMapCount(mapItem: MapItem): string {
 export default function MapExplorer({ setView }: MapExplorerProps) {
   const [activeMapId, setActiveMapId] = useState<string>(MAP_VIEWS[0].id);
   const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(true);
+  const [selectedTyps, setSelectedTyps] = useState<FilterValue[]>(() =>
+    getAllFilterValues(MAP_VIEWS[0]),
+  );
 
   const activeMap =
     MAP_VIEWS.find((item) => item.id === activeMapId) ?? MAP_VIEWS[0];
+
+  const allAvailableValues = useMemo(
+    () => getAllFilterValues(activeMap),
+    [activeMap],
+  );
+
+  const isAllSelected =
+    allAvailableValues.length > 0 &&
+    allAvailableValues.every((val) => selectedTyps.includes(val));
+
+  const handleSelectMap = (id: string) => {
+    setActiveMapId(id);
+    const nextMap = MAP_VIEWS.find((item) => item.id === id);
+    setSelectedTyps(nextMap ? getAllFilterValues(nextMap) : []);
+  };
+
+  const handleToggleAll = () => {
+    if (isAllSelected) {
+      setSelectedTyps([]);
+    } else {
+      setSelectedTyps(allAvailableValues);
+    }
+  };
+
+  const handleToggleTyp = (value: FilterValue) => {
+    setSelectedTyps((prev) =>
+      prev.includes(value)
+        ? prev.filter((item) => item !== value)
+        : [...prev, value],
+    );
+  };
+
+  const activeItems =
+    activeMap.mode === "regions" ? activeMap.regions : activeMap.points;
+
+  const filteredPoints = useMemo(() => {
+    if (activeMap.mode !== "points") return [];
+    if (!activeMap.legend) return activeMap.points;
+
+    return activeMap.points.filter((p) =>
+      selectedTyps.includes(toFilterValue(p.typ)),
+    );
+  }, [activeMap, selectedTyps]);
+
+  const filteredRegions = useMemo(() => {
+    if (activeMap.mode !== "regions") return [];
+    if (!activeMap.legend) return activeMap.regions;
+
+    return activeMap.regions.filter((r) =>
+      selectedTyps.includes(toFilterValue(r.typ)),
+    );
+  }, [activeMap, selectedTyps]);
+
+  const getCategoryCount = (typ?: Point["typ"]) => {
+    if (!typ) return activeItems.filter((item) => !item.typ).length;
+    return activeItems.filter((item) => item.typ === typ).length;
+  };
+
+  const filterKey = [...selectedTyps].sort().join(",");
 
   return (
     <div className="map-explorer">
@@ -159,7 +248,7 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
               <button
                 key={mapItem.id}
                 type="button"
-                onClick={() => setActiveMapId(mapItem.id)}
+                onClick={() => handleSelectMap(mapItem.id)}
                 className={`map-explorer-option ${
                   isActive ? "map-explorer-option--active" : ""
                 }`}
@@ -178,6 +267,64 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
             );
           })}
         </nav>
+
+        {/* LEGENDA I FILTROWANIE CHECKBOXAMI */}
+        {activeMap.legend && (
+          <div className="map-explorer-legend">
+            <h3 className="map-explorer-legend-title">Legenda</h3>
+            <div
+              className="map-explorer-legend-list"
+              role="group"
+              aria-label="Filtruj elementy na mapie"
+            >
+              <label
+                className={`map-explorer-legend-item ${
+                  isAllSelected ? "map-explorer-legend-item--active" : ""
+                }`}
+              >
+                <input
+                  type="checkbox"
+                  checked={isAllSelected}
+                  onChange={handleToggleAll}
+                />
+                <span className="map-explorer-legend-dot map-explorer-legend-dot--all" />
+                <span className="map-explorer-legend-label">Wszystkie</span>
+                <span className="map-explorer-legend-count">
+                  {activeItems.length}
+                </span>
+              </label>
+
+              {activeMap.legend.map((item) => {
+                const value = toFilterValue(item.typ);
+                const isChecked = selectedTyps.includes(value);
+                return (
+                  <label
+                    key={value}
+                    className={`map-explorer-legend-item ${
+                      isChecked ? "map-explorer-legend-item--active" : ""
+                    }`}
+                  >
+                    <input
+                      type="checkbox"
+                      checked={isChecked}
+                      onChange={() => handleToggleTyp(value)}
+                    />
+                    <span
+                      className="map-explorer-legend-dot"
+                      style={{ backgroundColor: item.color }}
+                    />
+                    <span className="map-explorer-legend-label">
+                      {item.label}
+                    </span>
+                    <span className="map-explorer-legend-count">
+                      {getCategoryCount(item.typ)}
+                    </span>
+                  </label>
+                );
+              })}
+            </div>
+          </div>
+        )}
       </aside>
 
       {/* PRZYCISK OTWARCIA PANELU PO ZWINIĘCIU */}
@@ -199,14 +346,16 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
         <div style={{ width: "100%", height: "100%" }}>
           {activeMap.mode === "regions" ? (
             <RegionsMap
-              regions={activeMap.regions}
+              key={`${activeMap.id}-${filterKey}`}
+              regions={filteredRegions}
               featureType={activeMap.featureType}
             />
           ) : (
             <HistoryMap
+              key={`${activeMap.id}-${filterKey}`}
               gestureHandling={true}
               position={{
-                points: activeMap.points,
+                points: filteredPoints,
                 zoom: activeMap.zoom ? activeMap.zoom : 1,
               }}
             />
