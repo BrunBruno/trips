@@ -14,6 +14,8 @@ import {
   type BoundaryFeatureType,
   type RegionPoint,
 } from "../history/map/RegionMap";
+import { RoutesMap, type RoutePoint } from "../history/map/RoutesMap";
+import { flightRoutes, routesMap } from "./routes";
 
 type LegendItem = {
   /** Wartość pola `typ`; `undefined` oznacza brak pola `typ` */
@@ -44,7 +46,13 @@ type PointMapItem = BaseMapItem & {
   points: Point[];
 };
 
-type MapItem = RegionMapItem | PointMapItem;
+type RouteMapItem = BaseMapItem & {
+  mode: "routes";
+  routes: RoutePoint[];
+  center?: { lat: number; lng: number };
+};
+
+type MapItem = RegionMapItem | PointMapItem | RouteMapItem;
 
 const MAP_VIEWS: MapItem[] = [
   {
@@ -62,6 +70,30 @@ const MAP_VIEWS: MapItem[] = [
       { typ: "l", label: "Przelotem / przejazdem", color: "#4c6ef5" },
     ],
   },
+  {
+    id: "routes",
+    mode: "routes",
+    label: "Drogi i trasy",
+    description: "Przejechane linie kolejowe i drogi",
+    icon: "🛤️",
+    routes: [...routesMap, ...flightRoutes],
+    zoom: 1,
+    legend: [
+      { typ: "l", label: "Kolej", color: "#4c6ef5" },
+      { typ: "n", label: "Droga", color: "#ff922b" },
+      { typ: "d", label: "Prom", color: "#12b886" },
+      { typ: "c", label: "Lot", color: "#be4bdb" },
+    ],
+  },
+  // {
+  //   id: "plane-routes",
+  //   mode: "routes",
+  //   label: "Drogi i trasy",
+  //   description: "",
+  //   icon: "",
+  //   routes: flightRoutes,
+  //   zoom: 1,
+  // },
   {
     id: "cities",
     mode: "points",
@@ -127,8 +159,14 @@ function getAllFilterValues(mapItem: MapItem): FilterValue[] {
   return mapItem.legend.map((item) => toFilterValue(item.typ));
 }
 
+function getMapItems(mapItem: MapItem): { typ?: Point["typ"] }[] {
+  if (mapItem.mode === "regions") return mapItem.regions;
+  if (mapItem.mode === "routes") return mapItem.routes;
+  return mapItem.points;
+}
+
 function formatMapCount(mapItem: MapItem): string {
-  const items = mapItem.mode === "regions" ? mapItem.regions : mapItem.points;
+  const items = getMapItems(mapItem);
 
   if (mapItem.count === "b") {
     return ` (${items.filter((p) => p.typ !== "b").length}/${items.length})`;
@@ -180,8 +218,7 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     );
   };
 
-  const activeItems =
-    activeMap.mode === "regions" ? activeMap.regions : activeMap.points;
+  const activeItems = useMemo(() => getMapItems(activeMap), [activeMap]);
 
   const filteredPoints = useMemo(() => {
     if (activeMap.mode !== "points") return [];
@@ -197,6 +234,15 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     if (!activeMap.legend) return activeMap.regions;
 
     return activeMap.regions.filter((r) =>
+      selectedTyps.includes(toFilterValue(r.typ)),
+    );
+  }, [activeMap, selectedTyps]);
+
+  const filteredRoutes = useMemo(() => {
+    if (activeMap.mode !== "routes") return [];
+    if (!activeMap.legend) return activeMap.routes;
+
+    return activeMap.routes.filter((r) =>
       selectedTyps.includes(toFilterValue(r.typ)),
     );
   }, [activeMap, selectedTyps]);
@@ -349,6 +395,13 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
               key={`${activeMap.id}-${filterKey}`}
               regions={filteredRegions}
               featureType={activeMap.featureType}
+            />
+          ) : activeMap.mode === "routes" ? (
+            <RoutesMap
+              key={`${activeMap.id}-${filterKey}`}
+              routes={filteredRoutes}
+              defaultCenter={activeMap.center}
+              defaultZoom={activeMap.zoom}
             />
           ) : (
             <HistoryMap

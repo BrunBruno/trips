@@ -76,6 +76,134 @@ export const countriesMap: Point[] = [
   { lat: 47.166, lng: 9.5554, cap: "Liechtenstein", typ: "l" },
 ];
 
+//prettier-ignore
+export const regionsAreas: RegionPoint[] = [
+  // AUSTRIA (kraje związkowe)
+  { placeId: "ChIJ8S5gEt2BbUcR3C5ibAmuoVU", cap: "Dolna Austria" }, 
+  { placeId: "ChIJfyqdJZsHbUcRLtSMhiK2NLw", cap: "Wiedeń" }, 
+
+  // BULGARIA (obwody)
+  { placeId: "ChIJjz6nva-6pUARoE2_aRKgAAM", cap: "Obwód Warna" }, 
+
+  // CROATIA (żupanie)
+  { placeId: "ChIJ2WylVSZhNRMRILUrhlCtAAM", cap: "Żupania splicko-dalmatyńska" },
+  { placeId: "ChIJm75pQHO2SxMRQLUrhlCtAAM", cap: "Żupania dubrownicko-neretwiańska" }, 
+  { placeId: "ChIJAbEBKibsYUcR4LQrhlCtAAM", cap: "Żupania zadarska" }, 
+
+  // CYPRUS (dystrykty)
+  { placeId: "ChIJ-Z15bukG5xQRGy25_NlQolg", cap: "Dystrykt Pafos" }, 
+  { placeId: "ChIJUVAq7Tmu3xQRORKzewiJCWs", cap: "Dystrykt Famagusta" }, 
+  { placeId: "ChIJ9-FHE24l3hQReFClTZFX_sQ", cap: "Dystrykt Larnaka" }, 
+  { placeId: "ChIJnfQCrBYz5xQRLX_D4zXlKbs", cap: "Dystrykt Limassol" }, 
+
+  // CZECHIA (kraje)
+  { placeId: "ChIJ20M_Z4beE0cR8KgUZg-vAAE", cap: "Kraj morawsko-śląski" }, 
+  { placeId: "ChIJi3lwCZyTC0cRIKgUZg-vAAE", cap: "Praga" }, 
+
+  // EGYPT (muhafazy)
+  { placeId: "ChIJu0BOz2nESxQRcpmBbGaEHaA", cap: "Prowincja Morza Czerwonego" }, 
+  { placeId: "ChIJ2VSRmgAFSRQRDXK36XzO-go", cap: "Luksor" }, 
+
+  // FRANCE (regiony)
+  { placeId: "ChIJrVP5ihlothIRp9EWPSaQFrc", cap: "Prowansja-Alpy-Lazurowe Wybrzeże" }, 
+  { placeId: "ChIJR21206wDshIRXMk7aLMSs6s", cap: "Oksytania" }, 
+  { placeId: "ChIJF4ymA8Th5UcRcCWLaMOCCwE", cap: "Île-de-France" }, 
+
+  // GERMANY (kraje związkowe)
+  { placeId: "ChIJ8_KccStOqEcRhtFXjKWPuo0", cap: "Berlin" }, 
+  { placeId: "ChIJ3wZkgmIbkUcRYEgkDb9IjMY", cap: "Badenia-Wirtembergia" },
+
+  // GREECE (regiony administracyjne)
+  { placeId: "ChIJg7ePxdcDmxQRmJlhKBGUMrs", cap: "Kreta" }, 
+  { placeId: "ChIJ18P0sJ04qRQRlpORtPMYgD8", cap: "Macedonia Środkowa" }, 
+
+  // HUNGARY (komitaty)
+  { placeId: "ChIJ12NuXi6FOEcREBEeDCnEAAE", cap: "Komitat Szabolcs-Szatmár-Bereg" },
+
+  // INDONESIA (prowincje)
+  { placeId: "ChIJoQ8Q6NNB0S0RkOYkS7EPkSQ", cap: "Bali" }, 
+  { placeId: "ChIJIe0SGpQNuC0RxXX30MzCZ2k", cap: "Małe Wyspy Sundajskie Zachodnie" },
+
+  // ITALY (regiony)
+  { placeId: "ChIJf4M-GsNEgUcR1JMVKCIm8qY", cap: "Lombardia" }, 
+  { placeId: "ChIJs1lT0GhiEBMRUH22ZykECwE", cap: "Sycylia" },
+  { placeId: "ChIJtU8s2GUS0xIRkHw8R33mBQE", cap: "Liguria" },
+
+  // MALAYSIA (stany / terytoria federalne)
+  { placeId: "ChIJ0-cIvSo2zDERmWzYQPUfLiM", cap: "Kuala Lumpur" }, 
+  { placeId: "ChIJXwTrzVJCzDERuftdIeG-4SY", cap: "Selangor" }, 
+
+  // MAURITIUS (dystrykty)
+  { placeId: "ChIJWYYletdlfCERd3ZhqgQHJck", cap: "Savanne" }, 
+  { placeId: "ChIJA4R0fyAAfSERbsqBUmY8br0", cap: "Rivière du Rempart" }, 
+  { placeId: "ChIJv9VQljX1fCERoU08UWdklws", cap: "Grand Port" }, 
+  { placeId: "ChIJC5jTde75fCERv5DDjvRAC94", cap: "Flacq" }, 
+  { placeId: "ChIJldY9RD5CfCERRIiSLvtrHgw", cap: "Rivière Noire" }, 
+  { placeId: "ChIJ_Qmj8rtZfCERU1WPHJtp_vI", cap: "Moka" }, 
+  { placeId: "ChIJs1L5hfhUfCERYCB68NLKU6c", cap: "Pamplemousses" }, 
+  { placeId: "ChIJm_SWpANRfCER6ho4OZ6D_WU", cap: "Port Louis" },
+  { placeId: "ChIJu1K82X1cfCERkucxHDozvFw", cap: "Plaines Wilhems" },
+
+  // NORWAY (okręgi / fylker)
+  { placeId: "ChIJvRIImcJtQUYReQpUuAPqbBA", cap: "Oslo" }, 
+  { placeId: "ChIJq311jTi3RkYREHPaqYwyXss", cap: "Vestfold" }, 
+
+  // POLAND (województwa)
+  { placeId: "ChIJI_4pjVvOFkcRVyRWoIov_rA", cap: "Województwo śląskie" },
+  { placeId: "ChIJXe0Xc18WFkcRcMDkxa18AQE", cap: "Województwo małopolskie" },
+  { placeId: "ChIJowVujNqG_UYRwMAOrTIOAgE", cap: "Województwo pomorskie" }, 
+  { placeId: "ChIJE4dDGsQ2A0cRMMAOrTIOAgE", cap: "Województwo kujawsko-pomorskie" }, 
+  { placeId: "ChIJ8UOYsiKqD0cRIMAOrTIOAgE", cap: "Województwo dolnośląskie" }, 
+  { placeId: "ChIJF67FrD4N4kYR8MAOrTIOAgE", cap: "Województwo warmińsko-mazurskie" }, 
+  { placeId: "ChIJRRG3jpPtBEcRUCx0TfnBsbc", cap: "Województwo wielkopolskie" },
+  { placeId: "ChIJLy84bzblAEcREMEOrTIOAgE", cap: "Województwo zachodniopomorskie" }, 
+  { placeId: "ChIJK0vVBBKtI0cRQMDkxa18AQE", cap: "Województwo lubelskie" }, 
+  { placeId: "ChIJ8dBjhfStEUcRkMDkxa18AQE", cap: "Województwo opolskie" }, 
+  { placeId: "ChIJtWGj2--LPEcRoMDkxa18AQE", cap: "Województwo podkarpackie" }, 
+  { placeId: "ChIJZWt_KnA3GkcRRhcejaLlBRY", cap: "Województwo łódzkie" },
+  { placeId: "ChIJzQPI7bX0F0cR4MDkxa18AQE", cap: "Województwo świętokrzyskie" },
+  { placeId: "ChIJ-diLDIDRHkcRgMA4lLefAgE", cap: "Województwo mazowieckie" }, 
+
+  // PORTUGAL (regiony autonomiczne / dystrykty)
+  { placeId: "ChIJ7y75-KDpXwwRb166dGfldww", cap: "Madera" }, 
+
+  // QATAR (gminy / baladijjat)
+  { placeId: "ChIJ-1Qr6CHDRT4RTArqZp7mbGk", cap: "Ad-Dauha" }, 
+
+  // SAUDI ARABIA (prowincje / mintakat)
+  { placeId: "ChIJWX4TsR_QwxURGOVE2IRJ6PM", cap: "Mekka" }, 
+
+  // SLOVAKIA (kraje)
+  { placeId: "ChIJIdNKhDisFUcR4IuXxtH3AAE", cap: "Kraj żyliński" }, 
+  { placeId: "ChIJ_1JvgBuMPkcRUIyXxtH3AAE", cap: "Kraj preszowski" },
+
+  // SPAIN (wspólnoty autonomiczne)
+  { placeId: "ChIJuTPgQHqBQQ0RgMhLvvNAAwE", cap: "Wspólnota Madrytu" }, 
+  { placeId: "ChIJ8_UwhdxbpBIRUMijIeD6AAE", cap: "Katalonia" }, 
+
+  // SRI LANKA (prowincje)
+  { placeId: "ChIJXURl1NdE4zoRro7gwQJ4in4", cap: "Prowincja Środkowa" }, 
+  { placeId: "ChIJi0zZSz5i5DoRiLzN7VZd3O4", cap: "Prowincja Uva" }, 
+  { placeId: "ChIJwX8EJqwW4zoRpfyfcd1sh3Q", cap: "Prowincja Sabaragamuwa" }, 
+  { placeId: "ChIJdzMB2bpz4ToRfvT2UOiPI0Q", cap: "Prowincja Południowa" },
+  { placeId: "ChIJmZuWSbRS4joRJjAclJYvwKc", cap: "Prowincja Zachodnia" },
+
+  // SWITZERLAND (kantony)
+  { placeId: "ChIJGwykPoKRhEcRENgYQIj_AAE", cap: "Gryzonia" },
+  { placeId: "ChIJa_ltU3EKkEcRfy571124_mM", cap: "Zurych" }, 
+
+  // TUNISIA (gubernatorstwa)
+  { placeId: "ChIJ8RlFm9CL_RIRxguPuu0NJfw", cap: "Susa" }, 
+  { placeId: "ChIJH7ZpKuwPAhMR67LFsjPru8E", cap: "Monastyr" }, 
+
+  // TURKEY (prowincje)
+  { placeId: "ChIJs09LsqQrwBQRogQIK8fWlfI", cap: "Antalya" }, 
+
+  // UNITED ARAB EMIRATES (emiraty)
+  // { placeId: "ChIJRcbZaklDXz4R6SkAK7_QznQ", cap: "Dubaj" },
+  {placeId:"ChIJRcbZaklDXz4RYlEphFBu5r0", cap: "Dubaj"},
+];
+
 export const citiesMap: Point[] = [
   // AUSTRIA
   { lat: 48.141121, lng: 16.474037, cap: "Schwechat" },
