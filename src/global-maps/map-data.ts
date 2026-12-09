@@ -267,6 +267,7 @@ export const citiesMap: Point[] = [
   { lat: 35.338927, lng: 25.141213, cap: "Iraklion", typ: "l" },
   { lat: 35.398366, lng: 24.628599, cap: "Latsima", typ: "n" },
   { lat: 40.060216, lng: 22.563325, cap: "Leptokaria", typ: "n" },
+  { lat: 39.991957, lng: 22.571666, cap: "Palaios Panteleimonas", typ: "n" },
   { lat: 35.284939, lng: 25.540617, cap: "Selinari", typ: "n" },
   { lat: 35.292495, lng: 25.432819, cap: "Stalida", typ: "n" },
   { lat: 35.510435, lng: 23.630991, cap: "Trachilos", typ: "n" },

@@ -132,7 +132,7 @@ export const MAURITIUS_HISTORY: MyHistory[] = [
     // prettier-ignore
     position: {
       points: [
-        { lat: -20.27741, lng: 57.3751, cap: "The Paramount", typ: "n", imgs: [2, 28, 105] },
+        { lat: -20.278061, lng: 57.373812, cap: "The Paramount", typ: "n", imgs: [2, 28, 105] },
         { lat: -20.43071, lng: 57.679108, cap: "MRU", typ: "l", imgs: [1, 104] },
         { lat: -20.288799, lng: 57.363213, cap: "Flic en Flac", imgs: [3, 4, 5] },
         { lat: -20.304980, lng: 57.440604, cap: "Trois Mamelles", imgs: [27] },
@@ -559,7 +559,7 @@ export const MAURITIUS_TRANSPORT: Position = {
 export const MAURITIUS_SLEEP: Position = {
   //prettier-ignore
   points: [
-    { lat: -20.27741, lng: 57.3751, cap: "The Paramount", typ: "n" },
+    { lat: -20.278061, lng: 57.373812, cap: "The Paramount", typ: "n" },
     { lat: -20.01511, lng: 57.583435, cap: "Grand Baie View Appart", typ: "n" },
     { lat: -20.411451, lng: 57.710688, cap: "Hotel Orient Guesthouse Auberge", typ: "n" },
   ],
