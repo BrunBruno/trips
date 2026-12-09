@@ -55,21 +55,21 @@ type RouteMapItem = BaseMapItem & {
 type MapItem = RegionMapItem | PointMapItem | RouteMapItem;
 
 const MAP_VIEWS: MapItem[] = [
-  {
-    id: "countries",
-    mode: "regions",
-    label: "Państwa",
-    description: "Odwiedzone państwa i przejazdem",
-    icon: "🌍",
-    regions: countriesAreas,
-    featureType: "COUNTRY",
-    count: "l",
-    legend: [
-      { typ: "n", label: "Państwo zamieszkania", color: "#ff922b" },
-      { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
-      { typ: "l", label: "Przelotem / przejazdem", color: "#4c6ef5" },
-    ],
-  },
+  // {
+  //   id: "countries",
+  //   mode: "regions",
+  //   label: "Państwa",
+  //   description: "Odwiedzone państwa i przejazdem",
+  //   icon: "🌍",
+  //   regions: countriesAreas,
+  //   featureType: "COUNTRY",
+  //   count: "l",
+  //   legend: [
+  //     { typ: "n", label: "Państwo zamieszkania", color: "#ff922b" },
+  //     { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
+  //     { typ: "l", label: "Przelotem / przejazdem", color: "#4c6ef5" },
+  //   ],
+  // },
   {
     id: "routes",
     mode: "routes",

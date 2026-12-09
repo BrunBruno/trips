@@ -41,7 +41,7 @@ function App() {
             <TableSvg />
           </div>
           <span className="card-title">Tabela</span>
-          <span className="card-subtitle">Nowe / Zakończone</span>
+          <span className="card-subtitle"></span>
         </div>
 
         <div className="option-card" onClick={() => setView("images")}>
@@ -49,7 +49,7 @@ function App() {
             <ImgSvg t={false} />
           </div>
           <span className="card-title">Zdjęcia</span>
-          <span className="card-subtitle">Wyjazdy / Lata</span>
+          <span className="card-subtitle"></span>
         </div>
 
         <div className="option-card" onClick={() => setView("map")}>
@@ -57,7 +57,7 @@ function App() {
             <MapSvg />
           </div>
           <span className="card-title">Mapa</span>
-          <span className="card-subtitle">Lotniska</span>
+          <span className="card-subtitle"></span>
         </div>
       </div>
     );

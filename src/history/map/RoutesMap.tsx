@@ -26,7 +26,7 @@ type RoutesMapProps = {
   defaultCenter?: { lat: number; lng: number };
   defaultZoom?: number;
   /** Tryb debugowania: pokazuje markery dla wszystkich punktów path ze współrzędnymi po najechaniu */
-  showPathMarkers?: boolean;
+  showPathMarkers?: true;
 };
 
 type DebugMarkerItem = {
@@ -265,9 +265,10 @@ export function RoutesMap({
   routes,
   defaultCenter = { lat: 50.28, lng: 18.85 },
   defaultZoom = 10,
-  showPathMarkers = false,
-  // showPathMarkers = true,
+  showPathMarkers,
 }: RoutesMapProps) {
+  // showPathMarkers = true;
+
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
@@ -303,7 +304,10 @@ export function RoutesMap({
         gestureHandling="all"
         style={{ width: "100%", height: "100%" }}
       >
-        <RoutesLayer routes={routes} showPathMarkers={showPathMarkers} />
+        <RoutesLayer
+          routes={routes}
+          showPathMarkers={showPathMarkers ? showPathMarkers : false}
+        />
       </GoogleMap>
     </APIProvider>
   );
