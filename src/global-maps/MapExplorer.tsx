@@ -1,11 +1,6 @@
 import { useMemo, useState, type Dispatch, type SetStateAction } from "react";
 import "./map-explorer.css";
-import {
-  accommodations,
-  airports,
-  citiesMap,
-  countriesAreas,
-} from "./map-data";
+import { accommodations, airports, citiesMap } from "./map-data";
 import HistoryMap from "../history/map/HistoryMap";
 import { allWordHeritageSites } from "./wordHeritageSites";
 import type { Point, ViewType } from "../types";
@@ -15,7 +10,7 @@ import {
   type RegionPoint,
 } from "../history/map/RegionMap";
 import { RoutesMap, type RoutePoint } from "../history/map/RoutesMap";
-import { flightRoutes, routesMap } from "./routes";
+import { routesMap } from "./routes";
 
 type LegendItem = {
   /** Wartość pola `typ`; `undefined` oznacza brak pola `typ` */
@@ -76,7 +71,7 @@ const MAP_VIEWS: MapItem[] = [
     label: "Drogi i trasy",
     description: "Przejechane linie kolejowe i drogi",
     icon: "🛤️",
-    routes: [...routesMap, ...flightRoutes],
+    routes: routesMap,
     zoom: 1,
     legend: [
       { typ: undefined, label: "Samochód / taksówka", color: "#fa5252" },

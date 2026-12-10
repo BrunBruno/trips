@@ -267,7 +267,7 @@ export function RoutesMap({
   defaultZoom = 10,
   showPathMarkers,
 }: RoutesMapProps) {
-  // showPathMarkers = true;
+  //showPathMarkers = true;
 
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
