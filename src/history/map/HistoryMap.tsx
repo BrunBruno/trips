@@ -6,12 +6,12 @@ import {
   useMap,
 } from "@vis.gl/react-google-maps";
 
-import type { Position } from "../../types";
+import type { Position, SharedMapCameraProps } from "../../types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
 
-type HistoryMapProps = {
+type HistoryMapProps = SharedMapCameraProps & {
   position: Position;
   hoveredMarker?: number | null;
   isFromPhoto?: boolean;
@@ -67,13 +67,9 @@ function MapController({
   }, [map, onZoomChange]);
 
   useEffect(() => {
-    if (!map) return;
+    if (!map || !isFromPhoto) return;
 
-    if (
-      isFromPhoto &&
-      hoveredMarker !== null &&
-      position.points[hoveredMarker]
-    ) {
+    if (hoveredMarker !== null && position.points[hoveredMarker]) {
       const targetPoint = position.points[hoveredMarker];
 
       map.panTo({ lat: targetPoint.lat, lng: targetPoint.lng });
@@ -109,14 +105,15 @@ function HistoryMap({
   isFromPhoto,
   setHoveredMarker,
   gestureHandling,
+  camera,
+  onCameraChange,
 }: HistoryMapProps) {
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
 
-  const initialZoom = gestureHandling
-    ? Math.max(position.zoom, minZoom)
-    : position.zoom;
+  const baseZoom = camera?.zoom ?? position.zoom;
+  const initialZoom = gestureHandling ? Math.max(baseZoom, minZoom) : baseZoom;
 
   const [currentZoom, setCurrentZoom] = useState<number>(initialZoom);
   const [localHoveredMarker, setLocalHoveredMarker] = useState<number | null>(
@@ -135,16 +132,21 @@ function HistoryMap({
     return () => window.removeEventListener("resize", handleResize);
   }, [gestureHandling]);
 
-  if (!position.points.length) return null;
+  // Jeśli użytkownik ma już ustawioną kamerę, nie ukrywamy mapy nawet po odfiltrowaniu wszystkich punktów z legendy
+  if (!position.points.length && !camera?.center) return null;
 
-  const defaultCenter = {
-    lat:
-      position.points.reduce((sum, point) => sum + point.lat, 0) /
-      position.points.length,
-    lng:
-      position.points.reduce((sum, point) => sum + point.lng, 0) /
-      position.points.length,
-  };
+  const computedCenter = position.points.length
+    ? {
+        lat:
+          position.points.reduce((sum, point) => sum + point.lat, 0) /
+          position.points.length,
+        lng:
+          position.points.reduce((sum, point) => sum + point.lng, 0) /
+          position.points.length,
+      }
+    : { lat: 25.0, lng: 15.0 };
+
+  const resolvedCenter = camera?.center ?? computedCenter;
 
   const markerScale = gestureHandling ? getMarkerScale(currentZoom) : 1;
   const activeHoveredIndex = gestureHandling
@@ -154,9 +156,19 @@ function HistoryMap({
   return (
     <APIProvider apiKey={API_KEY}>
       <GoogleMap
-        defaultCenter={defaultCenter}
+        defaultCenter={resolvedCenter}
         defaultZoom={initialZoom}
         minZoom={gestureHandling ? minZoom : undefined}
+        onCameraChanged={
+          gestureHandling && onCameraChange
+            ? (ev) => {
+                onCameraChange({
+                  center: ev.detail.center,
+                  zoom: ev.detail.zoom,
+                });
+              }
+            : undefined
+        }
         restriction={
           gestureHandling
             ? {

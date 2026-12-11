@@ -181,3 +181,13 @@ export interface CountrySafetyMetrics {
 }
 
 export type SafetyScoresMap = Record<string, CountrySafetyMetrics>;
+
+export type MapCameraState = {
+  center?: { lat: number; lng: number };
+  zoom?: number;
+};
+
+export type SharedMapCameraProps = {
+  camera?: MapCameraState;
+  onCameraChange?: (camera: MapCameraState) => void;
+};

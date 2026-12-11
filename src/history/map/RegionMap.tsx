@@ -5,6 +5,7 @@ import {
   Map as GoogleMap,
   useMap,
 } from "@vis.gl/react-google-maps";
+import type { SharedMapCameraProps } from "../../types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID;
@@ -22,7 +23,7 @@ export type BoundaryFeatureType =
   | "LOCALITY"
   | "POSTAL_CODE";
 
-type RegionsMapProps = {
+type RegionsMapProps = SharedMapCameraProps & {
   regions: RegionPoint[];
   featureType?: BoundaryFeatureType;
   defaultCenter?: { lat: number; lng: number };
@@ -131,12 +132,15 @@ export function RegionsMap({
   featureType = "COUNTRY",
   defaultCenter = { lat: 25.0, lng: 15.0 },
   defaultZoom = 1,
+  camera,
+  onCameraChange,
 }: RegionsMapProps) {
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
 
-  const initialZoom = Math.max(defaultZoom, minZoom);
+  const resolvedCenter = camera?.center ?? defaultCenter;
+  const initialZoom = Math.max(camera?.zoom ?? defaultZoom, minZoom);
 
   useEffect(() => {
     const handleResize = () => {
@@ -150,9 +154,15 @@ export function RegionsMap({
   return (
     <APIProvider apiKey={API_KEY}>
       <GoogleMap
-        defaultCenter={defaultCenter}
+        defaultCenter={resolvedCenter}
         defaultZoom={initialZoom}
         minZoom={minZoom}
+        onCameraChanged={(ev) => {
+          onCameraChange?.({
+            center: ev.detail.center,
+            zoom: ev.detail.zoom,
+          });
+        }}
         restriction={{
           latLngBounds: {
             north: 85,

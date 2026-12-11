@@ -7,6 +7,7 @@ import {
   useMap,
   useMapsLibrary,
 } from "@vis.gl/react-google-maps";
+import type { SharedMapCameraProps } from "../../types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
@@ -21,11 +22,10 @@ export type RoutePoint = {
   encodedPolyline?: string;
 };
 
-type RoutesMapProps = {
+type RoutesMapProps = SharedMapCameraProps & {
   routes: RoutePoint[];
   defaultCenter?: { lat: number; lng: number };
   defaultZoom?: number;
-  /** Tryb debugowania: pokazuje markery dla wszystkich punktów path ze współrzędnymi po najechaniu */
   showPathMarkers?: true;
 };
 
@@ -64,6 +64,114 @@ function getMarkerInnerColor(typ?: RoutePoint["typ"]): string {
   return "#c92a2a";
 }
 
+function MapContextMenu() {
+  const map = useMap();
+  const [menu, setMenu] = useState<{
+    x: number;
+    y: number;
+    text: string;
+    copied: boolean;
+  } | null>(null);
+
+  useEffect(() => {
+    if (!map) return;
+
+    let hideTimeout: number | undefined;
+
+    const rightClickListener = map.addListener(
+      "rightclick",
+      async (e: google.maps.MapMouseEvent) => {
+        if (!e.latLng) return;
+
+        window.clearTimeout(hideTimeout);
+
+        const domEvent = e.domEvent as MouseEvent | undefined;
+        const mapDiv = map.getDiv();
+        const rect = mapDiv.getBoundingClientRect();
+
+        const x = domEvent ? domEvent.clientX - rect.left : rect.width / 2;
+        const y = domEvent ? domEvent.clientY - rect.top : rect.height / 2;
+
+        const lat = Number(e.latLng.lat().toFixed(6));
+        const lng = Number(e.latLng.lng().toFixed(6));
+        const coordsString = `{ lat: ${lat}, lng: ${lng} },`;
+
+        let copied = false;
+        try {
+          await navigator.clipboard.writeText(coordsString);
+          copied = true;
+        } catch {
+          copied = false;
+        }
+
+        setMenu({ x, y, text: coordsString, copied });
+
+        hideTimeout = window.setTimeout(() => {
+          setMenu(null);
+        }, 1600);
+      },
+    );
+
+    const closeMenu = () => {
+      window.clearTimeout(hideTimeout);
+      setMenu(null);
+    };
+
+    const clickListener = map.addListener("click", closeMenu);
+    const dragListener = map.addListener("dragstart", closeMenu);
+    const zoomListener = map.addListener("zoom_changed", closeMenu);
+
+    return () => {
+      window.clearTimeout(hideTimeout);
+      rightClickListener.remove();
+      clickListener.remove();
+      dragListener.remove();
+      zoomListener.remove();
+    };
+  }, [map]);
+
+  if (!menu) return null;
+
+  return (
+    <div
+      onContextMenu={(e) => e.preventDefault()}
+      style={{
+        position: "absolute",
+        top: menu.y,
+        left: menu.x,
+        transform: "translate(8px, 8px)",
+        zIndex: 2000,
+        backgroundColor: "#ffffff",
+        borderRadius: "8px",
+        boxShadow: "0 2px 10px rgba(0, 0, 0, 0.22)",
+        padding: "6px 10px",
+        fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
+        fontSize: "12px",
+        color: "#202124",
+        display: "flex",
+        alignItems: "center",
+        gap: "8px",
+        pointerEvents: "none",
+        whiteSpace: "nowrap",
+      }}
+    >
+      <span>{menu.text}</span>
+      {menu.copied && (
+        <span
+          style={{
+            fontFamily: "system-ui, -apple-system, sans-serif",
+            fontSize: "11px",
+            fontWeight: 600,
+            color: "#12b886",
+          }}
+        >
+          ✓ Skopiowano
+        </span>
+      )}
+    </div>
+  );
+}
+
 function RoutesLayer({
   routes,
   showPathMarkers = false,
@@ -79,7 +187,6 @@ function RoutesLayer({
   const [hoveredKey, setHoveredKey] = useState<string | null>(null);
   const [currentZoom, setCurrentZoom] = useState<number>(10);
 
-  // Nasłuchiwanie zoom_changed dla skalowania markerów debugujących
   useEffect(() => {
     if (!map || !showPathMarkers) return;
 
@@ -167,12 +274,19 @@ function RoutesLayer({
         });
       });
 
+      // Przekazanie PPM z polilinii dalej, aby działało również po kliknięciu w samą trasę
+      const rightClickListener = polyline.addListener(
+        "rightclick",
+        (e: google.maps.PolyMouseEvent) => {
+          google.maps.event.trigger(map, "rightclick", e);
+        },
+      );
+
       polylines.push(polyline);
 
-      // Zapisujemy referencje do listenerów na obiekcie na potrzeby cleanupu
       (
         polyline as unknown as { _listeners: google.maps.MapsEventListener[] }
-      )._listeners = [overListener, outListener];
+      )._listeners = [overListener, outListener, rightClickListener];
     });
 
     setDebugMarkers(showPathMarkers ? collectedMarkers : []);
@@ -266,14 +380,17 @@ export function RoutesMap({
   defaultCenter = { lat: 50.28, lng: 18.85 },
   defaultZoom = 10,
   showPathMarkers,
+  camera,
+  onCameraChange,
 }: RoutesMapProps) {
-  //showPathMarkers = true;
+  // showPathMarkers = true;
 
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
 
-  const initialZoom = Math.max(defaultZoom, minZoom);
+  const resolvedCenter = camera?.center ?? defaultCenter;
+  const resolvedZoom = Math.max(camera?.zoom ?? defaultZoom, minZoom);
 
   useEffect(() => {
     const handleResize = () => {
@@ -286,29 +403,38 @@ export function RoutesMap({
 
   return (
     <APIProvider apiKey={API_KEY}>
-      <GoogleMap
-        defaultCenter={defaultCenter}
-        defaultZoom={initialZoom}
-        minZoom={minZoom}
-        restriction={{
-          latLngBounds: {
-            north: 85,
-            south: -85,
-            west: -180,
-            east: 180,
-          },
-          strictBounds: true,
-        }}
-        mapId={MAP_ID}
-        disableDefaultUI={true}
-        gestureHandling="all"
-        style={{ width: "100%", height: "100%" }}
-      >
-        <RoutesLayer
-          routes={routes}
-          showPathMarkers={showPathMarkers ? showPathMarkers : false}
-        />
-      </GoogleMap>
+      <div style={{ position: "relative", width: "100%", height: "100%" }}>
+        <GoogleMap
+          defaultCenter={resolvedCenter}
+          defaultZoom={resolvedZoom}
+          minZoom={minZoom}
+          onCameraChanged={(ev) => {
+            onCameraChange?.({
+              center: ev.detail.center,
+              zoom: ev.detail.zoom,
+            });
+          }}
+          restriction={{
+            latLngBounds: {
+              north: 85,
+              south: -85,
+              west: -180,
+              east: 180,
+            },
+            strictBounds: true,
+          }}
+          mapId={MAP_ID}
+          disableDefaultUI={true}
+          gestureHandling="all"
+          style={{ width: "100%", height: "100%" }}
+        >
+          <RoutesLayer
+            routes={routes}
+            showPathMarkers={showPathMarkers ? showPathMarkers : false}
+          />
+          <MapContextMenu />
+        </GoogleMap>
+      </div>
     </APIProvider>
   );
 }

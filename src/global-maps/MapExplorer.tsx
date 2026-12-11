@@ -171,6 +171,11 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     getAllFilterValues(MAP_VIEWS[0]),
   );
 
+  const [cameraState, setCameraState] = useState<{
+    center?: { lat: number; lng: number };
+    zoom?: number;
+  }>({});
+
   const activeMap =
     MAP_VIEWS.find((item) => item.id === activeMapId) ?? MAP_VIEWS[0];
 
@@ -238,8 +243,6 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     if (!typ) return activeItems.filter((item) => !item.typ).length;
     return activeItems.filter((item) => item.typ === typ).length;
   };
-
-  const filterKey = [...selectedTyps].sort().join(",");
 
   return (
     <div className="map-explorer">
@@ -379,21 +382,27 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
         <div style={{ width: "100%", height: "100%" }}>
           {activeMap.mode === "regions" ? (
             <RegionsMap
-              key={`${activeMap.id}-${filterKey}`}
+              key={activeMap.id}
               regions={filteredRegions}
               featureType={activeMap.featureType}
+              camera={cameraState}
+              onCameraChange={setCameraState}
             />
           ) : activeMap.mode === "routes" ? (
             <RoutesMap
-              key={`${activeMap.id}-${filterKey}`}
+              key={activeMap.id}
               routes={filteredRoutes}
               defaultCenter={activeMap.center}
               defaultZoom={activeMap.zoom}
+              camera={cameraState}
+              onCameraChange={setCameraState}
             />
           ) : (
             <HistoryMap
-              key={`${activeMap.id}-${filterKey}`}
+              key={activeMap.id}
               gestureHandling={true}
+              camera={cameraState}
+              onCameraChange={setCameraState}
               position={{
                 points: filteredPoints,
                 zoom: activeMap.zoom ? activeMap.zoom : 1,
