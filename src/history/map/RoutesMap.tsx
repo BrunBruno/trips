@@ -7,7 +7,7 @@ import {
   useMap,
   useMapsLibrary,
 } from "@vis.gl/react-google-maps";
-import type { SharedMapCameraProps } from "../../types";
+import type { Point, SharedMapCameraProps } from "../../types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
@@ -22,20 +22,17 @@ export type RoutePoint = {
   encodedPolyline?: string;
 };
 
-type RoutesMapProps = SharedMapCameraProps & {
-  routes: RoutePoint[];
-  defaultCenter?: { lat: number; lng: number };
-  defaultZoom?: number;
-  showPathMarkers?: true;
+export type MapPoint = Point & {
+  color?: string;
+  innerColor?: string;
+  dimmed?: boolean;
 };
 
-type DebugMarkerItem = {
-  key: string;
-  lat: number;
-  lng: number;
-  typ?: RoutePoint["typ"];
-  routeId: string;
-  pointIndex: number;
+type RoutesMapProps = SharedMapCameraProps & {
+  routes?: RoutePoint[];
+  points?: MapPoint[];
+  defaultCenter?: { lat: number; lng: number };
+  defaultZoom?: number;
 };
 
 function getMinZoomForHeight(heightPx: number): number {
@@ -48,15 +45,15 @@ function getMarkerScale(zoom: number): number {
   return Math.min(1, Math.max(0.4, Number(scale.toFixed(2))));
 }
 
-function getRouteColor(typ?: RoutePoint["typ"]): string {
-  if (typ === "d") return "#12b886"; // np. szlak pieszy / rower
-  if (typ === "n") return "#ff922b"; // np. droga / samochód
-  if (typ === "l") return "#4c6ef5"; // np. kolej / pociąg
+function getItemColor(typ?: string): string {
+  if (typ === "d") return "#12b886";
+  if (typ === "n") return "#ff922b";
+  if (typ === "l") return "#4c6ef5";
   if (typ === "c") return "#be4bdb";
   return "#fa5252";
 }
 
-function getMarkerInnerColor(typ?: RoutePoint["typ"]): string {
+function getMarkerInnerColor(typ?: string): string {
   if (typ === "c") return "#862e9c";
   if (typ === "d") return "#087f5b";
   if (typ === "n") return "#e8590c";
@@ -172,48 +169,42 @@ function MapContextMenu() {
   );
 }
 
-function RoutesLayer({
-  routes,
-  showPathMarkers = false,
-  onZoomChange,
+function MapContent({
+  routes = [],
+  points = [],
+  initialZoom,
 }: {
-  routes: RoutePoint[];
-  showPathMarkers?: boolean;
-  onZoomChange?: (zoom: number) => void;
+  routes?: RoutePoint[];
+  points?: MapPoint[];
+  initialZoom: number;
 }) {
   const map = useMap();
   const geometryLib = useMapsLibrary("geometry");
-  const [debugMarkers, setDebugMarkers] = useState<DebugMarkerItem[]>([]);
-  const [hoveredKey, setHoveredKey] = useState<string | null>(null);
-  const [currentZoom, setCurrentZoom] = useState<number>(10);
+  const [currentZoom, setCurrentZoom] = useState<number>(initialZoom);
+  const [hoveredMarkerIndex, setHoveredMarkerIndex] = useState<number | null>(
+    null,
+  );
 
+  // Nasłuchiwanie zoom_changed dla skalowania markerów
   useEffect(() => {
-    if (!map || !showPathMarkers) return;
+    if (!map) return;
 
-    const initialZoom = map.getZoom();
-    if (initialZoom !== undefined) {
-      setCurrentZoom(initialZoom);
-      onZoomChange?.(initialZoom);
-    }
+    const z = map.getZoom();
+    if (z !== undefined) setCurrentZoom(z);
 
     const listener = map.addListener("zoom_changed", () => {
-      const z = map.getZoom();
-      if (z !== undefined) {
-        setCurrentZoom(z);
-        onZoomChange?.(z);
-      }
+      const nextZoom = map.getZoom();
+      if (nextZoom !== undefined) setCurrentZoom(nextZoom);
     });
 
-    return () => {
-      listener.remove();
-    };
-  }, [map, showPathMarkers, onZoomChange]);
+    return () => listener.remove();
+  }, [map]);
 
+  // Rysowanie tras (Polyline)
   useEffect(() => {
     if (!map) return;
 
     const polylines: google.maps.Polyline[] = [];
-    const collectedMarkers: DebugMarkerItem[] = [];
 
     routes.forEach((route) => {
       let decodedPath: google.maps.LatLngLiteral[] = [];
@@ -230,20 +221,7 @@ function RoutesLayer({
 
       if (decodedPath.length === 0) return;
 
-      if (showPathMarkers) {
-        decodedPath.forEach((pt, idx) => {
-          collectedMarkers.push({
-            key: `${route.id}-${idx}`,
-            lat: pt.lat,
-            lng: pt.lng,
-            typ: route.typ,
-            routeId: route.id,
-            pointIndex: idx,
-          });
-        });
-      }
-
-      const color = getRouteColor(route.typ);
+      const color = getItemColor(route.typ);
       const baseWeight = 4;
 
       const polyline = new google.maps.Polyline({
@@ -274,7 +252,6 @@ function RoutesLayer({
         });
       });
 
-      // Przekazanie PPM z polilinii dalej, aby działało również po kliknięciu w samą trasę
       const rightClickListener = polyline.addListener(
         "rightclick",
         (e: google.maps.PolyMouseEvent) => {
@@ -289,8 +266,6 @@ function RoutesLayer({
       )._listeners = [overListener, outListener, rightClickListener];
     });
 
-    setDebugMarkers(showPathMarkers ? collectedMarkers : []);
-
     return () => {
       polylines.forEach((polyline) => {
         const listeners = (
@@ -302,27 +277,28 @@ function RoutesLayer({
         polyline.setMap(null);
       });
     };
-  }, [map, geometryLib, routes, showPathMarkers]);
-
-  if (!showPathMarkers || debugMarkers.length === 0) {
-    return null;
-  }
+  }, [map, geometryLib, routes]);
 
   const markerScale = getMarkerScale(currentZoom);
 
   return (
     <>
-      {debugMarkers.map((marker, idx) => {
-        const isCurrentHovered = hoveredKey === marker.key;
-        const coordsLabel = `${Number(marker.lat.toFixed(6))}, ${Number(marker.lng.toFixed(6))}`;
+      {points.map((point, index) => {
+        if (point.typ === "x") return null;
+        const isCurrentHovered = hoveredMarkerIndex === index;
+
+        const fillColor = point.color ?? getItemColor(point.typ);
+        const innerFillColor =
+          point.innerColor ?? getMarkerInnerColor(point.typ);
+        const isDimmed = point.dimmed ?? point.typ === "b";
 
         return (
           <AdvancedMarker
-            key={marker.key}
-            position={{ lat: marker.lat, lng: marker.lng }}
-            zIndex={isCurrentHovered ? 1000 : 30 + idx}
-            onMouseEnter={() => setHoveredKey(marker.key)}
-            onMouseLeave={() => setHoveredKey(null)}
+            key={`${point.cap}-${point.lat}-${point.lng}-${index}`}
+            position={{ lat: point.lat, lng: point.lng }}
+            zIndex={isCurrentHovered ? 1000 : 30 + index}
+            onMouseEnter={() => setHoveredMarkerIndex(index)}
+            onMouseLeave={() => setHoveredMarkerIndex(null)}
           >
             <div
               className={`map-marker-label${isCurrentHovered ? " active" : ""}`}
@@ -336,7 +312,7 @@ function RoutesLayer({
                 viewBox="-4 0 36 36"
                 version="1.1"
                 xmlns="http://www.w3.org/2000/svg"
-                style={marker.typ === "b" ? { filter: "brightness(50%)" } : {}}
+                style={isDimmed ? { filter: "brightness(50%)" } : {}}
               >
                 <g stroke="none" fill="none">
                   <g
@@ -351,22 +327,22 @@ function RoutesLayer({
                         <g transform="translate(10.000000, 6.000000)">
                           <path
                             d="M14,0 C21.732,0 28,5.641 28,12.6 C28,23.963 14,36 14,36 C14,36 0,24.064 0,12.6 C0,5.641 6.268,0 14,0 Z"
-                            fill={getRouteColor(marker.typ)}
-                          ></path>
+                            fill={fillColor}
+                          />
                           <circle
-                            fill={getMarkerInnerColor(marker.typ)}
+                            fill={innerFillColor}
                             fillRule="nonzero"
                             cx="14"
                             cy="14"
                             r="7"
-                          ></circle>
+                          />
                         </g>
                       </g>
                     </g>
                   </g>
                 </g>
               </svg>
-              <span>{coordsLabel}</span>
+              <span>{point.cap}</span>
             </div>
           </AdvancedMarker>
         );
@@ -377,14 +353,12 @@ function RoutesLayer({
 
 export function RoutesMap({
   routes,
+  points,
   defaultCenter = { lat: 50.28, lng: 18.85 },
-  defaultZoom = 10,
-  showPathMarkers,
+  defaultZoom = 4,
   camera,
   onCameraChange,
 }: RoutesMapProps) {
-  // showPathMarkers = true;
-
   const [minZoom, setMinZoom] = useState<number>(() =>
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
@@ -428,9 +402,10 @@ export function RoutesMap({
           gestureHandling="all"
           style={{ width: "100%", height: "100%" }}
         >
-          <RoutesLayer
+          <MapContent
             routes={routes}
-            showPathMarkers={showPathMarkers ? showPathMarkers : false}
+            points={points}
+            initialZoom={resolvedZoom}
           />
           <MapContextMenu />
         </GoogleMap>

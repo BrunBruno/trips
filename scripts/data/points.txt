@@ -327099,18 +327099,5 @@ export const timelinePoints: TimelineRoutePoint[] = [
     ],
   },
   // Data: 2026-12-02 (08:00 - 08:21) | IN_PASSENGER_VEHICLE | 14098 m
-  {
-    id: "trip-2026-12-02-18565-in_passenger_vehicle",
-    date: "2026-12-02",
-    timeRange: "08:00 - 08:21",
-    distanceMeters: 14098,
-    activityType: "IN_PASSENGER_VEHICLE",
-    path: [
-      { lat: 50.255078, lng: 19.037259 },
-      { lat: 50.260479, lng: 19.036097 },
-      { lat: 50.301954, lng: 18.889318 },
-      { lat: 50.312443, lng: 18.886274 },
-      { lat: 50.318635, lng: 18.890423 },
-    ],
-  },
+ 
 ];

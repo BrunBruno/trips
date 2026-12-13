@@ -1,7 +1,8 @@
 import type { RoutePoint } from "../history/map/RoutesMap";
 import { baliRoutesMap } from "./routes/bali-routes";
+import { euCitiesMetro } from "./routes/eu-cities-metro";
 import { euTrainRoutes } from "./routes/eu-train-routes";
-import { flightRoutes } from "./routes/flights";
+// import { flightRoutes } from "./routes/flights";
 import { mauritiusRoutesMap } from "./routes/mauritius-routes";
 
 export const XroutesMap: RoutePoint[] = [
@@ -995,6 +996,7 @@ export const XroutesMap: RoutePoint[] = [
 
 export const routesMap: RoutePoint[] = [
   ...euTrainRoutes,
+  ...euCitiesMetro,
   ...mauritiusRoutesMap,
   ...baliRoutesMap,
   // ...flightRoutes,

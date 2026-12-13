@@ -1,15 +1,13 @@
 import { useMemo, useState, type Dispatch, type SetStateAction } from "react";
 import "./map-explorer.css";
 import { accommodations, airports, citiesMap } from "./map-data";
-import HistoryMap from "../history/map/HistoryMap";
 import { allWordHeritageSites } from "./wordHeritageSites";
 import type { Point, ViewType } from "../types";
 import {
-  RegionsMap,
-  type BoundaryFeatureType,
-  type RegionPoint,
-} from "../history/map/RegionMap";
-import { RoutesMap, type RoutePoint } from "../history/map/RoutesMap";
+  RoutesMap,
+  type MapPoint,
+  type RoutePoint,
+} from "../history/map/RoutesMap";
 import { routesMap } from "./routes";
 
 type LegendItem = {
@@ -17,6 +15,14 @@ type LegendItem = {
   typ?: Point["typ"];
   label: string;
   color: string;
+  innerColor?: string;
+  dimmed?: boolean;
+};
+
+type PointStyleConfig = {
+  defaultColor: string;
+  defaultInnerColor: string;
+  defaultDimmed?: boolean;
 };
 
 type BaseMapItem = {
@@ -24,47 +30,24 @@ type BaseMapItem = {
   label: string;
   description: string;
   icon: string;
-  zoom?: number;
-  scale?: number;
   count?: "d" | "n" | "l" | "b";
   legend?: LegendItem[];
-};
-
-type RegionMapItem = BaseMapItem & {
-  mode: "regions";
-  regions: RegionPoint[];
-  featureType: BoundaryFeatureType;
 };
 
 type PointMapItem = BaseMapItem & {
   mode: "points";
   points: Point[];
+  pointStyle: PointStyleConfig;
 };
 
 type RouteMapItem = BaseMapItem & {
   mode: "routes";
   routes: RoutePoint[];
-  center?: { lat: number; lng: number };
 };
 
-type MapItem = RegionMapItem | PointMapItem | RouteMapItem;
+type MapLayerItem = PointMapItem | RouteMapItem;
 
-const MAP_VIEWS: MapItem[] = [
-  // {
-  //   id: "countries",
-  //   mode: "regions",
-  //   label: "Państwa",
-  //   description: "Odwiedzone państwa i przejazdem",
-  //   icon: "🌍",
-  //   regions: countriesAreas,
-  //   featureType: "COUNTRY",
-  //   count: "l",
-  //   legend: [
-  //     { typ: "n", label: "Państwo zamieszkania", color: "#ff922b" },
-  //     { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
-  //     { typ: "l", label: "Przelotem / przejazdem", color: "#4c6ef5" },
-  //   ],
-  // },
+const MAP_VIEWS: MapLayerItem[] = [
   {
     id: "routes",
     mode: "routes",
@@ -72,7 +55,6 @@ const MAP_VIEWS: MapItem[] = [
     description: "Przejechane linie kolejowe i drogi",
     icon: "🛤️",
     routes: routesMap,
-    zoom: 1,
     legend: [
       { typ: undefined, label: "Samochód / taksówka", color: "#fa5252" },
       { typ: "l", label: "Kolej / pociąg / metro", color: "#4c6ef5" },
@@ -88,11 +70,35 @@ const MAP_VIEWS: MapItem[] = [
     description: "Odwiedzone miasta i miejscowości",
     icon: "🏢",
     points: citiesMap,
+    pointStyle: {
+      defaultColor: "#ff8787",
+      defaultInnerColor: "#ff6b6b",
+    },
     legend: [
-      { typ: "c", label: "Metropolia (1 000 000+)", color: "#be4bdb" },
-      { typ: "l", label: "Duże miasto (100 000 – 999 999)", color: "#4c6ef5" },
-      { typ: undefined, label: "Miasto (10 000 – 99 999)", color: "#fa5252" },
-      { typ: "n", label: "Miejscowość / wieś (< 10 000)", color: "#ff922b" },
+      {
+        typ: "c",
+        label: "Metropolia (1 000 000+)",
+        color: "#e03131",
+        innerColor: "#c92a2a",
+      },
+      {
+        typ: "l",
+        label: "Duże miasto (100 000 – 999 999)",
+        color: "#fa5252",
+        innerColor: "#f03e3e",
+      },
+      {
+        typ: undefined,
+        label: "Miasto (10 000 – 99 999)",
+        color: "#ff8787",
+        innerColor: "#ff6b6b",
+      },
+      {
+        typ: "n",
+        label: "Miejscowość / wieś (< 10 000)",
+        color: "#ffc9c9",
+        innerColor: "#ffa8a8",
+      },
     ],
   },
   {
@@ -102,6 +108,10 @@ const MAP_VIEWS: MapItem[] = [
     description: "Odwiedzone porty lotnicze i przesiadki",
     icon: "✈️",
     points: airports,
+    pointStyle: {
+      defaultColor: "#4c6ef5",
+      defaultInnerColor: "#364fc7",
+    },
   },
   {
     id: "accommodations",
@@ -110,9 +120,24 @@ const MAP_VIEWS: MapItem[] = [
     description: "Hotele, apartamenty, domki letniskowe",
     icon: "🏨",
     points: accommodations,
+    pointStyle: {
+      defaultColor: "#ff922b",
+      defaultInnerColor: "#e8590c",
+    },
     legend: [
-      { typ: "n", label: "Nocleg (znany obiekt)", color: "#ff922b" },
-      { typ: undefined, label: "Nieznany nocleg", color: "#fa5252" },
+      {
+        typ: "n",
+        label: "Nocleg (znany obiekt)",
+        color: "#ff922b",
+        innerColor: "#e8590c",
+      },
+      {
+        typ: undefined,
+        label: "Nieznany nocleg",
+        color: "#ff922b",
+        innerColor: "#e8590c",
+        dimmed: true,
+      },
     ],
   },
   {
@@ -123,10 +148,24 @@ const MAP_VIEWS: MapItem[] = [
     icon: "🏛️",
     points: allWordHeritageSites,
     count: "b",
-    scale: 0.2,
+    pointStyle: {
+      defaultColor: "#be4bdb",
+      defaultInnerColor: "#862e9c",
+    },
     legend: [
-      { typ: undefined, label: "Odwiedzone", color: "#fa5252" },
-      { typ: "b", label: "Nieodwiedzone", color: "#7d2929" },
+      {
+        typ: undefined,
+        label: "Odwiedzone",
+        color: "#be4bdb",
+        innerColor: "#862e9c",
+      },
+      {
+        typ: "b",
+        label: "Nieodwiedzone",
+        color: "#be4bdb",
+        innerColor: "#862e9c",
+        dimmed: true,
+      },
     ],
   },
 ];
@@ -141,108 +180,135 @@ function toFilterValue(typ?: Point["typ"]): FilterValue {
   return typ ?? "DEFAULT";
 }
 
-function getAllFilterValues(mapItem: MapItem): FilterValue[] {
-  if (!mapItem.legend) return [];
-  return mapItem.legend.map((item) => toFilterValue(item.typ));
+function getAllFilterValues(layer: MapLayerItem): FilterValue[] {
+  if (!layer.legend) return [];
+  return layer.legend.map((item) => toFilterValue(item.typ));
 }
 
-function getMapItems(mapItem: MapItem): { typ?: Point["typ"] }[] {
-  if (mapItem.mode === "regions") return mapItem.regions;
-  if (mapItem.mode === "routes") return mapItem.routes;
-  return mapItem.points;
+function getLayerItems(layer: MapLayerItem): { typ?: Point["typ"] }[] {
+  return layer.mode === "routes" ? layer.routes : layer.points;
 }
 
-function formatMapCount(mapItem: MapItem): string {
-  const items = getMapItems(mapItem);
+function formatLayerCount(layer: MapLayerItem): string {
+  const items = getLayerItems(layer);
 
-  if (mapItem.count === "b") {
+  if (layer.count === "b") {
     return ` (${items.filter((p) => p.typ !== "b").length}/${items.length})`;
   }
-  if (mapItem.count === "l") {
+  if (layer.count === "l") {
     return ` (${items.filter((p) => p.typ !== "l").length}/${items.filter((p) => p.typ === "l").length})`;
   }
   return ` (${items.length})`;
 }
 
+function resolvePointVisuals(point: Point, layer: PointMapItem): MapPoint {
+  const legendMatch = layer.legend?.find((item) => item.typ === point.typ);
+
+  return {
+    ...point,
+    color: legendMatch?.color ?? layer.pointStyle.defaultColor,
+    innerColor: legendMatch?.innerColor ?? layer.pointStyle.defaultInnerColor,
+    dimmed: legendMatch?.dimmed ?? layer.pointStyle.defaultDimmed ?? false,
+  };
+}
+
 export default function MapExplorer({ setView }: MapExplorerProps) {
-  const [activeMapId, setActiveMapId] = useState<string>(MAP_VIEWS[0].id);
+  const [activeLayerIds, setActiveLayerIds] = useState<string[]>([
+    MAP_VIEWS[0].id,
+  ]);
   const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(true);
-  const [selectedTyps, setSelectedTyps] = useState<FilterValue[]>(() =>
-    getAllFilterValues(MAP_VIEWS[0]),
+
+  const [selectedTypsByLayer, setSelectedTypsByLayer] = useState<
+    Record<string, FilterValue[]>
+  >(() =>
+    Object.fromEntries(
+      MAP_VIEWS.map((layer) => [layer.id, getAllFilterValues(layer)]),
+    ),
   );
 
-  const [cameraState, setCameraState] = useState<{
-    center?: { lat: number; lng: number };
-    zoom?: number;
-  }>({});
+  const handleToggleLayer = (layerId: string) => {
+    setActiveLayerIds((prev) => {
+      const isAlreadyActive = prev.includes(layerId);
+      if (isAlreadyActive) {
+        return prev.filter((id) => id !== layerId);
+      }
 
-  const activeMap =
-    MAP_VIEWS.find((item) => item.id === activeMapId) ?? MAP_VIEWS[0];
+      const targetLayer = MAP_VIEWS.find((l) => l.id === layerId);
+      if (targetLayer?.legend) {
+        const currentSelected = selectedTypsByLayer[layerId] ?? [];
+        if (currentSelected.length === 0) {
+          setSelectedTypsByLayer((prevFilters) => ({
+            ...prevFilters,
+            [layerId]: getAllFilterValues(targetLayer),
+          }));
+        }
+      }
 
-  const allAvailableValues = useMemo(
-    () => getAllFilterValues(activeMap),
-    [activeMap],
+      return [...prev, layerId];
+    });
+  };
+
+  const handleToggleLayerAllTyps = (layer: MapLayerItem) => {
+    const allValues = getAllFilterValues(layer);
+    const currentValues = selectedTypsByLayer[layer.id] ?? [];
+    const isAllSelected =
+      allValues.length > 0 &&
+      allValues.every((val) => currentValues.includes(val));
+
+    setSelectedTypsByLayer((prev) => ({
+      ...prev,
+      [layer.id]: isAllSelected ? [] : allValues,
+    }));
+  };
+
+  const handleToggleLayerTyp = (layerId: string, value: FilterValue) => {
+    setSelectedTypsByLayer((prev) => {
+      const current = prev[layerId] ?? [];
+      const next = current.includes(value)
+        ? current.filter((item) => item !== value)
+        : [...current, value];
+
+      return {
+        ...prev,
+        [layerId]: next,
+      };
+    });
+  };
+
+  const activeLayers = useMemo(
+    () => MAP_VIEWS.filter((layer) => activeLayerIds.includes(layer.id)),
+    [activeLayerIds],
   );
 
-  const isAllSelected =
-    allAvailableValues.length > 0 &&
-    allAvailableValues.every((val) => selectedTyps.includes(val));
+  const activeLayersWithLegend = useMemo(
+    () => activeLayers.filter((layer) => Boolean(layer.legend)),
+    [activeLayers],
+  );
 
-  const handleSelectMap = (id: string) => {
-    setActiveMapId(id);
-    const nextMap = MAP_VIEWS.find((item) => item.id === id);
-    setSelectedTyps(nextMap ? getAllFilterValues(nextMap) : []);
-  };
+  const visibleRoutes = useMemo(() => {
+    return activeLayers.flatMap((layer) => {
+      if (layer.mode !== "routes") return [];
+      if (!layer.legend) return layer.routes;
+      const allowed = selectedTypsByLayer[layer.id] ?? [];
+      return layer.routes.filter((r) => allowed.includes(toFilterValue(r.typ)));
+    });
+  }, [activeLayers, selectedTypsByLayer]);
 
-  const handleToggleAll = () => {
-    if (isAllSelected) {
-      setSelectedTyps([]);
-    } else {
-      setSelectedTyps(allAvailableValues);
-    }
-  };
+  const visiblePoints = useMemo(() => {
+    return activeLayers.flatMap((layer) => {
+      if (layer.mode !== "points") return [];
 
-  const handleToggleTyp = (value: FilterValue) => {
-    setSelectedTyps((prev) =>
-      prev.includes(value)
-        ? prev.filter((item) => item !== value)
-        : [...prev, value],
-    );
-  };
+      const filtered = layer.legend
+        ? layer.points.filter((p) =>
+            (selectedTypsByLayer[layer.id] ?? []).includes(
+              toFilterValue(p.typ),
+            ),
+          )
+        : layer.points;
 
-  const activeItems = useMemo(() => getMapItems(activeMap), [activeMap]);
-
-  const filteredPoints = useMemo(() => {
-    if (activeMap.mode !== "points") return [];
-    if (!activeMap.legend) return activeMap.points;
-
-    return activeMap.points.filter((p) =>
-      selectedTyps.includes(toFilterValue(p.typ)),
-    );
-  }, [activeMap, selectedTyps]);
-
-  const filteredRegions = useMemo(() => {
-    if (activeMap.mode !== "regions") return [];
-    if (!activeMap.legend) return activeMap.regions;
-
-    return activeMap.regions.filter((r) =>
-      selectedTyps.includes(toFilterValue(r.typ)),
-    );
-  }, [activeMap, selectedTyps]);
-
-  const filteredRoutes = useMemo(() => {
-    if (activeMap.mode !== "routes") return [];
-    if (!activeMap.legend) return activeMap.routes;
-
-    return activeMap.routes.filter((r) =>
-      selectedTyps.includes(toFilterValue(r.typ)),
-    );
-  }, [activeMap, selectedTyps]);
-
-  const getCategoryCount = (typ?: Point["typ"]) => {
-    if (!typ) return activeItems.filter((item) => !item.typ).length;
-    return activeItems.filter((item) => item.typ === typ).length;
-  };
+      return filtered.map((point) => resolvePointVisuals(point, layer));
+    });
+  }, [activeLayers, selectedTypsByLayer]);
 
   return (
     <div className="map-explorer">
@@ -250,12 +316,12 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
         className={`map-explorer-sidebar ${
           isSidebarOpen ? "" : "map-explorer-sidebar--collapsed"
         }`}
-        aria-label="Wybór warstwy mapy"
+        aria-label="Wybór warstw mapy"
       >
         <div className="map-explorer-header">
           <div>
             <h2 className="map-explorer-title">Eksplorator map</h2>
-            <p className="map-explorer-subtitle">Wybierz kategorię punktów</p>
+            <p className="map-explorer-subtitle">Wybierz warstwy elementów</p>
           </div>
           <div className="map-explorer-btns">
             <button
@@ -277,88 +343,144 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
           </div>
         </div>
 
-        <nav className="map-explorer-nav">
-          {MAP_VIEWS.map((mapItem) => {
-            const isActive = mapItem.id === activeMap.id;
+        {/* LISTA ZBIORÓW ELEMENTÓW DO ZAZNACZENIA */}
+        <nav
+          className="map-explorer-nav"
+          aria-label="Zbiory elementów na mapie"
+        >
+          {MAP_VIEWS.map((layer) => {
+            const isChecked = activeLayerIds.includes(layer.id);
             return (
-              <button
-                key={mapItem.id}
-                type="button"
-                onClick={() => handleSelectMap(mapItem.id)}
+              <label
+                key={layer.id}
                 className={`map-explorer-option ${
-                  isActive ? "map-explorer-option--active" : ""
+                  isChecked ? "map-explorer-option--active" : ""
                 }`}
+                style={{ cursor: "pointer" }}
               >
-                <span className="map-explorer-option-icon">{mapItem.icon}</span>
+                <input
+                  type="checkbox"
+                  checked={isChecked}
+                  onChange={() => handleToggleLayer(layer.id)}
+                />
+                <span className="map-explorer-option-icon">{layer.icon}</span>
                 <span className="map-explorer-option-text">
                   <span className="map-explorer-option-label">
-                    {mapItem.label}
-                    {formatMapCount(mapItem)}
+                    {layer.label}
+                    {formatLayerCount(layer)}
                   </span>
                   <span className="map-explorer-option-desc">
-                    {mapItem.description}
+                    {layer.description}
                   </span>
                 </span>
-              </button>
+              </label>
             );
           })}
         </nav>
 
-        {/* LEGENDA I FILTROWANIE CHECKBOXAMI */}
-        {activeMap.legend && (
+        {/* ROZWIJANA LEGENDA DLA WSZYSTKICH ZAZNACZONYCH ELEMENTÓW MAP_VIEWS */}
+        {activeLayersWithLegend.length > 0 && (
           <div className="map-explorer-legend">
             <h3 className="map-explorer-legend-title">Legenda</h3>
-            <div
-              className="map-explorer-legend-list"
-              role="group"
-              aria-label="Filtruj elementy na mapie"
-            >
-              <label
-                className={`map-explorer-legend-item ${
-                  isAllSelected ? "map-explorer-legend-item--active" : ""
-                }`}
-              >
-                <input
-                  type="checkbox"
-                  checked={isAllSelected}
-                  onChange={handleToggleAll}
-                />
-                <span className="map-explorer-legend-dot map-explorer-legend-dot--all" />
-                <span className="map-explorer-legend-label">Wszystkie</span>
-                <span className="map-explorer-legend-count">
-                  {activeItems.length}
-                </span>
-              </label>
 
-              {activeMap.legend.map((item) => {
-                const value = toFilterValue(item.typ);
-                const isChecked = selectedTyps.includes(value);
-                return (
-                  <label
-                    key={value}
-                    className={`map-explorer-legend-item ${
-                      isChecked ? "map-explorer-legend-item--active" : ""
-                    }`}
+            {activeLayersWithLegend.map((layer) => {
+              const layerItems = getLayerItems(layer);
+              const allValues = getAllFilterValues(layer);
+              const selectedValues = selectedTypsByLayer[layer.id] ?? [];
+              const isAllSelected =
+                allValues.length > 0 &&
+                allValues.every((val) => selectedValues.includes(val));
+
+              const getCategoryCount = (typ?: Point["typ"]) => {
+                if (!typ) return layerItems.filter((item) => !item.typ).length;
+                return layerItems.filter((item) => item.typ === typ).length;
+              };
+
+              return (
+                <div
+                  key={layer.id}
+                  className="map-explorer-legend-group"
+                  style={{ marginBottom: "14px" }}
+                >
+                  <div
+                    className="map-explorer-legend-group-header"
+                    style={{
+                      fontSize: "12px",
+                      fontWeight: 600,
+                      opacity: 0.85,
+                      marginBottom: "6px",
+                      display: "flex",
+                      alignItems: "center",
+                      gap: "6px",
+                    }}
                   >
-                    <input
-                      type="checkbox"
-                      checked={isChecked}
-                      onChange={() => handleToggleTyp(value)}
-                    />
-                    <span
-                      className="map-explorer-legend-dot"
-                      style={{ backgroundColor: item.color }}
-                    />
-                    <span className="map-explorer-legend-label">
-                      {item.label}
-                    </span>
-                    <span className="map-explorer-legend-count">
-                      {getCategoryCount(item.typ)}
-                    </span>
-                  </label>
-                );
-              })}
-            </div>
+                    <span>{layer.icon}</span>
+                    <span>{layer.label}</span>
+                  </div>
+
+                  <div
+                    className="map-explorer-legend-list"
+                    role="group"
+                    aria-label={`Filtruj: ${layer.label}`}
+                  >
+                    <label
+                      className={`map-explorer-legend-item ${
+                        isAllSelected ? "map-explorer-legend-item--active" : ""
+                      }`}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={isAllSelected}
+                        onChange={() => handleToggleLayerAllTyps(layer)}
+                      />
+                      <span className="map-explorer-legend-dot map-explorer-legend-dot--all" />
+                      <span className="map-explorer-legend-label">
+                        Wszystkie
+                      </span>
+                      <span className="map-explorer-legend-count">
+                        {layerItems.length}
+                      </span>
+                    </label>
+
+                    {layer.legend!.map((item) => {
+                      const value = toFilterValue(item.typ);
+                      const isChecked = selectedValues.includes(value);
+                      return (
+                        <label
+                          key={value}
+                          className={`map-explorer-legend-item ${
+                            isChecked ? "map-explorer-legend-item--active" : ""
+                          }`}
+                        >
+                          <input
+                            type="checkbox"
+                            checked={isChecked}
+                            onChange={() =>
+                              handleToggleLayerTyp(layer.id, value)
+                            }
+                          />
+                          <span
+                            className="map-explorer-legend-dot"
+                            style={{
+                              backgroundColor: item.color,
+                              ...(item.dimmed
+                                ? { filter: "brightness(50%)" }
+                                : {}),
+                            }}
+                          />
+                          <span className="map-explorer-legend-label">
+                            {item.label}
+                          </span>
+                          <span className="map-explorer-legend-count">
+                            {getCategoryCount(item.typ)}
+                          </span>
+                        </label>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         )}
       </aside>
@@ -369,46 +491,16 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
           type="button"
           onClick={() => setIsSidebarOpen(true)}
           className="map-explorer-expand-btn"
-          title="Rozwiń listę map"
+          title="Rozwiń listę warstw"
         >
           <span>☰</span>
-          <span>
-            {activeMap.icon} {activeMap.label}
-          </span>
+          <span>Warstwy ({activeLayers.length})</span>
         </button>
       )}
 
       <main className="map-explorer-canvas">
         <div style={{ width: "100%", height: "100%" }}>
-          {activeMap.mode === "regions" ? (
-            <RegionsMap
-              key={activeMap.id}
-              regions={filteredRegions}
-              featureType={activeMap.featureType}
-              camera={cameraState}
-              onCameraChange={setCameraState}
-            />
-          ) : activeMap.mode === "routes" ? (
-            <RoutesMap
-              key={activeMap.id}
-              routes={filteredRoutes}
-              defaultCenter={activeMap.center}
-              defaultZoom={activeMap.zoom}
-              camera={cameraState}
-              onCameraChange={setCameraState}
-            />
-          ) : (
-            <HistoryMap
-              key={activeMap.id}
-              gestureHandling={true}
-              camera={cameraState}
-              onCameraChange={setCameraState}
-              position={{
-                points: filteredPoints,
-                zoom: activeMap.zoom ? activeMap.zoom : 1,
-              }}
-            />
-          )}
+          <RoutesMap routes={visibleRoutes} points={visiblePoints} />
         </div>
       </main>
     </div>

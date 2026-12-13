@@ -497,7 +497,7 @@ export const citiesMap: Point[] = [
   { lat: 50.2994, lng: 19.3894, cap: "Sławków", typ: "n" },
   { lat: 49.3939, lng: 22.4547, cap: "Solina", typ: "n" },
   { lat: 54.4418, lng: 18.5601, cap: "Sopot" },
-  { lat: 50.2863, lng: 19.1041, cap: "Sosnowiec", typ: "l" },
+  { lat: 50.277666, lng: 19.125656, cap: "Sosnowiec", typ: "l" },
   { lat: 53.9633, lng: 18.5261, cap: "Starogard Gdański" },
   { lat: 50.387291, lng: 19.079739, cap: "Strzyżowice", typ: "n" },
   { lat: 49.741335, lng: 19.587118, cap: "Sucha Beskidzka", typ: "n" },
