@@ -1623,10 +1623,6 @@ export const plTrainRoutes: RoutePoint[] = [
 
   {
     id: "trip-2022-07-23-10570-in_train",
-    date: "2022-07-23",
-    timeRange: "16:32 - 17:56",
-    distanceMeters: 57857,
-    activityType: "IN_TRAIN",
     path: [
       { lat: 49.793337, lng: 18.789664 },
       { lat: 49.791974, lng: 18.787177 },
@@ -1655,10 +1651,6 @@ export const plTrainRoutes: RoutePoint[] = [
   },
   {
     id: "trip-2022-07-23-10563-in_bus",
-    date: "2022-07-23",
-    timeRange: "08:31 - 08:43",
-    distanceMeters: 8070,
-    activityType: "IN_BUS",
     path: [
       { lat: 49.795597, lng: 18.788573 },
       { lat: 49.792137, lng: 18.796614 },
@@ -1670,10 +1662,6 @@ export const plTrainRoutes: RoutePoint[] = [
   },
   {
     id: "trip-2022-07-23-10569-in_bus",
-    date: "2022-07-23",
-    timeRange: "16:08 - 16:24",
-    distanceMeters: 9902,
-    activityType: "IN_BUS",
     path: [
       { lat: 49.721473, lng: 18.816409 },
       { lat: 49.731108, lng: 18.809849 },

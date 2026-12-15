@@ -966,14 +966,14 @@ export const XroutesMap: RoutePoint[] = [
 ];
 
 export const routesMap: RoutePoint[] = [
-  ...euTrainRoutes,
+  // ...euTrainRoutes,
   // ...euCitiesMetro,
   // ...mauritiusRoutesMap,
   // ...baliRoutesMap,
-  // ...silesianCarRoutes,
-  ...plTrainRoutes,
+  ...silesianCarRoutes,
+  // ...plTrainRoutes,
   // ...flightRoutes,
   // ...ferryRoutes,
   // ...creteRoutes,
-  ...sriLankaRoutes,
+  // ...sriLankaRoutes,
 ];
