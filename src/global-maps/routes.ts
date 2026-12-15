@@ -1,9 +1,14 @@
 import type { RoutePoint } from "../history/map/RoutesMap";
 import { baliRoutesMap } from "./routes/bali-routes";
+import { creteRoutes } from "./routes/crete-routes";
 import { euCitiesMetro } from "./routes/eu-cities-metro";
 import { euTrainRoutes } from "./routes/eu-train-routes";
+import { ferryRoutes } from "./routes/ferries";
 // import { flightRoutes } from "./routes/flights";
 import { mauritiusRoutesMap } from "./routes/mauritius-routes";
+import { plTrainRoutes } from "./routes/pl-train";
+import { silesianCarRoutes } from "./routes/silesia-car";
+import { sriLankaRoutes } from "./routes/sri-lanka-routes";
 
 export const XroutesMap: RoutePoint[] = [
   {
@@ -74,44 +79,7 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 50.0685, lng: 19.9475 }, // Kraków Główny
     ],
   },
-  {
-    id: "bus-katowice-zlote-piaski",
-    typ: "n",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.1212, lng: 19.0194 }, // Tychy (DK1)
-      { lat: 49.8226, lng: 19.058 }, // Bielsko-Biała (S1)
-      { lat: 49.6846, lng: 19.1872 }, // Żywiec (S1)
-      { lat: 49.607, lng: 19.1164 }, // Węgierska Górka
-      { lat: 49.5015, lng: 18.9785 }, // Zwardoń / Skalité (granica PL/SK)
-      { lat: 49.4065, lng: 18.7845 }, // Čadca (D3)
-      { lat: 49.2231, lng: 18.7394 }, // Žilina (D1)
-      { lat: 49.0748, lng: 19.3075 }, // Ružomberok (D1)
-      { lat: 49.0595, lng: 20.2975 }, // Poprad (D1)
-      { lat: 49.0018, lng: 21.2393 }, // Prešov (D1)
-      { lat: 48.7164, lng: 21.2611 }, // Košice (D1 / R4)
-      { lat: 48.5325, lng: 21.2645 }, // Milhosť / Tornyosnémeti (granica SK/HU)
-      { lat: 48.1035, lng: 20.7784 }, // Miskolc (M30 / M3)
-      { lat: 47.9554, lng: 21.7167 }, // Nyíregyháza (M3)
-      { lat: 47.7631, lng: 22.3802 }, // Vállaj / Urziceni (granica HU/RO)
-      { lat: 47.6842, lng: 22.4675 }, // Carei (DN1F)
-      { lat: 47.7927, lng: 22.8859 }, // Satu Mare (DN19A)
-      { lat: 47.1815, lng: 23.0575 }, // Zalău (DN1F)
-      { lat: 46.7712, lng: 23.6236 }, // Cluj-Napoca (Kluż-Napoka)
-      { lat: 46.5667, lng: 23.7833 }, // Turda (A3 / A10)
-      { lat: 46.0764, lng: 23.5805 }, // Alba Iulia (A10 / A1)
-      { lat: 45.7983, lng: 24.1256 }, // Sibiu (Sybin - A1)
-      { lat: 45.5412, lng: 24.2745 }, // Brezoi / Dolina Aluty (DN7)
-      { lat: 45.1047, lng: 24.3756 }, // Râmnicu Vâlcea (DN7)
-      { lat: 44.8565, lng: 24.8692 }, // Pitești (A1)
-      { lat: 44.4325, lng: 25.9685 }, // Bukareszt - obwodnica (DNCB / A0)
-      { lat: 43.8925, lng: 25.9665 }, // Giurgiu / Ruse - Most Przyjaźni (granica RO/BG)
-      { lat: 43.5333, lng: 26.5167 }, // Razgrad (E70)
-      { lat: 43.2712, lng: 26.9245 }, // Shumen (A2 Hemus)
-      { lat: 43.2141, lng: 27.9147 }, // Varna (A2)
-      { lat: 43.2852, lng: 28.0413 }, // Złote Piaski
-    ],
-  },
+
   {
     id: "bus-katowice-leptokaria",
     typ: "n",
@@ -168,21 +136,7 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 35.5792, lng: 23.5885 }, // Laguna Balos (półwysep Gramvousa)
     ],
   },
-  {
-    id: "kreta-heraklion-agios-nikolaos",
-    typ: "n",
-    path: [
-      { lat: 35.338927, lng: 25.141213 }, // Iraklion (Heraklion)
-      { lat: 35.3285, lng: 25.2745 }, // Gouves (VOAK / E75)
-      { lat: 35.318097, lng: 25.391151 }, // Limenas Chersonisou
-      { lat: 35.292495, lng: 25.432819 }, // Stalida
-      { lat: 35.2912, lng: 25.4642 }, // Malia
-      { lat: 35.284939, lng: 25.540617 }, // Selinari
-      { lat: 35.2685, lng: 25.6112 }, // Neapoli
-      { lat: 35.189588, lng: 25.715733 }, // Ajos Nikolaos
-      { lat: 35.261999, lng: 25.722411 }, // Elunda
-    ],
-  },
+
   {
     id: "bus-krakow-zakopane",
     typ: "n",
@@ -946,28 +900,6 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 50.2862, lng: 19.1041 }, // Sosnowiec
     ],
   },
-  // 1. Pociąg: Katowice → Tarnów → Łowczówek Pleśna
-  {
-    id: "pkp-katowice-tarnow-lowczowek-plesna",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2412, lng: 19.1425 }, // Mysłowice
-      { lat: 50.2645, lng: 19.2612 }, // Jaworzno Szczakowa
-      { lat: 50.1685, lng: 19.4542 }, // Trzebinia
-      { lat: 50.1385, lng: 19.6342 }, // Krzeszowice
-      { lat: 50.1145, lng: 19.7985 }, // Zabierzów
-      { lat: 50.0685, lng: 19.9475 }, // Kraków Główny
-      { lat: 50.0365, lng: 20.0045 }, // Kraków Płaszów (linia 91)
-      { lat: 50.0145, lng: 20.1345 }, // Podłęże
-      { lat: 49.9785, lng: 20.4285 }, // Bochnia
-      { lat: 49.9785, lng: 20.6085 }, // Brzesko Okocim
-      { lat: 49.9985, lng: 20.8245 }, // Bogumiłowice
-      { lat: 50.0055, lng: 20.9745 }, // Tarnów (zjazd na linię nr 96)
-      { lat: 49.9785, lng: 20.9645 }, // Kłokowa
-      { lat: 49.9445, lng: 20.9485 }, // Łowczówek Pleśna
-    ],
-  },
 
   // 3. Samochód: Katowice → Domki Potok (Myczków / Bieszczady)
   {
@@ -992,12 +924,56 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 49.444074, lng: 22.479659 }, // Domki Potok (Myczków)
     ],
   },
+
+  {
+    id: "bus-katowice-zlote-piaski",
+    typ: "n",
+    path: [
+      { lat: 50.2577, lng: 19.0173 }, // Katowice
+      { lat: 50.1212, lng: 19.0194 }, // Tychy (DK1)
+      { lat: 49.8226, lng: 19.058 }, // Bielsko-Biała (S1)
+      { lat: 49.6846, lng: 19.1872 }, // Żywiec (S1)
+      { lat: 49.607, lng: 19.1164 }, // Węgierska Górka
+      { lat: 49.5015, lng: 18.9785 }, // Zwardoń / Skalité (granica PL/SK)
+      { lat: 49.4065, lng: 18.7845 }, // Čadca (D3)
+      { lat: 49.2231, lng: 18.7394 }, // Žilina (D1)
+      { lat: 49.0748, lng: 19.3075 }, // Ružomberok (D1)
+      { lat: 49.0595, lng: 20.2975 }, // Poprad (D1)
+      { lat: 49.0018, lng: 21.2393 }, // Prešov (D1)
+      { lat: 48.7164, lng: 21.2611 }, // Košice (D1 / R4)
+      { lat: 48.5325, lng: 21.2645 }, // Milhosť / Tornyosnémeti (granica SK/HU)
+      { lat: 48.1035, lng: 20.7784 }, // Miskolc (M30 / M3)
+      { lat: 47.9554, lng: 21.7167 }, // Nyíregyháza (M3)
+      { lat: 47.7631, lng: 22.3802 }, // Vállaj / Urziceni (granica HU/RO)
+      { lat: 47.6842, lng: 22.4675 }, // Carei (DN1F)
+      { lat: 47.7927, lng: 22.8859 }, // Satu Mare (DN19A)
+      { lat: 47.1815, lng: 23.0575 }, // Zalău (DN1F)
+      { lat: 46.7712, lng: 23.6236 }, // Cluj-Napoca (Kluż-Napoka)
+      { lat: 46.5667, lng: 23.7833 }, // Turda (A3 / A10)
+      { lat: 46.0764, lng: 23.5805 }, // Alba Iulia (A10 / A1)
+      { lat: 45.7983, lng: 24.1256 }, // Sibiu (Sybin - A1)
+      { lat: 45.5412, lng: 24.2745 }, // Brezoi / Dolina Aluty (DN7)
+      { lat: 45.1047, lng: 24.3756 }, // Râmnicu Vâlcea (DN7)
+      { lat: 44.8565, lng: 24.8692 }, // Pitești (A1)
+      { lat: 44.4325, lng: 25.9685 }, // Bukareszt - obwodnica (DNCB / A0)
+      { lat: 43.8925, lng: 25.9665 }, // Giurgiu / Ruse - Most Przyjaźni (granica RO/BG)
+      { lat: 43.5333, lng: 26.5167 }, // Razgrad (E70)
+      { lat: 43.2712, lng: 26.9245 }, // Shumen (A2 Hemus)
+      { lat: 43.2141, lng: 27.9147 }, // Varna (A2)
+      { lat: 43.2852, lng: 28.0413 }, // Złote Piaski
+    ],
+  },
 ];
 
 export const routesMap: RoutePoint[] = [
   ...euTrainRoutes,
-  ...euCitiesMetro,
-  ...mauritiusRoutesMap,
-  ...baliRoutesMap,
+  // ...euCitiesMetro,
+  // ...mauritiusRoutesMap,
+  // ...baliRoutesMap,
+  // ...silesianCarRoutes,
+  ...plTrainRoutes,
   // ...flightRoutes,
+  // ...ferryRoutes,
+  // ...creteRoutes,
+  ...sriLankaRoutes,
 ];
