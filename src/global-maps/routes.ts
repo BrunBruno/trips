@@ -12,75 +12,6 @@ import { sriLankaRoutes } from "./routes/sri-lanka-routes";
 
 export const XroutesMap: RoutePoint[] = [
   {
-    id: "katowice-gliwice-pkp",
-    typ: "l",
-    path: [
-      { lat: 50.25776, lng: 19.01728 }, // Katowice PKP
-      { lat: 50.26118, lng: 18.99364 }, // Katowice Załęże
-      { lat: 50.26478, lng: 18.94726 }, // Chorzów Batory
-      { lat: 50.28562, lng: 18.91873 }, // Świętochłowice
-      { lat: 50.29912, lng: 18.87124 }, // Ruda Chebzie
-      { lat: 50.29912, lng: 18.82674 }, // Ruda Śląska
-      { lat: 50.29985, lng: 18.78412 }, // Zabrze
-      { lat: 50.30189, lng: 18.67892 }, // Gliwice PKP
-    ],
-  },
-
-  {
-    id: "eip-katowice-malbork",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2785, lng: 19.1268 }, // Sosnowiec Główny
-      { lat: 50.3268, lng: 19.1312 }, // Będzin
-      { lat: 50.3245, lng: 19.1885 }, // Dąbrowa Górnicza
-      { lat: 50.4832, lng: 19.4235 }, // Zawiercie (wjazd na CMK)
-      { lat: 50.7425, lng: 19.8312 }, // Włoszczowa Północ
-      { lat: 51.0245, lng: 20.0542 }, // Opoczno Południe
-      { lat: 51.4042, lng: 20.3815 }, // Idzikowice
-      { lat: 51.8215, lng: 20.5142 }, // Mszczonów
-      { lat: 52.0842, lng: 20.6285 }, // Grodzisk Mazowiecki (zjazd z CMK)
-      { lat: 52.1785, lng: 20.7985 }, // Pruszków
-      { lat: 52.2198, lng: 20.9652 }, // Warszawa Zachodnia
-      { lat: 52.2288, lng: 21.0032 }, // Warszawa Centralna
-      { lat: 52.2515, lng: 21.0518 }, // Warszawa Wschodnia
-      { lat: 52.3985, lng: 20.9342 }, // Legionowo
-      { lat: 52.4542, lng: 20.7285 }, // Nowy Dwór Mazowiecki
-      { lat: 52.5785, lng: 20.8042 }, // Nasielsk
-      { lat: 52.8742, lng: 20.6085 }, // Ciechanów
-      { lat: 53.1125, lng: 20.3712 }, // Mława
-      { lat: 53.2355, lng: 20.1742 }, // Działdowo
-      { lat: 53.5842, lng: 19.5645 }, // Iława Główna
-      { lat: 53.7585, lng: 19.3542 }, // Susz
-      { lat: 53.8342, lng: 19.1945 }, // Prabuty
-      { lat: 54.0365, lng: 19.0352 }, // Malbork
-    ],
-  },
-  {
-    id: "katowice-krakow-pkp",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2575, lng: 19.0628 }, // Katowice Zawodzie
-      { lat: 50.2512, lng: 19.0985 }, // Katowice Szopienice Południowe
-      { lat: 50.2412, lng: 19.1425 }, // Mysłowice
-      { lat: 50.2442, lng: 19.2245 }, // Jaworzno Ciężkowice / Brzęczkowice
-      { lat: 50.2645, lng: 19.2612 }, // Jaworzno Szczakowa
-      { lat: 50.2285, lng: 19.3485 }, // Balin
-      { lat: 50.1685, lng: 19.4542 }, // Trzebinia
-      { lat: 50.1485, lng: 19.5312 }, // Dulowa
-      { lat: 50.1325, lng: 19.5785 }, // Wola Filipowska
-      { lat: 50.1385, lng: 19.6342 }, // Krzeszowice
-      { lat: 50.1265, lng: 19.7142 }, // Rudawa
-      { lat: 50.1145, lng: 19.7985 }, // Zabierzów
-      { lat: 50.0985, lng: 19.8642 }, // Kraków Mydlniki
-      { lat: 50.0842, lng: 19.9085 }, // Kraków Bronowice
-      { lat: 50.0755, lng: 19.9325 }, // Kraków Łobzów
-      { lat: 50.0685, lng: 19.9475 }, // Kraków Główny
-    ],
-  },
-
-  {
     id: "bus-katowice-leptokaria",
     typ: "n",
     path: [
@@ -213,29 +144,6 @@ export const XroutesMap: RoutePoint[] = [
     ],
   },
 
-  // 3. Kandy → Ella (25 wrz. 2024 – słynna trasa kolejowa przez plantacje herbaty)
-  {
-    id: "sl-03-kandy-ella-train",
-    typ: "l",
-    path: [
-      { lat: 7.289581, lng: 80.632353 }, // Kandy Railway Station
-      { lat: 7.2565, lng: 80.5945 }, // Peradeniya Junction
-      { lat: 7.1685, lng: 80.5685 }, // Gampola
-      { lat: 7.0535, lng: 80.4985 }, // Nawalapitiya
-      { lat: 6.9685, lng: 80.5285 }, // Watawala
-      { lat: 6.8915, lng: 80.5965 }, // Hatton
-      { lat: 6.9355, lng: 80.6845 }, // Talawakele
-      { lat: 6.9125, lng: 80.7685 }, // Nanu Oya (Nuwara Eliya)
-      { lat: 6.8685, lng: 80.8245 }, // Pattipola (najwyższy punkt kolei)
-      { lat: 6.8425, lng: 80.8845 }, // Ohiya
-      { lat: 6.8245, lng: 80.9385 }, // Idalgashinna
-      { lat: 6.7745, lng: 80.9585 }, // Haputale
-      { lat: 6.8145, lng: 81.0085 }, // Bandarawela
-      { lat: 6.8585, lng: 81.0385 }, // Demodara (przed zawróceniem lub z Demodara)
-      { lat: 6.875801, lng: 81.047111 }, // Ella Railway Station
-    ],
-  },
-
   // 4. Ella → Udawalawe (26/27 wrz. 2024 – taxi)
   {
     id: "sl-04-ella-udawalawe",
@@ -270,38 +178,6 @@ export const XroutesMap: RoutePoint[] = [
     path: [
       { lat: 6.025939, lng: 80.797223 }, // Tangalle
       { lat: 6.042253, lng: 80.737282 }, // Stacja kolejowa Beliatta
-    ],
-  },
-  {
-    id: "sl-07-beliatta-unawatuna-train",
-    typ: "l",
-    path: [
-      { lat: 6.042253, lng: 80.737282 }, // Stacja kolejowa Beliatta
-      { lat: 5.9845, lng: 80.6645 }, // Dikwella
-      { lat: 5.9485, lng: 80.5353 }, // Matara
-      { lat: 5.9483, lng: 80.4716 }, // Mirissa
-      { lat: 5.9685, lng: 80.4245 }, // Weligama
-      { lat: 5.9845, lng: 80.3245 }, // Koggala
-      { lat: 6.021996, lng: 80.249145 }, // Stacja kolejowa Unawatuna
-    ],
-  },
-
-  // 7. Unawatuna → Kolombo (02/03 paź. 2024 – kolej nadmorska Coastal Line)
-  {
-    id: "sl-08-unawatuna-colombo-train",
-    typ: "l",
-    path: [
-      { lat: 6.021996, lng: 80.249145 }, // Stacja kolejowa Unawatuna
-      { lat: 6.0345, lng: 80.2145 }, // Galle
-      { lat: 6.1385, lng: 80.1015 }, // Hikkaduwa
-      { lat: 6.2345, lng: 80.0545 }, // Ambalangoda
-      { lat: 6.4245, lng: 79.9985 }, // Bentota / Aluthgama
-      { lat: 6.5845, lng: 79.9615 }, // Kalutara South
-      { lat: 6.7145, lng: 79.9085 }, // Panadura
-      { lat: 6.7745, lng: 79.8825 }, // Moratuwa
-      { lat: 6.8345, lng: 79.8645 }, // Mount Lavinia
-      { lat: 6.8845, lng: 79.8565 }, // Bambalapitiya
-      { lat: 6.933701, lng: 79.850031 }, // Colombo Fort Railway Station
     ],
   },
 
@@ -340,95 +216,6 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 59.9112, lng: 10.7525 }, // Oslo S (Oslo Sentralstasjon)
     ],
   },
-  // 1. Koleje Śląskie (S5): Katowice → Węgierska Górka
-  {
-    id: "ks-katowice-wegierska-gorka",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2215, lng: 18.9721 }, // Katowice Ligota
-      { lat: 50.1815, lng: 18.9785 }, // Katowice Piotrowice
-      { lat: 50.1235, lng: 18.9882 }, // Tychy
-      { lat: 50.0628, lng: 18.9389 }, // Kobiór
-      { lat: 49.9781, lng: 18.9482 }, // Pszczyna
-      { lat: 49.9466, lng: 18.9715 }, // Goczałkowice-Zdrój
-      { lat: 49.9032, lng: 18.9891 }, // Czechowice-Dziedzice
-      { lat: 49.8226, lng: 19.058 }, // Bielsko-Biała Główna
-      { lat: 49.7745, lng: 19.0845 }, // Wilkowice Bystra
-      { lat: 49.7385, lng: 19.1445 }, // Łodygowice
-      { lat: 49.6846, lng: 19.1872 }, // Żywiec
-      { lat: 49.6445, lng: 19.1445 }, // Radziechowy Wieprz
-      { lat: 49.6245, lng: 19.1245 }, // Cięcina
-      { lat: 49.607, lng: 19.1164 }, // Węgierska Górka
-    ],
-  },
-
-  // 2. Koleje Śląskie (S58 / S61): Katowice → Cieszyn
-  {
-    id: "ks-katowice-cieszyn",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2215, lng: 18.9721 }, // Katowice Ligota
-      { lat: 50.1815, lng: 18.9785 }, // Katowice Piotrowice
-      { lat: 50.1235, lng: 18.9882 }, // Tychy
-      { lat: 50.0628, lng: 18.9389 }, // Kobiór
-      { lat: 49.9781, lng: 18.9482 }, // Pszczyna
-      { lat: 49.9466, lng: 18.9715 }, // Goczałkowice-Zdrój
-      { lat: 49.9032, lng: 18.9891 }, // Czechowice-Dziedzice
-      { lat: 49.8985, lng: 18.8545 }, // Zabrzeg
-      { lat: 49.8915, lng: 18.7545 }, // Chybie
-      { lat: 49.8545, lng: 18.7345 }, // Pierściec
-      { lat: 49.8015, lng: 18.7927 }, // Skoczów
-      { lat: 49.7645, lng: 18.7345 }, // Goleszów
-      { lat: 49.7485, lng: 18.6845 }, // Bażanowice
-      { lat: 49.7493, lng: 18.6374 }, // Cieszyn
-    ],
-  },
-
-  // 3. Koleje Śląskie (S6): Katowice → Wisła (Wisła Uzdrowisko / Głębce)
-  {
-    id: "ks-katowice-wisla",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2215, lng: 18.9721 }, // Katowice Ligota
-      { lat: 50.1656, lng: 18.9039 }, // Mikołów
-      { lat: 50.1517, lng: 18.8439 }, // Łaziska Górne
-      { lat: 50.1285, lng: 18.7685 }, // Orzesze
-      { lat: 50.0985, lng: 18.7145 }, // Orzesze Jaśkowice
-      { lat: 50.0453, lng: 18.6991 }, // Żory
-      { lat: 49.9685, lng: 18.7245 }, // Warszowice
-      { lat: 49.9345, lng: 18.7385 }, // Pawłowice Śląskie
-      { lat: 49.8915, lng: 18.7545 }, // Chybie
-      { lat: 49.8545, lng: 18.7345 }, // Pierściec
-      { lat: 49.8015, lng: 18.7927 }, // Skoczów
-      { lat: 49.7645, lng: 18.7345 }, // Goleszów
-      { lat: 49.7179, lng: 18.8097 }, // Ustroń
-      { lat: 49.6885, lng: 18.8385 }, // Ustroń Polana
-      { lat: 49.6545, lng: 18.8585 }, // Wisła Uzdrowisko
-      { lat: 49.6345, lng: 18.8845 }, // Wisła Głębce
-    ],
-  },
-
-  // 4. Koleje Śląskie (S31): Katowice → Zator (Energylandia)
-  {
-    id: "ks-katowice-zator",
-    typ: "l",
-    path: [
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-      { lat: 50.2575, lng: 19.0628 }, // Katowice Zawodzie
-      { lat: 50.2412, lng: 19.1425 }, // Mysłowice
-      { lat: 50.1685, lng: 19.1745 }, // Imielin
-      { lat: 50.1073, lng: 19.1953 }, // Chełm Śląski
-      { lat: 50.0685, lng: 19.2245 }, // Nowy Bieruń
-      { lat: 50.0344, lng: 19.2097 }, // Oświęcim
-      { lat: 50.0145, lng: 19.2785 }, // Dwory
-      { lat: 49.9945, lng: 19.3385 }, // Przeciszów
-      { lat: 49.9985, lng: 19.4185 }, // Zator Park Rozrywki (Energylandia)
-      { lat: 49.9952, lng: 19.4298 }, // Zator
-    ],
-  },
 
   // 5. Autobus: Katowice → Żory (DK81 "Wiślanka")
   {
@@ -445,45 +232,7 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 50.0453, lng: 18.6991 }, // Żory (Centrum / Dworzec)
     ],
   },
-  {
-    id: "pkp-tczew-bydgoszcz-poznan-opole-katowice",
-    typ: "l",
-    path: [
-      { lat: 54.0942, lng: 18.7745 }, // Tczew
-      { lat: 53.9633, lng: 18.5261 }, // Starogard Gdański (wariant lub linia 131 przez Smętowo)
-      { lat: 53.7845, lng: 18.6445 }, // Smętowo (linia 131)
-      { lat: 53.6545, lng: 18.5645 }, // Warlubie
-      { lat: 53.4945, lng: 18.4345 }, // Laskowice Pomorskie
-      { lat: 53.3645, lng: 18.2745 }, // Terespol Pomorski
-      { lat: 53.1338, lng: 17.9912 }, // Bydgoszcz Główna
-      { lat: 53.0145, lng: 18.1245 }, // Solec Kujawski
-      { lat: 52.7945, lng: 18.2545 }, // Inowrocław
-      { lat: 52.6545, lng: 17.9545 }, // Mogilno
-      { lat: 52.5345, lng: 17.5945 }, // Gniezno
-      { lat: 52.4245, lng: 17.3245 }, // Pobiedziska
-      { lat: 52.4018, lng: 16.9118 }, // Poznań Główny
-      { lat: 52.2645, lng: 16.8445 }, // Mosina
-      { lat: 52.1245, lng: 16.7145 }, // Kościan
-      { lat: 51.8445, lng: 16.5715 }, // Leszno
-      { lat: 51.6145, lng: 16.8545 }, // Rawicz
-      { lat: 51.4645, lng: 16.9045 }, // Żmigród
-      { lat: 51.2845, lng: 16.9145 }, // Oborniki Śląskie
-      { lat: 51.0985, lng: 17.0365 }, // Wrocław Główny
-      { lat: 50.9445, lng: 17.2945 }, // Oława
-      { lat: 50.8585, lng: 17.4645 }, // Brzeg
-      { lat: 50.7445, lng: 17.6645 }, // Lewin Brzeski
-      { lat: 50.6628, lng: 17.9265 }, // Opole Główne
-      { lat: 50.5645, lng: 18.1345 }, // Gogolin
-      { lat: 50.5145, lng: 18.2945 }, // Strzelce Opolskie
-      { lat: 50.4045, lng: 18.4645 }, // Toszek
-      { lat: 50.3019, lng: 18.6789 }, // Gliwice
-      { lat: 50.2998, lng: 18.7841 }, // Zabrze
-      { lat: 50.2991, lng: 18.8712 }, // Ruda Chebzie
-      { lat: 50.2856, lng: 18.9187 }, // Świętochłowice
-      { lat: 50.2648, lng: 18.9473 }, // Chorzów Batory
-      { lat: 50.2577, lng: 19.0173 }, // Katowice
-    ],
-  },
+
   {
     id: "sicily-01-cta-catania-transfer",
     typ: "n",
@@ -621,21 +370,6 @@ export const XroutesMap: RoutePoint[] = [
       { lat: 43.554197, lng: 16.358631 }, // Kaštel Lukšić (odbiór bagaży z Villa Comfort)
       { lat: 43.546757, lng: 16.328936 }, // Kaštel Štafilić
       { lat: 43.536767, lng: 16.299004 }, // SPU Zračna luka Split
-    ],
-  },
-  {
-    id: "mru-01-madrid-metro",
-    typ: "l",
-    path: [
-      { lat: 40.492736, lng: -3.563839 }, // MAD Aeropuerto Adolfo Suárez Madrid-Barajas (Linia 8)
-      { lat: 40.4665, lng: -3.6145 }, // Feria de Madrid / Mar de Cristal (Linia 8 → Linia 4)
-      { lat: 40.43732, lng: -3.642415 }, // Min Hostel Capsules (okolice Ventas / Arturo Soria)
-      { lat: 40.4245, lng: -3.6685 }, // Goya (Linia 2)
-      { lat: 40.415389, lng: -3.68353 }, // Parque de El Retiro
-      { lat: 40.418815, lng: -3.703784 }, // Centro (Sol / Plaza Mayor)
-      { lat: 40.434477, lng: -3.71902 }, // Moncloa (Linia 3)
-      { lat: 40.4465, lng: -3.6915 }, // Nuevos Ministerios (przesiadka na Linię 8)
-      { lat: 40.492736, lng: -3.563839 }, // Powrót na lotnisko MAD
     ],
   },
 
@@ -966,14 +700,19 @@ export const XroutesMap: RoutePoint[] = [
 ];
 
 export const routesMap: RoutePoint[] = [
-  // ...euTrainRoutes,
-  // ...euCitiesMetro,
+  ...silesianCarRoutes,
+
+  ...euTrainRoutes,
+  ...plTrainRoutes,
+  ...euCitiesMetro,
+
   // ...mauritiusRoutesMap,
   // ...baliRoutesMap,
-  ...silesianCarRoutes,
-  // ...plTrainRoutes,
-  // ...flightRoutes,
-  // ...ferryRoutes,
   // ...creteRoutes,
   // ...sriLankaRoutes,
+
+  // ...ferryRoutes,
+  // ...flightRoutes,
+
+  // ...XroutesMap,
 ];
