@@ -1,4 +1,6 @@
+#!/usr/bin/env python3
 import json
+from collections import defaultdict
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
@@ -7,11 +9,24 @@ from typing import Any, Dict, List, Optional, Tuple
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 INPUT_FILE = DATA_DIR / "Timeline.json"
-OUTPUT_FILE = DATA_DIR / "points.ts"
 
 # Konfiguracja filtrowania
-IGNORE_FLIGHTS = True       # True = pomija loty samolotem (FLYING)
-MIN_DISTANCE_METERS = 150   # Minimalny dystans podróży w metrach (odsiewa drgania GPS w hotelu)
+IGNORE_FLIGHTS = False           # True = pomija loty samolotem (FLYING)
+MIN_DISTANCE_METERS = 150        # Minimalny dystans podróży w metrach (odsiewa drgania GPS w hotelu)
+CAR_LONG_DISTANCE_METERS = 20000 # Próg podziału tras samochodowych (20 km)
+
+# Mapowanie: klucz grupy -> (nazwa pliku, nazwa eksportowanej zmiennej)
+# Aktywne są tylko trasy samochodowe (podzielone na krótkie i długie).
+# Pozostałe typy są zakomentowane, żeby nie nadpisywać/tworzyć innych plików.
+OUTPUT_CONFIG: Dict[str, Tuple[str, str]] = {
+    "car_short": ("points-car-short.ts", "carShortPoints"),
+    "car_long": ("points-car-long.ts", "carLongPoints"),
+    # "l": ("points-train.ts", "trainPoints"),
+    # "n": ("points-bus.ts", "busPoints"),
+    # "d": ("points-ferry.ts", "ferryPoints"),
+    # "c": ("points-flight.ts", "flightPoints"),
+    # "w": ("points-walk.ts", "walkPoints"),
+}
 
 
 def parse_lat_lng(raw: str) -> Dict[str, float]:
@@ -42,21 +57,21 @@ def format_local_datetime(iso_str: str, offset_minutes: Optional[int]) -> Tuple[
 
 def map_activity_to_typ(activity_type: str) -> Optional[str]:
     """Mapuje typ ruchu z Google Timeline na pole `typ` używane na mapie."""
-    mapping = {
+    mapping: Dict[str, Optional[str]] = {
         "WALKING": "w",
         "RUNNING": "w",
-        "IN_BUS": "n",
-        "IN_SUBWAY": "n",
-        "IN_TRAM": "n",
         "IN_TRAIN": "l",
+        "IN_SUBWAY": "l",
+        "IN_BUS": "n",
+        "IN_TRAM": "n",
         "IN_FERRY": "d",
-        "FLYING": "f",
+        "FLYING": "c",
         "IN_PASSENGER_VEHICLE": None,
     }
     return mapping.get(activity_type, None)
 
 
-def convert_timeline(data: Dict[str, Any]) -> List[Dict[str, Any]]:
+def convert_timeline(data: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
     segments = data.get("semanticSegments", [])
 
     # 1. Wyciągnij wszystkie punkty pośrednie z bloków `timelinePath` i posortuj po czasie
@@ -70,8 +85,8 @@ def convert_timeline(data: Dict[str, Any]) -> List[Dict[str, Any]]:
 
     all_path_points.sort(key=lambda item: item[0])
 
-    # 2. Przetwórz każdy segment podróży (`activity`)
-    routes: List[Dict[str, Any]] = []
+    # 2. Przetwórz każdy segment podróży (`activity`) i pogrupuj
+    grouped: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     counter = 1
 
     for seg in segments:
@@ -87,6 +102,18 @@ def convert_timeline(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         if distance < MIN_DISTANCE_METERS:
             continue
 
+        typ = map_activity_to_typ(activity_type)
+
+        # Wyznacz klucz grupy: dla aut dzielimy po dystansie 20 km
+        if typ is None:
+            group_key = "car_long" if distance >= CAR_LONG_DISTANCE_METERS else "car_short"
+        else:
+            group_key = typ
+
+        # Pomiń od razu typy, które są zakomentowane w OUTPUT_CONFIG
+        if group_key not in OUTPUT_CONFIG:
+            continue
+
         start_str = seg["startTime"]
         end_str = seg["endTime"]
         start_ts = parse_iso_timestamp(start_str).timestamp()
@@ -96,7 +123,6 @@ def convert_timeline(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         end_coords = parse_lat_lng(activity["end"]["latLng"])
 
         # Dopasuj punkty GPS z `timelinePath` wpadające w przedział czasowy podróży
-        # (+- 60 sekund bufora na zaokrąglenia minutowe w Google Timeline)
         intermediate_coords = [
             coords
             for ts, coords in all_path_points
@@ -108,66 +134,44 @@ def convert_timeline(data: Dict[str, Any]) -> List[Dict[str, Any]]:
         # Usuń duplikaty występujące bezpośrednio po sobie
         dedup_path: List[Dict[str, float]] = []
         for pt in raw_path:
-            if not dedup_path or dedup_path[-1]["lat"] != pt["lat"] or dedup_path[-1]["lng"] != pt["lng"]:
+            if (
+                not dedup_path
+                or dedup_path[-1]["lat"] != pt["lat"]
+                or dedup_path[-1]["lng"] != pt["lng"]
+            ):
                 dedup_path.append(pt)
 
         start_offset = seg.get("startTimeTimezoneUtcOffsetMinutes")
         end_offset = seg.get("endTimeTimezoneUtcOffsetMinutes", start_offset)
-
         start_date, start_time = format_local_datetime(start_str, start_offset)
         end_date, end_time = format_local_datetime(end_str, end_offset)
-
         date_label = start_date if start_date == end_date else f"{start_date} -> {end_date}"
-        typ = map_activity_to_typ(activity_type)
 
         route_obj: Dict[str, Any] = {
             "id": f"trip-{start_date}-{counter:03d}-{activity_type.lower()}",
-            "date": date_label,
-            "timeRange": f"{start_time} - {end_time}",
-            "distanceMeters": round(distance),
-            "activityType": activity_type,
+            "path": dedup_path,
+            "_comment": f"Data: {date_label} ({start_time} - {end_time}) | {activity_type} | {round(distance)} m",
         }
         if typ is not None:
             route_obj["typ"] = typ
-        route_obj["path"] = dedup_path
 
-        routes.append(route_obj)
+        grouped[group_key].append(route_obj)
         counter += 1
 
-    return routes
+    return grouped
 
 
-def main() -> None:
-    if not INPUT_FILE.exists():
-        raise FileNotFoundError(f"Nie znaleziono pliku wejściowego: {INPUT_FILE}")
-
-    with INPUT_FILE.open("r", encoding="utf-8") as f:
-        timeline_data = json.load(f)
-
-    routes = convert_timeline(timeline_data)
-
-    # Formatowanie do pliku TypeScript z komentarzami dat przy każdej podróży
+def write_ts_file(output_path: Path, export_name: str, routes: List[Dict[str, Any]]) -> None:
     lines: List[str] = [
         'import type { RoutePoint } from "../../history/map/RoutesMap";',
         "",
-        "export interface TimelineRoutePoint extends RoutePoint {",
-        "  date: string;",
-        "  timeRange: string;",
-        "  distanceMeters: number;",
-        "  activityType: string;",
-        "}",
-        "",
-        "export const timelinePoints: TimelineRoutePoint[] = [",
+        f"export const {export_name}: RoutePoint[] = [",
     ]
 
     for route in routes:
-        lines.append(f"  // Data: {route['date']} ({route['timeRange']}) | {route['activityType']} | {route['distanceMeters']} m")
+        lines.append(f"  // {route['_comment']}")
         lines.append("  {")
         lines.append(f"    id: {json.dumps(route['id'])},")
-        lines.append(f"    date: {json.dumps(route['date'])},")
-        lines.append(f"    timeRange: {json.dumps(route['timeRange'])},")
-        lines.append(f"    distanceMeters: {route['distanceMeters']},")
-        lines.append(f"    activityType: {json.dumps(route['activityType'])},")
         if "typ" in route:
             lines.append(f"    typ: {json.dumps(route['typ'])},")
         lines.append("    path: [")
@@ -179,8 +183,29 @@ def main() -> None:
     lines.append("];")
     lines.append("")
 
-    OUTPUT_FILE.write_text("\n".join(lines), encoding="utf-8")
-    print(f"Gotowe! Zapisano {len(routes)} tras do pliku: {OUTPUT_FILE}")
+    output_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+def main() -> None:
+    if not INPUT_FILE.exists():
+        raise FileNotFoundError(f"Nie znaleziono pliku wejściowego: {INPUT_FILE}")
+
+    with INPUT_FILE.open("r", encoding="utf-8") as f:
+        timeline_data = json.load(f)
+
+    grouped = convert_timeline(timeline_data)
+    total = 0
+
+    for group_key, (filename, export_name) in OUTPUT_CONFIG.items():
+        routes = grouped.get(group_key, [])
+        if not routes:
+            continue
+        output_path = DATA_DIR / filename
+        write_ts_file(output_path, export_name, routes)
+        total += len(routes)
+        print(f"Zapisano {len(routes):4d} tras -> {output_path.name}")
+
+    print(f"Gotowe! Łącznie zapisano {total} tras.")
 
 
 if __name__ == "__main__":
