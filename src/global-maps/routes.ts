@@ -1,14 +1,15 @@
-import type { RoutePoint } from "../history/map/RoutesMap";
+import type { RoutePoint } from "../map/RoutesMap";
 import { baliRoutesMap } from "./routes/bali-routes";
 import { creteRoutes } from "./routes/crete-routes";
-import { euCitiesMetro } from "./routes/eu-cities-metro";
+import { euBussesRoutes } from "./routes/eu-busses";
 import { euTrainRoutes } from "./routes/eu-train-routes";
 import { ferryRoutes } from "./routes/ferries";
 // import { flightRoutes } from "./routes/flights";
 import { mauritiusRoutesMap } from "./routes/mauritius-routes";
 import { plTrainRoutes } from "./routes/pl-train";
-import { silesianCarRoutes } from "./routes/silesia-car";
+import { plCarRoutes } from "./routes/pl-car";
 import { sriLankaRoutes } from "./routes/sri-lanka-routes";
+import { plBussesRoutes } from "./routes/pl-busses";
 
 export const XroutesMap: RoutePoint[] = [
   {
@@ -700,19 +701,19 @@ export const XroutesMap: RoutePoint[] = [
 ];
 
 export const routesMap: RoutePoint[] = [
-  ...silesianCarRoutes,
+  ...plCarRoutes,
+  ...plTrainRoutes,
+  ...plBussesRoutes,
 
   ...euTrainRoutes,
-  ...plTrainRoutes,
-  ...euCitiesMetro,
+  ...euBussesRoutes,
 
   // ...mauritiusRoutesMap,
   // ...baliRoutesMap,
   // ...creteRoutes,
   // ...sriLankaRoutes,
-
+  //
   // ...ferryRoutes,
   // ...flightRoutes,
-
   // ...XroutesMap,
 ];

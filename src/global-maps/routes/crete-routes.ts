@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../map/RoutesMap";
 
 export const creteRoutes: RoutePoint[] = [
   // Iraklion-LimenasChersonisou

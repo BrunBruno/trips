@@ -1,7 +1,7 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../map/RoutesMap";
 
-export const euCitiesMetro: RoutePoint[] = [
-    {
+export const euBussesRoutes: RoutePoint[] = [
+  {
     id: "trip-2022-09-01-10802-in_tram",
     typ: "n",
     path: [
@@ -17,7 +17,7 @@ export const euCitiesMetro: RoutePoint[] = [
     ],
   },
 
-   {
+  {
     id: "06-bus2835a-tirano-colico",
     typ: "n",
     path: [
@@ -78,7 +78,7 @@ export const euCitiesMetro: RoutePoint[] = [
     ],
   },
 
-   {
+  {
     id: "trip-2022-09-08-10862-in_bus",
     typ: "n",
     path: [
@@ -339,7 +339,7 @@ export const euCitiesMetro: RoutePoint[] = [
     ],
   },
 
-   {
+  {
     id: "trip-2022-09-13-10890-in_subway",
     typ: "n",
     path: [
@@ -462,4 +462,4 @@ export const euCitiesMetro: RoutePoint[] = [
       { lat: 48.87676, lng: 2.358978 },
     ],
   },
-]
+];

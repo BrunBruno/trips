@@ -5,7 +5,7 @@ import {
   Map as GoogleMap,
   useMap,
 } from "@vis.gl/react-google-maps";
-import type { SharedMapCameraProps } from "../../types";
+import type { SharedMapCameraProps } from "../types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID;

@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../map/RoutesMap";
 
 export const euTrainRoutes: RoutePoint[] = [
   {
@@ -65,8 +65,6 @@ export const euTrainRoutes: RoutePoint[] = [
       // { lat: 50.257307, lng: 19.017272 }, // Katowice
     ],
   },
-
-  
 
   {
     id: "bogumin-vienna-train",

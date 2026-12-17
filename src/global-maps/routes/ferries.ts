@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../map/RoutesMap";
 
 export const ferryRoutes: RoutePoint[] = [
   // Oslo Ferry
@@ -165,6 +165,4 @@ export const ferryRoutes: RoutePoint[] = [
       { lat: 43.45329, lng: 16.119053 }, //
     ],
   },
-
- 
 ];

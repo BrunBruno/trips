@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../map/RoutesMap";
 
 export const sriLankaRoutes: RoutePoint[] = [
   {
@@ -141,6 +141,4 @@ export const sriLankaRoutes: RoutePoint[] = [
       { lat: 6.874787, lng: 81.046818 },
     ],
   },
-
-  
 ];

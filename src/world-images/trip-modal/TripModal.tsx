@@ -6,12 +6,12 @@ import {
   useEffect,
   type CSSProperties,
 } from "react";
-import HistoryMap from "../../history/map/HistoryMap";
 import GetSvg from "../../svg/svg/GetSvg";
 import ImgSvg from "../../svg/svg/img";
 import SleepSvg from "../../svg/svg/sleep";
 import type { CountryRecord } from "../../types";
 import "./trip-modal.css";
+import HistoryMap from "../../map/HistoryMap";
 
 type TripModalProps = {
   trip: CountryRecord;

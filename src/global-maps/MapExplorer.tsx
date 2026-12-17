@@ -3,11 +3,7 @@ import "./map-explorer.css";
 import { accommodations, airports, citiesMap } from "./map-data";
 import { allWordHeritageSites } from "./wordHeritageSites";
 import type { Point, ViewType } from "../types";
-import {
-  RoutesMap,
-  type MapPoint,
-  type RoutePoint,
-} from "../history/map/RoutesMap";
+import { RoutesMap, type MapPoint, type RoutePoint } from "../map/RoutesMap";
 import { routesMap } from "./routes";
 
 type LegendItem = {
