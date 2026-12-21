@@ -671,6 +671,7 @@ export function RoutesMap({
           defaultCenter={resolvedCenter}
           defaultZoom={resolvedZoom}
           minZoom={minZoom}
+          disableDoubleClickZoom={true}
           onCameraChanged={(ev) => {
             onCameraChange?.({
               center: ev.detail.center,

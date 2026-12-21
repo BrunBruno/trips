@@ -180,4 +180,12 @@ export const flightRoutes: RoutePoint[] = [
       { lat: 59.183896, lng: 10.258797 }, // TRF (Sandefjord Torp)
     ],
   },
+  {
+    id: "flight-osl-ktw",
+    typ: "c",
+    path: [
+      { lat: 60.1934, lng: 11.098144 }, // OSL
+      { lat: 50.475412, lng: 19.081145 }, // KTW
+    ],
+  },
 ];

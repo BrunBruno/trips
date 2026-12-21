@@ -4,7 +4,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2015-10-04 (11:20 - 11:27) | IN_TRAIN | 150 m
   {
     id: "trip-2015-10-04-077-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.064627, lng: 19.945134 },
       { lat: 50.063811, lng: 19.944836 },
@@ -14,7 +14,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2015-10-23 (12:00 - 12:08) | IN_TRAIN | 246 m
   {
     id: "trip-2015-10-23-120-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.234285, lng: 19.142356 },
       { lat: 50.235752, lng: 19.14488 },
@@ -25,7 +25,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2018-08-30 (07:43 - 09:37) | IN_TRAIN | 66968 m
   {
     id: "trip-2018-08-30-1139-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.237642, lng: 19.141496 },
       { lat: 50.237583, lng: 19.141569 },
@@ -71,7 +71,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2018-08-30 (18:54 - 19:24) | IN_TRAIN | 38674 m
   {
     id: "trip-2018-08-30-1146-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.068634, lng: 19.947158 },
       { lat: 50.067848, lng: 19.947207 },
@@ -94,7 +94,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2018-08-30 (20:15 - 20:51) | IN_TRAIN | 25274 m
   {
     id: "trip-2018-08-30-1147-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.153616, lng: 19.45356 },
       { lat: 50.154076, lng: 19.453971 },
@@ -117,7 +117,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2018-08-30 (20:58 - 21:18) | IN_TRAIN | 23679 m
   {
     id: "trip-2018-08-30-1148-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.293481, lng: 19.455541 },
       { lat: 50.236888, lng: 19.141279 },
@@ -133,7 +133,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-01 (07:16 - 09:21) | IN_TRAIN | 63917 m
   {
     id: "trip-2019-08-01-3172-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.238584, lng: 19.141182 },
       { lat: 50.230441, lng: 19.150568 },
@@ -177,7 +177,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-01 (10:24 - 11:46) | IN_TRAIN | 83376 m
   {
     id: "trip-2019-08-01-3173-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.068135, lng: 19.9487 },
       { lat: 50.069583, lng: 19.946601 },
@@ -207,7 +207,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-02 (09:34 - 09:47) | IN_TRAIN | 8840 m
   {
     id: "trip-2019-08-02-3183-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.927933, lng: 20.949583 },
       { lat: 49.927513, lng: 20.949667 },
@@ -220,7 +220,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-02 (10:36 - 11:45) | IN_TRAIN | 82541 m
   {
     id: "trip-2019-08-02-3184-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.005724, lng: 20.974306 },
       { lat: 50.003203, lng: 20.712694 },
@@ -248,7 +248,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-02 (13:26 - 14:35) | IN_TRAIN | 64263 m
   {
     id: "trip-2019-08-02-3186-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.067791, lng: 19.947165 },
       { lat: 50.077784, lng: 19.94146 },
@@ -270,7 +270,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-02 (14:53 - 15:13) | IN_TRAIN | 51591 m
   {
     id: "trip-2019-08-02-3187-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.073035, lng: 19.920786 },
       { lat: 50.073203, lng: 19.920657 },
@@ -287,7 +287,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-02 (15:55 - 16:14) | IN_TRAIN | 16957 m
   {
     id: "trip-2019-08-02-3189-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.057336, lng: 19.201103 },
       { lat: 50.091047, lng: 19.201934 },
@@ -302,7 +302,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2019-08-27 (08:50 - 09:50) | IN_TRAIN | 36515 m
   {
     id: "trip-2019-08-27-3344-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.198812, lng: 19.150836 },
       { lat: 50.170419, lng: 19.16274 },
@@ -334,7 +334,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2020-08-27 (11:37 - 13:09) | IN_TRAIN | 66584 m
   {
     id: "trip-2020-08-27-4757-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257805, lng: 19.016918 },
       { lat: 50.256005, lng: 18.993405 },
@@ -354,7 +354,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2020-08-29 (15:24 - 16:52) | IN_TRAIN | 65913 m
   {
     id: "trip-2020-08-29-4779-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.679619, lng: 19.186084 },
       { lat: 49.725422, lng: 19.140053 },
@@ -379,7 +379,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-07-22 (09:07 - 10:29) | IN_TRAIN | 60815 m
   {
     id: "trip-2021-07-22-5454-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.238493, lng: 19.140345 },
       { lat: 50.2253, lng: 19.187595 },
@@ -397,7 +397,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-07-22 (19:09 - 20:23) | IN_TRAIN | 60713 m
   {
     id: "trip-2021-07-22-5462-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.069573, lng: 19.946672 },
       { lat: 50.068436, lng: 19.948967 },
@@ -417,7 +417,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-08-12 (08:45 - 09:16) | IN_TRAIN | 19494 m
   {
     id: "trip-2021-08-12-5516-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213521, lng: 19.148857 },
       { lat: 50.208208, lng: 19.164508 },
@@ -441,7 +441,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-08-12 (09:21 - 09:46) | IN_TRAIN | 17730 m
   {
     id: "trip-2021-08-12-5517-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.041434, lng: 19.199952 },
       { lat: 50.051643, lng: 19.202448 },
@@ -457,7 +457,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-08-20 (09:08 - 10:15) | IN_TRAIN | 60546 m
   {
     id: "trip-2021-08-20-5528-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.237678, lng: 19.141466 },
       { lat: 50.234326, lng: 19.169972 },
@@ -480,7 +480,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-08-23 (19:02 - 20:10) | IN_TRAIN | 60618 m
   {
     id: "trip-2021-08-23-5563-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.069587, lng: 19.946604 },
       { lat: 50.073685, lng: 19.945772 },
@@ -503,7 +503,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-02 (13:11 - 13:32) | IN_TRAIN | 10534 m
   {
     id: "trip-2021-10-02-5653-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213053, lng: 19.148394 },
       { lat: 50.235613, lng: 19.142879 },
@@ -515,7 +515,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-02 (14:04 - 14:27) | IN_TRAIN | 24450 m
   {
     id: "trip-2021-10-02-5654-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257276, lng: 19.01766 },
       { lat: 50.257765, lng: 19.012601 },
@@ -530,7 +530,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-04 (07:03 - 07:18) | IN_TRAIN | 8267 m
   {
     id: "trip-2021-10-04-5659-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21306, lng: 19.148392 },
       { lat: 50.236438, lng: 19.141961 },
@@ -542,7 +542,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-11 (07:04 - 07:19) | IN_TRAIN | 9628 m
   {
     id: "trip-2021-10-11-5678-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212745, lng: 19.147724 },
       { lat: 50.236286, lng: 19.142854 },
@@ -555,7 +555,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-18 (07:05 - 07:34) | IN_TRAIN | 9444 m
   {
     id: "trip-2021-10-18-5698-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213061, lng: 19.148394 },
       { lat: 50.246645, lng: 19.127167 },
@@ -569,7 +569,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-18 (15:45 - 16:07) | IN_TRAIN | 8511 m
   {
     id: "trip-2021-10-18-5700-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25719, lng: 19.056361 },
       { lat: 50.258626, lng: 19.092887 },
@@ -584,7 +584,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-21 (09:24 - 09:44) | IN_TRAIN | 8999 m
   {
     id: "trip-2021-10-21-5707-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215272, lng: 19.146839 },
       { lat: 50.23876, lng: 19.141909 },
@@ -597,7 +597,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-21 (13:41 - 14:07) | IN_TRAIN | 9053 m
   {
     id: "trip-2021-10-21-5709-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258563, lng: 19.056227 },
       { lat: 50.257293, lng: 19.088184 },
@@ -612,7 +612,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-25 (07:04 - 07:18) | IN_TRAIN | 8008 m
   {
     id: "trip-2021-10-25-5717-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216207, lng: 19.147351 },
       { lat: 50.238566, lng: 19.140704 },
@@ -623,7 +623,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-28 (09:22 - 09:39) | IN_TRAIN | 9296 m
   {
     id: "trip-2021-10-28-5729-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215267, lng: 19.146843 },
       { lat: 50.221353, lng: 19.147093 },
@@ -637,7 +637,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-10-28 (13:43 - 14:04) | IN_TRAIN | 9036 m
   {
     id: "trip-2021-10-28-5733-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258838, lng: 19.055986 },
       { lat: 50.258574, lng: 19.092224 },
@@ -651,7 +651,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-04 (09:22 - 09:45) | IN_TRAIN | 10047 m
   {
     id: "trip-2021-11-04-5745-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213058, lng: 19.14839 },
       { lat: 50.219536, lng: 19.149021 },
@@ -667,7 +667,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-04 (13:40 - 14:05) | IN_TRAIN | 8797 m
   {
     id: "trip-2021-11-04-5747-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257312, lng: 19.055912 },
       { lat: 50.259614, lng: 19.05684 },
@@ -681,7 +681,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-05 (17:35 - 17:54) | IN_TRAIN | 10814 m
   {
     id: "trip-2021-11-05-5749-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212218, lng: 19.148851 },
       { lat: 50.239891, lng: 19.140988 },
@@ -693,7 +693,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-08 (07:10 - 07:35) | IN_TRAIN | 9946 m
   {
     id: "trip-2021-11-08-5758-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215278, lng: 19.146845 },
       { lat: 50.238493, lng: 19.140619 },
@@ -708,7 +708,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-08 (15:13 - 15:27) | IN_TRAIN | 6376 m
   {
     id: "trip-2021-11-08-5762-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258277, lng: 19.057187 },
       { lat: 50.258051, lng: 19.054243 },
@@ -722,7 +722,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-15 (07:09 - 07:41) | IN_TRAIN | 9895 m
   {
     id: "trip-2021-11-15-5776-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21527, lng: 19.146846 },
       { lat: 50.224615, lng: 19.14861 },
@@ -737,7 +737,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-15 (15:12 - 15:28) | IN_TRAIN | 6357 m
   {
     id: "trip-2021-11-15-5778-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25752, lng: 19.057367 },
       { lat: 50.256029, lng: 19.085795 },
@@ -750,7 +750,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-18 (09:20 - 09:33) | IN_TRAIN | 9697 m
   {
     id: "trip-2021-11-18-5781-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213056, lng: 19.148387 },
       { lat: 50.241297, lng: 19.138928 },
@@ -763,7 +763,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-18 (13:43 - 14:01) | IN_TRAIN | 9104 m
   {
     id: "trip-2021-11-18-5785-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257932, lng: 19.055326 },
       { lat: 50.256272, lng: 19.078471 },
@@ -775,7 +775,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-22 (07:09 - 07:26) | IN_TRAIN | 9154 m
   {
     id: "trip-2021-11-22-5794-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212745, lng: 19.147724 },
       { lat: 50.213128, lng: 19.148771 },
@@ -790,7 +790,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-22 (15:10 - 15:27) | IN_TRAIN | 6485 m
   {
     id: "trip-2021-11-22-5797-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257858, lng: 19.055629 },
       { lat: 50.256995, lng: 19.087974 },
@@ -801,7 +801,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-25 (09:21 - 09:37) | IN_TRAIN | 9125 m
   {
     id: "trip-2021-11-25-5804-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215111, lng: 19.14688 },
       { lat: 50.238758, lng: 19.140286 },
@@ -813,7 +813,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-25 (16:50 - 17:15) | IN_TRAIN | 9451 m
   {
     id: "trip-2021-11-25-5807-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257697, lng: 19.05597 },
       { lat: 50.258576, lng: 19.092297 },
@@ -826,7 +826,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-29 (07:09 - 07:31) | IN_TRAIN | 10082 m
   {
     id: "trip-2021-11-29-5818-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213052, lng: 19.14839 },
       { lat: 50.236362, lng: 19.142408 },
@@ -839,7 +839,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-11-29 (15:16 - 15:27) | IN_TRAIN | 6410 m
   {
     id: "trip-2021-11-29-5820-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257159, lng: 19.056643 },
       { lat: 50.259467, lng: 19.055738 },
@@ -851,7 +851,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-02 (09:16 - 09:42) | IN_TRAIN | 9846 m
   {
     id: "trip-2021-12-02-5827-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213076, lng: 19.148294 },
       { lat: 50.213045, lng: 19.148383 },
@@ -866,7 +866,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-02 (13:44 - 14:07) | IN_TRAIN | 8309 m
   {
     id: "trip-2021-12-02-5829-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257449, lng: 19.055819 },
       { lat: 50.258696, lng: 19.092245 },
@@ -879,7 +879,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-06 (07:06 - 07:33) | IN_TRAIN | 9040 m
   {
     id: "trip-2021-12-06-5836-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215265, lng: 19.148046 },
       { lat: 50.244463, lng: 19.132127 },
@@ -895,7 +895,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-06 (15:10 - 15:28) | IN_TRAIN | 6519 m
   {
     id: "trip-2021-12-06-5840-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257829, lng: 19.055506 },
       { lat: 50.257434, lng: 19.091282 },
@@ -909,7 +909,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-09 (09:19 - 09:34) | IN_TRAIN | 9160 m
   {
     id: "trip-2021-12-09-5844-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216195, lng: 19.147358 },
       { lat: 50.236362, lng: 19.142408 },
@@ -921,7 +921,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-09 (15:38 - 16:10) | IN_TRAIN | 11909 m
   {
     id: "trip-2021-12-09-5847-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257015, lng: 19.017207 },
       { lat: 50.261605, lng: 19.096218 },
@@ -940,7 +940,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-13 (15:02 - 15:16) | IN_TRAIN | 6553 m
   {
     id: "trip-2021-12-13-5853-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257616, lng: 19.055688 },
       { lat: 50.239872, lng: 19.141063 },
@@ -951,7 +951,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-16 (09:13 - 09:33) | IN_TRAIN | 8802 m
   {
     id: "trip-2021-12-16-5859-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214046, lng: 19.146755 },
       { lat: 50.229106, lng: 19.145783 },
@@ -965,7 +965,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-16 (13:22 - 13:39) | IN_TRAIN | 9062 m
   {
     id: "trip-2021-12-16-5861-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257919, lng: 19.055684 },
       { lat: 50.259614, lng: 19.05684 },
@@ -982,7 +982,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-20 (17:12 - 17:33) | IN_TRAIN | 11877 m
   {
     id: "trip-2021-12-20-5869-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215274, lng: 19.146944 },
       { lat: 50.212142, lng: 19.149297 },
@@ -998,7 +998,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-20 (21:49 - 22:13) | IN_TRAIN | 9303 m
   {
     id: "trip-2021-12-20-5873-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257864, lng: 19.053504 },
       { lat: 50.257159, lng: 19.056423 },
@@ -1015,7 +1015,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-23 (17:11 - 17:26) | IN_TRAIN | 8865 m
   {
     id: "trip-2021-12-23-5882-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214991, lng: 19.147533 },
       { lat: 50.212142, lng: 19.149297 },
@@ -1030,7 +1030,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-27 (17:08 - 17:27) | IN_TRAIN | 8208 m
   {
     id: "trip-2021-12-27-5888-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21416, lng: 19.148659 },
       { lat: 50.222834, lng: 19.145353 },
@@ -1046,7 +1046,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-27 (21:58 - 22:21) | IN_TRAIN | 9198 m
   {
     id: "trip-2021-12-27-5894-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258381, lng: 19.055817 },
       { lat: 50.257681, lng: 19.052485 },
@@ -1060,7 +1060,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-30 (16:12 - 16:33) | IN_TRAIN | 9237 m
   {
     id: "trip-2021-12-30-5905-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213956, lng: 19.146973 },
       { lat: 50.238011, lng: 19.140572 },
@@ -1072,7 +1072,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2021-12-30 (19:35 - 19:54) | IN_TRAIN | 9657 m
   {
     id: "trip-2021-12-30-5908-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258823, lng: 19.055909 },
       { lat: 50.255982, lng: 19.058741 },
@@ -1086,7 +1086,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-13 (13:24 - 13:42) | IN_TRAIN | 9086 m
   {
     id: "trip-2022-01-13-5912-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257638, lng: 19.055814 },
       { lat: 50.259614, lng: 19.05684 },
@@ -1101,7 +1101,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-15 (17:15 - 17:28) | IN_TRAIN | 8261 m
   {
     id: "trip-2022-01-15-5915-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213053, lng: 19.148386 },
       { lat: 50.236565, lng: 19.142483 },
@@ -1114,7 +1114,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-15 (21:46 - 22:12) | IN_TRAIN | 11031 m
   {
     id: "trip-2022-01-15-5919-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25761, lng: 19.036508 },
       { lat: 50.259301, lng: 19.054149 },
@@ -1132,7 +1132,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-17 (07:01 - 07:35) | IN_SUBWAY | 9572 m
   {
     id: "trip-2022-01-17-5921-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217145, lng: 19.148618 },
       { lat: 50.220224, lng: 19.148072 },
@@ -1148,7 +1148,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-17 (13:23 - 13:46) | IN_TRAIN | 8246 m
   {
     id: "trip-2022-01-17-5924-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25827, lng: 19.057711 },
       { lat: 50.251927, lng: 19.109895 },
@@ -1163,7 +1163,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-20 (09:09 - 09:32) | IN_TRAIN | 9302 m
   {
     id: "trip-2022-01-20-5930-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.219314, lng: 19.148365 },
       { lat: 50.246474, lng: 19.134046 },
@@ -1176,7 +1176,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-20 (15:33 - 15:57) | IN_TRAIN | 8225 m
   {
     id: "trip-2022-01-20-5932-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257172, lng: 19.05628 },
       { lat: 50.258468, lng: 19.09856 },
@@ -1189,7 +1189,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-22 (17:04 - 17:33) | IN_TRAIN | 11711 m
   {
     id: "trip-2022-01-22-5935-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217154, lng: 19.148467 },
       { lat: 50.217151, lng: 19.148466 },
@@ -1208,7 +1208,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-01-28 (17:12 - 17:52) | IN_TRAIN | 11985 m
   {
     id: "trip-2022-01-28-5941-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213231, lng: 19.148519 },
       { lat: 50.213195, lng: 19.148514 },
@@ -1224,7 +1224,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-04 (18:23 - 18:45) | IN_TRAIN | 10846 m
   {
     id: "trip-2022-02-04-5945-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213043, lng: 19.148391 },
       { lat: 50.229023, lng: 19.148224 },
@@ -1238,7 +1238,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-11 (17:04 - 17:26) | IN_TRAIN | 9096 m
   {
     id: "trip-2022-02-11-5952-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217366, lng: 19.148543 },
       { lat: 50.215314, lng: 19.147933 },
@@ -1254,7 +1254,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-11 (21:55 - 22:16) | IN_TRAIN | 9235 m
   {
     id: "trip-2022-02-11-5955-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258241, lng: 19.05774 },
       { lat: 50.256525, lng: 19.067158 },
@@ -1268,7 +1268,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-15 (09:08 - 09:31) | IN_TRAIN | 11763 m
   {
     id: "trip-2022-02-15-5964-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213031, lng: 19.14839 },
       { lat: 50.235309, lng: 19.144664 },
@@ -1281,7 +1281,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-15 (10:05 - 11:23) | IN_TRAIN | 54548 m
   {
     id: "trip-2022-02-15-5965-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.2583, lng: 19.016933 },
       { lat: 50.258545, lng: 18.994185 },
@@ -1302,7 +1302,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-17 (11:41 - 12:54) | IN_TRAIN | 54624 m
   {
     id: "trip-2022-02-17-5979-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.793628, lng: 18.790327 },
       { lat: 49.80451, lng: 18.793374 },
@@ -1324,7 +1324,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-17 (13:20 - 13:49) | IN_TRAIN | 10584 m
   {
     id: "trip-2022-02-17-5980-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257306, lng: 19.017825 },
       { lat: 50.258831, lng: 19.071277 },
@@ -1338,7 +1338,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-24 (17:04 - 17:34) | IN_TRAIN | 10658 m
   {
     id: "trip-2022-02-24-5987-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217167, lng: 19.14859 },
       { lat: 50.215315, lng: 19.147976 },
@@ -1354,7 +1354,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-24 (21:54 - 22:15) | IN_TRAIN | 9470 m
   {
     id: "trip-2022-02-24-5991-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256535, lng: 19.057641 },
       { lat: 50.262121, lng: 19.099081 },
@@ -1366,7 +1366,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-25 (18:16 - 18:43) | IN_SUBWAY | 8449 m
   {
     id: "trip-2022-02-25-5992-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217292, lng: 19.148455 },
       { lat: 50.215343, lng: 19.147933 },
@@ -1384,7 +1384,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-02-26 (05:43 - 05:48) | IN_TRAIN | 8036 m
   {
     id: "trip-2022-02-26-5996-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257921, lng: 19.055588 },
       { lat: 50.216664, lng: 19.148358 },
@@ -1393,7 +1393,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-03 (18:20 - 18:39) | IN_TRAIN | 9518 m
   {
     id: "trip-2022-03-03-6003-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213068, lng: 19.148958 },
       { lat: 50.213056, lng: 19.143947 },
@@ -1407,7 +1407,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-03 (21:56 - 22:14) | IN_TRAIN | 8880 m
   {
     id: "trip-2022-03-03-6007-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258259, lng: 19.057753 },
       { lat: 50.258493, lng: 19.092297 },
@@ -1421,7 +1421,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-05 (21:59 - 22:17) | IN_TRAIN | 9393 m
   {
     id: "trip-2022-03-05-6011-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258273, lng: 19.054899 },
       { lat: 50.257293, lng: 19.088184 },
@@ -1433,7 +1433,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-11 (17:11 - 17:26) | IN_TRAIN | 8934 m
   {
     id: "trip-2022-03-11-6018-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215187, lng: 19.148062 },
       { lat: 50.22903, lng: 19.146229 },
@@ -1446,7 +1446,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-13 (15:03 - 15:18) | IN_TRAIN | 9151 m
   {
     id: "trip-2022-03-13-6024-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.24187, lng: 19.13589 },
       { lat: 50.25344, lng: 19.12846 },
@@ -1463,7 +1463,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-18 (17:02 - 17:18) | IN_TRAIN | 9038 m
   {
     id: "trip-2022-03-18-6037-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21223, lng: 19.148148 },
       { lat: 50.236239, lng: 19.142357 },
@@ -1475,7 +1475,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-18 (21:42 - 22:02) | IN_TRAIN | 9912 m
   {
     id: "trip-2022-03-18-6040-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257397, lng: 19.055939 },
       { lat: 50.259447, lng: 19.093199 },
@@ -1488,7 +1488,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-21 (09:26 - 09:58) | IN_TRAIN | 10106 m
   {
     id: "trip-2022-03-21-6050-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257152, lng: 19.020158 },
       { lat: 50.25769, lng: 19.048496 },
@@ -1503,7 +1503,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-22 (21:47 - 22:05) | IN_TRAIN | 9133 m
   {
     id: "trip-2022-03-22-6053-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256979, lng: 19.056898 },
       { lat: 50.258655, lng: 19.092826 },
@@ -1516,7 +1516,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-24 (06:55 - 07:15) | IN_TRAIN | 9723 m
   {
     id: "trip-2022-03-24-6054-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217161, lng: 19.148597 },
       { lat: 50.213458, lng: 19.148719 },
@@ -1530,7 +1530,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-25 (17:02 - 17:17) | IN_TRAIN | 8096 m
   {
     id: "trip-2022-03-25-6063-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214751, lng: 19.147423 },
       { lat: 50.246322, lng: 19.134938 },
@@ -1542,7 +1542,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-03-25 (21:46 - 22:01) | IN_TRAIN | 9150 m
   {
     id: "trip-2022-03-25-6067-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257781, lng: 19.055652 },
       { lat: 50.255952, lng: 19.070584 },
@@ -1555,7 +1555,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-01 (16:56 - 17:22) | IN_TRAIN | 10993 m
   {
     id: "trip-2022-04-01-6085-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217165, lng: 19.148688 },
       { lat: 50.215296, lng: 19.148001 },
@@ -1570,7 +1570,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-01 (21:55 - 22:15) | IN_TRAIN | 13782 m
   {
     id: "trip-2022-04-01-6089-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257454, lng: 19.053824 },
       { lat: 50.258533, lng: 19.091791 },
@@ -1582,7 +1582,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-07 (06:58 - 07:26) | IN_TRAIN | 9148 m
   {
     id: "trip-2022-04-07-6102-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213853, lng: 19.146918 },
       { lat: 50.237041, lng: 19.140387 },
@@ -1597,7 +1597,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-07 (15:34 - 15:48) | IN_TRAIN | 8249 m
   {
     id: "trip-2022-04-07-6104-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257449, lng: 19.055819 },
       { lat: 50.24382, lng: 19.132496 },
@@ -1607,7 +1607,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-08 (18:16 - 18:30) | IN_TRAIN | 7927 m
   {
     id: "trip-2022-04-08-6107-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216792, lng: 19.148344 },
       { lat: 50.2461, lng: 19.134282 },
@@ -1622,7 +1622,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-13 (18:25 - 18:39) | IN_TRAIN | 9366 m
   {
     id: "trip-2022-04-13-6120-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.228129, lng: 19.147592 },
@@ -1633,7 +1633,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-13 (21:48 - 22:02) | IN_TRAIN | 9308 m
   {
     id: "trip-2022-04-13-6124-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258234, lng: 19.057634 },
       { lat: 50.255549, lng: 19.068969 },
@@ -1649,7 +1649,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-14 (16:40 - 17:06) | IN_TRAIN | 13136 m
   {
     id: "trip-2022-04-14-6129-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.102679, lng: 19.200194 },
       { lat: 50.13822, lng: 19.204899 },
@@ -1662,7 +1662,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-28 (17:44 - 18:06) | IN_TRAIN | 8854 m
   {
     id: "trip-2022-04-28-6166-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257631, lng: 19.056076 },
       { lat: 50.256267, lng: 19.080466 },
@@ -1679,7 +1679,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-29 (16:56 - 17:23) | IN_TRAIN | 11105 m
   {
     id: "trip-2022-04-29-6169-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216574, lng: 19.148327 },
       { lat: 50.21399, lng: 19.148874 },
@@ -1697,7 +1697,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-04-29 (21:42 - 22:06) | IN_TRAIN | 8018 m
   {
     id: "trip-2022-04-29-6172-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257567, lng: 19.05573 },
       { lat: 50.250968, lng: 19.135013 },
@@ -1709,7 +1709,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-06 (17:02 - 17:17) | IN_TRAIN | 9048 m
   {
     id: "trip-2022-05-06-6190-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213035, lng: 19.148409 },
       { lat: 50.221102, lng: 19.149628 },
@@ -1721,7 +1721,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-06 (21:57 - 22:13) | IN_TRAIN | 9464 m
   {
     id: "trip-2022-05-06-6193-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257449, lng: 19.055819 },
       { lat: 50.256682, lng: 19.075303 },
@@ -1736,7 +1736,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-12 (06:59 - 07:23) | IN_TRAIN | 8989 m
   {
     id: "trip-2022-05-12-6205-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213449, lng: 19.147129 },
       { lat: 50.241541, lng: 19.138731 },
@@ -1749,7 +1749,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-12 (14:40 - 15:00) | IN_TRAIN | 8248 m
   {
     id: "trip-2022-05-12-6207-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257839, lng: 19.055605 },
       { lat: 50.257102, lng: 19.075557 },
@@ -1762,7 +1762,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-13 (18:14 - 18:31) | IN_TRAIN | 8134 m
   {
     id: "trip-2022-05-13-6210-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213605, lng: 19.146908 },
       { lat: 50.236246, lng: 19.142909 },
@@ -1773,7 +1773,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-20 (18:11 - 18:34) | IN_TRAIN | 8222 m
   {
     id: "trip-2022-05-20-6236-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217142, lng: 19.148621 },
       { lat: 50.213056, lng: 19.14841 },
@@ -1787,7 +1787,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-20 (21:45 - 22:03) | IN_TRAIN | 9346 m
   {
     id: "trip-2022-05-20-6241-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256347, lng: 19.056979 },
       { lat: 50.258331, lng: 19.057594 },
@@ -1803,7 +1803,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-05-26 (06:57 - 07:14) | IN_TRAIN | 8194 m
   {
     id: "trip-2022-05-26-6258-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214258, lng: 19.147166 },
       { lat: 50.21528, lng: 19.146922 },
@@ -1817,7 +1817,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-02 (13:18 - 13:36) | IN_TRAIN | 8233 m
   {
     id: "trip-2022-06-02-6285-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257583, lng: 19.055863 },
       { lat: 50.257672, lng: 19.055733 },
@@ -1829,7 +1829,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-03 (16:57 - 17:18) | IN_TRAIN | 8759 m
   {
     id: "trip-2022-06-03-6287-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216358, lng: 19.148193 },
       { lat: 50.216383, lng: 19.14821 },
@@ -1843,7 +1843,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-03 (21:46 - 22:03) | IN_TRAIN | 8895 m
   {
     id: "trip-2022-06-03-6292-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258302, lng: 19.057383 },
       { lat: 50.258788, lng: 19.056065 },
@@ -1865,7 +1865,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-06 (06:52 - 07:22) | IN_TRAIN | 10603 m
   {
     id: "trip-2022-06-06-6294-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217129, lng: 19.148585 },
       { lat: 50.212827, lng: 19.145284 },
@@ -1881,7 +1881,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-06 (16:36 - 17:00) | IN_TRAIN | 10336 m
   {
     id: "trip-2022-06-06-6297-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257365, lng: 19.017725 },
       { lat: 50.257745, lng: 19.022571 },
@@ -1894,7 +1894,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-07 (06:52 - 07:24) | IN_TRAIN | 11140 m
   {
     id: "trip-2022-06-07-6299-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217243, lng: 19.148607 },
       { lat: 50.217237, lng: 19.148607 },
@@ -1911,7 +1911,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-07 (15:39 - 15:59) | IN_TRAIN | 7927 m
   {
     id: "trip-2022-06-07-6302-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257281, lng: 19.056429 },
       { lat: 50.258343, lng: 19.057575 },
@@ -1928,7 +1928,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-09 (14:38 - 14:57) | IN_TRAIN | 10637 m
   {
     id: "trip-2022-06-09-6308-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257678, lng: 19.019029 },
       { lat: 50.256803, lng: 19.075347 },
@@ -1941,7 +1941,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-10 (11:01 - 11:29) | IN_TRAIN | 10545 m
   {
     id: "trip-2022-06-10-6310-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217135, lng: 19.148612 },
       { lat: 50.212599, lng: 19.146622 },
@@ -1956,7 +1956,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-10 (17:45 - 18:09) | IN_TRAIN | 10958 m
   {
     id: "trip-2022-06-10-6315-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257361, lng: 19.015437 },
       { lat: 50.257526, lng: 19.019921 },
@@ -1973,7 +1973,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-12 (07:00 - 09:39) | IN_TRAIN | 86308 m
   {
     id: "trip-2022-06-12-6320-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213626, lng: 19.146939 },
       { lat: 50.211546, lng: 19.148877 },
@@ -2023,7 +2023,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-12 (16:31 - 17:47) | IN_TRAIN | 29783 m
   {
     id: "trip-2022-06-12-6325-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.604052, lng: 19.11624 },
       { lat: 49.603784, lng: 19.119416 },
@@ -2049,7 +2049,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-13 (06:59 - 07:22) | IN_TRAIN | 11161 m
   {
     id: "trip-2022-06-13-6327-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213225, lng: 19.148123 },
       { lat: 50.21147, lng: 19.149323 },
@@ -2064,7 +2064,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-13 (16:45 - 17:11) | IN_TRAIN | 11232 m
   {
     id: "trip-2022-06-13-6334-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257851, lng: 19.0173 },
       { lat: 50.256312, lng: 19.029054 },
@@ -2078,7 +2078,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-14 (16:41 - 17:09) | IN_TRAIN | 10824 m
   {
     id: "trip-2022-06-14-6338-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257469, lng: 19.016323 },
       { lat: 50.255811, lng: 19.01822 },
@@ -2094,7 +2094,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-15 (07:01 - 07:26) | IN_TRAIN | 10888 m
   {
     id: "trip-2022-06-15-6340-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21147, lng: 19.149323 },
       { lat: 50.236736, lng: 19.142172 },
@@ -2108,7 +2108,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-15 (16:48 - 17:09) | IN_TRAIN | 10336 m
   {
     id: "trip-2022-06-15-6344-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256404, lng: 19.020632 },
       { lat: 50.256819, lng: 19.069362 },
@@ -2126,7 +2126,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-17 (06:59 - 07:22) | IN_TRAIN | 11852 m
   {
     id: "trip-2022-06-17-6348-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213975, lng: 19.147022 },
       { lat: 50.238689, lng: 19.141049 },
@@ -2144,7 +2144,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-21 (06:57 - 07:20) | IN_TRAIN | 11519 m
   {
     id: "trip-2022-06-21-6355-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215921, lng: 19.147919 },
       { lat: 50.211692, lng: 19.149979 },
@@ -2160,7 +2160,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-22 (06:59 - 07:20) | IN_TRAIN | 11942 m
   {
     id: "trip-2022-06-22-6360-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21256, lng: 19.146738 },
       { lat: 50.221389, lng: 19.149267 },
@@ -2175,7 +2175,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-22 (16:48 - 17:08) | IN_TRAIN | 11797 m
   {
     id: "trip-2022-06-22-6364-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256561, lng: 19.025564 },
       { lat: 50.2588, lng: 19.056075 },
@@ -2192,7 +2192,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-24 (06:55 - 07:21) | IN_TRAIN | 11014 m
   {
     id: "trip-2022-06-24-6371-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216584, lng: 19.148318 },
       { lat: 50.216595, lng: 19.148313 },
@@ -2208,7 +2208,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-28 (06:54 - 07:22) | IN_TRAIN | 10771 m
   {
     id: "trip-2022-06-28-6386-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216676, lng: 19.148277 },
       { lat: 50.229702, lng: 19.146204 },
@@ -2223,7 +2223,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-28 (13:20 - 13:42) | IN_TRAIN | 11793 m
   {
     id: "trip-2022-06-28-6389-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256937, lng: 19.015515 },
       { lat: 50.256753, lng: 19.065819 },
@@ -2239,7 +2239,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-29 (16:45 - 17:05) | IN_TRAIN | 10948 m
   {
     id: "trip-2022-06-29-6394-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257681, lng: 19.017035 },
       { lat: 50.254243, lng: 19.017619 },
@@ -2252,7 +2252,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-30 (06:53 - 07:25) | IN_TRAIN | 12313 m
   {
     id: "trip-2022-06-30-6396-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216853, lng: 19.148415 },
       { lat: 50.218946, lng: 19.146606 },
@@ -2273,7 +2273,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-06-30 (16:40 - 17:12) | IN_TRAIN | 12616 m
   {
     id: "trip-2022-06-30-6399-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25872, lng: 19.017708 },
       { lat: 50.25704, lng: 19.01646 },
@@ -2291,7 +2291,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-01 (06:57 - 07:22) | IN_TRAIN | 11841 m
   {
     id: "trip-2022-07-01-6406-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213934, lng: 19.148792 },
       { lat: 50.215277, lng: 19.148047 },
@@ -2308,7 +2308,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-04 (07:01 - 07:24) | IN_TRAIN | 12887 m
   {
     id: "trip-2022-07-04-6411-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213034, lng: 19.148419 },
       { lat: 50.24242, lng: 19.140185 },
@@ -2325,7 +2325,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-04 (16:44 - 17:09) | IN_TRAIN | 12423 m
   {
     id: "trip-2022-07-04-6414-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257384, lng: 19.01717 },
       { lat: 50.256628, lng: 19.019726 },
@@ -2341,7 +2341,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-06 (06:57 - 07:22) | IN_TRAIN | 11877 m
   {
     id: "trip-2022-07-06-6422-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213934, lng: 19.14889 },
       { lat: 50.215206, lng: 19.147985 },
@@ -2357,7 +2357,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-07 (06:54 - 07:25) | IN_TRAIN | 12509 m
   {
     id: "trip-2022-07-07-6427-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217313, lng: 19.149773 },
       { lat: 50.215153, lng: 19.148006 },
@@ -2375,7 +2375,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-07 (16:47 - 17:12) | IN_TRAIN | 10319 m
   {
     id: "trip-2022-07-07-6431-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256369, lng: 19.018002 },
       { lat: 50.255381, lng: 19.029616 },
@@ -2392,7 +2392,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-08 (06:54 - 07:23) | IN_TRAIN | 11959 m
   {
     id: "trip-2022-07-08-6432-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216832, lng: 19.148375 },
       { lat: 50.212246, lng: 19.148254 },
@@ -2407,7 +2407,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-08 (16:50 - 17:16) | IN_TRAIN | 11891 m
   {
     id: "trip-2022-07-08-6435-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256642, lng: 19.018944 },
       { lat: 50.255327, lng: 19.068313 },
@@ -2423,7 +2423,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-11 (07:00 - 07:26) | IN_TRAIN | 10865 m
   {
     id: "trip-2022-07-11-6437-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213034, lng: 19.148419 },
       { lat: 50.238137, lng: 19.140549 },
@@ -2439,7 +2439,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-11 (17:36 - 18:00) | IN_TRAIN | 12284 m
   {
     id: "trip-2022-07-11-6440-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257602, lng: 19.019475 },
       { lat: 50.255441, lng: 19.016463 },
@@ -2454,7 +2454,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-12 (07:00 - 07:24) | IN_TRAIN | 12125 m
   {
     id: "trip-2022-07-12-6443-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212503, lng: 19.146995 },
       { lat: 50.236362, lng: 19.142408 },
@@ -2471,7 +2471,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-12 (16:40 - 17:05) | IN_TRAIN | 10489 m
   {
     id: "trip-2022-07-12-6447-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257077, lng: 19.020605 },
       { lat: 50.256261, lng: 19.017537 },
@@ -2493,7 +2493,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-13 (07:01 - 07:24) | IN_TRAIN | 10707 m
   {
     id: "trip-2022-07-13-6450-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217303, lng: 19.146261 },
       { lat: 50.229702, lng: 19.146204 },
@@ -2509,7 +2509,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-14 (06:59 - 07:26) | IN_TRAIN | 11013 m
   {
     id: "trip-2022-07-14-6454-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215072, lng: 19.148013 },
       { lat: 50.213037, lng: 19.148417 },
@@ -2529,7 +2529,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-15 (06:58 - 07:23) | IN_TRAIN | 11713 m
   {
     id: "trip-2022-07-15-6459-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213781, lng: 19.14686 },
       { lat: 50.21199, lng: 19.150189 },
@@ -2547,7 +2547,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-15 (16:43 - 17:10) | IN_TRAIN | 11801 m
   {
     id: "trip-2022-07-15-6463-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258131, lng: 19.01798 },
       { lat: 50.257152, lng: 19.020158 },
@@ -2566,7 +2566,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-15 (18:09 - 18:30) | IN_TRAIN | 10582 m
   {
     id: "trip-2022-07-15-6465-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213933, lng: 19.149029 },
       { lat: 50.241976, lng: 19.138871 },
@@ -2581,7 +2581,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-15 (21:56 - 22:16) | IN_TRAIN | 8699 m
   {
     id: "trip-2022-07-15-6468-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258632, lng: 19.056256 },
       { lat: 50.25744, lng: 19.059808 },
@@ -2596,7 +2596,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-18 (06:55 - 07:22) | IN_TRAIN | 12147 m
   {
     id: "trip-2022-07-18-6472-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216577, lng: 19.148387 },
       { lat: 50.219092, lng: 19.147709 },
@@ -2615,7 +2615,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-18 (16:44 - 17:05) | IN_TRAIN | 12093 m
   {
     id: "trip-2022-07-18-6475-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256113, lng: 19.016435 },
       { lat: 50.258661, lng: 19.048679 },
@@ -2632,7 +2632,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-19 (06:54 - 07:23) | IN_TRAIN | 11384 m
   {
     id: "trip-2022-07-19-6477-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212965, lng: 19.147124 },
       { lat: 50.216763, lng: 19.14835 },
@@ -2648,7 +2648,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-19 (16:46 - 17:13) | IN_TRAIN | 11382 m
   {
     id: "trip-2022-07-19-6480-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25791, lng: 19.01714 },
       { lat: 50.257606, lng: 19.017481 },
@@ -2667,7 +2667,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-20 (06:54 - 07:22) | IN_TRAIN | 10978 m
   {
     id: "trip-2022-07-20-6481-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216873, lng: 19.148208 },
       { lat: 50.216876, lng: 19.148227 },
@@ -2684,7 +2684,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-20 (17:30 - 17:59) | IN_TRAIN | 12202 m
   {
     id: "trip-2022-07-20-6484-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258233, lng: 19.017446 },
       { lat: 50.256034, lng: 19.018875 },
@@ -2698,7 +2698,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-22 (07:00 - 07:22) | IN_TRAIN | 10838 m
   {
     id: "trip-2022-07-22-6490-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213619, lng: 19.147143 },
       { lat: 50.235315, lng: 19.142669 },
@@ -2711,7 +2711,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-22 (16:46 - 17:11) | IN_TRAIN | 11378 m
   {
     id: "trip-2022-07-22-6494-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257602, lng: 19.019475 },
       { lat: 50.258581, lng: 19.092484 },
@@ -2726,7 +2726,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-23 (06:59 - 07:20) | IN_TRAIN | 10511 m
   {
     id: "trip-2022-07-23-6496-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214358, lng: 19.147647 },
       { lat: 50.212149, lng: 19.147303 },
@@ -2739,7 +2739,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-23 (07:26 - 08:26) | IN_TRAIN | 57410 m
   {
     id: "trip-2022-07-23-6497-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258315, lng: 19.016895 },
       { lat: 50.258085, lng: 18.99541 },
@@ -2762,7 +2762,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-23 (16:06 - 16:26) | IN_TRAIN | 8635 m
   {
     id: "trip-2022-07-23-6504-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.720997, lng: 18.814809 },
       { lat: 49.729472, lng: 18.806034 },
@@ -2775,7 +2775,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-23 (16:36 - 17:55) | IN_TRAIN | 55140 m
   {
     id: "trip-2022-07-23-6505-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.793331, lng: 18.789662 },
       { lat: 49.793711, lng: 18.79011 },
@@ -2796,7 +2796,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-25 (06:52 - 07:21) | IN_TRAIN | 12469 m
   {
     id: "trip-2022-07-25-6509-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212965, lng: 19.147124 },
       { lat: 50.217161, lng: 19.148624 },
@@ -2814,7 +2814,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-25 (16:42 - 17:04) | IN_TRAIN | 10484 m
   {
     id: "trip-2022-07-25-6512-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257753, lng: 19.018583 },
       { lat: 50.255927, lng: 19.028597 },
@@ -2829,7 +2829,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-26 (06:59 - 07:24) | IN_TRAIN | 11502 m
   {
     id: "trip-2022-07-26-6515-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213799, lng: 19.148841 },
       { lat: 50.223569, lng: 19.148871 },
@@ -2844,7 +2844,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-26 (16:43 - 17:06) | IN_TRAIN | 12131 m
   {
     id: "trip-2022-07-26-6518-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258205, lng: 19.017263 },
       { lat: 50.257371, lng: 19.022808 },
@@ -2859,7 +2859,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-27 (06:59 - 07:24) | IN_TRAIN | 12170 m
   {
     id: "trip-2022-07-27-6521-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213861, lng: 19.148788 },
       { lat: 50.243112, lng: 19.134173 },
@@ -2873,7 +2873,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-27 (17:37 - 17:57) | IN_TRAIN | 9068 m
   {
     id: "trip-2022-07-27-6525-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257923, lng: 19.055583 },
       { lat: 50.257222, lng: 19.057157 },
@@ -2888,7 +2888,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-28 (06:58 - 07:19) | IN_TRAIN | 10366 m
   {
     id: "trip-2022-07-28-6528-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214077, lng: 19.147373 },
       { lat: 50.229778, lng: 19.145758 },
@@ -2905,7 +2905,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-28 (15:45 - 16:00) | IN_TRAIN | 9836 m
   {
     id: "trip-2022-07-28-6533-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258131, lng: 19.055336 },
       { lat: 50.258641, lng: 19.092589 },
@@ -2918,7 +2918,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-07-29 (15:44 - 16:00) | IN_TRAIN | 10853 m
   {
     id: "trip-2022-07-29-6538-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256404, lng: 19.020632 },
       { lat: 50.258533, lng: 19.071068 },
@@ -2932,7 +2932,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-01 (07:00 - 07:20) | IN_TRAIN | 12328 m
   {
     id: "trip-2022-08-01-6545-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213038, lng: 19.148399 },
       { lat: 50.235239, lng: 19.143115 },
@@ -2947,7 +2947,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-01 (16:45 - 17:11) | IN_TRAIN | 10620 m
   {
     id: "trip-2022-08-01-6549-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256844, lng: 19.016235 },
       { lat: 50.256839, lng: 19.016242 },
@@ -2961,7 +2961,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-02 (06:59 - 07:21) | IN_TRAIN | 11803 m
   {
     id: "trip-2022-08-02-6551-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212225, lng: 19.146857 },
       { lat: 50.211616, lng: 19.150425 },
@@ -2975,7 +2975,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-02 (16:48 - 17:13) | IN_TRAIN | 12055 m
   {
     id: "trip-2022-08-02-6555-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256929, lng: 19.019503 },
       { lat: 50.257486, lng: 19.07133 },
@@ -2990,7 +2990,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-03 (06:53 - 07:23) | IN_TRAIN | 10883 m
   {
     id: "trip-2022-08-03-6557-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216876, lng: 19.148278 },
       { lat: 50.216873, lng: 19.148288 },
@@ -3008,7 +3008,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-03 (16:41 - 17:06) | IN_TRAIN | 12069 m
   {
     id: "trip-2022-08-03-6561-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257904, lng: 19.017691 },
       { lat: 50.255681, lng: 19.044588 },
@@ -3022,7 +3022,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-04 (06:53 - 07:23) | IN_TRAIN | 11951 m
   {
     id: "trip-2022-08-04-6563-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217469, lng: 19.148616 },
       { lat: 50.215101, lng: 19.148301 },
@@ -3040,7 +3040,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-04 (16:47 - 17:07) | IN_TRAIN | 10722 m
   {
     id: "trip-2022-08-04-6566-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257221, lng: 19.018119 },
       { lat: 50.260217, lng: 19.084744 },
@@ -3055,7 +3055,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-05 (07:04 - 07:21) | IN_TRAIN | 10573 m
   {
     id: "trip-2022-08-05-6569-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.228855, lng: 19.147619 },
       { lat: 50.255242, lng: 19.125731 },
@@ -3071,7 +3071,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-05 (15:40 - 16:01) | IN_TRAIN | 10205 m
   {
     id: "trip-2022-08-05-6572-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.257741, lng: 19.024565 },
@@ -3087,7 +3087,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-08 (07:00 - 07:21) | IN_TRAIN | 10741 m
   {
     id: "trip-2022-08-08-6577-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214975, lng: 19.147565 },
       { lat: 50.238011, lng: 19.140572 },
@@ -3102,7 +3102,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-08 (16:48 - 17:05) | IN_TRAIN | 10678 m
   {
     id: "trip-2022-08-08-6580-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.258688, lng: 19.092824 },
@@ -3115,7 +3115,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-09 (06:56 - 07:23) | IN_TRAIN | 10823 m
   {
     id: "trip-2022-08-09-6582-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21619, lng: 19.148205 },
       { lat: 50.213709, lng: 19.148754 },
@@ -3139,7 +3139,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-09 (16:48 - 17:12) | IN_TRAIN | 11607 m
   {
     id: "trip-2022-08-09-6585-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257174, lng: 19.017381 },
       { lat: 50.259003, lng: 19.062405 },
@@ -3159,7 +3159,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-10 (16:45 - 17:12) | IN_TRAIN | 10500 m
   {
     id: "trip-2022-08-10-6589-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257422, lng: 19.017464 },
       { lat: 50.258369, lng: 19.014755 },
@@ -3174,7 +3174,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-11 (06:58 - 07:21) | IN_TRAIN | 11667 m
   {
     id: "trip-2022-08-11-6592-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214003, lng: 19.148718 },
       { lat: 50.212149, lng: 19.147303 },
@@ -3188,7 +3188,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-11 (16:42 - 17:12) | IN_TRAIN | 11523 m
   {
     id: "trip-2022-08-11-6597-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257172, lng: 19.017705 },
       { lat: 50.254095, lng: 19.016518 },
@@ -3203,7 +3203,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-12 (07:04 - 07:19) | IN_TRAIN | 9063 m
   {
     id: "trip-2022-08-12-6599-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.238343, lng: 19.140438 },
       { lat: 50.246322, lng: 19.134938 },
@@ -3215,7 +3215,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-12 (16:49 - 17:11) | IN_TRAIN | 12635 m
   {
     id: "trip-2022-08-12-6603-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.254095, lng: 19.016518 },
       { lat: 50.25648, lng: 19.020186 },
@@ -3238,7 +3238,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-16 (06:59 - 07:20) | IN_TRAIN | 10603 m
   {
     id: "trip-2022-08-16-6606-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213998, lng: 19.148811 },
       { lat: 50.212149, lng: 19.147303 },
@@ -3253,7 +3253,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-18 (06:58 - 07:21) | IN_TRAIN | 11753 m
   {
     id: "trip-2022-08-18-6612-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213962, lng: 19.148019 },
       { lat: 50.212149, lng: 19.147303 },
@@ -3266,7 +3266,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-18 (16:42 - 17:04) | IN_TRAIN | 10600 m
   {
     id: "trip-2022-08-18-6615-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258193, lng: 19.01734 },
       { lat: 50.256266, lng: 19.024977 },
@@ -3280,7 +3280,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-19 (06:58 - 07:22) | IN_TRAIN | 10420 m
   {
     id: "trip-2022-08-19-6617-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215104, lng: 19.148117 },
       { lat: 50.212149, lng: 19.147303 },
@@ -3294,7 +3294,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-19 (16:40 - 17:05) | IN_TRAIN | 11650 m
   {
     id: "trip-2022-08-19-6620-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25855, lng: 19.017031 },
       { lat: 50.2579, lng: 19.019685 },
@@ -3312,7 +3312,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-23 (06:54 - 07:20) | IN_TRAIN | 11506 m
   {
     id: "trip-2022-08-23-6624-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217151, lng: 19.148617 },
       { lat: 50.215909, lng: 19.147922 },
@@ -3329,7 +3329,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-23 (16:30 - 16:53) | IN_TRAIN | 10753 m
   {
     id: "trip-2022-08-23-6627-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257914, lng: 19.014825 },
       { lat: 50.257554, lng: 19.01671 },
@@ -3346,7 +3346,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-24 (06:59 - 07:20) | IN_TRAIN | 11604 m
   {
     id: "trip-2022-08-24-6630-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214012, lng: 19.148698 },
       { lat: 50.211172, lng: 19.149112 },
@@ -3359,7 +3359,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-24 (16:43 - 17:10) | IN_TRAIN | 10644 m
   {
     id: "trip-2022-08-24-6634-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258102, lng: 19.01737 },
       { lat: 50.255711, lng: 19.030629 },
@@ -3375,7 +3375,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-25 (06:58 - 07:20) | IN_TRAIN | 10840 m
   {
     id: "trip-2022-08-25-6636-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215102, lng: 19.147845 },
       { lat: 50.241678, lng: 19.138661 },
@@ -3387,7 +3387,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-26 (06:59 - 07:22) | IN_TRAIN | 10645 m
   {
     id: "trip-2022-08-26-6642-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.231129, lng: 19.143712 },
@@ -3403,7 +3403,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-08-26 (14:38 - 15:00) | IN_TRAIN | 10548 m
   {
     id: "trip-2022-08-26-6647-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258052, lng: 19.018792 },
       { lat: 50.257392, lng: 19.048286 },
@@ -3420,7 +3420,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-01 (04:52 - 06:45) | IN_TRAIN | 78897 m
   {
     id: "trip-2022-09-01-6649-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258312, lng: 19.01684 },
       { lat: 50.256476, lng: 19.011547 },
@@ -3447,7 +3447,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-01 (07:03 - 10:01) | IN_TRAIN | 241860 m
   {
     id: "trip-2022-09-01-6650-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.90096, lng: 18.359019 },
       { lat: 49.862972, lng: 18.288127 },
@@ -3479,7 +3479,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-02 (13:52 - 14:01) | IN_TRAIN | 5604 m
   {
     id: "trip-2022-09-02-6660-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.196535, lng: 16.336852 },
       { lat: 48.193385, lng: 16.322701 },
@@ -3492,7 +3492,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-02 (14:07 - 14:28) | IN_TRAIN | 8830 m
   {
     id: "trip-2022-09-02-6661-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.197299, lng: 16.260735 },
       { lat: 48.175074, lng: 16.286305 },
@@ -3507,7 +3507,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (07:52 - 07:57) | IN_TRAIN | 4068 m
   {
     id: "trip-2022-09-03-6662-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 46.497543, lng: 9.846452 },
       { lat: 46.496318, lng: 9.890146 },
@@ -3518,7 +3518,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (08:06 - 10:11) | IN_TRAIN | 37166 m
   {
     id: "trip-2022-09-03-6663-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 46.490614, lng: 9.896469 },
       { lat: 46.487052, lng: 9.899595 },
@@ -3550,7 +3550,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (12:09 - 12:27) | IN_TRAIN | 12325 m
   {
     id: "trip-2022-09-03-6667-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 46.138209, lng: 9.375808 },
       { lat: 46.039518, lng: 9.303055 },
@@ -3559,7 +3559,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (13:28 - 14:43) | IN_TRAIN | 62631 m
   {
     id: "trip-2022-09-03-6670-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 46.039279, lng: 9.302984 },
       { lat: 46.013356, lng: 9.288335 },
@@ -3590,7 +3590,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (14:55 - 15:04) | IN_TRAIN | 1462 m
   {
     id: "trip-2022-09-03-6671-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.488271, lng: 9.204811 },
       { lat: 45.49446, lng: 9.214053 },
@@ -3601,7 +3601,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (20:59 - 21:01) | IN_SUBWAY | 1174 m
   {
     id: "trip-2022-09-03-6675-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.487465, lng: 9.172975 },
       { lat: 45.483528, lng: 9.186957 },
@@ -3610,7 +3610,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (21:08 - 21:22) | IN_SUBWAY | 3708 m
   {
     id: "trip-2022-09-03-6676-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.48338, lng: 9.187648 },
       { lat: 45.485937, lng: 9.179965 },
@@ -3625,7 +3625,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-03 (23:32 - 23:45) | IN_SUBWAY | 4433 m
   {
     id: "trip-2022-09-03-6679-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.458382, lng: 9.169651 },
       { lat: 45.450884, lng: 9.169368 },
@@ -3640,7 +3640,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-04 (12:15 - 12:30) | IN_SUBWAY | 2627 m
   {
     id: "trip-2022-09-04-6682-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.487947, lng: 9.171876 },
       { lat: 45.483546, lng: 9.186948 },
@@ -3656,7 +3656,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-04 (13:58 - 14:16) | IN_SUBWAY | 1433 m
   {
     id: "trip-2022-09-04-6685-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.472235, lng: 9.182711 },
       { lat: 45.472236, lng: 9.182709 },
@@ -3669,7 +3669,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-04 (14:50 - 15:08) | IN_SUBWAY | 3073 m
   {
     id: "trip-2022-09-04-6687-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.483379, lng: 9.187642 },
       { lat: 45.483111, lng: 9.192888 },
@@ -3682,7 +3682,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-04 (18:27 - 18:54) | IN_SUBWAY | 4242 m
   {
     id: "trip-2022-09-04-6691-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.461565, lng: 9.173348 },
       { lat: 45.447386, lng: 9.168603 },
@@ -3701,7 +3701,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-05 (08:32 - 08:54) | IN_SUBWAY | 2995 m
   {
     id: "trip-2022-09-05-6692-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.490524, lng: 9.172528 },
       { lat: 45.489278, lng: 9.170289 },
@@ -3719,7 +3719,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-05 (09:12 - 15:13) | IN_TRAIN | 310615 m
   {
     id: "trip-2022-09-05-6693-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 45.487012, lng: 9.205479 },
       { lat: 45.496946, lng: 9.209029 },
@@ -3820,7 +3820,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-08 (05:15 - 05:21) | IN_TRAIN | 2757 m
   {
     id: "trip-2022-09-08-6708-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 43.548727, lng: 6.986563 },
       { lat: 43.554869, lng: 7.017756 },
@@ -3830,7 +3830,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-08 (05:53 - 08:12) | IN_TRAIN | 152734 m
   {
     id: "trip-2022-09-08-6709-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 43.554106, lng: 7.020443 },
       { lat: 43.530408, lng: 6.948257 },
@@ -3879,7 +3879,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-08 (08:18 - 10:22) | IN_TRAIN | 129161 m
   {
     id: "trip-2022-09-08-6710-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 43.303857, lng: 5.38057 },
       { lat: 43.306975, lng: 5.387902 },
@@ -3919,7 +3919,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-08 (10:44 - 13:52) | IN_TRAIN | 143800 m
   {
     id: "trip-2022-09-08-6711-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 43.604397, lng: 3.880008 },
       { lat: 43.513284, lng: 3.806231 },
@@ -3960,7 +3960,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-08 (14:34 - 15:42) | IN_TRAIN | 63556 m
   {
     id: "trip-2022-09-08-6712-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 42.424223, lng: 3.157922 },
       { lat: 42.42217, lng: 3.158608 },
@@ -3992,7 +3992,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-13 (10:41 - 16:35) | IN_TRAIN | 764164 m
   {
     id: "trip-2022-09-13-6734-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 41.979544, lng: 2.816739 },
       { lat: 42.263253, lng: 2.950845 },
@@ -4056,7 +4056,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-13 (20:00 - 20:24) | IN_SUBWAY | 4709 m
   {
     id: "trip-2022-09-13-6739-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.850344, lng: 2.378227 },
       { lat: 48.851687, lng: 2.374122 },
@@ -4077,7 +4077,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-13 (21:31 - 21:44) | IN_SUBWAY | 2840 m
   {
     id: "trip-2022-09-13-6741-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.889905, lng: 2.338786 },
       { lat: 48.884793, lng: 2.340316 },
@@ -4089,7 +4089,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-13 -> 2022-09-14 (23:26 - 00:02) | IN_SUBWAY | 5333 m
   {
     id: "trip-2022-09-13-6743-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.854656, lng: 2.305844 },
       { lat: 48.851892, lng: 2.301798 },
@@ -4107,7 +4107,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-14 (08:49 - 09:00) | IN_SUBWAY | 3453 m
   {
     id: "trip-2022-09-14-6745-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.845512, lng: 2.373924 },
       { lat: 48.851968, lng: 2.368741 },
@@ -4119,7 +4119,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-14 (18:24 - 18:55) | IN_SUBWAY | 3213 m
   {
     id: "trip-2022-09-14-6749-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.850658, lng: 2.378253 },
       { lat: 48.859991, lng: 2.368138 },
@@ -4132,7 +4132,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-14 (18:55 - 22:18) | IN_TRAIN | 449005 m
   {
     id: "trip-2022-09-14-6750-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.876986, lng: 2.360134 },
       { lat: 48.878679, lng: 2.362313 },
@@ -4190,7 +4190,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-14 -> 2022-09-15 (23:45 - 00:27) | IN_TRAIN | 71125 m
   {
     id: "trip-2022-09-14-6752-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.47849, lng: 8.47055 },
       { lat: 49.480422, lng: 8.462914 },
@@ -4208,7 +4208,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-15 (00:53 - 07:38) | IN_TRAIN | 428396 m
   {
     id: "trip-2022-09-15-6753-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.106529, lng: 8.662162 },
       { lat: 50.105223, lng: 8.659961 },
@@ -4262,7 +4262,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-16 (07:16 - 11:40) | IN_TRAIN | 281474 m
   {
     id: "trip-2022-09-16-6762-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 52.524772, lng: 13.369035 },
       { lat: 52.524774, lng: 13.369034 },
@@ -4315,7 +4315,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-16 -> 2022-09-17 (21:54 - 01:01) | IN_TRAIN | 211097 m
   {
     id: "trip-2022-09-16-6768-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.082757, lng: 14.434902 },
       { lat: 50.084546, lng: 14.440521 },
@@ -4323,41 +4323,11 @@ export const trainPoints: RoutePoint[] = [
       { lat: 49.591899, lng: 17.278534 },
     ],
   },
-  // Data: 2022-09-17 (01:16 - 05:22) | IN_TRAIN | 144855 m
-  {
-    id: "trip-2022-09-17-6769-in_train",
-    typ: "l",
-    path: [
-      { lat: 49.591899, lng: 17.278534 },
-      { lat: 49.589517, lng: 17.279371 },
-      { lat: 49.640102, lng: 17.93629 },
-      { lat: 49.714086, lng: 18.09125 },
-      { lat: 49.901032, lng: 18.358579 },
-      { lat: 49.90223, lng: 18.333005 },
-      { lat: 49.883761, lng: 18.300094 },
-      { lat: 50.165061, lng: 18.650664 },
-      { lat: 50.131548, lng: 18.684036 },
-      { lat: 50.131708, lng: 18.746988 },
-      { lat: 50.152322, lng: 18.777073 },
-      { lat: 50.154722, lng: 18.798562 },
-      { lat: 50.159946, lng: 18.801185 },
-      { lat: 50.154953, lng: 18.819055 },
-      { lat: 50.153538, lng: 18.849331 },
-      { lat: 50.170096, lng: 18.877713 },
-      { lat: 50.171875, lng: 18.900812 },
-      { lat: 50.174788, lng: 18.897372 },
-      { lat: 50.173514, lng: 18.904935 },
-      { lat: 50.17941, lng: 18.90556 },
-      { lat: 50.179406, lng: 18.901231 },
-      { lat: 50.220031, lng: 18.971227 },
-      { lat: 50.246291, lng: 18.993587 },
-      { lat: 50.257904, lng: 19.017691 },
-    ],
-  },
+  
   // Data: 2022-09-19 (06:57 - 07:19) | IN_TRAIN | 10696 m
   {
     id: "trip-2022-09-19-6772-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21289, lng: 19.148826 },
       { lat: 50.23659, lng: 19.141069 },
@@ -4374,7 +4344,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-19 (16:32 - 17:03) | IN_TRAIN | 12316 m
   {
     id: "trip-2022-09-19-6775-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257198, lng: 19.017245 },
       { lat: 50.261718, lng: 19.021901 },
@@ -4392,7 +4362,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-20 (06:59 - 07:21) | IN_TRAIN | 10611 m
   {
     id: "trip-2022-09-20-6778-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215169, lng: 19.148063 },
       { lat: 50.212447, lng: 19.147514 },
@@ -4408,7 +4378,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-20 (17:47 - 18:02) | IN_TRAIN | 9481 m
   {
     id: "trip-2022-09-20-6784-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257759, lng: 19.055564 },
       { lat: 50.255089, lng: 19.064681 },
@@ -4422,7 +4392,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-21 (07:12 - 07:39) | IN_TRAIN | 10895 m
   {
     id: "trip-2022-09-21-6787-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.236812, lng: 19.141726 },
@@ -4439,7 +4409,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-22 (06:57 - 07:21) | IN_TRAIN | 10456 m
   {
     id: "trip-2022-09-22-6792-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215164, lng: 19.14805 },
       { lat: 50.212447, lng: 19.147514 },
@@ -4456,7 +4426,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-22 (19:38 - 20:00) | IN_TRAIN | 9198 m
   {
     id: "trip-2022-09-22-6801-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257321, lng: 19.055788 },
       { lat: 50.258582, lng: 19.092341 },
@@ -4467,7 +4437,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-23 (06:54 - 07:18) | IN_TRAIN | 10690 m
   {
     id: "trip-2022-09-23-6803-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217146, lng: 19.148537 },
       { lat: 50.215272, lng: 19.147938 },
@@ -4482,7 +4452,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-23 (16:40 - 17:04) | IN_TRAIN | 12141 m
   {
     id: "trip-2022-09-23-6806-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25956, lng: 19.018203 },
       { lat: 50.257097, lng: 19.026015 },
@@ -4502,7 +4472,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-26 (07:00 - 07:19) | IN_TRAIN | 10575 m
   {
     id: "trip-2022-09-26-6809-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213033, lng: 19.148407 },
       { lat: 50.245573, lng: 19.13541 },
@@ -4517,7 +4487,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-26 (16:40 - 17:01) | IN_TRAIN | 12001 m
   {
     id: "trip-2022-09-26-6813-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256627, lng: 19.021287 },
       { lat: 50.258907, lng: 19.070831 },
@@ -4535,7 +4505,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-27 (06:59 - 07:21) | IN_TRAIN | 11736 m
   {
     id: "trip-2022-09-27-6816-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213897, lng: 19.149196 },
       { lat: 50.236888, lng: 19.141279 },
@@ -4550,7 +4520,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-27 (15:52 - 16:18) | IN_TRAIN | 10469 m
   {
     id: "trip-2022-09-27-6819-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257152, lng: 19.020158 },
       { lat: 50.25769, lng: 19.048496 },
@@ -4563,7 +4533,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-28 (06:54 - 07:21) | IN_TRAIN | 10645 m
   {
     id: "trip-2022-09-28-6820-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216882, lng: 19.148251 },
       { lat: 50.212073, lng: 19.147749 },
@@ -4581,7 +4551,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-29 (06:59 - 07:21) | IN_TRAIN | 11873 m
   {
     id: "trip-2022-09-29-6826-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213493, lng: 19.147253 },
       { lat: 50.225662, lng: 19.148349 },
@@ -4602,7 +4572,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-30 (07:02 - 07:20) | IN_TRAIN | 10620 m
   {
     id: "trip-2022-09-30-6833-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213031, lng: 19.148407 },
       { lat: 50.229778, lng: 19.145758 },
@@ -4618,7 +4588,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-09-30 (16:38 - 17:03) | IN_TRAIN | 11668 m
   {
     id: "trip-2022-09-30-6836-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258522, lng: 19.017442 },
       { lat: 50.256861, lng: 19.015961 },
@@ -4638,7 +4608,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-03 (06:59 - 07:16) | IN_TRAIN | 8338 m
   {
     id: "trip-2022-10-03-6839-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212073, lng: 19.147749 },
       { lat: 50.236736, lng: 19.142172 },
@@ -4652,7 +4622,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-03 (16:47 - 17:09) | IN_TRAIN | 12269 m
   {
     id: "trip-2022-10-03-6843-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256942, lng: 19.017096 },
       { lat: 50.257152, lng: 19.020158 },
@@ -4672,7 +4642,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-04 (06:59 - 07:19) | IN_TRAIN | 11739 m
   {
     id: "trip-2022-10-04-6846-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212675, lng: 19.146176 },
       { lat: 50.224463, lng: 19.149502 },
@@ -4686,7 +4656,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-04 (16:38 - 17:04) | IN_TRAIN | 12614 m
   {
     id: "trip-2022-10-04-6849-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257119, lng: 19.016384 },
       { lat: 50.256487, lng: 19.016198 },
@@ -4707,7 +4677,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-05 (09:07 - 09:30) | IN_TRAIN | 9997 m
   {
     id: "trip-2022-10-05-6852-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212149, lng: 19.147303 },
       { lat: 50.235988, lng: 19.142643 },
@@ -4720,7 +4690,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-05 (17:40 - 18:04) | IN_TRAIN | 11869 m
   {
     id: "trip-2022-10-05-6854-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257295, lng: 19.017736 },
       { lat: 50.257525, lng: 19.055372 },
@@ -4733,7 +4703,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-06 (06:59 - 07:22) | IN_TRAIN | 10426 m
   {
     id: "trip-2022-10-06-6856-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212675, lng: 19.146176 },
       { lat: 50.245871, lng: 19.135621 },
@@ -4748,7 +4718,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-06 (15:40 - 16:01) | IN_TRAIN | 10467 m
   {
     id: "trip-2022-10-06-6859-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257976, lng: 19.019239 },
       { lat: 50.255694, lng: 19.038606 },
@@ -4762,7 +4732,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-07 (09:05 - 09:27) | IN_TRAIN | 10455 m
   {
     id: "trip-2022-10-07-6864-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216487, lng: 19.148318 },
       { lat: 50.212675, lng: 19.146176 },
@@ -4780,7 +4750,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-07 (16:38 - 17:00) | IN_TRAIN | 10293 m
   {
     id: "trip-2022-10-07-6868-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257272, lng: 19.016818 },
       { lat: 50.257077, lng: 19.020605 },
@@ -4795,7 +4765,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-10 (06:52 - 07:15) | IN_TRAIN | 9481 m
   {
     id: "trip-2022-10-10-6870-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212965, lng: 19.147124 },
       { lat: 50.216593, lng: 19.14835 },
@@ -4813,7 +4783,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-10 (17:36 - 18:01) | IN_TRAIN | 11486 m
   {
     id: "trip-2022-10-10-6875-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257077, lng: 19.020605 },
       { lat: 50.255727, lng: 19.016454 },
@@ -4828,7 +4798,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-11 (06:55 - 07:20) | IN_TRAIN | 10387 m
   {
     id: "trip-2022-10-11-6879-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217147, lng: 19.148602 },
       { lat: 50.219605, lng: 19.15057 },
@@ -4843,7 +4813,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-11 (16:42 - 17:07) | IN_TRAIN | 10572 m
   {
     id: "trip-2022-10-11-6882-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25669, lng: 19.018905 },
       { lat: 50.258295, lng: 19.054175 },
@@ -4861,7 +4831,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-12 (09:05 - 09:22) | IN_TRAIN | 8739 m
   {
     id: "trip-2022-10-12-6884-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217149, lng: 19.148609 },
       { lat: 50.21147, lng: 19.149323 },
@@ -4876,7 +4846,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-12 (17:52 - 18:11) | IN_TRAIN | 9517 m
   {
     id: "trip-2022-10-12-6891-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257192, lng: 19.055876 },
       { lat: 50.258606, lng: 19.091932 },
@@ -4891,7 +4861,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-13 (06:55 - 07:21) | IN_TRAIN | 10580 m
   {
     id: "trip-2022-10-13-6892-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216848, lng: 19.148391 },
       { lat: 50.215284, lng: 19.147966 },
@@ -4907,7 +4877,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-13 (15:38 - 16:02) | IN_TRAIN | 10455 m
   {
     id: "trip-2022-10-13-6896-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256782, lng: 19.018401 },
       { lat: 50.257672, lng: 19.056475 },
@@ -4923,7 +4893,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-14 (07:01 - 07:21) | IN_TRAIN | 11725 m
   {
     id: "trip-2022-10-14-6899-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21303, lng: 19.148414 },
       { lat: 50.242198, lng: 19.139528 },
@@ -4936,7 +4906,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-17 (06:54 - 07:13) | IN_TRAIN | 8529 m
   {
     id: "trip-2022-10-17-6906-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217147, lng: 19.148617 },
       { lat: 50.210715, lng: 19.151787 },
@@ -4949,7 +4919,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-17 (17:40 - 18:10) | IN_TRAIN | 12960 m
   {
     id: "trip-2022-10-17-6910-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256782, lng: 19.018401 },
       { lat: 50.261716, lng: 19.021911 },
@@ -4967,7 +4937,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-18 (06:58 - 07:23) | IN_TRAIN | 10522 m
   {
     id: "trip-2022-10-18-6912-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213417, lng: 19.147699 },
       { lat: 50.236362, lng: 19.142408 },
@@ -4983,7 +4953,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-19 (07:04 - 07:15) | IN_TRAIN | 8305 m
   {
     id: "trip-2022-10-19-6917-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212073, lng: 19.147749 },
       { lat: 50.235766, lng: 19.141987 },
@@ -4995,7 +4965,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-19 (15:45 - 16:04) | IN_TRAIN | 8264 m
   {
     id: "trip-2022-10-19-6921-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258167, lng: 19.055168 },
       { lat: 50.254735, lng: 19.065899 },
@@ -5010,7 +4980,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-20 (06:54 - 07:13) | IN_TRAIN | 8285 m
   {
     id: "trip-2022-10-20-6922-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216735, lng: 19.148385 },
       { lat: 50.215162, lng: 19.148042 },
@@ -5024,7 +4994,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-20 (15:30 - 16:03) | IN_TRAIN | 10899 m
   {
     id: "trip-2022-10-20-6928-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25798, lng: 19.017245 },
       { lat: 50.260274, lng: 19.026762 },
@@ -5043,7 +5013,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-21 (07:02 - 07:24) | IN_TRAIN | 10498 m
   {
     id: "trip-2022-10-21-6930-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215255, lng: 19.146905 },
       { lat: 50.212073, lng: 19.147749 },
@@ -5059,7 +5029,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-21 (16:49 - 17:22) | IN_TRAIN | 11832 m
   {
     id: "trip-2022-10-21-6934-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257115, lng: 19.017411 },
       { lat: 50.256912, lng: 19.046612 },
@@ -5076,7 +5046,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-22 (11:07 - 11:31) | IN_TRAIN | 10790 m
   {
     id: "trip-2022-10-22-6937-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213517, lng: 19.146777 },
       { lat: 50.211983, lng: 19.152183 },
@@ -5091,7 +5061,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-22 (13:12 - 13:36) | IN_TRAIN | 10581 m
   {
     id: "trip-2022-10-22-6939-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256949, lng: 19.017266 },
       { lat: 50.257001, lng: 19.042835 },
@@ -5106,7 +5076,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-24 (06:59 - 07:13) | IN_TRAIN | 8342 m
   {
     id: "trip-2022-10-24-6944-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212073, lng: 19.147749 },
       { lat: 50.234007, lng: 19.145262 },
@@ -5118,7 +5088,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-24 (17:39 - 18:02) | IN_TRAIN | 12559 m
   {
     id: "trip-2022-10-24-6948-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257162, lng: 19.016164 },
       { lat: 50.254171, lng: 19.016072 },
@@ -5136,7 +5106,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-25 (07:00 - 07:20) | IN_TRAIN | 10721 m
   {
     id: "trip-2022-10-25-6951-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213685, lng: 19.147017 },
       { lat: 50.212142, lng: 19.147644 },
@@ -5152,7 +5122,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-26 (09:06 - 09:27) | IN_TRAIN | 9069 m
   {
     id: "trip-2022-10-26-6955-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213028, lng: 19.148402 },
       { lat: 50.213026, lng: 19.148408 },
@@ -5170,7 +5140,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-26 (15:37 - 16:01) | IN_TRAIN | 10516 m
   {
     id: "trip-2022-10-26-6958-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256786, lng: 19.016407 },
       { lat: 50.257678, lng: 19.019029 },
@@ -5187,7 +5157,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-27 (09:04 - 09:21) | IN_TRAIN | 8231 m
   {
     id: "trip-2022-10-27-6961-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213874, lng: 19.149514 },
       { lat: 50.215348, lng: 19.148033 },
@@ -5202,7 +5172,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-27 (15:52 - 16:20) | IN_TRAIN | 11123 m
   {
     id: "trip-2022-10-27-6965-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256563, lng: 19.015752 },
       { lat: 50.257218, lng: 19.020223 },
@@ -5220,7 +5190,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-10-28 (07:04 - 07:25) | IN_TRAIN | 12078 m
   {
     id: "trip-2022-10-28-6967-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214667, lng: 19.146309 },
       { lat: 50.236514, lng: 19.141515 },
@@ -5235,7 +5205,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-02 (06:54 - 07:21) | IN_TRAIN | 10723 m
   {
     id: "trip-2022-11-02-6972-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217123, lng: 19.148511 },
       { lat: 50.215195, lng: 19.148061 },
@@ -5252,7 +5222,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-02 (16:41 - 17:01) | IN_TRAIN | 12321 m
   {
     id: "trip-2022-11-02-6977-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258203, lng: 19.01799 },
       { lat: 50.261737, lng: 19.02188 },
@@ -5267,7 +5237,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-03 (15:30 - 16:06) | IN_TRAIN | 10865 m
   {
     id: "trip-2022-11-03-6982-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258169, lng: 19.016973 },
       { lat: 50.257077, lng: 19.020605 },
@@ -5284,7 +5254,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-04 (06:55 - 07:18) | IN_TRAIN | 11696 m
   {
     id: "trip-2022-11-04-6983-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216183, lng: 19.148258 },
       { lat: 50.222764, lng: 19.143804 },
@@ -5302,7 +5272,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-04 (16:42 - 17:06) | IN_TRAIN | 10419 m
   {
     id: "trip-2022-11-04-6986-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256754, lng: 19.019151 },
       { lat: 50.25549, lng: 19.029597 },
@@ -5321,7 +5291,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-07 (07:00 - 07:21) | IN_TRAIN | 8300 m
   {
     id: "trip-2022-11-07-6993-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213838, lng: 19.147035 },
       { lat: 50.2139, lng: 19.146909 },
@@ -5337,7 +5307,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-07 (16:41 - 17:03) | IN_TRAIN | 11793 m
   {
     id: "trip-2022-11-07-6998-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256762, lng: 19.019164 },
       { lat: 50.257174, lng: 19.016165 },
@@ -5356,7 +5326,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-08 (07:04 - 07:24) | IN_TRAIN | 12212 m
   {
     id: "trip-2022-11-08-7001-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213032, lng: 19.148413 },
       { lat: 50.246023, lng: 19.134728 },
@@ -5371,7 +5341,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-08 (16:44 - 17:05) | IN_TRAIN | 11731 m
   {
     id: "trip-2022-11-08-7003-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257123, lng: 19.020939 },
       { lat: 50.255694, lng: 19.038606 },
@@ -5387,7 +5357,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-09 (09:07 - 09:28) | IN_TRAIN | 9056 m
   {
     id: "trip-2022-11-09-7006-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213031, lng: 19.148405 },
       { lat: 50.213025, lng: 19.148412 },
@@ -5405,7 +5375,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-10 (07:02 - 07:25) | IN_TRAIN | 10498 m
   {
     id: "trip-2022-11-10-7010-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213825, lng: 19.146844 },
       { lat: 50.236438, lng: 19.141961 },
@@ -5421,7 +5391,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-10 (15:27 - 16:03) | IN_TRAIN | 15140 m
   {
     id: "trip-2022-11-10-7013-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258238, lng: 19.017954 },
       { lat: 50.234101, lng: 19.010268 },
@@ -5442,7 +5412,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-14 (06:59 - 07:19) | IN_TRAIN | 8325 m
   {
     id: "trip-2022-11-14-7020-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216804, lng: 19.148347 },
       { lat: 50.212294, lng: 19.148406 },
@@ -5460,7 +5430,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-15 (07:04 - 07:26) | IN_TRAIN | 10654 m
   {
     id: "trip-2022-11-15-7027-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213789, lng: 19.146967 },
       { lat: 50.235391, lng: 19.142222 },
@@ -5475,7 +5445,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-15 (16:45 - 17:09) | IN_TRAIN | 10341 m
   {
     id: "trip-2022-11-15-7030-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256423, lng: 19.020414 },
       { lat: 50.256762, lng: 19.091308 },
@@ -5490,7 +5460,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-16 (07:04 - 07:18) | IN_TRAIN | 8059 m
   {
     id: "trip-2022-11-16-7032-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213791, lng: 19.146909 },
       { lat: 50.240555, lng: 19.139368 },
@@ -5501,7 +5471,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-16 (16:50 - 17:09) | IN_TRAIN | 8544 m
   {
     id: "trip-2022-11-16-7035-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257139, lng: 19.056207 },
       { lat: 50.256762, lng: 19.091308 },
@@ -5515,7 +5485,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-17 (07:03 - 07:26) | IN_TRAIN | 9004 m
   {
     id: "trip-2022-11-17-7037-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215271, lng: 19.146932 },
       { lat: 50.218039, lng: 19.149964 },
@@ -5531,7 +5501,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-17 (15:33 - 16:02) | IN_TRAIN | 10553 m
   {
     id: "trip-2022-11-17-7040-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257681, lng: 19.017035 },
       { lat: 50.257152, lng: 19.020158 },
@@ -5548,7 +5518,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-18 (07:03 - 07:24) | IN_TRAIN | 10390 m
   {
     id: "trip-2022-11-18-7043-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215275, lng: 19.146933 },
       { lat: 50.213493, lng: 19.147253 },
@@ -5566,7 +5536,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-18 (16:46 - 17:07) | IN_TRAIN | 12255 m
   {
     id: "trip-2022-11-18-7046-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256979, lng: 19.01714 },
       { lat: 50.257536, lng: 19.021567 },
@@ -5588,7 +5558,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-21 (07:04 - 07:21) | IN_TRAIN | 9297 m
   {
     id: "trip-2022-11-21-7049-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213029, lng: 19.148415 },
       { lat: 50.213493, lng: 19.147253 },
@@ -5604,7 +5574,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-21 (17:54 - 18:13) | IN_TRAIN | 10373 m
   {
     id: "trip-2022-11-21-7054-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257219, lng: 19.019484 },
       { lat: 50.255417, lng: 19.029459 },
@@ -5621,7 +5591,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-22 (06:59 - 07:24) | IN_TRAIN | 10615 m
   {
     id: "trip-2022-11-22-7056-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21666, lng: 19.148349 },
       { lat: 50.218787, lng: 19.149493 },
@@ -5636,7 +5606,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-22 (16:41 - 17:06) | IN_TRAIN | 11921 m
   {
     id: "trip-2022-11-22-7059-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256232, lng: 19.017727 },
       { lat: 50.257792, lng: 19.036084 },
@@ -5655,7 +5625,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-23 (15:40 - 16:08) | IN_TRAIN | 11752 m
   {
     id: "trip-2022-11-23-7067-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.256535, lng: 19.02971 },
@@ -5672,7 +5642,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-24 (08:03 - 08:25) | IN_TRAIN | 8257 m
   {
     id: "trip-2022-11-24-7068-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216397, lng: 19.148261 },
       { lat: 50.213493, lng: 19.147253 },
@@ -5689,7 +5659,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-24 (16:01 - 16:29) | IN_TRAIN | 10445 m
   {
     id: "trip-2022-11-24-7072-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256328, lng: 19.017922 },
       { lat: 50.256703, lng: 19.020841 },
@@ -5702,7 +5672,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-25 (07:08 - 07:26) | IN_TRAIN | 10372 m
   {
     id: "trip-2022-11-25-7074-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215271, lng: 19.146923 },
       { lat: 50.235315, lng: 19.142669 },
@@ -5716,7 +5686,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-25 (16:44 - 17:10) | IN_TRAIN | 11159 m
   {
     id: "trip-2022-11-25-7077-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.259661, lng: 19.068363 },
@@ -5735,7 +5705,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-28 (07:03 - 07:25) | IN_TRAIN | 8147 m
   {
     id: "trip-2022-11-28-7079-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213779, lng: 19.147071 },
       { lat: 50.217665, lng: 19.150199 },
@@ -5751,7 +5721,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-28 (15:38 - 16:11) | IN_TRAIN | 10904 m
   {
     id: "trip-2022-11-28-7082-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256966, lng: 19.017133 },
       { lat: 50.257525, lng: 19.055372 },
@@ -5768,7 +5738,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-29 (16:43 - 17:07) | IN_TRAIN | 11985 m
   {
     id: "trip-2022-11-29-7086-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.257909, lng: 19.055557 },
@@ -5780,7 +5750,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-11-30 (13:17 - 13:48) | IN_TRAIN | 10921 m
   {
     id: "trip-2022-11-30-7091-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257188, lng: 19.016138 },
       { lat: 50.25753, lng: 19.053378 },
@@ -5799,7 +5769,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-01 (07:03 - 07:20) | IN_TRAIN | 8135 m
   {
     id: "trip-2022-12-01-7093-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21385, lng: 19.146984 },
       { lat: 50.236064, lng: 19.142197 },
@@ -5816,7 +5786,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-01 (16:56 - 17:19) | IN_TRAIN | 9867 m
   {
     id: "trip-2022-12-01-7096-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25797, lng: 19.056684 },
       { lat: 50.261375, lng: 19.070069 },
@@ -5834,7 +5804,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-02 (07:04 - 07:25) | IN_TRAIN | 10645 m
   {
     id: "trip-2022-12-02-7098-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213032, lng: 19.148413 },
       { lat: 50.237263, lng: 19.141044 },
@@ -5848,7 +5818,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-02 (16:44 - 17:10) | IN_TRAIN | 10911 m
   {
     id: "trip-2022-12-02-7101-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257955, lng: 19.014855 },
       { lat: 50.257228, lng: 19.019712 },
@@ -5864,7 +5834,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-05 (16:44 - 17:07) | IN_TRAIN | 11971 m
   {
     id: "trip-2022-12-05-7107-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256223, lng: 19.017722 },
       { lat: 50.254735, lng: 19.065899 },
@@ -5879,7 +5849,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-06 (06:58 - 07:25) | IN_TRAIN | 10675 m
   {
     id: "trip-2022-12-06-7109-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21714, lng: 19.148563 },
       { lat: 50.215149, lng: 19.148062 },
@@ -5895,7 +5865,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-06 (16:50 - 17:16) | IN_TRAIN | 11862 m
   {
     id: "trip-2022-12-06-7112-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258261, lng: 19.016866 },
       { lat: 50.257909, lng: 19.055513 },
@@ -5912,7 +5882,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-07 (09:00 - 09:20) | IN_TRAIN | 8172 m
   {
     id: "trip-2022-12-07-7113-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217141, lng: 19.148519 },
       { lat: 50.215257, lng: 19.148008 },
@@ -5925,7 +5895,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-07 (16:53 - 17:34) | IN_TRAIN | 8781 m
   {
     id: "trip-2022-12-07-7118-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258119, lng: 19.055169 },
       { lat: 50.257383, lng: 19.052276 },
@@ -5938,7 +5908,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-08 (14:46 - 15:07) | IN_TRAIN | 8086 m
   {
     id: "trip-2022-12-08-7123-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258676, lng: 19.056015 },
       { lat: 50.257383, lng: 19.052276 },
@@ -5958,7 +5928,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-09 (07:04 - 07:24) | IN_TRAIN | 10675 m
   {
     id: "trip-2022-12-09-7125-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211996, lng: 19.148195 },
       { lat: 50.23, lng: 19.146414 },
@@ -5971,7 +5941,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-12 (07:19 - 07:36) | IN_TRAIN | 8456 m
   {
     id: "trip-2022-12-12-7132-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.221178, lng: 19.149182 },
       { lat: 50.238479, lng: 19.140487 },
@@ -5982,7 +5952,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-12 (14:50 - 15:05) | IN_TRAIN | 9057 m
   {
     id: "trip-2022-12-12-7138-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258122, lng: 19.055167 },
       { lat: 50.257383, lng: 19.052276 },
@@ -5998,7 +5968,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-13 (07:10 - 07:30) | IN_TRAIN | 10850 m
   {
     id: "trip-2022-12-13-7141-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213031, lng: 19.148406 },
       { lat: 50.235766, lng: 19.141987 },
@@ -6013,7 +5983,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-13 (16:45 - 17:07) | IN_TRAIN | 11660 m
   {
     id: "trip-2022-12-13-7145-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256961, lng: 19.017139 },
       { lat: 50.257743, lng: 19.058023 },
@@ -6033,7 +6003,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-14 (07:12 - 07:34) | IN_TRAIN | 10051 m
   {
     id: "trip-2022-12-14-7148-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213831, lng: 19.146937 },
       { lat: 50.221178, lng: 19.149182 },
@@ -6050,7 +6020,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-14 (17:08 - 17:32) | IN_TRAIN | 9192 m
   {
     id: "trip-2022-12-14-7150-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257075, lng: 19.056055 },
       { lat: 50.257931, lng: 19.072643 },
@@ -6066,7 +6036,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-15 (07:09 - 07:23) | IN_TRAIN | 9365 m
   {
     id: "trip-2022-12-15-7153-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213872, lng: 19.149269 },
       { lat: 50.246626, lng: 19.133153 },
@@ -6081,7 +6051,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-15 (17:41 - 18:05) | IN_TRAIN | 10587 m
   {
     id: "trip-2022-12-15-7156-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257043, lng: 19.016057 },
       { lat: 50.257194, lng: 19.023729 },
@@ -6104,7 +6074,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-16 (08:06 - 08:19) | IN_TRAIN | 8810 m
   {
     id: "trip-2022-12-16-7160-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.241334, lng: 19.13895 },
       { lat: 50.241192, lng: 19.137402 },
@@ -6117,7 +6087,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-16 (16:48 - 17:22) | IN_TRAIN | 11744 m
   {
     id: "trip-2022-12-16-7163-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256977, lng: 19.017111 },
       { lat: 50.257792, lng: 19.036084 },
@@ -6139,7 +6109,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-19 (07:08 - 07:25) | IN_TRAIN | 8738 m
   {
     id: "trip-2022-12-19-7168-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215198, lng: 19.147769 },
       { lat: 50.21842, lng: 19.147734 },
@@ -6151,7 +6121,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-19 (18:06 - 18:24) | IN_TRAIN | 12037 m
   {
     id: "trip-2022-12-19-7173-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257078, lng: 19.016468 },
       { lat: 50.256456, lng: 19.024777 },
@@ -6168,7 +6138,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-20 (07:14 - 07:28) | IN_TRAIN | 9180 m
   {
     id: "trip-2022-12-20-7176-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.238181, lng: 19.141333 },
       { lat: 50.235918, lng: 19.141094 },
@@ -6182,7 +6152,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-20 (17:41 - 18:07) | IN_TRAIN | 11812 m
   {
     id: "trip-2022-12-20-7179-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257327, lng: 19.015507 },
       { lat: 50.258122, lng: 19.055792 },
@@ -6201,7 +6171,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-21 (15:41 - 15:57) | IN_TRAIN | 11436 m
   {
     id: "trip-2022-12-21-7185-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.255516, lng: 19.029369 },
       { lat: 50.256107, lng: 19.030874 },
@@ -6221,7 +6191,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-22 (07:09 - 07:32) | IN_TRAIN | 11949 m
   {
     id: "trip-2022-12-22-7188-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212308, lng: 19.144418 },
       { lat: 50.24242, lng: 19.140185 },
@@ -6236,7 +6206,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-22 (16:45 - 17:08) | IN_TRAIN | 12528 m
   {
     id: "trip-2022-12-22-7191-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257439, lng: 19.016094 },
       { lat: 50.255909, lng: 19.031173 },
@@ -6256,7 +6226,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-27 (07:12 - 07:29) | IN_TRAIN | 10490 m
   {
     id: "trip-2022-12-27-7198-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.219812, lng: 19.145968 },
       { lat: 50.255838, lng: 19.126152 },
@@ -6271,7 +6241,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-28 (16:44 - 16:58) | IN_TRAIN | 9857 m
   {
     id: "trip-2022-12-28-7206-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257104, lng: 19.016685 },
       { lat: 50.257858, lng: 19.055599 },
@@ -6284,7 +6254,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-29 (07:09 - 07:28) | IN_TRAIN | 11868 m
   {
     id: "trip-2022-12-29-7209-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212523, lng: 19.147068 },
       { lat: 50.236777, lng: 19.14213 },
@@ -6300,7 +6270,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2022-12-29 (16:44 - 17:11) | IN_TRAIN | 10613 m
   {
     id: "trip-2022-12-29-7212-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.257792, lng: 19.036084 },
@@ -6318,7 +6288,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-02 (07:09 - 07:29) | IN_TRAIN | 11891 m
   {
     id: "trip-2023-01-02-7214-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213932, lng: 19.149404 },
       { lat: 50.210348, lng: 19.150029 },
@@ -6333,7 +6303,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-04 (16:43 - 17:11) | IN_TRAIN | 10788 m
   {
     id: "trip-2023-01-04-7226-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256786, lng: 19.016407 },
       { lat: 50.257378, lng: 19.05427 },
@@ -6349,7 +6319,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-10 (07:12 - 07:30) | IN_TRAIN | 10076 m
   {
     id: "trip-2023-01-10-7230-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.22134, lng: 19.147087 },
       { lat: 50.237906, lng: 19.141514 },
@@ -6362,7 +6332,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-10 (16:44 - 17:07) | IN_TRAIN | 10789 m
   {
     id: "trip-2023-01-10-7233-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.257392, lng: 19.048286 },
@@ -6379,7 +6349,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-11 (07:12 - 07:31) | IN_TRAIN | 10663 m
   {
     id: "trip-2023-01-11-7236-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213035, lng: 19.148404 },
       { lat: 50.246023, lng: 19.134728 },
@@ -6392,7 +6362,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-11 (15:33 - 16:04) | IN_TRAIN | 11465 m
   {
     id: "trip-2023-01-11-7240-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258296, lng: 19.017414 },
       { lat: 50.257378, lng: 19.05427 },
@@ -6406,7 +6376,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-13 (07:12 - 07:31) | IN_TRAIN | 11697 m
   {
     id: "trip-2023-01-13-7241-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215272, lng: 19.146869 },
       { lat: 50.235988, lng: 19.142643 },
@@ -6420,7 +6390,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-13 (13:32 - 13:54) | IN_TRAIN | 12249 m
   {
     id: "trip-2023-01-13-7244-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256639, lng: 19.015306 },
       { lat: 50.257378, lng: 19.05427 },
@@ -6435,7 +6405,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-16 (07:18 - 07:33) | IN_TRAIN | 10358 m
   {
     id: "trip-2023-01-16-7247-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213752, lng: 19.146992 },
       { lat: 50.253841, lng: 19.120862 },
@@ -6448,7 +6418,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-17 (07:08 - 07:31) | IN_TRAIN | 10486 m
   {
     id: "trip-2023-01-17-7252-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212523, lng: 19.147068 },
       { lat: 50.22284, lng: 19.143358 },
@@ -6464,7 +6434,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-17 (16:44 - 16:53) | IN_TRAIN | 1019 m
   {
     id: "trip-2023-01-17-7255-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256639, lng: 19.015306 },
       { lat: 50.255409, lng: 19.029517 },
@@ -6473,7 +6443,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-18 (09:04 - 09:23) | IN_TRAIN | 8816 m
   {
     id: "trip-2023-01-18-7257-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216559, lng: 19.148332 },
       { lat: 50.212523, lng: 19.147068 },
@@ -6487,7 +6457,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-19 (07:03 - 07:28) | IN_TRAIN | 11770 m
   {
     id: "trip-2023-01-19-7262-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216805, lng: 19.148367 },
       { lat: 50.212073, lng: 19.147749 },
@@ -6506,7 +6476,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-19 (15:37 - 15:58) | IN_TRAIN | 11635 m
   {
     id: "trip-2023-01-19-7267-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257379, lng: 19.01882 },
       { lat: 50.257967, lng: 19.052696 },
@@ -6520,7 +6490,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-20 (07:07 - 07:27) | IN_TRAIN | 11462 m
   {
     id: "trip-2023-01-20-7269-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.218046, lng: 19.147969 },
       { lat: 50.211546, lng: 19.148877 },
@@ -6539,7 +6509,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-20 (16:44 - 17:07) | IN_TRAIN | 10512 m
   {
     id: "trip-2023-01-20-7273-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257829, lng: 19.018137 },
       { lat: 50.256404, lng: 19.020632 },
@@ -6559,7 +6529,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-24 (07:09 - 07:28) | IN_TRAIN | 12108 m
   {
     id: "trip-2023-01-24-7283-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212073, lng: 19.147749 },
       { lat: 50.242162, lng: 19.13546 },
@@ -6573,7 +6543,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-25 (07:09 - 07:29) | IN_TRAIN | 9206 m
   {
     id: "trip-2023-01-25-7289-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213615, lng: 19.147109 },
       { lat: 50.236064, lng: 19.142197 },
@@ -6586,7 +6556,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-25 (15:39 - 15:56) | IN_TRAIN | 12038 m
   {
     id: "trip-2023-01-25-7291-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256506, lng: 19.017783 },
       { lat: 50.255214, lng: 19.017801 },
@@ -6603,7 +6573,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-26 (07:14 - 07:28) | IN_TRAIN | 8845 m
   {
     id: "trip-2023-01-26-7294-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215764, lng: 19.14705 },
       { lat: 50.236064, lng: 19.142197 },
@@ -6616,7 +6586,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-30 (07:03 - 07:32) | IN_TRAIN | 11243 m
   {
     id: "trip-2023-01-30-7306-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216606, lng: 19.148347 },
       { lat: 50.212384, lng: 19.143972 },
@@ -6632,7 +6602,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-31 (07:04 - 07:29) | IN_TRAIN | 11316 m
   {
     id: "trip-2023-01-31-7311-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21612, lng: 19.148261 },
       { lat: 50.213858, lng: 19.14861 },
@@ -6647,7 +6617,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-01-31 (13:32 - 13:55) | IN_TRAIN | 12377 m
   {
     id: "trip-2023-01-31-7316-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.255643, lng: 19.016005 },
       { lat: 50.257009, lng: 19.017063 },
@@ -6666,7 +6636,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-01 (09:08 - 09:24) | IN_TRAIN | 8135 m
   {
     id: "trip-2023-02-01-7319-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213831, lng: 19.146855 },
       { lat: 50.217969, lng: 19.148415 },
@@ -6680,7 +6650,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-01 (16:44 - 17:01) | IN_TRAIN | 9882 m
   {
     id: "trip-2023-02-01-7322-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.256466, lng: 19.03605 },
@@ -6695,7 +6665,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-02 (13:32 - 13:55) | IN_TRAIN | 11812 m
   {
     id: "trip-2023-02-02-7326-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.257972, lng: 19.05271 },
@@ -6709,7 +6679,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-03 (16:53 - 17:12) | IN_TRAIN | 10670 m
   {
     id: "trip-2023-02-03-7331-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256989, lng: 19.01709 },
       { lat: 50.257107, lng: 19.073562 },
@@ -6724,7 +6694,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-03 (19:15 - 19:34) | IN_TRAIN | 11400 m
   {
     id: "trip-2023-02-03-7334-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213592, lng: 19.14685 },
       { lat: 50.213037, lng: 19.148406 },
@@ -6741,7 +6711,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-07 (07:09 - 07:28) | IN_TRAIN | 12756 m
   {
     id: "trip-2023-02-07-7346-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212377, lng: 19.145966 },
       { lat: 50.23896, lng: 19.14235 },
@@ -6757,7 +6727,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-07 (13:32 - 13:54) | IN_TRAIN | 10545 m
   {
     id: "trip-2023-02-07-7349-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.259391, lng: 19.056184 },
@@ -6769,7 +6739,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-08 (16:44 - 17:01) | IN_TRAIN | 10174 m
   {
     id: "trip-2023-02-08-7354-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257264, lng: 19.016583 },
       { lat: 50.257899, lng: 19.055136 },
@@ -6782,7 +6752,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-09 (07:10 - 07:30) | IN_TRAIN | 11020 m
   {
     id: "trip-2023-02-09-7357-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212294, lng: 19.148406 },
       { lat: 50.221178, lng: 19.149182 },
@@ -6796,7 +6766,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-10 (16:44 - 17:10) | IN_TRAIN | 11774 m
   {
     id: "trip-2023-02-10-7366-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.256312, lng: 19.029054 },
@@ -6811,7 +6781,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-13 (07:10 - 07:30) | IN_TRAIN | 12119 m
   {
     id: "trip-2023-02-13-7368-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21192, lng: 19.148641 },
       { lat: 50.232106, lng: 19.141903 },
@@ -6826,7 +6796,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-13 (14:36 - 14:53) | IN_TRAIN | 9113 m
   {
     id: "trip-2023-02-13-7371-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256996, lng: 19.017123 },
       { lat: 50.255554, lng: 19.066975 },
@@ -6840,7 +6810,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-14 (07:08 - 07:28) | IN_TRAIN | 10406 m
   {
     id: "trip-2023-02-14-7374-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215256, lng: 19.146898 },
       { lat: 50.238485, lng: 19.140494 },
@@ -6853,7 +6823,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-14 (17:40 - 17:54) | IN_TRAIN | 9218 m
   {
     id: "trip-2023-02-14-7379-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257455, lng: 19.018374 },
       { lat: 50.255923, lng: 19.031214 },
@@ -6868,7 +6838,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-15 (07:08 - 07:31) | IN_TRAIN | 10864 m
   {
     id: "trip-2023-02-15-7382-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214062, lng: 19.148896 },
       { lat: 50.238481, lng: 19.140493 },
@@ -6883,7 +6853,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-15 (16:44 - 17:06) | IN_TRAIN | 11821 m
   {
     id: "trip-2023-02-15-7385-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.256294, lng: 19.022516 },
@@ -6898,7 +6868,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-16 (07:10 - 07:33) | IN_TRAIN | 10577 m
   {
     id: "trip-2023-02-16-7388-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213878, lng: 19.14699 },
       { lat: 50.213923, lng: 19.147172 },
@@ -6917,7 +6887,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-16 (16:46 - 17:07) | IN_TRAIN | 10431 m
   {
     id: "trip-2023-02-16-7391-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256987, lng: 19.017073 },
       { lat: 50.258015, lng: 19.036739 },
@@ -6935,7 +6905,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-17 (07:10 - 07:29) | IN_TRAIN | 11938 m
   {
     id: "trip-2023-02-17-7394-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213024, lng: 19.148401 },
       { lat: 50.212536, lng: 19.14308 },
@@ -6951,7 +6921,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-17 (16:43 - 17:06) | IN_TRAIN | 10540 m
   {
     id: "trip-2023-02-17-7397-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256986, lng: 19.017087 },
       { lat: 50.255619, lng: 19.039052 },
@@ -6968,7 +6938,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-20 (07:11 - 07:30) | IN_TRAIN | 10533 m
   {
     id: "trip-2023-02-20-7400-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213831, lng: 19.14688 },
       { lat: 50.223138, lng: 19.143569 },
@@ -6982,7 +6952,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-20 (16:44 - 17:07) | IN_TRAIN | 12186 m
   {
     id: "trip-2023-02-20-7403-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.257107, lng: 19.073562 },
@@ -6997,7 +6967,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-21 (07:09 - 07:29) | IN_TRAIN | 12020 m
   {
     id: "trip-2023-02-21-7406-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213843, lng: 19.146969 },
       { lat: 50.211996, lng: 19.148195 },
@@ -7013,7 +6983,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-21 (16:46 - 17:06) | IN_TRAIN | 11329 m
   {
     id: "trip-2023-02-21-7409-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257101, lng: 19.024548 },
       { lat: 50.25868, lng: 19.07217 },
@@ -7028,7 +6998,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-22 (07:08 - 07:28) | IN_TRAIN | 10526 m
   {
     id: "trip-2023-02-22-7411-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217201, lng: 19.148649 },
       { lat: 50.211996, lng: 19.148195 },
@@ -7043,7 +7013,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-22 (17:36 - 18:00) | IN_TRAIN | 11765 m
   {
     id: "trip-2023-02-22-7415-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257135, lng: 19.017065 },
       { lat: 50.256312, lng: 19.029054 },
@@ -7057,7 +7027,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-23 (09:11 - 09:23) | IN_TRAIN | 9416 m
   {
     id: "trip-2023-02-23-7418-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211996, lng: 19.148195 },
       { lat: 50.24242, lng: 19.140185 },
@@ -7071,7 +7041,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-24 (16:45 - 17:08) | IN_TRAIN | 12073 m
   {
     id: "trip-2023-02-24-7427-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.25577, lng: 19.038159 },
@@ -7090,7 +7060,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-28 (07:12 - 07:29) | IN_TRAIN | 11905 m
   {
     id: "trip-2023-02-28-7443-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213031, lng: 19.148415 },
       { lat: 50.223138, lng: 19.143569 },
@@ -7106,7 +7076,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-02-28 (19:50 - 20:07) | IN_TRAIN | 9448 m
   {
     id: "trip-2023-02-28-7448-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256716, lng: 19.018691 },
       { lat: 50.258751, lng: 19.073719 },
@@ -7119,7 +7089,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-01 (17:23 - 17:46) | IN_TRAIN | 12077 m
   {
     id: "trip-2023-03-01-7453-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258109, lng: 19.016455 },
       { lat: 50.257379, lng: 19.01882 },
@@ -7141,7 +7111,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-02 (15:40 - 16:15) | IN_TRAIN | 10363 m
   {
     id: "trip-2023-03-02-7459-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257252, lng: 19.017145 },
       { lat: 50.25516, lng: 19.043723 },
@@ -7158,7 +7128,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-03 (16:44 - 17:09) | IN_TRAIN | 10646 m
   {
     id: "trip-2023-03-03-7463-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.257316, lng: 19.048733 },
@@ -7177,7 +7147,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-03 (19:15 - 19:30) | IN_TRAIN | 9783 m
   {
     id: "trip-2023-03-03-7465-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213034, lng: 19.148416 },
       { lat: 50.21716, lng: 19.146751 },
@@ -7194,7 +7164,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-06 (07:08 - 07:26) | IN_TRAIN | 10583 m
   {
     id: "trip-2023-03-06-7472-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213877, lng: 19.149261 },
       { lat: 50.211692, lng: 19.149979 },
@@ -7207,7 +7177,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-08 (16:44 - 17:11) | IN_TRAIN | 10559 m
   {
     id: "trip-2023-03-08-7485-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.256505, lng: 19.043669 },
@@ -7224,7 +7194,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-10 (07:08 - 07:31) | IN_TRAIN | 9112 m
   {
     id: "trip-2023-03-10-7487-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215192, lng: 19.147944 },
       { lat: 50.211692, lng: 19.149979 },
@@ -7241,7 +7211,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-10 (16:44 - 17:07) | IN_TRAIN | 10413 m
   {
     id: "trip-2023-03-10-7489-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.257046, lng: 19.068023 },
@@ -7259,7 +7229,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-13 (07:17 - 07:31) | IN_TRAIN | 11902 m
   {
     id: "trip-2023-03-13-7495-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213915, lng: 19.146575 },
       { lat: 50.237956, lng: 19.141352 },
@@ -7271,7 +7241,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-14 (07:08 - 07:32) | IN_TRAIN | 10788 m
   {
     id: "trip-2023-03-14-7500-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212599, lng: 19.146622 },
       { lat: 50.211692, lng: 19.149979 },
@@ -7286,7 +7256,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-15 (16:41 - 17:03) | IN_TRAIN | 11712 m
   {
     id: "trip-2023-03-15-7507-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.256106, lng: 19.020423 },
@@ -7304,7 +7274,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-16 (16:37 - 17:11) | IN_TRAIN | 11182 m
   {
     id: "trip-2023-03-16-7512-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.25739, lng: 19.079757 },
@@ -7321,7 +7291,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-17 (07:10 - 07:30) | IN_TRAIN | 9394 m
   {
     id: "trip-2023-03-17-7514-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21385, lng: 19.146792 },
       { lat: 50.211692, lng: 19.149979 },
@@ -7335,7 +7305,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-17 (16:41 - 16:59) | IN_TRAIN | 12119 m
   {
     id: "trip-2023-03-17-7519-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257379, lng: 19.01882 },
       { lat: 50.255958, lng: 19.031441 },
@@ -7350,7 +7320,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-20 (07:08 - 07:32) | IN_TRAIN | 10879 m
   {
     id: "trip-2023-03-20-7525-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211996, lng: 19.148195 },
       { lat: 50.229182, lng: 19.145337 },
@@ -7361,7 +7331,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-20 (16:44 - 17:03) | IN_TRAIN | 10738 m
   {
     id: "trip-2023-03-20-7528-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257279, lng: 19.015693 },
       { lat: 50.236286, lng: 19.142854 },
@@ -7372,7 +7342,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-21 (07:11 - 07:37) | IN_TRAIN | 10825 m
   {
     id: "trip-2023-03-21-7530-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216814, lng: 19.148436 },
       { lat: 50.213831, lng: 19.147021 },
@@ -7389,7 +7359,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-21 (16:43 - 17:07) | IN_TRAIN | 11403 m
   {
     id: "trip-2023-03-21-7533-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257379, lng: 19.01882 },
       { lat: 50.258703, lng: 19.092421 },
@@ -7402,7 +7372,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-22 (07:04 - 07:31) | IN_TRAIN | 11457 m
   {
     id: "trip-2023-03-22-7534-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217345, lng: 19.148316 },
       { lat: 50.219022, lng: 19.14616 },
@@ -7417,7 +7387,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-22 (17:40 - 17:58) | IN_TRAIN | 11786 m
   {
     id: "trip-2023-03-22-7537-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256563, lng: 19.015752 },
       { lat: 50.258808, lng: 19.092132 },
@@ -7428,7 +7398,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-24 (07:14 - 07:33) | IN_TRAIN | 9422 m
   {
     id: "trip-2023-03-24-7540-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211996, lng: 19.148195 },
       { lat: 50.236286, lng: 19.142854 },
@@ -7440,7 +7410,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-24 (17:41 - 18:02) | IN_TRAIN | 12296 m
   {
     id: "trip-2023-03-24-7543-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257328, lng: 19.017245 },
       { lat: 50.25783, lng: 19.05367 },
@@ -7454,7 +7424,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-25 (09:08 - 09:28) | IN_TRAIN | 10536 m
   {
     id: "trip-2023-03-25-7546-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212821, lng: 19.147278 },
       { lat: 50.243035, lng: 19.134619 },
@@ -7467,7 +7437,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-30 (19:35 - 20:03) | IN_TRAIN | 10750 m
   {
     id: "trip-2023-03-30-7560-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257328, lng: 19.017244 },
       { lat: 50.257537, lng: 19.080859 },
@@ -7484,7 +7454,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-03-31 (07:14 - 07:26) | IN_TRAIN | 9504 m
   {
     id: "trip-2023-03-31-7562-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211692, lng: 19.149979 },
       { lat: 50.223138, lng: 19.143569 },
@@ -7497,7 +7467,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-03 (07:12 - 07:30) | IN_TRAIN | 10630 m
   {
     id: "trip-2023-04-03-7567-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213429, lng: 19.148598 },
       { lat: 50.223138, lng: 19.143569 },
@@ -7512,7 +7482,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-04 (07:12 - 07:31) | IN_TRAIN | 11480 m
   {
     id: "trip-2023-04-04-7572-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.218794, lng: 19.147498 },
       { lat: 50.213214, lng: 19.141061 },
@@ -7527,7 +7497,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-04 (16:43 - 17:02) | IN_TRAIN | 12219 m
   {
     id: "trip-2023-04-04-7575-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.25909, lng: 19.111666 },
@@ -7539,7 +7509,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-05 (07:14 - 07:30) | IN_TRAIN | 11934 m
   {
     id: "trip-2023-04-05-7578-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212073, lng: 19.147749 },
       { lat: 50.236286, lng: 19.142854 },
@@ -7553,7 +7523,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-06 (07:15 - 07:29) | IN_TRAIN | 9389 m
   {
     id: "trip-2023-04-06-7584-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213817, lng: 19.146973 },
       { lat: 50.229106, lng: 19.145783 },
@@ -7570,7 +7540,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-06 (15:32 - 15:58) | IN_TRAIN | 10946 m
   {
     id: "trip-2023-04-06-7587-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017725 },
       { lat: 50.257766, lng: 19.04805 },
@@ -7585,7 +7555,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-07 (07:10 - 07:34) | IN_TRAIN | 10765 m
   {
     id: "trip-2023-04-07-7589-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213839, lng: 19.14705 },
       { lat: 50.21842, lng: 19.147734 },
@@ -7601,7 +7571,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-07 (15:36 - 15:53) | IN_TRAIN | 10765 m
   {
     id: "trip-2023-04-07-7592-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257283, lng: 19.01786 },
       { lat: 50.257102, lng: 19.043813 },
@@ -7615,7 +7585,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-11 (16:40 - 17:11) | IN_TRAIN | 11467 m
   {
     id: "trip-2023-04-11-7597-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25728, lng: 19.017857 },
       { lat: 50.255222, lng: 19.04926 },
@@ -7631,7 +7601,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-12 (07:13 - 07:31) | IN_TRAIN | 10685 m
   {
     id: "trip-2023-04-12-7599-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.210729, lng: 19.1478 },
       { lat: 50.239134, lng: 19.139865 },
@@ -7643,7 +7613,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-12 (16:44 - 17:04) | IN_TRAIN | 11769 m
   {
     id: "trip-2023-04-12-7602-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257008, lng: 19.017158 },
       { lat: 50.258794, lng: 19.092074 },
@@ -7655,7 +7625,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-13 (09:05 - 09:32) | IN_TRAIN | 9242 m
   {
     id: "trip-2023-04-13-7605-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213744, lng: 19.149106 },
       { lat: 50.214079, lng: 19.147374 },
@@ -7673,7 +7643,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-13 (16:50 - 17:05) | IN_TRAIN | 9051 m
   {
     id: "trip-2023-04-13-7607-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.2588, lng: 19.056053 },
       { lat: 50.251167, lng: 19.114358 },
@@ -7690,7 +7660,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-14 (16:37 - 17:05) | IN_TRAIN | 10594 m
   {
     id: "trip-2023-04-14-7613-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257234, lng: 19.017781 },
       { lat: 50.257375, lng: 19.020814 },
@@ -7708,7 +7678,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-17 (07:09 - 07:31) | IN_TRAIN | 11616 m
   {
     id: "trip-2023-04-17-7615-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213818, lng: 19.147038 },
       { lat: 50.229692, lng: 19.147011 },
@@ -7721,7 +7691,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-17 (16:41 - 17:02) | IN_TRAIN | 11755 m
   {
     id: "trip-2023-04-17-7618-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257275, lng: 19.017781 },
       { lat: 50.258576, lng: 19.092373 },
@@ -7735,7 +7705,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-18 (07:13 - 07:30) | IN_TRAIN | 11712 m
   {
     id: "trip-2023-04-18-7621-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211172, lng: 19.149112 },
       { lat: 50.233028, lng: 19.145632 },
@@ -7748,7 +7718,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-19 (07:13 - 07:33) | IN_TRAIN | 12690 m
   {
     id: "trip-2023-04-19-7627-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.211616, lng: 19.150425 },
       { lat: 50.216906, lng: 19.146202 },
@@ -7764,7 +7734,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-19 (16:43 - 16:59) | IN_TRAIN | 9745 m
   {
     id: "trip-2023-04-19-7630-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257281, lng: 19.017788 },
       { lat: 50.258228, lng: 19.017812 },
@@ -7779,7 +7749,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-20 (07:13 - 07:25) | IN_TRAIN | 8188 m
   {
     id: "trip-2023-04-20-7633-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214456, lng: 19.149433 },
       { lat: 50.242794, lng: 19.139949 },
@@ -7790,7 +7760,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-20 (17:40 - 17:59) | IN_TRAIN | 11380 m
   {
     id: "trip-2023-04-20-7638-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257274, lng: 19.017545 },
       { lat: 50.257751, lng: 19.055593 },
@@ -7802,7 +7772,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-21 (17:37 - 17:59) | IN_TRAIN | 12054 m
   {
     id: "trip-2023-04-21-7646-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257282, lng: 19.017794 },
       { lat: 50.256822, lng: 19.033882 },
@@ -7815,7 +7785,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-24 (07:12 - 07:33) | IN_TRAIN | 12535 m
   {
     id: "trip-2023-04-24-7657-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212377, lng: 19.145966 },
       { lat: 50.221946, lng: 19.142727 },
@@ -7830,7 +7800,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-24 (15:36 - 15:53) | IN_TRAIN | 9876 m
   {
     id: "trip-2023-04-24-7660-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257303, lng: 19.019266 },
       { lat: 50.257719, lng: 19.067997 },
@@ -7844,7 +7814,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-25 (07:14 - 07:31) | IN_TRAIN | 11948 m
   {
     id: "trip-2023-04-25-7663-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213776, lng: 19.146969 },
       { lat: 50.235468, lng: 19.141776 },
@@ -7858,7 +7828,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-26 (07:13 - 07:33) | IN_TRAIN | 12052 m
   {
     id: "trip-2023-04-26-7668-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212377, lng: 19.145966 },
       { lat: 50.242785, lng: 19.134967 },
@@ -7872,7 +7842,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-27 (14:43 - 15:02) | IN_TRAIN | 8806 m
   {
     id: "trip-2023-04-27-7673-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257249, lng: 19.056171 },
       { lat: 50.258614, lng: 19.091761 },
@@ -7889,7 +7859,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-28 (07:12 - 07:38) | IN_TRAIN | 9063 m
   {
     id: "trip-2023-04-28-7676-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.236438, lng: 19.141961 },
@@ -7902,7 +7872,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-04-28 (16:40 - 17:03) | IN_TRAIN | 10436 m
   {
     id: "trip-2023-04-28-7680-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257152, lng: 19.020158 },
       { lat: 50.258704, lng: 19.062195 },
@@ -7913,7 +7883,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-08 (07:07 - 07:36) | IN_TRAIN | 12154 m
   {
     id: "trip-2023-05-08-7688-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.23614, lng: 19.141751 },
@@ -7928,7 +7898,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-08 (14:40 - 14:55) | IN_TRAIN | 9633 m
   {
     id: "trip-2023-05-08-7691-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257194, lng: 19.017921 },
       { lat: 50.257308, lng: 19.024052 },
@@ -7946,7 +7916,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-10 (07:13 - 07:33) | IN_TRAIN | 12028 m
   {
     id: "trip-2023-05-10-7696-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212599, lng: 19.146622 },
       { lat: 50.235239, lng: 19.143115 },
@@ -7959,7 +7929,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-10 (16:41 - 17:00) | IN_TRAIN | 11713 m
   {
     id: "trip-2023-05-10-7699-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257196, lng: 19.017912 },
       { lat: 50.255842, lng: 19.027647 },
@@ -7973,7 +7943,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-11 (15:41 - 15:55) | IN_TRAIN | 9477 m
   {
     id: "trip-2023-05-11-7703-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257752, lng: 19.054034 },
       { lat: 50.258476, lng: 19.091957 },
@@ -7985,7 +7955,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-12 (07:28 - 07:42) | IN_TRAIN | 8130 m
   {
     id: "trip-2023-05-12-7706-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21453, lng: 19.146787 },
       { lat: 50.212662, lng: 19.150164 },
@@ -8001,7 +7971,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-12 (16:43 - 17:01) | IN_TRAIN | 12070 m
   {
     id: "trip-2023-05-12-7710-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257178, lng: 19.017892 },
       { lat: 50.257765, lng: 19.055615 },
@@ -8023,7 +7993,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-15 (07:12 - 07:31) | IN_TRAIN | 11754 m
   {
     id: "trip-2023-05-15-7719-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216903, lng: 19.154659 },
       { lat: 50.236286, lng: 19.142854 },
@@ -8039,7 +8009,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-15 (16:46 - 17:03) | IN_TRAIN | 10981 m
   {
     id: "trip-2023-05-15-7722-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257186, lng: 19.017912 },
       { lat: 50.251167, lng: 19.114358 },
@@ -8053,7 +8023,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-17 (17:14 - 17:38) | IN_TRAIN | 10305 m
   {
     id: "trip-2023-05-17-7729-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257196, lng: 19.017879 },
       { lat: 50.25741, lng: 19.071777 },
@@ -8069,7 +8039,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-18 (07:12 - 07:35) | IN_TRAIN | 10341 m
   {
     id: "trip-2023-05-18-7731-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212599, lng: 19.146622 },
       { lat: 50.240181, lng: 19.139604 },
@@ -8083,7 +8053,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-18 (11:37 - 11:52) | IN_TRAIN | 8173 m
   {
     id: "trip-2023-05-18-7733-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258342, lng: 19.05546 },
       { lat: 50.244761, lng: 19.132337 },
@@ -8095,7 +8065,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-19 (16:40 - 17:06) | IN_TRAIN | 11702 m
   {
     id: "trip-2023-05-19-7739-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256964, lng: 19.017726 },
       { lat: 50.256958, lng: 19.017726 },
@@ -8111,7 +8081,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-22 (17:41 - 17:59) | IN_TRAIN | 10665 m
   {
     id: "trip-2023-05-22-7745-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257191, lng: 19.017878 },
       { lat: 50.260298, lng: 19.100297 },
@@ -8123,7 +8093,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-24 (07:13 - 07:34) | IN_TRAIN | 10500 m
   {
     id: "trip-2023-05-24-7749-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214183, lng: 19.147141 },
       { lat: 50.234193, lng: 19.143376 },
@@ -8136,7 +8106,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-24 (16:42 - 16:51) | IN_TRAIN | 5155 m
   {
     id: "trip-2023-05-24-7752-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257228, lng: 19.019712 },
       { lat: 50.256487, lng: 19.016198 },
@@ -8147,7 +8117,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-24 (16:59 - 17:03) | IN_TRAIN | 6415 m
   {
     id: "trip-2023-05-24-7753-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258568, lng: 19.092205 },
       { lat: 50.224909, lng: 19.146691 },
@@ -8157,7 +8127,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-25 (16:41 - 16:57) | IN_TRAIN | 10989 m
   {
     id: "trip-2023-05-25-7759-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256993, lng: 19.017138 },
       { lat: 50.257306, lng: 19.028174 },
@@ -8170,7 +8140,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-26 (07:13 - 07:32) | IN_TRAIN | 10837 m
   {
     id: "trip-2023-05-26-7762-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216636, lng: 19.148757 },
       { lat: 50.236286, lng: 19.142854 },
@@ -8183,7 +8153,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-05-26 (18:17 - 18:33) | IN_TRAIN | 9372 m
   {
     id: "trip-2023-05-26-7768-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215164, lng: 19.148038 },
       { lat: 50.235544, lng: 19.14133 },
@@ -8196,7 +8166,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-02 (14:41 - 15:03) | IN_TRAIN | 11554 m
   {
     id: "trip-2023-06-02-7782-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257204, lng: 19.017886 },
       { lat: 50.256945, lng: 19.041572 },
@@ -8211,7 +8181,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-04 (15:01 - 15:22) | IN_TRAIN | 8696 m
   {
     id: "trip-2023-06-04-7784-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217124, lng: 19.148557 },
       { lat: 50.213762, lng: 19.149294 },
@@ -8227,7 +8197,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-05 (07:13 - 07:31) | IN_TRAIN | 11003 m
   {
     id: "trip-2023-06-05-7786-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217075, lng: 19.147784 },
       { lat: 50.231278, lng: 19.146773 },
@@ -8243,7 +8213,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-05 (17:21 - 17:58) | IN_TRAIN | 10758 m
   {
     id: "trip-2023-06-05-7789-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257186, lng: 19.017853 },
       { lat: 50.257392, lng: 19.048286 },
@@ -8258,7 +8228,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-06 (14:39 - 15:04) | IN_TRAIN | 10669 m
   {
     id: "trip-2023-06-06-7794-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257193, lng: 19.017866 },
       { lat: 50.256337, lng: 19.036393 },
@@ -8272,7 +8242,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-13 (07:13 - 07:28) | IN_TRAIN | 10793 m
   {
     id: "trip-2023-06-13-7807-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213553, lng: 19.148771 },
       { lat: 50.24235, lng: 19.138635 },
@@ -8284,7 +8254,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-16 (16:40 - 17:05) | IN_TRAIN | 10512 m
   {
     id: "trip-2023-06-16-7814-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257187, lng: 19.017459 },
       { lat: 50.256304, lng: 19.033042 },
@@ -8302,7 +8272,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-19 (07:09 - 07:30) | IN_TRAIN | 10441 m
   {
     id: "trip-2023-06-19-7820-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213622, lng: 19.147011 },
       { lat: 50.236286, lng: 19.142854 },
@@ -8317,7 +8287,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-19 (15:43 - 16:01) | IN_TRAIN | 10525 m
   {
     id: "trip-2023-06-19-7823-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257144, lng: 19.017572 },
       { lat: 50.258528, lng: 19.091735 },
@@ -8330,7 +8300,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-20 (07:11 - 07:29) | IN_TRAIN | 10497 m
   {
     id: "trip-2023-06-20-7828-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213649, lng: 19.147018 },
       { lat: 50.238478, lng: 19.140557 },
@@ -8343,7 +8313,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-20 (16:48 - 17:09) | IN_TRAIN | 11847 m
   {
     id: "trip-2023-06-20-7833-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256992, lng: 19.017162 },
       { lat: 50.255976, lng: 19.071346 },
@@ -8355,7 +8325,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-22 (16:42 - 17:02) | IN_TRAIN | 10512 m
   {
     id: "trip-2023-06-22-7838-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257005, lng: 19.017173 },
       { lat: 50.259429, lng: 19.0936 },
@@ -8366,7 +8336,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-23 (07:06 - 07:30) | IN_TRAIN | 11839 m
   {
     id: "trip-2023-06-23-7841-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212371, lng: 19.14796 },
       { lat: 50.213741, lng: 19.148787 },
@@ -8384,7 +8354,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-23 (14:42 - 15:03) | IN_TRAIN | 10473 m
   {
     id: "trip-2023-06-23-7845-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257209, lng: 19.017862 },
       { lat: 50.256369, lng: 19.070045 },
@@ -8398,7 +8368,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-26 (07:11 - 07:33) | IN_TRAIN | 10793 m
   {
     id: "trip-2023-06-26-7855-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.223269, lng: 19.146424 },
       { lat: 50.212073, lng: 19.147749 },
@@ -8415,7 +8385,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-26 (16:42 - 17:02) | IN_TRAIN | 11831 m
   {
     id: "trip-2023-06-26-7859-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017866 },
       { lat: 50.25752, lng: 19.057367 },
@@ -8430,7 +8400,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-27 (07:08 - 07:29) | IN_TRAIN | 11871 m
   {
     id: "trip-2023-06-27-7862-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215098, lng: 19.147905 },
       { lat: 50.212073, lng: 19.147749 },
@@ -8445,7 +8415,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-27 (16:37 - 17:04) | IN_TRAIN | 11192 m
   {
     id: "trip-2023-06-27-7865-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257205, lng: 19.017539 },
       { lat: 50.257696, lng: 19.012598 },
@@ -8463,7 +8433,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-06-29 (07:12 - 07:27) | IN_TRAIN | 10462 m
   {
     id: "trip-2023-06-29-7868-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213969, lng: 19.148773 },
       { lat: 50.230052, lng: 19.146966 },
@@ -8477,7 +8447,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-03 (17:54 - 18:10) | IN_TRAIN | 26217 m
   {
     id: "trip-2023-07-03-7874-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.15483, lng: 19.452383 },
       { lat: 50.246766, lng: 19.295645 },
@@ -8490,7 +8460,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-05 (07:13 - 07:33) | IN_TRAIN | 11274 m
   {
     id: "trip-2023-07-05-7876-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213214, lng: 19.141061 },
       { lat: 50.220346, lng: 19.146182 },
@@ -8505,7 +8475,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-05 (17:32 - 17:55) | IN_TRAIN | 11944 m
   {
     id: "trip-2023-07-05-7879-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257208, lng: 19.01787 },
       { lat: 50.256494, lng: 19.037255 },
@@ -8519,7 +8489,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-06 (16:43 - 17:02) | IN_TRAIN | 11880 m
   {
     id: "trip-2023-07-06-7884-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257244, lng: 19.017927 },
       { lat: 50.259776, lng: 19.02089 },
@@ -8536,7 +8506,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-07 (16:43 - 17:06) | IN_TRAIN | 10199 m
   {
     id: "trip-2023-07-07-7892-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256286, lng: 19.022596 },
       { lat: 50.256237, lng: 19.0295 },
@@ -8555,7 +8525,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-08 (21:58 - 22:08) | IN_TRAIN | 11112 m
   {
     id: "trip-2023-07-08-7895-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.246575, lng: 19.295602 },
       { lat: 50.251316, lng: 19.181989 },
@@ -8566,7 +8536,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-10 (07:06 - 07:30) | IN_TRAIN | 12422 m
   {
     id: "trip-2023-07-10-7897-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212612, lng: 19.142634 },
       { lat: 50.214235, lng: 19.148776 },
@@ -8582,7 +8552,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-10 (17:52 - 17:58) | IN_TRAIN | 10903 m
   {
     id: "trip-2023-07-10-7901-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257284, lng: 19.017101 },
       { lat: 50.217101, lng: 19.148555 },
@@ -8591,7 +8561,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-11 (07:09 - 07:31) | IN_TRAIN | 12298 m
   {
     id: "trip-2023-07-11-7903-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212149, lng: 19.147303 },
       { lat: 50.238872, lng: 19.140856 },
@@ -8604,7 +8574,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-12 (17:32 - 17:52) | IN_TRAIN | 11595 m
   {
     id: "trip-2023-07-12-7911-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257213, lng: 19.017888 },
       { lat: 50.25788, lng: 19.050148 },
@@ -8617,7 +8587,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-17 (07:21 - 07:31) | IN_TRAIN | 10514 m
   {
     id: "trip-2023-07-17-7927-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.22127, lng: 19.147094 },
       { lat: 50.258277, lng: 19.057681 },
@@ -8628,7 +8598,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-17 (16:43 - 17:02) | IN_TRAIN | 12271 m
   {
     id: "trip-2023-07-17-7930-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257105, lng: 19.017514 },
       { lat: 50.259444, lng: 19.093733 },
@@ -8641,7 +8611,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-18 (07:13 - 07:30) | IN_TRAIN | 11734 m
   {
     id: "trip-2023-07-18-7933-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215247, lng: 19.148 },
       { lat: 50.24373, lng: 19.13271 },
@@ -8654,7 +8624,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-18 (19:37 - 19:56) | IN_TRAIN | 11125 m
   {
     id: "trip-2023-07-18-7937-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257205, lng: 19.017851 },
       { lat: 50.257197, lng: 19.04578 },
@@ -8667,7 +8637,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-19 (07:08 - 07:29) | IN_TRAIN | 11908 m
   {
     id: "trip-2023-07-19-7940-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.22185, lng: 19.149157 },
@@ -8683,7 +8653,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-19 (17:37 - 17:53) | IN_TRAIN | 11668 m
   {
     id: "trip-2023-07-19-7943-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256822, lng: 19.01885 },
       { lat: 50.25671, lng: 19.038012 },
@@ -8698,7 +8668,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-20 (07:09 - 07:29) | IN_TRAIN | 11942 m
   {
     id: "trip-2023-07-20-7946-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212447, lng: 19.147514 },
       { lat: 50.228503, lng: 19.147357 },
@@ -8710,7 +8680,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-21 (07:07 - 07:33) | IN_TRAIN | 10538 m
   {
     id: "trip-2023-07-21-7952-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215184, lng: 19.148034 },
       { lat: 50.237438, lng: 19.140244 },
@@ -8725,7 +8695,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-21 (16:41 - 17:05) | IN_TRAIN | 10689 m
   {
     id: "trip-2023-07-21-7956-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257405, lng: 19.017081 },
       { lat: 50.258285, lng: 19.057534 },
@@ -8742,7 +8712,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-22 (17:13 - 17:27) | IN_TRAIN | 9400 m
   {
     id: "trip-2023-07-22-7960-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213861, lng: 19.149012 },
       { lat: 50.2393, lng: 19.142023 },
@@ -8755,7 +8725,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-23 (09:43 - 09:57) | IN_TRAIN | 8144 m
   {
     id: "trip-2023-07-23-7965-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258334, lng: 19.057537 },
       { lat: 50.256539, lng: 19.090652 },
@@ -8770,7 +8740,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-24 (07:10 - 07:29) | IN_TRAIN | 12029 m
   {
     id: "trip-2023-07-24-7968-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213585, lng: 19.14712 },
       { lat: 50.236286, lng: 19.142854 },
@@ -8783,7 +8753,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-25 (07:08 - 07:30) | IN_TRAIN | 10834 m
   {
     id: "trip-2023-07-25-7974-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215195, lng: 19.148027 },
       { lat: 50.211996, lng: 19.148195 },
@@ -8802,7 +8772,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-25 (16:43 - 17:02) | IN_TRAIN | 10209 m
   {
     id: "trip-2023-07-25-7977-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256551, lng: 19.021734 },
       { lat: 50.25646, lng: 19.030156 },
@@ -8817,7 +8787,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-27 (07:06 - 07:28) | IN_TRAIN | 10542 m
   {
     id: "trip-2023-07-27-7980-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213924, lng: 19.149133 },
       { lat: 50.212675, lng: 19.146176 },
@@ -8832,7 +8802,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-27 (16:42 - 17:02) | IN_TRAIN | 12147 m
   {
     id: "trip-2023-07-27-7983-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017863 },
       { lat: 50.257288, lng: 19.090179 },
@@ -8845,7 +8815,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-28 (07:09 - 07:31) | IN_TRAIN | 11651 m
   {
     id: "trip-2023-07-28-7986-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212377, lng: 19.145966 },
       { lat: 50.228851, lng: 19.147587 },
@@ -8858,7 +8828,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-28 (15:56 - 16:17) | IN_TRAIN | 10332 m
   {
     id: "trip-2023-07-28-7990-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257238, lng: 19.045344 },
       { lat: 50.258487, lng: 19.09181 },
@@ -8871,7 +8841,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-29 (15:12 - 15:33) | IN_TRAIN | 11938 m
   {
     id: "trip-2023-07-29-7995-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215128, lng: 19.148083 },
       { lat: 50.243334, lng: 19.13483 },
@@ -8889,7 +8859,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-31 (07:08 - 07:28) | IN_TRAIN | 11115 m
   {
     id: "trip-2023-07-31-8006-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213888, lng: 19.149032 },
       { lat: 50.212371, lng: 19.14796 },
@@ -8903,7 +8873,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-07-31 (16:41 - 17:01) | IN_TRAIN | 10634 m
   {
     id: "trip-2023-07-31-8009-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257104, lng: 19.01748 },
       { lat: 50.263686, lng: 19.017741 },
@@ -8922,7 +8892,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-01 (07:10 - 07:29) | IN_TRAIN | 10608 m
   {
     id: "trip-2023-08-01-8012-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213686, lng: 19.148585 },
       { lat: 50.231139, lng: 19.146779 },
@@ -8936,7 +8906,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-01 (15:47 - 15:59) | IN_TRAIN | 10372 m
   {
     id: "trip-2023-08-01-8015-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257004, lng: 19.017141 },
       { lat: 50.25326, lng: 19.113834 },
@@ -8948,7 +8918,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-03 (07:10 - 07:37) | IN_TRAIN | 10713 m
   {
     id: "trip-2023-08-03-8018-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215195, lng: 19.148064 },
       { lat: 50.229702, lng: 19.146204 },
@@ -8963,7 +8933,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-03 (16:40 - 17:02) | IN_TRAIN | 10710 m
   {
     id: "trip-2023-08-03-8021-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257202, lng: 19.017866 },
       { lat: 50.258955, lng: 19.050883 },
@@ -8977,7 +8947,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-04 (07:08 - 07:30) | IN_TRAIN | 11432 m
   {
     id: "trip-2023-08-04-8024-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215175, lng: 19.148017 },
       { lat: 50.213006, lng: 19.148395 },
@@ -8992,7 +8962,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-04 (14:34 - 14:58) | IN_TRAIN | 10573 m
   {
     id: "trip-2023-08-04-8028-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256487, lng: 19.016198 },
       { lat: 50.258122, lng: 19.055792 },
@@ -9010,7 +8980,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-08 (07:06 - 07:34) | IN_TRAIN | 11935 m
   {
     id: "trip-2023-08-08-8030-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213969, lng: 19.149018 },
       { lat: 50.220138, lng: 19.147448 },
@@ -9026,7 +8996,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-08 (16:43 - 17:02) | IN_TRAIN | 10608 m
   {
     id: "trip-2023-08-08-8033-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256894, lng: 19.022196 },
       { lat: 50.256341, lng: 19.06893 },
@@ -9040,7 +9010,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-10 (07:03 - 07:28) | IN_TRAIN | 10720 m
   {
     id: "trip-2023-08-10-8035-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216814, lng: 19.148413 },
       { lat: 50.233, lng: 19.142534 },
@@ -9055,7 +9025,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-10 (16:40 - 17:04) | IN_TRAIN | 10135 m
   {
     id: "trip-2023-08-10-8039-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257207, lng: 19.017846 },
       { lat: 50.257015, lng: 19.030199 },
@@ -9068,7 +9038,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-11 (07:07 - 07:28) | IN_TRAIN | 11367 m
   {
     id: "trip-2023-08-11-8042-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213544, lng: 19.148567 },
       { lat: 50.23149, lng: 19.146544 },
@@ -9081,7 +9051,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (08:47 - 10:23) | IN_TRAIN | 97312 m
   {
     id: "trip-2023-08-14-8052-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.165475, lng: 10.266233 },
       { lat: 59.231993, lng: 10.310821 },
@@ -9117,7 +9087,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (11:21 - 11:52) | IN_SUBWAY | 9688 m
   {
     id: "trip-2023-08-14-8054-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.912149, lng: 10.752511 },
       { lat: 59.932487, lng: 10.711781 },
@@ -9139,7 +9109,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (13:09 - 13:33) | IN_SUBWAY | 6920 m
   {
     id: "trip-2023-08-14-8056-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.959319, lng: 10.666022 },
       { lat: 59.957773, lng: 10.673664 },
@@ -9160,7 +9130,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (19:15 - 19:21) | IN_SUBWAY | 3130 m
   {
     id: "trip-2023-08-14-8062-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.915401, lng: 10.732169 },
       { lat: 59.931948, lng: 10.713903 },
@@ -9173,7 +9143,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (20:07 - 20:12) | IN_SUBWAY | 1956 m
   {
     id: "trip-2023-08-14-8065-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.930079, lng: 10.714862 },
       { lat: 59.931948, lng: 10.713903 },
@@ -9185,7 +9155,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-14 (20:24 - 21:10) | IN_TRAIN | 38882 m
   {
     id: "trip-2023-08-14-8066-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 59.915262, lng: 10.73134 },
       { lat: 59.907819, lng: 10.754024 },
@@ -9208,7 +9178,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-16 (07:10 - 07:29) | IN_TRAIN | 11839 m
   {
     id: "trip-2023-08-16-8070-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215333, lng: 19.146333 },
       { lat: 50.232081, lng: 19.14619 },
@@ -9224,7 +9194,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-16 (16:45 - 16:57) | IN_TRAIN | 9858 m
   {
     id: "trip-2023-08-16-8073-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256812, lng: 19.022248 },
       { lat: 50.257383, lng: 19.052276 },
@@ -9235,7 +9205,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-17 (07:11 - 07:32) | IN_TRAIN | 11719 m
   {
     id: "trip-2023-08-17-8076-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215974, lng: 19.146422 },
       { lat: 50.231613, lng: 19.146563 },
@@ -9250,7 +9220,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-17 (17:05 - 17:11) | IN_TRAIN | 10719 m
   {
     id: "trip-2023-08-17-8080-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257128, lng: 19.017353 },
       { lat: 50.214208, lng: 19.147398 },
@@ -9260,7 +9230,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-18 (07:13 - 07:34) | IN_TRAIN | 10814 m
   {
     id: "trip-2023-08-18-8082-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214077, lng: 19.147831 },
       { lat: 50.247533, lng: 19.129793 },
@@ -9274,7 +9244,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-21 (07:06 - 07:37) | IN_TRAIN | 12510 m
   {
     id: "trip-2023-08-21-8088-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214266, lng: 19.148875 },
       { lat: 50.233104, lng: 19.146164 },
@@ -9289,7 +9259,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-21 (17:35 - 17:50) | IN_TRAIN | 11775 m
   {
     id: "trip-2023-08-21-8091-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257225, lng: 19.017863 },
       { lat: 50.255672, lng: 19.028797 },
@@ -9302,7 +9272,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-22 (07:08 - 07:29) | IN_TRAIN | 10707 m
   {
     id: "trip-2023-08-22-8094-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21354, lng: 19.148577 },
       { lat: 50.213939, lng: 19.148722 },
@@ -9318,7 +9288,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-22 (16:39 - 17:02) | IN_TRAIN | 10456 m
   {
     id: "trip-2023-08-22-8098-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257143, lng: 19.017345 },
       { lat: 50.257152, lng: 19.020158 },
@@ -9336,7 +9306,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-23 (07:20 - 07:36) | IN_TRAIN | 10887 m
   {
     id: "trip-2023-08-23-8101-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213493, lng: 19.147011 },
       { lat: 50.257984, lng: 19.015251 },
@@ -9348,7 +9318,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-25 (07:04 - 07:29) | IN_TRAIN | 10766 m
   {
     id: "trip-2023-08-25-8105-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216062, lng: 19.148162 },
       { lat: 50.212294, lng: 19.148406 },
@@ -9368,7 +9338,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-08-25 (14:37 - 14:49) | IN_TRAIN | 9351 m
   {
     id: "trip-2023-08-25-8108-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257165, lng: 19.017641 },
       { lat: 50.256919, lng: 19.08842 },
@@ -9379,7 +9349,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-04 (16:42 - 17:04) | IN_TRAIN | 10557 m
   {
     id: "trip-2023-09-04-8143-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257164, lng: 19.017179 },
       { lat: 50.25685, lng: 19.021943 },
@@ -9394,7 +9364,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-05 (06:55 - 07:21) | IN_TRAIN | 11976 m
   {
     id: "trip-2023-09-05-8145-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216772, lng: 19.148289 },
       { lat: 50.22336, lng: 19.144225 },
@@ -9417,7 +9387,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-05 (16:41 - 17:02) | IN_TRAIN | 11591 m
   {
     id: "trip-2023-09-05-8148-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257212, lng: 19.017878 },
       { lat: 50.256209, lng: 19.031382 },
@@ -9431,7 +9401,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-06 (07:02 - 07:21) | IN_TRAIN | 10611 m
   {
     id: "trip-2023-09-06-8151-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213562, lng: 19.147074 },
       { lat: 50.236292, lng: 19.140859 },
@@ -9445,7 +9415,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-06 (16:52 - 17:15) | IN_TRAIN | 11255 m
   {
     id: "trip-2023-09-06-8155-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257134, lng: 19.017886 },
       { lat: 50.256991, lng: 19.042825 },
@@ -9460,7 +9430,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-07 (07:11 - 07:24) | IN_TRAIN | 9605 m
   {
     id: "trip-2023-09-07-8158-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213449, lng: 19.146857 },
       { lat: 50.241976, lng: 19.138871 },
@@ -9475,7 +9445,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-07 (15:43 - 16:01) | IN_TRAIN | 11187 m
   {
     id: "trip-2023-09-07-8161-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257237, lng: 19.017898 },
       { lat: 50.257534, lng: 19.051383 },
@@ -9490,7 +9460,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-08 (06:57 - 07:23) | IN_TRAIN | 11627 m
   {
     id: "trip-2023-09-08-8165-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216777, lng: 19.148376 },
       { lat: 50.213645, lng: 19.146361 },
@@ -9506,7 +9476,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-11 (16:40 - 16:56) | IN_TRAIN | 10410 m
   {
     id: "trip-2023-09-11-8172-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257681, lng: 19.017035 },
       { lat: 50.257542, lng: 19.078864 },
@@ -9518,7 +9488,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-13 (16:42 - 17:05) | IN_TRAIN | 10613 m
   {
     id: "trip-2023-09-13-8177-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257213, lng: 19.017886 },
       { lat: 50.247457, lng: 19.13024 },
@@ -9530,7 +9500,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-14 (16:44 - 16:55) | IN_TRAIN | 10541 m
   {
     id: "trip-2023-09-14-8182-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257196, lng: 19.01792 },
       { lat: 50.256919, lng: 19.08842 },
@@ -9541,7 +9511,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-15 (07:01 - 07:19) | IN_TRAIN | 11908 m
   {
     id: "trip-2023-09-15-8184-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214154, lng: 19.147375 },
       { lat: 50.23767, lng: 19.141634 },
@@ -9555,7 +9525,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-15 (16:49 - 17:17) | IN_TRAIN | 10876 m
   {
     id: "trip-2023-09-15-8187-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257388, lng: 19.017411 },
       { lat: 50.257146, lng: 19.057603 },
@@ -9573,7 +9543,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-18 (06:58 - 07:20) | IN_TRAIN | 11751 m
   {
     id: "trip-2023-09-18-8191-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216241, lng: 19.14815 },
       { lat: 50.237415, lng: 19.140151 },
@@ -9587,7 +9557,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-18 (16:40 - 16:50) | IN_TRAIN | 9029 m
   {
     id: "trip-2023-09-18-8194-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257526, lng: 19.019921 },
       { lat: 50.256487, lng: 19.016198 },
@@ -9598,7 +9568,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-19 (07:05 - 07:20) | IN_TRAIN | 12249 m
   {
     id: "trip-2023-09-19-8197-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213833, lng: 19.146963 },
       { lat: 50.250806, lng: 19.125189 },
@@ -9612,7 +9582,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-19 (16:41 - 17:01) | IN_TRAIN | 10567 m
   {
     id: "trip-2023-09-19-8200-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257526, lng: 19.019921 },
       { lat: 50.259315, lng: 19.05663 },
@@ -9626,7 +9596,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-20 (07:13 - 07:28) | IN_TRAIN | 12101 m
   {
     id: "trip-2023-09-20-8203-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212988, lng: 19.14837 },
       { lat: 50.24081, lng: 19.139615 },
@@ -9640,7 +9610,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-21 (07:01 - 07:21) | IN_TRAIN | 10520 m
   {
     id: "trip-2023-09-21-8206-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213746, lng: 19.147185 },
       { lat: 50.236584, lng: 19.143064 },
@@ -9653,7 +9623,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-21 (16:41 - 17:02) | IN_TRAIN | 10706 m
   {
     id: "trip-2023-09-21-8209-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257219, lng: 19.017883 },
       { lat: 50.257316, lng: 19.048733 },
@@ -9665,7 +9635,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-22 (07:01 - 07:18) | IN_TRAIN | 10530 m
   {
     id: "trip-2023-09-22-8212-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214127, lng: 19.146902 },
       { lat: 50.236584, lng: 19.143064 },
@@ -9678,7 +9648,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-22 (15:45 - 16:02) | IN_TRAIN | 10309 m
   {
     id: "trip-2023-09-22-8215-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257206, lng: 19.017884 },
       { lat: 50.258278, lng: 19.055015 },
@@ -9695,7 +9665,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-23 (17:20 - 17:36) | IN_TRAIN | 8216 m
   {
     id: "trip-2023-09-23-8219-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214094, lng: 19.146943 },
       { lat: 50.242357, lng: 19.13664 },
@@ -9707,7 +9677,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-25 (06:59 - 07:18) | IN_TRAIN | 10946 m
   {
     id: "trip-2023-09-25-8223-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213707, lng: 19.148496 },
       { lat: 50.234047, lng: 19.142273 },
@@ -9722,7 +9692,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-09-25 (17:31 - 17:52) | IN_TRAIN | 10920 m
   {
     id: "trip-2023-09-25-8227-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258525, lng: 19.017534 },
       { lat: 50.258577, lng: 19.017663 },
@@ -9738,7 +9708,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-03 (07:05 - 07:30) | IN_TRAIN | 12033 m
   {
     id: "trip-2023-10-03-8234-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212225, lng: 19.146857 },
       { lat: 50.231313, lng: 19.146916 },
@@ -9754,7 +9724,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-03 (17:39 - 17:57) | IN_TRAIN | 11510 m
   {
     id: "trip-2023-10-03-8238-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256766, lng: 19.018759 },
       { lat: 50.256799, lng: 19.018777 },
@@ -9770,7 +9740,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-04 (09:01 - 09:20) | IN_TRAIN | 7998 m
   {
     id: "trip-2023-10-04-8239-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216818, lng: 19.148377 },
       { lat: 50.215267, lng: 19.146938 },
@@ -9784,7 +9754,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-04 (15:43 - 16:04) | IN_TRAIN | 8356 m
   {
     id: "trip-2023-10-04-8242-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25829, lng: 19.055 },
       { lat: 50.257312, lng: 19.050727 },
@@ -9802,7 +9772,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-05 (08:17 - 08:33) | IN_TRAIN | 8615 m
   {
     id: "trip-2023-10-05-8244-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213622, lng: 19.147053 },
       { lat: 50.22036, lng: 19.148104 },
@@ -9818,7 +9788,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-05 (15:52 - 16:10) | IN_TRAIN | 8754 m
   {
     id: "trip-2023-10-05-8247-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257146, lng: 19.057603 },
       { lat: 50.257312, lng: 19.050727 },
@@ -9834,7 +9804,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-09 (07:00 - 07:04) | IN_TRAIN | 1682 m
   {
     id: "trip-2023-10-09-8251-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213875, lng: 19.146927 },
       { lat: 50.223284, lng: 19.144671 },
@@ -9844,7 +9814,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-09 (07:12 - 07:24) | IN_TRAIN | 7710 m
   {
     id: "trip-2023-10-09-8252-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.229162, lng: 19.146981 },
       { lat: 50.251032, lng: 19.109264 },
@@ -9858,7 +9828,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-09 (17:37 - 17:54) | IN_TRAIN | 9171 m
   {
     id: "trip-2023-10-09-8257-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256957, lng: 19.054361 },
       { lat: 50.258518, lng: 19.092031 },
@@ -9871,7 +9841,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-10 (07:12 - 07:22) | IN_TRAIN | 10688 m
   {
     id: "trip-2023-10-10-8259-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213676, lng: 19.146973 },
       { lat: 50.257312, lng: 19.050727 },
@@ -9882,7 +9852,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-10 (16:49 - 17:03) | IN_TRAIN | 10511 m
   {
     id: "trip-2023-10-10-8262-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257451, lng: 19.017341 },
       { lat: 50.262413, lng: 19.101287 },
@@ -9898,7 +9868,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-13 (16:40 - 17:03) | IN_TRAIN | 11164 m
   {
     id: "trip-2023-10-13-8268-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257438, lng: 19.016898 },
       { lat: 50.25711, lng: 19.045943 },
@@ -9912,7 +9882,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-16 (06:56 - 07:21) | IN_TRAIN | 10853 m
   {
     id: "trip-2023-10-16-8272-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216279, lng: 19.147986 },
       { lat: 50.214061, lng: 19.148813 },
@@ -9930,7 +9900,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-16 (16:42 - 17:05) | IN_TRAIN | 10497 m
   {
     id: "trip-2023-10-16-8275-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257203, lng: 19.017893 },
       { lat: 50.256496, lng: 19.024086 },
@@ -9948,7 +9918,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-17 (07:05 - 07:21) | IN_TRAIN | 11757 m
   {
     id: "trip-2023-10-17-8277-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213802, lng: 19.146933 },
       { lat: 50.246347, lng: 19.126956 },
@@ -9963,7 +9933,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-17 (16:49 - 17:12) | IN_TRAIN | 10709 m
   {
     id: "trip-2023-10-17-8280-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.257823, lng: 19.055582 },
@@ -9979,7 +9949,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-18 (07:00 - 07:24) | IN_TRAIN | 12084 m
   {
     id: "trip-2023-10-18-8282-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212218, lng: 19.148851 },
       { lat: 50.223284, lng: 19.144671 },
@@ -9998,7 +9968,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-18 (16:34 - 17:04) | IN_TRAIN | 10748 m
   {
     id: "trip-2023-10-18-8285-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.259131, lng: 19.017738 },
       { lat: 50.25719, lng: 19.017903 },
@@ -10015,7 +9985,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-20 (16:40 - 17:05) | IN_TRAIN | 10700 m
   {
     id: "trip-2023-10-20-8290-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256861, lng: 19.015961 },
       { lat: 50.256081, lng: 19.032387 },
@@ -10034,7 +10004,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-24 (07:04 - 07:22) | IN_TRAIN | 11631 m
   {
     id: "trip-2023-10-24-8295-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216014, lng: 19.147931 },
       { lat: 50.234941, lng: 19.142904 },
@@ -10052,7 +10022,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-24 (16:41 - 17:02) | IN_TRAIN | 10779 m
   {
     id: "trip-2023-10-24-8298-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.257146, lng: 19.057603 },
@@ -10066,7 +10036,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-27 (07:04 - 07:26) | IN_TRAIN | 12331 m
   {
     id: "trip-2023-10-27-8306-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212973, lng: 19.146386 },
       { lat: 50.233901, lng: 19.14117 },
@@ -10081,7 +10051,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-27 (16:43 - 17:02) | IN_TRAIN | 10474 m
   {
     id: "trip-2023-10-27-8309-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257213, lng: 19.017907 },
       { lat: 50.254289, lng: 19.022132 },
@@ -10097,7 +10067,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-30 (15:43 - 16:04) | IN_TRAIN | 8093 m
   {
     id: "trip-2023-10-30-8319-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.258228, lng: 19.055038 },
       { lat: 50.257071, lng: 19.087528 },
@@ -10111,7 +10081,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-10-31 (19:16 - 19:37) | IN_TRAIN | 12350 m
   {
     id: "trip-2023-10-31-8323-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213, lng: 19.14838 },
       { lat: 50.243612, lng: 19.132653 },
@@ -10126,7 +10096,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-02 (07:01 - 07:20) | IN_TRAIN | 10500 m
   {
     id: "trip-2023-11-02-8328-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216158, lng: 19.14814 },
       { lat: 50.245148, lng: 19.12811 },
@@ -10139,7 +10109,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-02 (16:42 - 17:03) | IN_TRAIN | 10603 m
   {
     id: "trip-2023-11-02-8331-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257188, lng: 19.017872 },
       { lat: 50.256687, lng: 19.062276 },
@@ -10152,7 +10122,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-03 (06:58 - 07:22) | IN_TRAIN | 10508 m
   {
     id: "trip-2023-11-03-8333-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216527, lng: 19.148232 },
       { lat: 50.212142, lng: 19.149297 },
@@ -10170,7 +10140,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-03 (16:37 - 17:00) | IN_TRAIN | 10365 m
   {
     id: "trip-2023-11-03-8337-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257188, lng: 19.017871 },
       { lat: 50.256, lng: 19.031845 },
@@ -10183,7 +10153,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-07 (07:01 - 07:26) | IN_TRAIN | 11953 m
   {
     id: "trip-2023-11-07-8343-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213417, lng: 19.147699 },
       { lat: 50.229702, lng: 19.146204 },
@@ -10200,7 +10170,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-08 (09:09 - 09:25) | IN_TRAIN | 8462 m
   {
     id: "trip-2023-11-08-8348-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213417, lng: 19.147699 },
       { lat: 50.23306, lng: 19.146791 },
@@ -10215,7 +10185,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-08 (15:44 - 16:04) | IN_TRAIN | 8173 m
   {
     id: "trip-2023-11-08-8351-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257134, lng: 19.056415 },
       { lat: 50.258457, lng: 19.091722 },
@@ -10231,7 +10201,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-10 (07:01 - 07:20) | IN_TRAIN | 10834 m
   {
     id: "trip-2023-11-10-8353-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212997, lng: 19.148367 },
       { lat: 50.243099, lng: 19.138164 },
@@ -10244,7 +10214,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-10 (15:40 - 16:01) | IN_TRAIN | 10615 m
   {
     id: "trip-2023-11-10-8356-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017946 },
       { lat: 50.25913, lng: 19.071487 },
@@ -10259,7 +10229,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-14 (07:16 - 07:40) | IN_TRAIN | 12169 m
   {
     id: "trip-2023-11-14-8362-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213597, lng: 19.146629 },
       { lat: 50.23352, lng: 19.143401 },
@@ -10275,7 +10245,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-14 (16:45 - 17:04) | IN_TRAIN | 10468 m
   {
     id: "trip-2023-11-14-8365-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257176, lng: 19.01795 },
       { lat: 50.25913, lng: 19.071487 },
@@ -10292,7 +10262,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-15 (07:24 - 07:40) | IN_TRAIN | 10764 m
   {
     id: "trip-2023-11-15-8368-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.220963, lng: 19.147473 },
       { lat: 50.246271, lng: 19.127403 },
@@ -10308,7 +10278,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-15 (16:42 - 17:05) | IN_TRAIN | 10585 m
   {
     id: "trip-2023-11-15-8371-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257187, lng: 19.017943 },
       { lat: 50.258806, lng: 19.081253 },
@@ -10322,7 +10292,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-17 (07:16 - 07:42) | IN_TRAIN | 10641 m
   {
     id: "trip-2023-11-17-8373-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213569, lng: 19.146807 },
       { lat: 50.23614, lng: 19.141751 },
@@ -10339,7 +10309,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-17 (16:38 - 17:04) | IN_TRAIN | 10764 m
   {
     id: "trip-2023-11-17-8376-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25702, lng: 19.017195 },
       { lat: 50.257152, lng: 19.020158 },
@@ -10356,7 +10326,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-21 (07:25 - 07:40) | IN_TRAIN | 10636 m
   {
     id: "trip-2023-11-21-8380-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21361, lng: 19.147071 },
       { lat: 50.257989, lng: 19.048706 },
@@ -10368,7 +10338,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-21 (17:36 - 18:00) | IN_TRAIN | 10772 m
   {
     id: "trip-2023-11-21-8385-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.257373, lng: 19.056265 },
@@ -10386,7 +10356,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-24 (07:15 - 07:32) | IN_TRAIN | 10285 m
   {
     id: "trip-2023-11-24-8390-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215278, lng: 19.146975 },
       { lat: 50.236064, lng: 19.142197 },
@@ -10399,7 +10369,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-24 (16:42 - 17:07) | IN_TRAIN | 12168 m
   {
     id: "trip-2023-11-24-8393-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257267, lng: 19.017238 },
       { lat: 50.257795, lng: 19.06755 },
@@ -10417,7 +10387,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-11-28 (16:37 - 17:05) | IN_TRAIN | 11882 m
   {
     id: "trip-2023-11-28-8400-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257059, lng: 19.017102 },
       { lat: 50.257152, lng: 19.020158 },
@@ -10433,7 +10403,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-01 (07:17 - 07:43) | IN_TRAIN | 10637 m
   {
     id: "trip-2023-12-01-8404-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213824, lng: 19.146977 },
       { lat: 50.227235, lng: 19.146961 },
@@ -10452,7 +10422,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-01 (16:45 - 17:05) | IN_TRAIN | 12167 m
   {
     id: "trip-2023-12-01-8407-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257295, lng: 19.017382 },
       { lat: 50.257146, lng: 19.057603 },
@@ -10469,7 +10439,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-05 (07:13 - 07:33) | IN_TRAIN | 11945 m
   {
     id: "trip-2023-12-05-8416-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215006, lng: 19.148092 },
       { lat: 50.231077, lng: 19.146582 },
@@ -10483,7 +10453,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-08 (07:20 - 07:39) | IN_TRAIN | 10389 m
   {
     id: "trip-2023-12-08-8422-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.214755, lng: 19.146486 },
       { lat: 50.242801, lng: 19.137953 },
@@ -10495,7 +10465,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-08 (16:37 - 16:53) | IN_TRAIN | 9258 m
   {
     id: "trip-2023-12-08-8425-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257189, lng: 19.017931 },
       { lat: 50.257378, lng: 19.056954 },
@@ -10508,7 +10478,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-13 (07:03 - 07:26) | IN_TRAIN | 11933 m
   {
     id: "trip-2023-12-13-8429-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213004, lng: 19.148381 },
       { lat: 50.228732, lng: 19.146018 },
@@ -10522,7 +10492,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-13 (16:53 - 17:15) | IN_TRAIN | 9909 m
   {
     id: "trip-2023-12-13-8433-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256388, lng: 19.023714 },
       { lat: 50.258955, lng: 19.050883 },
@@ -10540,7 +10510,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-19 (06:52 - 07:21) | IN_TRAIN | 11882 m
   {
     id: "trip-2023-12-19-8437-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217147, lng: 19.148658 },
       { lat: 50.217052, lng: 19.148482 },
@@ -10558,7 +10528,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-19 (17:28 - 17:51) | IN_TRAIN | 11075 m
   {
     id: "trip-2023-12-19-8440-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257018, lng: 19.017143 },
       { lat: 50.25829, lng: 19.057276 },
@@ -10574,7 +10544,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-22 (07:00 - 07:18) | IN_TRAIN | 11654 m
   {
     id: "trip-2023-12-22-8442-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.213049, lng: 19.145941 },
       { lat: 50.220734, lng: 19.147869 },
@@ -10589,7 +10559,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2023-12-22 (16:41 - 17:01) | IN_TRAIN | 10520 m
   {
     id: "trip-2023-12-22-8445-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25671, lng: 19.016854 },
       { lat: 50.25824, lng: 19.068863 },
@@ -10605,7 +10575,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-03 (07:01 - 07:17) | IN_TRAIN | 10745 m
   {
     id: "trip-2024-01-03-8448-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21302, lng: 19.148383 },
       { lat: 50.240929, lng: 19.139132 },
@@ -10618,7 +10588,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-03 (16:43 - 17:01) | IN_TRAIN | 11909 m
   {
     id: "trip-2024-01-03-8451-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017943 },
       { lat: 50.257449, lng: 19.055819 },
@@ -10631,7 +10601,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-05 (07:00 - 07:16) | IN_TRAIN | 11702 m
   {
     id: "trip-2024-01-05-8454-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215151, lng: 19.148044 },
       { lat: 50.23704, lng: 19.143374 },
@@ -10644,7 +10614,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-05 (16:42 - 17:00) | IN_TRAIN | 11851 m
   {
     id: "trip-2024-01-05-8457-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25667, lng: 19.019829 },
       { lat: 50.255585, lng: 19.02945 },
@@ -10659,7 +10629,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-10 (15:51 - 16:08) | IN_TRAIN | 9124 m
   {
     id: "trip-2024-01-10-8470-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25727, lng: 19.056257 },
       { lat: 50.257605, lng: 19.052931 },
@@ -10672,7 +10642,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-11 (07:09 - 07:19) | IN_TRAIN | 9752 m
   {
     id: "trip-2024-01-11-8473-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.22898, lng: 19.147007 },
       { lat: 50.259532, lng: 19.093251 },
@@ -10685,7 +10655,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-11 (17:32 - 17:49) | IN_TRAIN | 11540 m
   {
     id: "trip-2024-01-11-8476-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257197, lng: 19.017951 },
       { lat: 50.257233, lng: 19.056043 },
@@ -10698,7 +10668,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-12 (16:55 - 17:15) | IN_TRAIN | 11784 m
   {
     id: "trip-2024-01-12-8481-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256986, lng: 19.01713 },
       { lat: 50.256985, lng: 19.017128 },
@@ -10713,7 +10683,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-19 (16:38 - 17:04) | IN_TRAIN | 10760 m
   {
     id: "trip-2024-01-19-8490-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257199, lng: 19.017913 },
       { lat: 50.256766, lng: 19.026377 },
@@ -10729,7 +10699,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-26 (07:01 - 07:20) | IN_TRAIN | 11168 m
   {
     id: "trip-2024-01-26-8495-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215177, lng: 19.147978 },
       { lat: 50.233, lng: 19.142534 },
@@ -10744,7 +10714,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-26 (16:37 - 17:01) | IN_TRAIN | 10231 m
   {
     id: "trip-2024-01-26-8498-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257005, lng: 19.019057 },
       { lat: 50.258148, lng: 19.055109 },
@@ -10757,7 +10727,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-30 (06:54 - 07:19) | IN_TRAIN | 11795 m
   {
     id: "trip-2024-01-30-8503-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215159, lng: 19.147987 },
       { lat: 50.213576, lng: 19.144813 },
@@ -10773,7 +10743,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-01-30 (16:45 - 17:04) | IN_TRAIN | 10704 m
   {
     id: "trip-2024-01-30-8506-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257211, lng: 19.017969 },
       { lat: 50.257243, lng: 19.056434 },
@@ -10789,7 +10759,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-05 (07:00 - 07:18) | IN_TRAIN | 12061 m
   {
     id: "trip-2024-02-05-8515-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.212745, lng: 19.147724 },
       { lat: 50.235038, lng: 19.14335 },
@@ -10805,7 +10775,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-05 (16:45 - 17:09) | IN_TRAIN | 10905 m
   {
     id: "trip-2024-02-05-8518-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257165, lng: 19.017101 },
       { lat: 50.257392, lng: 19.048286 },
@@ -10821,7 +10791,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-06 (07:01 - 07:22) | IN_TRAIN | 10515 m
   {
     id: "trip-2024-02-06-8520-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.21529, lng: 19.148047 },
       { lat: 50.238502, lng: 19.140502 },
@@ -10836,7 +10806,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-06 (16:54 - 17:16) | IN_TRAIN | 12070 m
   {
     id: "trip-2024-02-06-8523-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25819, lng: 19.014717 },
       { lat: 50.256988, lng: 19.017159 },
@@ -10851,7 +10821,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-13 (07:33 - 07:44) | IN_TRAIN | 5274 m
   {
     id: "trip-2024-02-13-8532-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.259219, lng: 19.092397 },
       { lat: 50.256647, lng: 19.078235 },
@@ -10863,7 +10833,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-13 (19:31 - 19:54) | IN_TRAIN | 12717 m
   {
     id: "trip-2024-02-13-8540-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257229, lng: 19.017902 },
       { lat: 50.256009, lng: 19.071333 },
@@ -10877,7 +10847,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-14 (06:53 - 07:16) | IN_TRAIN | 12495 m
   {
     id: "trip-2024-02-14-8542-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216844, lng: 19.148426 },
       { lat: 50.217025, lng: 19.14848 },
@@ -10895,7 +10865,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-14 (16:41 - 17:00) | IN_TRAIN | 12423 m
   {
     id: "trip-2024-02-14-8547-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257497, lng: 19.017715 },
       { lat: 50.257066, lng: 19.060044 },
@@ -10912,7 +10882,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-15 (16:38 - 17:01) | IN_TRAIN | 10669 m
   {
     id: "trip-2024-02-15-8553-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256538, lng: 19.037727 },
       { lat: 50.257204, lng: 19.01789 },
@@ -10926,7 +10896,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-02-16 (06:59 - 07:18) | IN_TRAIN | 10045 m
   {
     id: "trip-2024-02-16-8554-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.237903, lng: 19.141624 },
       { lat: 50.217098, lng: 19.148499 },
@@ -10942,7 +10912,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-05 (06:55 - 07:15) | IN_TRAIN | 11859 m
   {
     id: "trip-2024-03-05-8592-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.215001, lng: 19.147712 },
       { lat: 50.237111, lng: 19.141936 },
@@ -10956,7 +10926,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-05 (16:44 - 17:06) | IN_TRAIN | 12860 m
   {
     id: "trip-2024-03-05-8595-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257605, lng: 19.017098 },
       { lat: 50.2572, lng: 19.017859 },
@@ -10973,7 +10943,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-13 (06:54 - 07:19) | IN_TRAIN | 12471 m
   {
     id: "trip-2024-03-13-8599-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.216596, lng: 19.148372 },
       { lat: 50.21291, lng: 19.142844 },
@@ -10988,7 +10958,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-13 (17:28 - 17:50) | IN_TRAIN | 12535 m
   {
     id: "trip-2024-03-13-8602-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.25719, lng: 19.017858 },
       { lat: 50.256384, lng: 19.030602 },
@@ -11003,7 +10973,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-27 (06:53 - 07:21) | IN_TRAIN | 12648 m
   {
     id: "trip-2024-03-27-8609-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.217081, lng: 19.148555 },
       { lat: 50.213907, lng: 19.148886 },
@@ -11020,7 +10990,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-03-27 (16:35 - 16:57) | IN_TRAIN | 11875 m
   {
     id: "trip-2024-03-27-8612-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.256741, lng: 19.027206 },
       { lat: 50.257306, lng: 19.017152 },
@@ -11037,7 +11007,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-05-07 (17:32 - 17:49) | IN_TRAIN | 12413 m
   {
     id: "trip-2024-05-07-8647-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257188, lng: 19.017869 },
       { lat: 50.257259, lng: 19.044473 },
@@ -11052,7 +11022,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-09-25 (11:10 - 13:29) | IN_TRAIN | 57940 m
   {
     id: "trip-2024-09-25-8719-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 7.287445, lng: 80.629743 },
       { lat: 7.28911, lng: 80.631286 },
@@ -11116,7 +11086,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-09-25 (13:45 - 17:23) | IN_TRAIN | 90044 m
   {
     id: "trip-2024-09-25-8720-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 6.893351, lng: 80.598115 },
       { lat: 6.9046, lng: 80.605896 },
@@ -11213,7 +11183,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-01 (12:50 - 13:32) | IN_TRAIN | 26117 m
   {
     id: "trip-2024-10-01-8743-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 6.041494, lng: 80.736954 },
       { lat: 6.039147, lng: 80.736063 },
@@ -11231,7 +11201,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-01 (13:37 - 14:27) | IN_TRAIN | 39700 m
   {
     id: "trip-2024-10-01-8744-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 5.951888, lng: 80.544114 },
       { lat: 5.951901, lng: 80.544115 },
@@ -11252,7 +11222,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-03 (10:05 - 10:27) | IN_TRAIN | 9440 m
   {
     id: "trip-2024-10-03-8752-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 5.998515, lng: 80.280542 },
       { lat: 6.000041, lng: 80.268541 },
@@ -11267,7 +11237,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-03 (10:38 - 13:26) | IN_TRAIN | 112492 m
   {
     id: "trip-2024-10-03-8753-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 6.036267, lng: 80.214219 },
       { lat: 6.037252, lng: 80.214476 },
@@ -11325,7 +11295,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-05 (10:24 - 10:48) | IN_SUBWAY | 10877 m
   {
     id: "trip-2024-10-05-8764-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.249768, lng: 55.339556 },
       { lat: 25.24957, lng: 55.340026 },
@@ -11342,7 +11312,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-05 (12:23 - 12:37) | IN_TRAIN | 11407 m
   {
     id: "trip-2024-10-05-8768-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.201241, lng: 55.26924 },
       { lat: 25.201009, lng: 55.268473 },
@@ -11357,7 +11327,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-05 (13:27 - 13:35) | IN_SUBWAY | 5176 m
   {
     id: "trip-2024-10-05-8771-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.121206, lng: 55.200417 },
       { lat: 25.11775, lng: 55.194336 },
@@ -11369,7 +11339,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2024-10-05 (13:42 - 14:31) | IN_SUBWAY | 30909 m
   {
     id: "trip-2024-10-05-8772-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.09214, lng: 55.161856 },
       { lat: 25.094174, lng: 55.162937 },
@@ -11399,7 +11369,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-02-28 (08:36 - 09:27) | IN_TRAIN | 65713 m
   {
     id: "trip-2025-02-28-8812-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.237776, lng: 19.142524 },
       { lat: 50.229717, lng: 19.151492 },
@@ -11420,7 +11390,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-02-28 (10:35 - 10:56) | IN_TRAIN | 11972 m
   {
     id: "trip-2025-02-28-8813-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.066584, lng: 19.948107 },
       { lat: 50.083154, lng: 19.918936 },
@@ -11433,7 +11403,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-03-07 (14:17 - 14:37) | IN_TRAIN | 11011 m
   {
     id: "trip-2025-03-07-8819-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.066025, lng: 19.808584 },
       { lat: 50.083882, lng: 19.852899 },
@@ -11445,7 +11415,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-03-07 (16:22 - 17:38) | IN_TRAIN | 64354 m
   {
     id: "trip-2025-03-07-8820-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.06966, lng: 19.947232 },
       { lat: 50.081981, lng: 19.936746 },
@@ -11462,7 +11432,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-09-22 (05:29 - 07:07) | IN_TRAIN | 116578 m
   {
     id: "trip-2025-09-22-8896-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257495, lng: 19.015879 },
       { lat: 50.276744, lng: 18.949125 },
@@ -11495,7 +11465,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-09-22 (07:23 - 10:16) | IN_TRAIN | 274141 m
   {
     id: "trip-2025-09-22-8897-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.899829, lng: 18.357581 },
       { lat: 49.851573, lng: 18.266314 },
@@ -11543,7 +11513,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-09-22 (12:19 - 12:26) | IN_TRAIN | 1355 m
   {
     id: "trip-2025-09-22-8901-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.186068, lng: 16.375499 },
       { lat: 48.196064, lng: 16.38595 },
@@ -11552,7 +11522,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-09-22 (12:29 - 12:49) | IN_TRAIN | 16324 m
   {
     id: "trip-2025-09-22-8902-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.195967, lng: 16.385987 },
       { lat: 48.156144, lng: 16.424848 },
@@ -11563,7 +11533,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-04 (18:15 - 18:48) | IN_TRAIN | 53289 m
   {
     id: "trip-2025-10-04-8954-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 2.744835, lng: 101.685075 },
       { lat: 2.754839, lng: 101.704508 },
@@ -11585,7 +11555,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-05 (11:11 - 11:43) | IN_TRAIN | 14558 m
   {
     id: "trip-2025-10-05-8960-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 3.134539, lng: 101.686074 },
       { lat: 3.156844, lng: 101.701214 },
@@ -11602,7 +11572,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-05 (13:25 - 13:54) | IN_TRAIN | 13321 m
   {
     id: "trip-2025-10-05-8962-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 3.237999, lng: 101.681298 },
       { lat: 3.206219, lng: 101.673864 },
@@ -11618,7 +11588,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-05 (14:28 - 14:40) | IN_TRAIN | 6145 m
   {
     id: "trip-2025-10-05-8963-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 3.134687, lng: 101.686776 },
       { lat: 3.137341, lng: 101.69565 },
@@ -11631,7 +11601,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-06 (06:08 - 06:37) | IN_TRAIN | 6176 m
   {
     id: "trip-2025-10-06-8971-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 3.159402, lng: 101.698921 },
       { lat: 3.156861, lng: 101.700668 },
@@ -11651,7 +11621,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-06 (07:00 - 07:28) | IN_TRAIN | 47532 m
   {
     id: "trip-2025-10-06-8973-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 3.133819, lng: 101.687152 },
       { lat: 3.08467, lng: 101.71875 },
@@ -11668,7 +11638,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-06 (15:49 - 16:05) | IN_SUBWAY | 16652 m
   {
     id: "trip-2025-10-06-8978-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.283074, lng: 51.525871 },
       { lat: 25.290336, lng: 51.520602 },
@@ -11682,7 +11652,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-06 (19:24 - 19:40) | IN_SUBWAY | 12487 m
   {
     id: "trip-2025-10-06-8983-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.371, lng: 51.524954 },
       { lat: 25.350008, lng: 51.52403 },
@@ -11696,7 +11666,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-06 (20:08 - 20:15) | IN_SUBWAY | 4652 m
   {
     id: "trip-2025-10-06-8984-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 25.283084, lng: 51.526337 },
       { lat: 25.286643, lng: 51.536355 },
@@ -11707,7 +11677,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-07 (14:49 - 15:12) | IN_TRAIN | 17587 m
   {
     id: "trip-2025-10-07-8987-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.120597, lng: 16.563733 },
       { lat: 48.124471, lng: 16.557765 },
@@ -11720,7 +11690,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-07 (18:11 - 21:40) | IN_TRAIN | 265147 m
   {
     id: "trip-2025-10-07-8988-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.18488, lng: 16.37956 },
       { lat: 48.177799, lng: 16.392011 },
@@ -11759,7 +11729,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2025-10-07 (21:48 - 23:21) | IN_TRAIN | 115207 m
   {
     id: "trip-2025-10-07-8989-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.900797, lng: 18.359048 },
       { lat: 49.908324, lng: 18.333509 },
@@ -11788,7 +11758,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-10 (17:51 - 22:39) | IN_TRAIN | 563909 m
   {
     id: "trip-2026-04-10-9056-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257455, lng: 19.018374 },
       { lat: 50.256146, lng: 19.069389 },
@@ -11850,7 +11820,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-11 (08:03 - 08:24) | IN_TRAIN | 17693 m
   {
     id: "trip-2026-04-11-9059-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.03723, lng: 19.032983 },
       { lat: 54.047071, lng: 19.024772 },
@@ -11864,7 +11834,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-11 (08:35 - 09:11) | IN_TRAIN | 23311 m
   {
     id: "trip-2026-04-11-9060-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.10162, lng: 18.786135 },
       { lat: 54.097656, lng: 18.790013 },
@@ -11884,7 +11854,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-11 (14:39 - 15:04) | IN_TRAIN | 23483 m
   {
     id: "trip-2026-04-11-9062-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 53.977657, lng: 18.524098 },
       { lat: 53.976858, lng: 18.526639 },
@@ -11902,7 +11872,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-11 (15:45 - 16:04) | IN_TRAIN | 16350 m
   {
     id: "trip-2026-04-11-9064-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.096767, lng: 18.790247 },
       { lat: 54.097492, lng: 18.789009 },
@@ -11916,7 +11886,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (08:08 - 08:25) | IN_TRAIN | 16934 m
   {
     id: "trip-2026-04-12-9069-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.047366, lng: 19.02431 },
       { lat: 54.072328, lng: 18.971746 },
@@ -11927,7 +11897,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (08:40 - 09:11) | IN_TRAIN | 23181 m
   {
     id: "trip-2026-04-12-9070-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.099303, lng: 18.789198 },
       { lat: 54.087583, lng: 18.716525 },
@@ -11941,7 +11911,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (12:11 - 12:34) | IN_TRAIN | 23188 m
   {
     id: "trip-2026-04-12-9074-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 53.976851, lng: 18.526658 },
       { lat: 54.006911, lng: 18.609845 },
@@ -11954,7 +11924,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (14:42 - 17:19) | IN_TRAIN | 276294 m
   {
     id: "trip-2026-04-12-9077-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 54.096391, lng: 18.789988 },
       { lat: 54.090517, lng: 18.792916 },
@@ -11999,7 +11969,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (17:33 - 19:03) | IN_TRAIN | 162151 m
   {
     id: "trip-2026-04-12-9078-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 52.401468, lng: 16.91084 },
       { lat: 52.389738, lng: 16.906532 },
@@ -12027,7 +11997,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (19:21 - 20:08) | IN_TRAIN | 81304 m
   {
     id: "trip-2026-04-12-9079-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 51.097897, lng: 17.037769 },
       { lat: 51.097428, lng: 17.042189 },
@@ -12046,7 +12016,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-04-12 (21:13 - 22:38) | IN_TRAIN | 103197 m
   {
     id: "trip-2026-04-12-9080-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.66107, lng: 17.927636 },
       { lat: 50.636752, lng: 17.952191 },
@@ -12073,7 +12043,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-08-30 (08:59 - 10:49) | IN_TRAIN | 88939 m
   {
     id: "trip-2026-08-30-9205-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.257404, lng: 19.033455 },
       { lat: 50.259143, lng: 19.023054 },
@@ -12110,7 +12080,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-08-30 (17:17 - 17:30) | IN_TRAIN | 9379 m
   {
     id: "trip-2026-08-30-9209-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.751249, lng: 18.637051 },
       { lat: 49.747875, lng: 18.663948 },
@@ -12122,7 +12092,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-08-30 (17:43 - 19:28) | IN_TRAIN | 72170 m
   {
     id: "trip-2026-08-30-9210-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.746755, lng: 18.749271 },
       { lat: 49.798669, lng: 18.801016 },
@@ -12150,7 +12120,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-26 (09:05 - 09:56) | IN_TRAIN | 64899 m
   {
     id: "trip-2026-09-26-9220-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.236934, lng: 19.14114 },
       { lat: 50.255501, lng: 19.241655 },
@@ -12168,7 +12138,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-26 (10:36 - 10:59) | IN_TRAIN | 11923 m
   {
     id: "trip-2026-09-26-9221-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 50.069577, lng: 19.946771 },
       { lat: 50.083392, lng: 19.917598 },
@@ -12180,7 +12150,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-26 (18:44 - 19:04) | IN_SUBWAY | 6546 m
   {
     id: "trip-2026-09-26-9226-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.435792, lng: -3.64252 },
       { lat: 40.431156, lng: -3.663433 },
@@ -12192,7 +12162,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-26 (22:03 - 22:08) | IN_SUBWAY | 2307 m
   {
     id: "trip-2026-09-26-9228-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.420406, lng: -3.686371 },
       { lat: 40.422465, lng: -3.680538 },
@@ -12204,7 +12174,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-26 (22:15 - 22:21) | IN_SUBWAY | 3265 m
   {
     id: "trip-2026-09-26-9229-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.431666, lng: -3.664153 },
       { lat: 40.433226, lng: -3.648225 },
@@ -12215,7 +12185,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-27 (10:55 - 11:24) | IN_SUBWAY | 7091 m
   {
     id: "trip-2026-09-27-9232-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.435787, lng: -3.642531 },
       { lat: 40.431156, lng: -3.663433 },
@@ -12228,7 +12198,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-27 (15:28 - 15:34) | IN_SUBWAY | 2276 m
   {
     id: "trip-2026-09-27-9239-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.42041, lng: -3.686269 },
       { lat: 40.428104, lng: -3.669454 },
@@ -12238,7 +12208,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-09-27 (15:40 - 15:54) | IN_SUBWAY | 2030 m
   {
     id: "trip-2026-09-27-9240-in_subway",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 40.43175, lng: -3.664262 },
       { lat: 40.433226, lng: -3.648225 },
@@ -12249,7 +12219,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-10-10 (15:10 - 15:34) | IN_TRAIN | 14156 m
   {
     id: "trip-2026-10-10-9294-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.120232, lng: 16.564809 },
       { lat: 48.121536, lng: 16.561574 },
@@ -12262,7 +12232,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-10-10 (18:14 - 19:02) | IN_TRAIN | 86343 m
   {
     id: "trip-2026-10-10-9297-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.184277, lng: 16.379205 },
       { lat: 48.178463, lng: 16.426172 },
@@ -12281,7 +12251,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-10-10 (19:24 - 21:44) | IN_TRAIN | 180478 m
   {
     id: "trip-2026-10-10-9298-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 48.754097, lng: 16.892845 },
       { lat: 48.778834, lng: 16.920467 },
@@ -12304,7 +12274,7 @@ export const trainPoints: RoutePoint[] = [
   // Data: 2026-10-10 (21:58 - 23:42) | IN_TRAIN | 97244 m
   {
     id: "trip-2026-10-10-9299-in_train",
-    typ: "l",
+    typ: "c",
     path: [
       { lat: 49.900858, lng: 18.359071 },
       { lat: 49.922258, lng: 18.325955 },

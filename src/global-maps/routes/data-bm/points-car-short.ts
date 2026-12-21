@@ -6275,17 +6275,7 @@ export const carShortPoints: RoutePoint[] = [
       { lat: 50.246836, lng: 19.116557 },
     ],
   },
-  // Data: 2018-11-21 (19:23 - 19:34) | IN_PASSENGER_VEHICLE | 2374 m
-  {
-    id: "trip-2018-11-21-606-in_passenger_vehicle",
-    path: [
-      { lat: 50.222249, lng: 19.159803 },
-      { lat: 50.222535, lng: 19.15378 },
-      { lat: 50.215427, lng: 19.158071 },
-      { lat: 50.206423, lng: 19.158421 },
-      { lat: 50.205603, lng: 19.15838 },
-    ],
-  },
+ 
   // Data: 2018-11-24 (16:42 - 17:00) | IN_PASSENGER_VEHICLE | 8836 m
   {
     id: "trip-2018-11-24-607-in_passenger_vehicle",

@@ -303,7 +303,6 @@ export const citiesMap: Point[] = [
   { lat: 37.505391, lng: 15.082321, cap: "Katania", typ: "l" },
   { lat: 45.468724, lng: 9.184938, cap: "Mediolan", typ: "c" },
   { lat: 37.618101, lng: 15.023126, cap: "Nicolosi", typ: "n" },
-  { lat: 46.171028, lng: 9.869409, cap: "Sondrio" },
   { lat: 37.851635, lng: 15.285893, cap: "Taormina" },
   { lat: 46.216257, lng: 10.170551, cap: "Tirano", typ: "n" },
   { lat: 43.792477, lng: 7.609777, cap: "Ventimiglia" },
@@ -604,7 +603,6 @@ export const citiesMap: Point[] = [
   { lat: 46.8508, lng: 9.532, cap: "Chur" },
   { lat: 47.3769, lng: 8.5417, cap: "Zurych", typ: "l" },
   { lat: 46.4908, lng: 9.8355, cap: "St. Moritz", typ: "n" },
-  { lat: 46.4926, lng: 9.9032, cap: "Pontresina", typ: "n" },
 
   // TUNISIA
   { lat: 35.8256, lng: 10.6084, cap: "Susa", typ: "l" },
@@ -712,27 +710,28 @@ export const accommodations: Point[] = [
 ];
 
 export const airports: Point[] = [
-  { lat: 50.475412, lng: 19.081145, cap: "KTW" },
-  { lat: 32.697667, lng: -16.774107, cap: "FNC" },
-  { lat: 37.466681, lng: 15.064284, cap: "CTA" },
+  { lat: 50.470894, lng: 19.072875, cap: "KTW" },
+  { lat: 32.693349, lng: -16.77571, cap: "FNC" },
+  { lat: 37.470653, lng: 15.066658, cap: "CTA" },
   { lat: 25.256664, lng: 55.368307, cap: "DXB" },
-  { lat: 7.180399, lng: 79.884249, cap: "CMB" },
-  { lat: 25.271518, lng: 51.600731, cap: "DOH" },
-  { lat: 48.118233, lng: 16.566228, cap: "VIE" },
+  { lat: 7.174179, lng: 79.887196, cap: "CMB" },
+  { lat: 25.261301, lng: 51.613522, cap: "DOH" },
+  { lat: 48.12019, lng: 16.561854, cap: "VIE" },
   { lat: 2.743373, lng: 101.701633, cap: "KUL" },
-  { lat: -8.745633, lng: 115.168307, cap: "DPS" },
-  { lat: 40.492736, lng: -3.563839, cap: "MAD" },
-  { lat: 50.08043, lng: 19.788938, cap: "KRK" },
-  { lat: -20.43071, lng: 57.679108, cap: "MRU" },
-  { lat: 21.68543, lng: 39.166107, cap: "JED" },
+  { lat: -8.74226, lng: 115.166363, cap: "DPS" },
+  { lat: 40.491488, lng: -3.590805, cap: "MAD" },
+  { lat: 50.072357, lng: 19.801377, cap: "KRK" },
+  { lat: -20.43164, lng: 57.676934, cap: "MRU" },
+  { lat: 21.666435, lng: 39.171195, cap: "JED" },
   { lat: 43.536767, lng: 16.299004, cap: "SPU" },
   { lat: 35.760141, lng: 10.754125, cap: "MIR" },
   { lat: 36.297465, lng: 32.301315, cap: "GZP" },
   { lat: 27.180332, lng: 33.807341, cap: "HRG" },
-  { lat: 25.555023, lng: 34.590764, cap: "RMF" },
-  { lat: 35.339494, lng: 25.176086, cap: "HER" },
+  { lat: 25.555695, lng: 34.592447, cap: "RMF" },
+  { lat: 35.337019, lng: 25.174028, cap: "HER" },
   { lat: 34.712181, lng: 32.488696, cap: "PFO" },
-  { lat: 59.183896, lng: 10.258797, cap: "TRF" },
+  { lat: 59.179306, lng: 10.254083, cap: "TRF" },
+  { lat: 60.1934, lng: 11.098144, cap: "OSL" },
 ];
 
 export const wordHeritageSites: Point[] = [
