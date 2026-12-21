@@ -1,6 +1,63 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
+
+const simp: RoutePoint[] = [
+  {
+    id: "bus-katowice-leptokaria",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 50.2577, lng: 19.0173 }, // Katowice
+      { lat: 50.0453, lng: 18.6991 }, // Żory (DK81)
+      { lat: 49.8015, lng: 18.7927 }, // Skoczów (S52)
+      { lat: 49.7493, lng: 18.6374 }, // Cieszyn (granica PL/CZ)
+      { lat: 49.6825, lng: 18.3512 }, // Frýdek-Místek (D48)
+      { lat: 49.5938, lng: 17.2509 }, // Olomouc (D35 / D46)
+      { lat: 49.1951, lng: 16.6068 }, // Brno (D1 / D2)
+      { lat: 48.7544, lng: 16.8851 }, // Břeclav (granica CZ/SK)
+      { lat: 48.1486, lng: 17.1077 }, // Bratislava (D2)
+      { lat: 48.0125, lng: 17.1542 }, // Rusovce / Rajka (granica SK/HU)
+      { lat: 47.6875, lng: 17.6504 }, // Győr (M1)
+      { lat: 47.4979, lng: 19.0402 }, // Budapest (obwodnica M0)
+      { lat: 46.9062, lng: 19.6913 }, // Kecskemét (M5)
+      { lat: 46.2531, lng: 20.1414 }, // Szeged (M43)
+      { lat: 46.1667, lng: 20.7333 }, // Nagylak / Nădlac (granica HU/RO)
+      { lat: 46.1866, lng: 21.3123 }, // Arad (A1)
+      { lat: 45.7489, lng: 21.2087 }, // Timișoara (A1 / DN59)
+      { lat: 45.4125, lng: 22.2145 }, // Caransebeș (DN6)
+      { lat: 44.6369, lng: 22.6597 }, // Drobeta-Turnu Severin (DN6 / DN56A)
+      { lat: 43.9912, lng: 22.9345 }, // Calafat / Widin - Most Nowa Europa (granica RO/BG)
+      { lat: 43.4085, lng: 23.2257 }, // Montana (E79)
+      { lat: 43.2102, lng: 23.5528 }, // Wraca (E79)
+      { lat: 42.6977, lng: 23.3219 }, // Sofia (obwodnica / A3 Struma)
+      { lat: 42.0209, lng: 23.0943 }, // Błagojewgrad (E79)
+      { lat: 41.5667, lng: 23.2833 }, // Sandanski (E79)
+      { lat: 41.3833, lng: 23.3612 }, // Kułata / Promachonas (granica BG/GR)
+      { lat: 41.0845, lng: 23.5475 }, // Seres (A25)
+      { lat: 40.6685, lng: 22.9412 }, // Saloniki - obwodnica (A2 / A1)
+      { lat: 40.5215, lng: 22.5985 }, // Aiginio (A1)
+      { lat: 40.2696, lng: 22.5061 }, // Katerini (A1)
+      { lat: 40.1045, lng: 22.5485 }, // Litochoro (A1)
+      { lat: 40.0602, lng: 22.5633 }, // Leptokaria
+    ],
+  },
+  {
+    id: "06-bus2835a-tirano-colico",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 46.2155, lng: 10.1674 }, // Tirano
+      { lat: 46.1752, lng: 10.0841 }, // Tresenda
+      { lat: 46.1687, lng: 9.8712 }, // Sondrio
+      { lat: 46.1524, lng: 9.6985 }, // Ardenno
+      { lat: 46.1342, lng: 9.5718 }, // Morbegno
+      { lat: 46.1421, lng: 9.4582 }, // Delebio
+      { lat: 46.1355, lng: 9.3765 }, // Colico
+    ],
+  },
+];
 
 export const euBussesRoutes: RoutePoint[] = [
+  ...simp,
   {
     id: "trip-2022-09-01-10802-in_tram",
     typ: "n",
@@ -14,20 +71,6 @@ export const euBussesRoutes: RoutePoint[] = [
       { lat: 48.201754, lng: 16.337532 },
       { lat: 48.200195, lng: 16.334798 },
       { lat: 48.199263, lng: 16.332402 },
-    ],
-  },
-
-  {
-    id: "06-bus2835a-tirano-colico",
-    typ: "n",
-    path: [
-      { lat: 46.2155, lng: 10.1674 }, // Tirano
-      { lat: 46.1752, lng: 10.0841 }, // Tresenda
-      { lat: 46.1687, lng: 9.8712 }, // Sondrio
-      { lat: 46.1524, lng: 9.6985 }, // Ardenno
-      { lat: 46.1342, lng: 9.5718 }, // Morbegno
-      { lat: 46.1421, lng: 9.4582 }, // Delebio
-      { lat: 46.1355, lng: 9.3765 }, // Colico
     ],
   },
 

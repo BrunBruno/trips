@@ -25,6 +25,8 @@ export type RoutePoint = {
   path?: RoutePathPoint[];
   /** Opcjonalnie zakodowany string z Google Routes API / Polyline */
   encodedPolyline?: string;
+  /** Gdy true, oznacza uproszczoną trasę (renderowaną w przyciemnionym kolorze) */
+  simp?: true;
 };
 
 export type MapPoint = Point & {
@@ -242,6 +244,43 @@ function MapContent({
     return () => listener.remove();
   }, [map]);
 
+  // Blokowanie przesuwania mapy PPM (zostawia LPM i nie psuje eventu rightclick)
+  useEffect(() => {
+    if (!map) return;
+
+    const mapDiv = map.getDiv();
+
+    const handleMouseDown = (e: MouseEvent) => {
+      if (e.button === 2) {
+        map.setOptions({ draggable: false });
+      }
+    };
+
+    const handleMouseUp = (e: MouseEvent) => {
+      if (e.button === 2) {
+        map.setOptions({ draggable: true });
+      }
+    };
+
+    const handleWindowBlur = () => {
+      map.setOptions({ draggable: true });
+    };
+
+    // capture: true gwarantuje, że wykona się przed wewnętrznym handlerem mapy
+    mapDiv.addEventListener("mousedown", handleMouseDown, { capture: true });
+    window.addEventListener("mouseup", handleMouseUp, { capture: true });
+    window.addEventListener("blur", handleWindowBlur);
+
+    return () => {
+      mapDiv.removeEventListener("mousedown", handleMouseDown, {
+        capture: true,
+      });
+      window.removeEventListener("mouseup", handleMouseUp, { capture: true });
+      window.removeEventListener("blur", handleWindowBlur);
+      map.setOptions({ draggable: true });
+    };
+  }, [map]);
+
   // Dodawanie punktu do listy pod PPM na mapie oraz czyszczenie zaznaczonej trasy na LPM w tło
   useEffect(() => {
     if (!map) return;
@@ -289,17 +328,21 @@ function MapContent({
 
       if (decodedPath.length === 0) return;
 
-      const color = getItemColor(route.typ);
+      const color = route.simp
+        ? getMarkerInnerColor(route.typ)
+        : getItemColor(route.typ);
       const baseWeight = 4;
+      const baseOpacity = route.simp ? 0.3 : 0.85;
+      const baseZIndex = route.simp ? 5 : 10;
       const routeKey = route.id || `route-${routeIndex}`;
 
       const polyline = new google.maps.Polyline({
         path: decodedPath,
         geodesic: true,
         strokeColor: color,
-        strokeOpacity: 0.85,
+        strokeOpacity: baseOpacity,
         strokeWeight: baseWeight,
-        zIndex: 10,
+        zIndex: baseZIndex,
         map,
       });
 
@@ -316,8 +359,8 @@ function MapContent({
         map.getDiv().style.cursor = "";
         polyline.setOptions({
           strokeWeight: baseWeight,
-          strokeOpacity: 0.85,
-          zIndex: 10,
+          strokeOpacity: baseOpacity,
+          zIndex: baseZIndex,
         });
       });
 

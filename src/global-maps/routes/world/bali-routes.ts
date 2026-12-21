@@ -1,6 +1,6 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
 
-export const baliRoutesMap: RoutePoint[] = [
+export const baliRoutes: RoutePoint[] = [
   {
     id: "trip-2025-09-24-16367-in_passenger_vehicle",
     path: [

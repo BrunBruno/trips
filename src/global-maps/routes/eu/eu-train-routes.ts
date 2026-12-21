@@ -1,9 +1,10 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
 
 export const euTrainRoutes: RoutePoint[] = [
   {
     id: "vienna-airport-train",
     typ: "l",
+    simp: true,
     path: [
       { lat: 48.124542, lng: 16.556014 }, // VIE airport
       { lat: 48.132732, lng: 16.535138 },
@@ -134,8 +135,7 @@ export const euTrainRoutes: RoutePoint[] = [
       { lat: 49.900602, lng: 18.358814 },
       { lat: 49.894858, lng: 18.343675 },
       { lat: 49.903401, lng: 18.340415 },
-      { lat: 49.926763, lng: 18.311889 },
-      { lat: 49.940685, lng: 18.303362 }, //
+      { lat: 49.916389, lng: 18.322492 }, // PL-CZ
     ],
   },
 
@@ -172,6 +172,7 @@ export const euTrainRoutes: RoutePoint[] = [
   {
     id: "02-ec168-wien-zurich",
     typ: "l",
+    simp: true,
     path: [
       { lat: 48.1851, lng: 16.3765 }, // Wien Hbf
       { lat: 48.2045, lng: 15.6248 }, // St. Pölten Hbf
@@ -203,6 +204,7 @@ export const euTrainRoutes: RoutePoint[] = [
   {
     id: "03-ic-zurich-chur",
     typ: "l",
+    simp: true,
     path: [
       { lat: 47.0469, lng: 9.4455 }, // Sargans
       { lat: 47.0092, lng: 9.5054 }, // Bad Ragaz
@@ -214,6 +216,7 @@ export const euTrainRoutes: RoutePoint[] = [
   {
     id: "04-re4109-chur-stmoritz",
     typ: "l",
+    simp: true,
     path: [
       { lat: 46.8531, lng: 9.5285 }, // Chur
       { lat: 46.8241, lng: 9.4085 }, // Reichenau-Tamins
@@ -231,6 +234,7 @@ export const euTrainRoutes: RoutePoint[] = [
   {
     id: "05-re1633-stmoritz-tirano",
     typ: "l",
+    simp: true,
     path: [
       { lat: 46.4979, lng: 9.8459 }, // St. Moritz
       { lat: 46.4912, lng: 9.9035 }, // Pontresina
@@ -247,6 +251,7 @@ export const euTrainRoutes: RoutePoint[] = [
   {
     id: "07-re2835-colico-milano",
     typ: "l",
+    simp: true,
     path: [
       { lat: 46.1355, lng: 9.3765 }, // Colico
       { lat: 46.0432, lng: 9.3025 }, // Bellano

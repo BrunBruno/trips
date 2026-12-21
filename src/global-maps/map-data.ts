@@ -1,4 +1,4 @@
-import type { RegionPoint } from "../history/map/RegionMap";
+import type { RegionPoint } from "../map/RegionMap";
 import type { Point } from "../types";
 
 export const countriesAreas: RegionPoint[] = [
@@ -356,13 +356,12 @@ export const citiesMap: Point[] = [
   { lat: 50.043058, lng: 19.188957, cap: "Brzezinka", typ: "n" },
   { lat: 50.263808, lng: 19.444942, cap: "Bukowno" },
   { lat: 49.341444, lng: 20.106134, cap: "Bukowina Tatrzańska", typ: "n" },
-  { lat: 53.123433, lng: 18.012964, cap: "Bydgoszcz", typ: "l" },
   { lat: 49.752562, lng: 19.022065, cap: "Bystra", typ: "n" },
   { lat: 50.348094, lng: 18.912729, cap: "Bytom", typ: "l" },
   { lat: 54.759313, lng: 18.508825, cap: "Chałupy", typ: "n" },
   { lat: 50.099807, lng: 19.248333, cap: "Chełmek", typ: "n" },
   { lat: 50.107323, lng: 19.195316, cap: "Chełm Śląski", typ: "n" },
-  { lat: 54.809244, lng: 18.368982, cap: "Chłapowo", typ: "n" },
+  { lat: 54.803319, lng: 18.373765, cap: "Chłapowo", typ: "n" },
   { lat: 49.367668, lng: 19.817229, cap: "Chochołów", typ: "n" },
   { lat: 53.694003, lng: 17.557114, cap: "Chojnice" },
   { lat: 50.293243, lng: 18.953702, cap: "Chorzów", typ: "l" },
@@ -438,6 +437,7 @@ export const citiesMap: Point[] = [
   { lat: 50.103905, lng: 19.316271, cap: "Libiąż" },
   { lat: 49.4836, lng: 19.6228, cap: "Lipnica Wielka", typ: "n" },
   { lat: 50.038366, lng: 19.767549, cap: "Liszki", typ: "n" },
+  { lat: 52.404097, lng: 19.165857, cap: "Lubień Kujawski", typ: "n" },
   { lat: 50.1517, lng: 18.8439, cap: "Łaziska Górne" },
   { lat: 50.427123, lng: 19.394682, cap: "Łazy", typ: "n" },
   { lat: 54.759317, lng: 17.553737, cap: "Łeba", typ: "n" },
@@ -476,7 +476,6 @@ export const citiesMap: Point[] = [
   { lat: 50.3861, lng: 18.9453, cap: "Piekary Śląskie" },
   { lat: 49.9261, lng: 20.9356, cap: "Pleśna", typ: "n" },
   { lat: 49.8211, lng: 19.2167, cap: "Porąbka", typ: "n" },
-  { lat: 52.4064, lng: 16.9252, cap: "Poznań", typ: "l" },
   { lat: 50.5758, lng: 17.8711, cap: "Prószków", typ: "n" },
   { lat: 50.3789, lng: 19.1244, cap: "Psary", typ: "n" },
   { lat: 49.9781, lng: 18.9422, cap: "Pszczyna" },
@@ -484,7 +483,7 @@ export const citiesMap: Point[] = [
   { lat: 49.5156, lng: 19.5802, cap: "Przyborów", typ: "n" },
   { lat: 50.4669, lng: 19.0789, cap: "Pyrzowice", typ: "n" },
   { lat: 49.9975, lng: 19.2039, cap: "Rajsko", typ: "n" },
-  { lat: 54.8289, lng: 18.3636, cap: "Rozewie", typ: "n" },
+  { lat: 54.819299, lng: 18.34698, cap: "Rozewie", typ: "n" },
   { lat: 49.772146, lng: 20.69782, cap: "Rożnów", typ: "n" },
   { lat: 50.2584, lng: 18.8563, cap: "Ruda Śląska", typ: "l" },
   { lat: 50.102966, lng: 19.568274, cap: "Rudno", typ: "n" },
@@ -512,7 +511,6 @@ export const citiesMap: Point[] = [
   { lat: 50.012141, lng: 20.987589, cap: "Tarnów", typ: "l" },
   { lat: 54.091414, lng: 18.776116, cap: "Tczew" },
   { lat: 50.118268, lng: 19.614469, cap: "Tenczynek", typ: "n" },
-  { lat: 53.014664, lng: 18.600759, cap: "Toruń", typ: "l" },
   { lat: 50.158148, lng: 19.466927, cap: "Trzebinia" },
   { lat: 50.399003, lng: 19.353889, cap: "Trzebyczka", typ: "n" },
   { lat: 49.894738, lng: 21.054986, cap: "Tuchów", typ: "n" },

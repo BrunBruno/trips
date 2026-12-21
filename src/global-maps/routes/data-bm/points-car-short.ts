@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../history/map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
 
 export const carShortPoints: RoutePoint[] = [
   // Data: 2016-03-11 (20:05 - 20:18) | IN_PASSENGER_VEHICLE | 458 m
@@ -3822,101 +3822,7 @@ export const carShortPoints: RoutePoint[] = [
       { lat: 50.257525, lng: 19.017117 },
     ],
   },
-  // Data: 2016-07-31 (10:01 - 10:21) | IN_PASSENGER_VEHICLE | 1478 m
-  {
-    id: "trip-2016-07-31-374-in_passenger_vehicle",
-    path: [
-      { lat: 54.789725, lng: 18.424252 },
-      { lat: 54.789718, lng: 18.424289 },
-      { lat: 54.79403, lng: 18.402436 },
-    ],
-  },
-  // Data: 2016-07-31 (11:01 - 12:01) | IN_PASSENGER_VEHICLE | 3412 m
-  {
-    id: "trip-2016-07-31-375-in_passenger_vehicle",
-    path: [
-      { lat: 54.799796, lng: 18.373175 },
-      { lat: 54.790285, lng: 18.423779 },
-    ],
-  },
-  // Data: 2016-07-31 (12:36 - 13:12) | IN_PASSENGER_VEHICLE | 947 m
-  {
-    id: "trip-2016-07-31-376-in_passenger_vehicle",
-    path: [
-      { lat: 54.790285, lng: 18.423779 },
-      { lat: 54.790003, lng: 18.42317 },
-      { lat: 54.789154, lng: 18.408905 },
-      { lat: 54.789068, lng: 18.409153 },
-    ],
-  },
-  // Data: 2016-08-01 (09:45 - 09:51) | IN_PASSENGER_VEHICLE | 248 m
-  {
-    id: "trip-2016-08-01-377-in_passenger_vehicle",
-    path: [
-      { lat: 54.789657, lng: 18.42416 },
-      { lat: 54.788837, lng: 18.426837 },
-      { lat: 54.789657, lng: 18.42416 },
-      { lat: 54.788765, lng: 18.427724 },
-      { lat: 54.790756, lng: 18.423113 },
-    ],
-  },
-  // Data: 2016-08-01 (13:14 - 13:28) | IN_PASSENGER_VEHICLE | 515 m
-  {
-    id: "trip-2016-08-01-378-in_passenger_vehicle",
-    path: [
-      { lat: 54.789068, lng: 18.409153 },
-      { lat: 54.789138, lng: 18.409267 },
-      { lat: 54.789857, lng: 18.41303 },
-      { lat: 54.789288, lng: 18.409323 },
-      { lat: 54.789212, lng: 18.409454 },
-    ],
-  },
-  // Data: 2016-08-03 (10:47 - 11:27) | IN_PASSENGER_VEHICLE | 4016 m
-  {
-    id: "trip-2016-08-03-379-in_passenger_vehicle",
-    path: [
-      { lat: 54.797831, lng: 18.418445 },
-      { lat: 54.801182, lng: 18.405771 },
-      { lat: 54.79985, lng: 18.424355 },
-      { lat: 54.800931, lng: 18.406265 },
-      { lat: 54.797992, lng: 18.416706 },
-    ],
-  },
-  // Data: 2016-08-03 (15:22 - 15:27) | IN_PASSENGER_VEHICLE | 672 m
-  {
-    id: "trip-2016-08-03-380-in_passenger_vehicle",
-    path: [
-      { lat: 54.789645, lng: 18.413635 },
-      { lat: 54.789604, lng: 18.424123 },
-    ],
-  },
-  // Data: 2016-08-04 (20:45 - 20:46) | IN_PASSENGER_VEHICLE | 192 m
-  {
-    id: "trip-2016-08-04-381-in_passenger_vehicle",
-    path: [
-      { lat: 54.794863, lng: 18.402168 },
-      { lat: 54.793549, lng: 18.404129 },
-      { lat: 54.79367, lng: 18.403888 },
-    ],
-  },
-  // Data: 2016-08-05 (15:37 - 15:42) | IN_PASSENGER_VEHICLE | 643 m
-  {
-    id: "trip-2016-08-05-382-in_passenger_vehicle",
-    path: [
-      { lat: 54.789416, lng: 18.40718 },
-      { lat: 54.793084, lng: 18.400304 },
-    ],
-  },
-  // Data: 2016-08-05 (16:36 - 16:36) | IN_PASSENGER_VEHICLE | 256 m
-  {
-    id: "trip-2016-08-05-383-in_passenger_vehicle",
-    path: [
-      { lat: 54.79773, lng: 18.400858 },
-      { lat: 54.798773, lng: 18.400593 },
-      { lat: 54.79886, lng: 18.400289 },
-      { lat: 54.799883, lng: 18.399428 },
-    ],
-  },
+
   // Data: 2016-08-06 (10:23 - 10:24) | CYCLING | 215 m
   {
     id: "trip-2016-08-06-385-cycling",
@@ -3945,104 +3851,7 @@ export const carShortPoints: RoutePoint[] = [
       { lat: 54.349958, lng: 18.646547 },
     ],
   },
-  // Data: 2016-08-07 -> 2016-08-08 (19:14 - 11:47) | UNKNOWN_ACTIVITY_TYPE | 1506 m
-  {
-    id: "trip-2016-08-07-388-unknown_activity_type",
-    path: [
-      { lat: 54.79112, lng: 18.40107 },
-      { lat: 54.789569, lng: 18.409449 },
-      { lat: 54.789983, lng: 18.424483 },
-    ],
-  },
-  // Data: 2016-08-08 (14:44 - 15:26) | IN_PASSENGER_VEHICLE | 10893 m
-  {
-    id: "trip-2016-08-08-390-in_passenger_vehicle",
-    path: [
-      { lat: 54.681883, lng: 18.71068 },
-      { lat: 54.6805, lng: 18.707319 },
-      { lat: 54.601625, lng: 18.806129 },
-      { lat: 54.600934, lng: 18.806016 },
-    ],
-  },
-  // Data: 2016-08-08 (16:51 - 17:04) | IN_PASSENGER_VEHICLE | 950 m
-  {
-    id: "trip-2016-08-08-391-in_passenger_vehicle",
-    path: [
-      { lat: 54.599976, lng: 18.805852 },
-      { lat: 54.605829, lng: 18.802656 },
-      { lat: 54.607613, lng: 18.799447 },
-      { lat: 54.607646, lng: 18.799517 },
-    ],
-  },
-  // Data: 2016-08-09 (19:31 - 20:24) | IN_PASSENGER_VEHICLE | 2228 m
-  {
-    id: "trip-2016-08-09-394-in_passenger_vehicle",
-    path: [
-      { lat: 54.789068, lng: 18.409153 },
-      { lat: 54.78933, lng: 18.409587 },
-      { lat: 54.790407, lng: 18.405259 },
-      { lat: 54.791999, lng: 18.403196 },
-      { lat: 54.796766, lng: 18.403723 },
-      { lat: 54.789425, lng: 18.408271 },
-      { lat: 54.799242, lng: 18.412408 },
-      { lat: 54.799188, lng: 18.412386 },
-    ],
-  },
-  // Data: 2016-08-10 (13:26 - 13:36) | IN_PASSENGER_VEHICLE | 5912 m
-  {
-    id: "trip-2016-08-10-395-in_passenger_vehicle",
-    path: [
-      { lat: 54.827065, lng: 18.338577 },
-      { lat: 54.827028, lng: 18.337366 },
-      { lat: 54.791158, lng: 18.40598 },
-      { lat: 54.791142, lng: 18.406 },
-    ],
-  },
-  // Data: 2016-08-12 (11:18 - 11:19) | IN_PASSENGER_VEHICLE | 642 m
-  {
-    id: "trip-2016-08-12-396-in_passenger_vehicle",
-    path: [
-      { lat: 54.784294, lng: 18.415267 },
-      { lat: 54.783436, lng: 18.414339 },
-      { lat: 54.782839, lng: 18.410795 },
-    ],
-  },
-  // Data: 2016-08-12 (17:30 - 17:55) | IN_PASSENGER_VEHICLE | 712 m
-  {
-    id: "trip-2016-08-12-397-in_passenger_vehicle",
-    path: [
-      { lat: 54.793919, lng: 18.40191 },
-      { lat: 54.793932, lng: 18.402288 },
-      { lat: 54.789281, lng: 18.409527 },
-      { lat: 54.789068, lng: 18.409153 },
-    ],
-  },
-  // Data: 2016-08-13 (10:22 - 12:22) | IN_PASSENGER_VEHICLE | 266 m
-  {
-    id: "trip-2016-08-13-398-in_passenger_vehicle",
-    path: [
-      { lat: 54.786564, lng: 18.41578 },
-      { lat: 54.789665, lng: 18.424102 },
-    ],
-  },
-  // Data: 2016-08-13 (15:32 - 15:47) | IN_PASSENGER_VEHICLE | 1227 m
-  {
-    id: "trip-2016-08-13-399-in_passenger_vehicle",
-    path: [
-      { lat: 54.779278, lng: 18.412707 },
-      { lat: 54.768572, lng: 18.408053 },
-    ],
-  },
-  // Data: 2016-08-14 (15:57 - 15:59) | IN_PASSENGER_VEHICLE | 1615 m
-  {
-    id: "trip-2016-08-14-400-in_passenger_vehicle",
-    path: [
-      { lat: 54.793919, lng: 18.40191 },
-      { lat: 54.794251, lng: 18.40238 },
-      { lat: 54.79637, lng: 18.403329 },
-      { lat: 54.796449, lng: 18.403387 },
-    ],
-  },
+
   // Data: 2016-08-15 (09:06 - 09:25) | IN_PASSENGER_VEHICLE | 11477 m
   {
     id: "trip-2016-08-15-402-in_passenger_vehicle",
@@ -5951,57 +5760,7 @@ export const carShortPoints: RoutePoint[] = [
       { lat: 50.223814, lng: 19.154849 },
     ],
   },
-  // Data: 2018-10-10 (09:18 - 09:55) | IN_PASSENGER_VEHICLE | 12724 m
-  {
-    id: "trip-2018-10-10-556-in_passenger_vehicle",
-    path: [
-      { lat: 51.184769, lng: 17.029343 },
-      { lat: 51.184808, lng: 17.028941 },
-      { lat: 51.16993, lng: 17.023761 },
-      { lat: 51.166277, lng: 17.027374 },
-      { lat: 51.158785, lng: 17.025838 },
-      { lat: 51.156227, lng: 17.027202 },
-      { lat: 51.159509, lng: 17.007501 },
-      { lat: 51.165945, lng: 17.018455 },
-      { lat: 51.135431, lng: 16.999842 },
-      { lat: 51.135109, lng: 16.995953 },
-      { lat: 51.129092, lng: 16.985999 },
-      { lat: 51.129017, lng: 16.982001 },
-      { lat: 51.126557, lng: 16.980464 },
-      { lat: 51.129092, lng: 16.985999 },
-      { lat: 51.126557, lng: 16.980464 },
-      { lat: 51.121212, lng: 16.986998 },
-      { lat: 51.119826, lng: 16.994031 },
-      { lat: 51.12006, lng: 16.996746 },
-      { lat: 51.121527, lng: 16.991639 },
-      { lat: 51.122547, lng: 16.989314 },
-      { lat: 51.112884, lng: 17.0045 },
-      { lat: 51.113021, lng: 17.011971 },
-      { lat: 51.111908, lng: 17.021774 },
-      { lat: 51.103739, lng: 17.02284 },
-      { lat: 51.100592, lng: 17.023408 },
-      { lat: 51.10016, lng: 17.026652 },
-      { lat: 51.09786, lng: 17.026249 },
-      { lat: 51.090527, lng: 16.99236 },
-      { lat: 51.093553, lng: 17.020414 },
-      { lat: 51.095065, lng: 17.018029 },
-      { lat: 51.097425, lng: 17.02247 },
-      { lat: 51.095086, lng: 17.020013 },
-      { lat: 51.097868, lng: 17.021759 },
-      { lat: 51.098077, lng: 17.024853 },
-      { lat: 51.095042, lng: 17.020201 },
-      { lat: 51.095127, lng: 17.018863 },
-    ],
-  },
-  // Data: 2018-10-10 (11:03 - 15:07) | IN_PASSENGER_VEHICLE | 4269 m
-  {
-    id: "trip-2018-10-10-557-in_passenger_vehicle",
-    path: [
-      { lat: 51.094639, lng: 17.019446 },
-      { lat: 51.105816, lng: 17.078616 },
-      { lat: 51.104671, lng: 17.078472 },
-    ],
-  },
+ 
   // Data: 2018-10-11 (16:26 - 16:36) | IN_PASSENGER_VEHICLE | 3583 m
   {
     id: "trip-2018-10-11-560-in_passenger_vehicle",

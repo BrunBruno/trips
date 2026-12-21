@@ -19,13 +19,13 @@ CAR_LONG_DISTANCE_METERS = 20000 # Próg podziału tras samochodowych (20 km)
 # Aktywne są tylko trasy samochodowe (podzielone na krótkie i długie).
 # Pozostałe typy są zakomentowane, żeby nie nadpisywać/tworzyć innych plików.
 OUTPUT_CONFIG: Dict[str, Tuple[str, str]] = {
-    "car_short": ("points-car-short.ts", "carShortPoints"),
-    "car_long": ("points-car-long.ts", "carLongPoints"),
-    # "l": ("points-train.ts", "trainPoints"),
-    # "n": ("points-bus.ts", "busPoints"),
-    # "d": ("points-ferry.ts", "ferryPoints"),
-    # "c": ("points-flight.ts", "flightPoints"),
-    # "w": ("points-walk.ts", "walkPoints"),
+    # "car_short": ("points-car-short.ts", "carShortPoints"),
+    # "car_long": ("points-car-long.ts", "carLongPoints"),
+    "l": ("points-train.ts", "trainPoints"),
+    "n": ("points-bus.ts", "busPoints"),
+    "d": ("points-ferry.ts", "ferryPoints"),
+    "c": ("points-flight.ts", "flightPoints"),
+    "w": ("points-walk.ts", "walkPoints"),
 }
 
 
@@ -163,7 +163,7 @@ def convert_timeline(data: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
 
 def write_ts_file(output_path: Path, export_name: str, routes: List[Dict[str, Any]]) -> None:
     lines: List[str] = [
-        'import type { RoutePoint } from "../../history/map/RoutesMap";',
+        'import type { RoutePoint } from "../../../map/RoutesMap";',
         "",
         f"export const {export_name}: RoutePoint[] = [",
     ]

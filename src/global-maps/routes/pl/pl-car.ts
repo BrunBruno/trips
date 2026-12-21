@@ -1,6 +1,33 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
+
+const simp: RoutePoint[] = [
+  // 3. Samochód: Katowice → Domki Potok (Myczków / Bieszczady)
+  {
+    id: "car-katowice-domki-potok",
+    simp: true,
+    path: [
+      { lat: 50.2577, lng: 19.0173 }, // Katowice
+      { lat: 50.2412, lng: 19.1425 }, // Mysłowice (wjazd na A4)
+      { lat: 50.1445, lng: 19.4445 }, // Chrzanów (A4)
+      { lat: 50.0245, lng: 19.8345 }, // Kraków - obwodnica południowa (A4)
+      { lat: 49.9945, lng: 20.4245 }, // Bochnia (A4)
+      { lat: 50.0345, lng: 20.9845 }, // Tarnów - północ (A4)
+      { lat: 50.0645, lng: 21.4145 }, // Dębica (A4)
+      { lat: 50.0745, lng: 22.0145 }, // Rzeszów - węzeł Wschód (A4)
+      { lat: 50.0545, lng: 22.2445 }, // Łańcut (A4)
+      { lat: 50.0345, lng: 22.4945 }, // Przeworsk (zjazd z A4 w DW835)
+      { lat: 49.8445, lng: 22.4445 }, // Pruchnik / Dubiecko (DW835 / DW884)
+      { lat: 49.6845, lng: 22.3445 }, // Dynów / Przysietnica (DW835)
+      { lat: 49.5612, lng: 22.2056 }, // Sanok (DK28 / DK84)
+      { lat: 49.4712, lng: 22.3285 }, // Lesko (DK84 / DW894)
+      { lat: 49.4445, lng: 22.4245 }, // Hoczew (DW894)
+      { lat: 49.444074, lng: 22.479659 }, // Domki Potok (Myczków)
+    ],
+  },
+];
 
 export const plCarRoutes: RoutePoint[] = [
+  ...simp,
   {
     id: "50.255774,19.03665->50.255135,19.036258",
     path: [

@@ -1,9 +1,10 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/RoutesMap";
 
 export const sriLankaRoutes: RoutePoint[] = [
   {
     id: "trip-2024-10-03-14699-in_train",
     typ: "l",
+    simp: true,
     path: [
       { lat: 5.999086, lng: 80.280411 },
       { lat: 6.028633, lng: 80.244504 },
@@ -52,6 +53,7 @@ export const sriLankaRoutes: RoutePoint[] = [
   {
     id: "trip-2024-10-01-14692-in_train",
     typ: "l",
+    simp: true,
     path: [
       { lat: 6.042492, lng: 80.737563 },
       { lat: 6.000435, lng: 80.723729 },
@@ -83,6 +85,7 @@ export const sriLankaRoutes: RoutePoint[] = [
   {
     id: "trip-2024-09-25-14656-in_train",
     typ: "l",
+    simp: true,
     path: [
       { lat: 6.894909, lng: 80.595655 },
       { lat: 7.289455, lng: 80.632148 },
@@ -139,6 +142,91 @@ export const sriLankaRoutes: RoutePoint[] = [
       { lat: 6.864967, lng: 81.041135 },
       { lat: 6.872373, lng: 81.047002 },
       { lat: 6.874787, lng: 81.046818 },
+    ],
+  },
+
+  {
+    id: "sl-01-cmb-dambulla",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 7.180399, lng: 79.884249 }, // CMB Bandaranaike Airport
+      { lat: 7.2245, lng: 80.0215 }, // Minuwangoda / Veyangoda
+      { lat: 7.3685, lng: 80.2345 }, // Polgahawela (A6)
+      { lat: 7.4818, lng: 80.3609 }, // Kurunegala (A6)
+      { lat: 7.6485, lng: 80.5125 }, // Gokarella (A6)
+      { lat: 7.7685, lng: 80.6045 }, // Galewela (A6)
+      { lat: 7.873614, lng: 80.649984 }, // Dambulla
+      { lat: 7.985997, lng: 80.772929 }, // Thilina Homestay (Sigiriya)
+    ],
+  },
+
+  // 2. Dambulla / Sigiriya → Kandy (24 wrz. 2024 – autobus)
+  {
+    id: "sl-02-dambulla-kandy",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 7.957203, lng: 80.760225 }, // Sigiriya
+      { lat: 7.873614, lng: 80.649984 }, // Dambulla (A9)
+      { lat: 7.7145, lng: 80.6245 }, // Naula (A9)
+      { lat: 7.4675, lng: 80.6234 }, // Matale (A9)
+      { lat: 7.3585, lng: 80.6285 }, // Akurana (A9)
+      { lat: 7.290642, lng: 80.642601 }, // Kandy
+    ],
+  },
+
+  // 4. Ella → Udawalawe (26/27 wrz. 2024 – taxi)
+  {
+    id: "sl-04-ella-udawalawe",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 6.87307, lng: 81.049139 }, // Ella
+      { lat: 6.8345, lng: 81.0465 }, // Wodospad Ravana (A23)
+      { lat: 6.7345, lng: 81.1045 }, // Wellawaya (A23 / A2)
+      { lat: 6.6645, lng: 80.9845 }, // Thanamalwila (A2)
+      { lat: 6.474923, lng: 80.876261 }, // Okolice Parku Narodowego Udawalawe
+      { lat: 6.418512, lng: 80.82251 }, // Udawalawe
+    ],
+  },
+
+  // 5. Udawalawe → Tangalle (27/28 wrz. 2024 – tuktuk)
+  {
+    id: "sl-05-udawalawe-tangalle",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 6.418512, lng: 80.82251 }, // Udawalawe
+      { lat: 6.3245, lng: 80.8545 }, // Embilipitiya (A18)
+      { lat: 6.2145, lng: 80.8485 }, // Nonagama (A18 / A2)
+      { lat: 6.1245, lng: 80.8545 }, // Ranna (A2)
+      { lat: 6.025939, lng: 80.797223 }, // Tangalle
+    ],
+  },
+
+  // 6. Tangalle → Mirissa → Unawatuna (30 wrz. / 01 paź. 2024 – autobus + pociąg od Beliatta)
+  {
+    id: "sl-06-tangalle-beliatta-bus",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 6.025939, lng: 80.797223 }, // Tangalle
+      { lat: 6.042253, lng: 80.737282 }, // Stacja kolejowa Beliatta
+    ],
+  },
+
+  // 8. Kolombo → CMB Lotnisko (04 paź. 2024 – transfer na lot powrotny)
+  {
+    id: "sl-09-colombo-cmb",
+    typ: "n",
+    simp: true,
+    path: [
+      { lat: 6.936906, lng: 79.851831 }, // Kolombo
+      { lat: 7.0145, lng: 79.8845 }, // Wattala / Peliyagoda (wjazd na E03)
+      { lat: 7.0845, lng: 79.8915 }, // Ja-Ela (autostrada E03)
+      { lat: 7.1699, lng: 79.8884 }, // Katunayake
+      { lat: 7.180399, lng: 79.884249 }, // CMB Bandaranaike Airport
     ],
   },
 ];

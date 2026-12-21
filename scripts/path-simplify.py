@@ -10,7 +10,8 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 # Domyślne pliki, jeśli nie podasz argumentów w CLI
 DEFAULT_FILES = [
     # ROOT_DIR / "src" / "global-maps" / "routes" / "silesia-car.ts",
-    ROOT_DIR / "src" / "global-maps" / "routes" / "pl-train.ts",
+    # ROOT_DIR / "src" / "global-maps" / "routes" / "pl-train.ts",
+     ROOT_DIR / "src" / "global-maps" / "routes" / "pl" / "pl-busses.ts",
 ]
 
 # Wyciąga nazwę eksportowanej tablicy, np. "export const plTrainRoutes: RoutePoint[] = ["
