@@ -1,12 +1,21 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const plTrainRoutes: RoutePoint[] = [
+  //KATOWICE - ZACHÓD
   {
-    id: "50.257798,19.012793->50.259055,19.092896",
+    id: "50.257798,19.012793->50.257605,19.017098",
     typ: "l",
     path: [
       { lat: 50.257798, lng: 19.012793 },
-      { lat: 50.257605, lng: 19.017098 }, // Katowice
+      { lat: 50.257605, lng: 19.017098, s: true }, // Katowice
+    ],
+  },
+  // KATOWICE-KATOWICE-SZOPIENICE
+  {
+    id: "50.257605,19.017098->50.259055,19.092896",
+    typ: "l",
+    path: [
+      { lat: 50.257605, lng: 19.017098, s: true }, // Katowice
       { lat: 50.256378, lng: 19.030223 },
       { lat: 50.257552, lng: 19.047731 },
       { lat: 50.257243, lng: 19.05587 }, // Zawodzie
@@ -15,6 +24,7 @@ export const plTrainRoutes: RoutePoint[] = [
       { lat: 50.259055, lng: 19.092896 }, // Szopienice
     ],
   },
+  // KATOWICE-BRZEŹCE
   {
     id: "50.257798,19.012793->50.336574,18.234052",
     typ: "l",
@@ -50,6 +60,7 @@ export const plTrainRoutes: RoutePoint[] = [
       { lat: 50.336574, lng: 18.234052 },
     ],
   },
+  // BRZEŹCE-RUDYSZWAŁD
   {
     id: "50.336574,18.234052->49.939371,18.303356",
     typ: "l",
@@ -1255,6 +1266,7 @@ export const plTrainRoutes: RoutePoint[] = [
       { lat: 50.213227, lng: 18.96997 }, // Piotrowice
     ],
   },
+  // Piotrowice - Katowice
   {
     id: "50.213227,18.96997->50.257798,19.012793",
     typ: "l",
@@ -2829,6 +2841,7 @@ export const plTrainRoutes: RoutePoint[] = [
       { lat: 50.145261, lng: 18.75135 },
     ],
   },
+  // Rudyszwałd - Orzesze
   {
     id: "50.145261,18.75135->49.939371,18.303356",
     typ: "l",
@@ -3003,6 +3016,7 @@ export const plTrainRoutes: RoutePoint[] = [
       { lat: 49.916389, lng: 18.322492 }, // PL-CZ
     ],
   },
+  // Orzesze - Piotrowice
   {
     id: "50.145261,18.75135->50.213227,18.96997",
     typ: "l",

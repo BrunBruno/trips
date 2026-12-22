@@ -1,7 +1,7 @@
-export default function FerrySvg() {
+export default function FerrySvg({ color }: { color?: string }) {
   return (
     <svg
-      fill="#000000"
+      fill={color ? color : "#000000"}
       version="1.1"
       xmlns="http://www.w3.org/2000/svg"
       viewBox="0 0 37.567 37.567"

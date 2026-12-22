@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const carShortPoints: RoutePoint[] = [
   // Data: 2014-08-05 (15:44 - 20:27) | UNKNOWN_ACTIVITY_TYPE | 1452 m
@@ -2024,7 +2024,7 @@ export const carShortPoints: RoutePoint[] = [
       { lat: 50.223764, lng: 19.157506 },
     ],
   },
- 
+
   // Data: 2016-10-24 (07:39 - 15:33) | IN_PASSENGER_VEHICLE | 880 m
   {
     id: "trip-2016-10-24-220-in_passenger_vehicle",

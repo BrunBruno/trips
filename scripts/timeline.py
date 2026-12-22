@@ -163,7 +163,7 @@ def convert_timeline(data: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
 
 def write_ts_file(output_path: Path, export_name: str, routes: List[Dict[str, Any]]) -> None:
     lines: List[str] = [
-        'import type { RoutePoint } from "../../../map/RoutesMap";',
+        'import type { RoutePoint } from "../../../map/map-types";',
         "",
         f"export const {export_name}: RoutePoint[] = [",
     ]

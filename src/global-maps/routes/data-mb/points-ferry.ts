@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const ferryPoints: RoutePoint[] = [
   // Data: 2020-08-28 (15:40 - 16:22) | IN_FERRY | 2298 m

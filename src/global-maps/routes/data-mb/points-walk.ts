@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const walkPoints: RoutePoint[] = [
   // Data: 2015-06-18 (06:29 - 06:43) | WALKING | 489 m
@@ -5146,7 +5146,7 @@ export const walkPoints: RoutePoint[] = [
       { lat: 50.212951, lng: 19.147228 },
     ],
   },
- 
+
   // Data: 2016-10-24 (17:38 - 17:41) | WALKING | 189 m
   {
     id: "trip-2016-10-24-418-walking",
@@ -36058,7 +36058,7 @@ export const walkPoints: RoutePoint[] = [
       { lat: 50.216851, lng: 19.148127 },
     ],
   },
- 
+
   // Data: 2020-02-28 (07:10 - 07:20) | WALKING | 700 m
   {
     id: "trip-2020-02-28-4322-walking",

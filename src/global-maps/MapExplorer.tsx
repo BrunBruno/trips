@@ -1,10 +1,12 @@
 import { useMemo, useState, type Dispatch, type SetStateAction } from "react";
 import "./map-explorer.css";
-import { accommodations, airports, citiesMap } from "./map-data";
-import { allWordHeritageSites } from "./wordHeritageSites";
+import { accommodations, airports, citiesMap } from "./map-data/map-data";
+import { allWordHeritageSites } from "./map-data/wordHeritageSites";
 import type { Point, ViewType } from "../types";
-import { RoutesMap, type MapPoint, type RoutePoint } from "../map/RoutesMap";
-import { routesMap } from "./routes";
+import { routesMap } from "./routes/routes";
+import type { RoutePoint, MapPoint } from "../map/map-types";
+import { trips } from "./routes/trips";
+import { RoutesMap } from "../map/RoutesMap";
 
 type LegendItem = {
   /** Wartość pola `typ`; `undefined` oznacza brak pola `typ` */
@@ -213,6 +215,7 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     MAP_VIEWS[0].id,
   ]);
   const [isSidebarOpen, setIsSidebarOpen] = useState<boolean>(true);
+  const [activeLegendIndex, setActiveLegendIndex] = useState<number>(0);
 
   const [selectedTypsByLayer, setSelectedTypsByLayer] = useState<
     Record<string, FilterValue[]>
@@ -280,6 +283,25 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
     () => activeLayers.filter((layer) => Boolean(layer.legend)),
     [activeLayers],
   );
+
+  const safeLegendIndex =
+    activeLayersWithLegend.length > 0
+      ? Math.min(activeLegendIndex, activeLayersWithLegend.length - 1)
+      : 0;
+
+  const currentLegendLayer = activeLayersWithLegend[safeLegendIndex];
+
+  const handlePrevLegend = () => {
+    setActiveLegendIndex((prev) =>
+      prev <= 0 ? activeLayersWithLegend.length - 1 : prev - 1,
+    );
+  };
+
+  const handleNextLegend = () => {
+    setActiveLegendIndex((prev) =>
+      prev >= activeLayersWithLegend.length - 1 ? 0 : prev + 1,
+    );
+  };
 
   const visibleRoutes = useMemo(() => {
     return activeLayers.flatMap((layer) => {
@@ -374,42 +396,61 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
           })}
         </nav>
 
-        {/* ROZWIJANA LEGENDA DLA WSZYSTKICH ZAZNACZONYCH ELEMENTÓW MAP_VIEWS */}
-        {activeLayersWithLegend.length > 0 && (
-          <div className="map-explorer-legend">
-            <h3 className="map-explorer-legend-title">Legenda</h3>
+        {/* LEGENDA JAKO PRZESUWANE OKNO ZE STRZAŁKAMI */}
+        {currentLegendLayer &&
+          (() => {
+            const layer = currentLegendLayer;
+            const layerItems = getLayerItems(layer);
+            const allValues = getAllFilterValues(layer);
+            const selectedValues = selectedTypsByLayer[layer.id] ?? [];
+            const isAllSelected =
+              allValues.length > 0 &&
+              allValues.every((val) => selectedValues.includes(val));
 
-            {activeLayersWithLegend.map((layer) => {
-              const layerItems = getLayerItems(layer);
-              const allValues = getAllFilterValues(layer);
-              const selectedValues = selectedTypsByLayer[layer.id] ?? [];
-              const isAllSelected =
-                allValues.length > 0 &&
-                allValues.every((val) => selectedValues.includes(val));
+            const getCategoryCount = (typ?: Point["typ"]) => {
+              if (!typ) return layerItems.filter((item) => !item.typ).length;
+              return layerItems.filter((item) => item.typ === typ).length;
+            };
 
-              const getCategoryCount = (typ?: Point["typ"]) => {
-                if (!typ) return layerItems.filter((item) => !item.typ).length;
-                return layerItems.filter((item) => item.typ === typ).length;
-              };
+            return (
+              <div className="map-explorer-legend">
+                <div className="map-explorer-legend-header">
+                  <h3 className="map-explorer-legend-title">
+                    Legenda
+                    {activeLayersWithLegend.length > 1 && (
+                      <span className="map-explorer-legend-pager">
+                        {" "}
+                        ({safeLegendIndex + 1}/{activeLayersWithLegend.length})
+                      </span>
+                    )}
+                  </h3>
 
-              return (
-                <div
-                  key={layer.id}
-                  className="map-explorer-legend-group"
-                  style={{ marginBottom: "14px" }}
-                >
-                  <div
-                    className="map-explorer-legend-group-header"
-                    style={{
-                      fontSize: "12px",
-                      fontWeight: 600,
-                      opacity: 0.85,
-                      marginBottom: "6px",
-                      display: "flex",
-                      alignItems: "center",
-                      gap: "6px",
-                    }}
-                  >
+                  {activeLayersWithLegend.length > 1 && (
+                    <div className="map-explorer-legend-nav">
+                      <button
+                        type="button"
+                        className="map-explorer-legend-arrow"
+                        onClick={handlePrevLegend}
+                        title="Poprzednia legenda"
+                        aria-label="Poprzednia legenda"
+                      >
+                        ‹
+                      </button>
+                      <button
+                        type="button"
+                        className="map-explorer-legend-arrow"
+                        onClick={handleNextLegend}
+                        title="Następna legenda"
+                        aria-label="Następna legenda"
+                      >
+                        ›
+                      </button>
+                    </div>
+                  )}
+                </div>
+
+                <div className="map-explorer-legend-group">
+                  <div className="map-explorer-legend-group-header">
                     <span>{layer.icon}</span>
                     <span>{layer.label}</span>
                   </div>
@@ -475,10 +516,9 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
                     })}
                   </div>
                 </div>
-              );
-            })}
-          </div>
-        )}
+              </div>
+            );
+          })()}
       </aside>
 
       {/* PRZYCISK OTWARCIA PANELU PO ZWINIĘCIU */}
@@ -496,7 +536,11 @@ export default function MapExplorer({ setView }: MapExplorerProps) {
 
       <main className="map-explorer-canvas">
         <div style={{ width: "100%", height: "100%" }}>
-          <RoutesMap routes={visibleRoutes} points={visiblePoints} />
+          <RoutesMap
+            routes={visibleRoutes}
+            points={visiblePoints}
+            trips={trips}
+          />
         </div>
       </main>
     </div>

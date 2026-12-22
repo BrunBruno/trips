@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const egyptRoutes: RoutePoint[] = [
   // 1. Transfer: Lotnisko Marsa Alam (RMF) → TH Blue Lagoon

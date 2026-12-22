@@ -9,7 +9,8 @@ export type Transit =
   | "taxi"
   | "tuktuk"
   | "bus"
-  | "train";
+  | "train"
+  | "metro";
 
 export type CountryRecord = {
   name: string;

@@ -1,4 +1,5 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
+
 
 export const baliRoutes: RoutePoint[] = [
   {

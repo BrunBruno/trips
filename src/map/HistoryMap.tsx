@@ -5,31 +5,20 @@ import {
   AdvancedMarker,
   useMap,
 } from "@vis.gl/react-google-maps";
-
-import type { Position, SharedMapCameraProps } from "../types";
+import type { Position } from "../types";
+import type { HistoryMapProps } from "./map-types";
+import {
+  WORLD_MAP_RESTRICTION,
+  computePointsCenter,
+  getItemColor,
+  getMarkerInnerColor,
+  getMarkerScale,
+  getMinZoomForHeight,
+} from "./map-helpers";
+import "./map-styles.css";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
-
-type HistoryMapProps = SharedMapCameraProps & {
-  position: Position;
-  hoveredMarker?: number | null;
-  isFromPhoto?: boolean;
-  setHoveredMarker?: (markerIndex: number | null) => void;
-  gestureHandling?: true;
-};
-
-// Wylicza minimalny zoom, przy którym wysokość mapy świata >= wysokości kontenera
-function getMinZoomForHeight(heightPx: number): number {
-  const minZoom = Math.ceil(Math.log2(heightPx / 256));
-  return Math.max(2, minZoom);
-}
-
-// Wylicza skalę znacznika: zoom 1 -> 0.2, +0.1 na każdy poziom, max 1.0 (od zoom 9)
-function getMarkerScale(zoom: number): number {
-  const scale = 0.2 + (zoom - 1) * 0.1;
-  return Math.min(1, Math.max(0.4, Number(scale.toFixed(2))));
-}
 
 function MapController({
   position,
@@ -80,14 +69,7 @@ function MapController({
 
       wasFromPhotoRef.current = true;
     } else if (hoveredMarker === null && wasFromPhotoRef.current) {
-      const defaultCenter = {
-        lat:
-          position.points.reduce((sum, point) => sum + point.lat, 0) /
-          position.points.length,
-        lng:
-          position.points.reduce((sum, point) => sum + point.lng, 0) /
-          position.points.length,
-      };
+      const defaultCenter = computePointsCenter(position.points);
 
       map.panTo(defaultCenter);
       map.setZoom(position.zoom);
@@ -135,17 +117,7 @@ function HistoryMap({
   // Jeśli użytkownik ma już ustawioną kamerę, nie ukrywamy mapy nawet po odfiltrowaniu wszystkich punktów z legendy
   if (!position.points.length && !camera?.center) return null;
 
-  const computedCenter = position.points.length
-    ? {
-        lat:
-          position.points.reduce((sum, point) => sum + point.lat, 0) /
-          position.points.length,
-        lng:
-          position.points.reduce((sum, point) => sum + point.lng, 0) /
-          position.points.length,
-      }
-    : { lat: 25.0, lng: 15.0 };
-
+  const computedCenter = computePointsCenter(position.points);
   const resolvedCenter = camera?.center ?? computedCenter;
 
   const markerScale = gestureHandling ? getMarkerScale(currentZoom) : 1;
@@ -169,24 +141,11 @@ function HistoryMap({
               }
             : undefined
         }
-        restriction={
-          gestureHandling
-            ? {
-                latLngBounds: {
-                  north: 85,
-                  south: -85,
-                  west: -180,
-                  east: 180,
-                },
-                strictBounds: true,
-              }
-            : undefined
-        }
+        restriction={gestureHandling ? WORLD_MAP_RESTRICTION : undefined}
         gestureHandling={gestureHandling ? "all" : "none"}
         disableDefaultUI={true}
-        className="history-map"
+        className="history-map map-canvas"
         mapId={MAP_ID}
-        style={{ width: "100%", height: "100%" }}
       >
         <MapController
           position={position}
@@ -219,23 +178,24 @@ function HistoryMap({
               }}
             >
               <div
-                className={`map-marker-label${isCurrentHovered ? " active" : ""}`}
-                style={{
-                  ...(point.typ === "x" ? { display: "none" } : {}),
-                  ...(gestureHandling
-                    ? {
-                        transform: `scale(${markerScale})`,
-                        transformOrigin: "bottom center",
-                        transition: "transform 0.15s ease-out",
-                      }
-                    : {}),
-                }}
+                className={`map-marker-label${
+                  isCurrentHovered ? " active" : ""
+                }${point.typ === "x" ? " map-marker-label--hidden" : ""}${
+                  gestureHandling ? " map-marker-label--scaled" : ""
+                }`}
+                style={
+                  gestureHandling
+                    ? { transform: `scale(${markerScale})` }
+                    : undefined
+                }
               >
                 <svg
                   viewBox="-4 0 36 36"
                   version="1.1"
                   xmlns="http://www.w3.org/2000/svg"
-                  style={point.typ === "b" ? { filter: "brightness(50%)" } : {}}
+                  className={
+                    point.typ === "b" ? "map-marker-svg--dimmed" : undefined
+                  }
                 >
                   <g stroke="none" fill="none">
                     <g
@@ -253,30 +213,10 @@ function HistoryMap({
                           <g transform="translate(10.000000, 6.000000)">
                             <path
                               d="M14,0 C21.732,0 28,5.641 28,12.6 C28,23.963 14,36 14,36 C14,36 0,24.064 0,12.6 C0,5.641 6.268,0 14,0 Z"
-                              fill={
-                                point.typ === "c"
-                                  ? "#be4bdb"
-                                  : point.typ === "d"
-                                    ? "#12b886"
-                                    : point.typ === "n"
-                                      ? "#ff922b"
-                                      : point.typ === "l"
-                                        ? "#4c6ef5"
-                                        : "#fa5252"
-                              }
+                              fill={getItemColor(point.typ)}
                             ></path>
                             <circle
-                              fill={
-                                point.typ === "c"
-                                  ? "#862e9c"
-                                  : point.typ === "d"
-                                    ? "#087f5b"
-                                    : point.typ === "n"
-                                      ? "#e8590c"
-                                      : point.typ === "l"
-                                        ? "#364fc7"
-                                        : "#c92a2a"
-                              }
+                              fill={getMarkerInnerColor(point.typ)}
                               fillRule="nonzero"
                               cx="14"
                               cy="14"

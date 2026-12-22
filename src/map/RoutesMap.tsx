@@ -1,5 +1,5 @@
 /// <reference types="@types/google.maps" />
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import {
   APIProvider,
   Map as GoogleMap,
@@ -7,75 +7,30 @@ import {
   useMap,
   useMapsLibrary,
 } from "@vis.gl/react-google-maps";
-import type { Point, SharedMapCameraProps } from "../types";
+import type {
+  MapPoint,
+  PolylineEntry,
+  RoutePathPoint,
+  RoutePoint,
+  RoutesMapProps,
+  SelectedRoute,
+} from "./map-types";
+import {
+  WORLD_MAP_RESTRICTION,
+  formatCoordLabel,
+  formatCoordLine,
+  getItemColor,
+  getMarkerInnerColor,
+  getMarkerScale,
+  getMinZoomForHeight,
+} from "./map-helpers";
+import "./map-styles.css";
+import type { Trip } from "../global-maps/routes/trips";
+import GetSvg from "../svg/svg/GetSvg";
 
+const SHOW_SELECTED_ROUTE_COORDS = false;
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
-
-export type RoutePathPoint = google.maps.LatLngLiteral & {
-  /** Gdy true, renderuje dodatkowy marker z labelką ze współrzędnymi */
-  d?: boolean;
-};
-
-export type RoutePoint = {
-  id: string;
-  /** "l" = kolej/pociąg, "n" = samochód/autobus, "d" = pieszo/rower, brak = inne */
-  typ?: "l" | "n" | "d" | "b" | "c";
-  /** Dokładny przebieg trasy (współrzędne wzdłuż torów/ulic) */
-  path?: RoutePathPoint[];
-  /** Opcjonalnie zakodowany string z Google Routes API / Polyline */
-  encodedPolyline?: string;
-  /** Gdy true, oznacza uproszczoną trasę (renderowaną w przyciemnionym kolorze) */
-  simp?: true;
-};
-
-export type MapPoint = Point & {
-  color?: string;
-  innerColor?: string;
-  dimmed?: boolean;
-};
-
-type RoutesMapProps = SharedMapCameraProps & {
-  routes?: RoutePoint[];
-  points?: MapPoint[];
-  defaultCenter?: { lat: number; lng: number };
-  defaultZoom?: number;
-};
-
-type SelectedRoute = {
-  id: string;
-  path: RoutePathPoint[];
-};
-
-function getMinZoomForHeight(heightPx: number): number {
-  const minZoom = Math.ceil(Math.log2(heightPx / 256));
-  return Math.max(2, minZoom);
-}
-
-function getMarkerScale(zoom: number): number {
-  const scale = 0.2 + (zoom - 1) * 0.1;
-  return Math.min(1, Math.max(0.4, Number(scale.toFixed(2))));
-}
-
-function getItemColor(typ?: string): string {
-  if (typ === "d") return "#12b886";
-  if (typ === "n") return "#ff922b";
-  if (typ === "l") return "#4c6ef5";
-  if (typ === "c") return "#be4bdb";
-  return "#fa5252";
-}
-
-function getMarkerInnerColor(typ?: string): string {
-  if (typ === "c") return "#862e9c";
-  if (typ === "d") return "#087f5b";
-  if (typ === "n") return "#e8590c";
-  if (typ === "l") return "#364fc7";
-  return "#c92a2a";
-}
-
-function formatCoordLine(point: google.maps.LatLngLiteral): string {
-  return `{ lat: ${point.lat}, lng: ${point.lng} },`;
-}
 
 function DraftRoutePanel({
   draftPath,
@@ -104,103 +59,112 @@ function DraftRoutePanel({
 
   return (
     <div
+      className="draft-route-panel"
       onContextMenu={(e) => e.preventDefault()}
-      style={{
-        position: "absolute",
-        top: 16,
-        right: 16,
-        zIndex: 2000,
-        width: "280px",
-        maxHeight: "calc(100% - 32px)",
-        backgroundColor: "#ffffff",
-        borderRadius: "10px",
-        boxShadow: "0 4px 16px rgba(0, 0, 0, 0.2)",
-        padding: "10px 12px",
-        display: "flex",
-        flexDirection: "column",
-        gap: "8px",
-        fontFamily: "system-ui, -apple-system, sans-serif",
-        fontSize: "12px",
-        color: "#202124",
-      }}
     >
-      <div
-        style={{
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          fontWeight: 600,
-        }}
-      >
+      <div className="draft-route-panel__header">
         <span>Nowa trasa ({draftPath.length} pkt)</span>
       </div>
 
-      <pre
-        style={{
-          margin: 0,
-          padding: "8px",
-          backgroundColor: "#f8f9fa",
-          borderRadius: "6px",
-          border: "1px solid #e9ecef",
-          fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
-          fontSize: "11px",
-          maxHeight: "180px",
-          overflowY: "auto",
-          whiteSpace: "pre",
-          userSelect: "all",
-        }}
-      >
-        {formattedList}
-      </pre>
+      <pre className="draft-route-panel__code">{formattedList}</pre>
 
-      <div style={{ display: "flex", gap: "6px" }}>
+      <div className="draft-route-panel__actions">
         <button
           type="button"
           onClick={handleCopy}
-          style={{
-            flex: 1,
-            padding: "6px 8px",
-            borderRadius: "6px",
-            border: "none",
-            backgroundColor: copied ? "#12b886" : "#212529",
-            color: "#ffffff",
-            fontWeight: 600,
-            fontSize: "12px",
-            cursor: "pointer",
-          }}
+          className={`draft-route-panel__btn draft-route-panel__btn--copy${
+            copied ? " copied" : ""
+          }`}
         >
           {copied ? "✓ Skopiowano" : "Kopiuj listę"}
         </button>
         <button
           type="button"
           onClick={onUndo}
-          style={{
-            padding: "6px 8px",
-            borderRadius: "6px",
-            border: "1px solid #dee2e6",
-            backgroundColor: "#ffffff",
-            color: "#202124",
-            fontSize: "12px",
-            cursor: "pointer",
-          }}
+          className="draft-route-panel__btn draft-route-panel__btn--undo"
         >
           Cofnij
         </button>
         <button
           type="button"
           onClick={onClear}
-          style={{
-            padding: "6px 8px",
-            borderRadius: "6px",
-            border: "1px solid #ffc9c9",
-            backgroundColor: "#fff5f5",
-            color: "#c92a2a",
-            fontSize: "12px",
-            cursor: "pointer",
-          }}
+          className="draft-route-panel__btn draft-route-panel__btn--clear"
         >
           Wyczyść
         </button>
+      </div>
+    </div>
+  );
+}
+
+function HighlightedTripsPanel({
+  trips,
+  selectedTripIndex,
+  onSelectTrip,
+  onClear,
+}: {
+  trips: Trip[];
+  selectedTripIndex: number | null;
+  onSelectTrip: (index: number) => void;
+  onClear: () => void;
+}) {
+  if (trips.length === 0) return null;
+
+  return (
+    <div className="trips-panel">
+      <div className="trips-panel__header">
+        <span>Powiązane podróże ({trips.length})</span>
+        <button
+          type="button"
+          onClick={onClear}
+          className="trips-panel__close"
+          title="Wyczyść zaznaczenie"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div className="trips-panel__list">
+        {trips.map((trip, index) => {
+          const separator = trip.twoWay ? "⇄" : "→";
+          const isSelected = selectedTripIndex === index;
+          const fullTitle = trip.stops
+            .map((stop) => stop.name)
+            .join(` ${separator} `);
+
+          return (
+            <button
+              key={`${fullTitle}-${index}`}
+              type="button"
+              onClick={() => onSelectTrip(index)}
+              className={`trips-panel__item${
+                isSelected ? " trips-panel__item--active" : ""
+              }`}
+              title={fullTitle}
+            >
+              <div className="trips-panel__item-title">
+                <GetSvg t={trip.type} c={"#fff"} />
+                <div className="trips-panel__item-route">
+                  {trip.stops.map((stop, stopIdx) => (
+                    <span
+                      key={`${stop.name}-${stopIdx}`}
+                      className="trips-panel__stop-segment"
+                    >
+                      <span className="trips-panel__stop-name">
+                        {stop.name}
+                      </span>
+                      {stopIdx < trip.stops.length - 1 && (
+                        <span className="trips-panel__separator">
+                          {separator}
+                        </span>
+                      )}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </button>
+          );
+        })}
       </div>
     </div>
   );
@@ -212,12 +176,16 @@ function MapContent({
   initialZoom,
   draftPath,
   onAddDraftPoint,
+  highlightedTrips,
+  onSelectRouteId,
 }: {
   routes?: RoutePoint[];
   points?: MapPoint[];
   initialZoom: number;
   draftPath: google.maps.LatLngLiteral[];
   onAddDraftPoint: (point: google.maps.LatLngLiteral) => void;
+  highlightedTrips: Trip[];
+  onSelectRouteId: (routeId: string | null) => void;
 }) {
   const map = useMap();
   const geometryLib = useMapsLibrary("geometry");
@@ -228,6 +196,68 @@ function MapContent({
   const [selectedRoute, setSelectedRoute] = useState<SelectedRoute | null>(
     null,
   );
+
+  // Referencje do polilinii, aby aktualizować ich styl bez przerysowywania całej mapy
+  const polylinesRef = useRef<PolylineEntry[]>([]);
+  const onSelectRouteIdRef = useRef(onSelectRouteId);
+  onSelectRouteIdRef.current = onSelectRouteId;
+
+  const highlightedRouteIds = useMemo(() => {
+    const ids = new Set<string>();
+    highlightedTrips.forEach((trip) => {
+      trip.routeIds.forEach((id) => ids.add(id));
+    });
+    return ids;
+  }, [highlightedTrips]);
+
+  const highlightedRouteIdsRef = useRef<Set<string>>(highlightedRouteIds);
+  highlightedRouteIdsRef.current = highlightedRouteIds;
+
+  const highlightedStops = useMemo(() => {
+    const byCoord = new Map<
+      string,
+      { name: string; lat: number; lng: number; color: string }
+    >();
+
+    highlightedTrips.forEach((trip) => {
+      const matchedRoute = routes.find((r) => trip.routeIds.includes(r.id));
+      const color = getItemColor(matchedRoute?.typ);
+
+      trip.stops.forEach((stop) => {
+        const key = `${stop.lat.toFixed(5)},${stop.lng.toFixed(5)}`;
+        if (!byCoord.has(key)) {
+          byCoord.set(key, { ...stop, color });
+        }
+      });
+    });
+
+    return Array.from(byCoord.values());
+  }, [highlightedTrips, routes]);
+
+  // Aktualizacja stylów polilinii przy zmianie podświetlonych podróży
+  useEffect(() => {
+    const hasHighlight = highlightedRouteIds.size > 0;
+
+    polylinesRef.current.forEach(
+      ({ polyline, routeKey, baseWeight, baseOpacity, baseZIndex }) => {
+        if (!hasHighlight) {
+          polyline.setOptions({
+            strokeWeight: baseWeight,
+            strokeOpacity: baseOpacity,
+            zIndex: baseZIndex,
+          });
+          return;
+        }
+
+        const isHighlighted = highlightedRouteIds.has(routeKey);
+        polyline.setOptions({
+          strokeWeight: isHighlighted ? baseWeight + 3 : baseWeight - 1,
+          strokeOpacity: isHighlighted ? 1 : 0.5,
+          zIndex: isHighlighted ? 30 : 1,
+        });
+      },
+    );
+  }, [highlightedRouteIds]);
 
   // Nasłuchiwanie zoom_changed dla skalowania markerów
   useEffect(() => {
@@ -266,7 +296,6 @@ function MapContent({
       map.setOptions({ draggable: true });
     };
 
-    // capture: true gwarantuje, że wykona się przed wewnętrznym handlerem mapy
     mapDiv.addEventListener("mousedown", handleMouseDown, { capture: true });
     window.addEventListener("mouseup", handleMouseUp, { capture: true });
     window.addEventListener("blur", handleWindowBlur);
@@ -299,6 +328,7 @@ function MapContent({
 
     const clickListener = map.addListener("click", () => {
       setSelectedRoute(null);
+      onSelectRouteIdRef.current(null);
     });
 
     return () => {
@@ -311,7 +341,7 @@ function MapContent({
   useEffect(() => {
     if (!map) return;
 
-    const polylines: google.maps.Polyline[] = [];
+    const entries: PolylineEntry[] = [];
 
     routes.forEach((route, routeIndex) => {
       let decodedPath: RoutePathPoint[] = [];
@@ -348,15 +378,19 @@ function MapContent({
 
       const overListener = polyline.addListener("mouseover", () => {
         map.getDiv().style.cursor = "pointer";
+        if (highlightedRouteIdsRef.current.size > 0) return;
+
         polyline.setOptions({
           strokeWeight: baseWeight + 2.5,
           strokeOpacity: 1,
-          zIndex: 20,
+          zIndex: 25,
         });
       });
 
       const outListener = polyline.addListener("mouseout", () => {
         map.getDiv().style.cursor = "";
+        if (highlightedRouteIdsRef.current.size > 0) return;
+
         polyline.setOptions({
           strokeWeight: baseWeight,
           strokeOpacity: baseOpacity,
@@ -365,9 +399,11 @@ function MapContent({
       });
 
       const clickListener = polyline.addListener("click", () => {
-        setSelectedRoute((prev) =>
-          prev?.id === routeKey ? null : { id: routeKey, path: decodedPath },
-        );
+        setSelectedRoute((prev) => {
+          const isSame = prev?.id === routeKey;
+          onSelectRouteIdRef.current(isSame ? null : routeKey);
+          return isSame ? null : { id: routeKey, path: decodedPath };
+        });
       });
 
       const rightClickListener = polyline.addListener(
@@ -377,8 +413,6 @@ function MapContent({
         },
       );
 
-      polylines.push(polyline);
-
       (
         polyline as unknown as { _listeners: google.maps.MapsEventListener[] }
       )._listeners = [
@@ -387,10 +421,21 @@ function MapContent({
         clickListener,
         rightClickListener,
       ];
+
+      entries.push({
+        routeKey,
+        polyline,
+        baseWeight,
+        baseOpacity,
+        baseZIndex,
+        color,
+      });
     });
 
+    polylinesRef.current = entries;
+
     return () => {
-      polylines.forEach((polyline) => {
+      entries.forEach(({ polyline }) => {
         const listeners = (
           polyline as unknown as {
             _listeners?: google.maps.MapsEventListener[];
@@ -399,6 +444,7 @@ function MapContent({
         listeners?.forEach((l) => l.remove());
         polyline.setMap(null);
       });
+      polylinesRef.current = [];
     };
   }, [map, geometryLib, routes]);
 
@@ -462,18 +508,16 @@ function MapContent({
             onMouseLeave={() => setHoveredMarkerIndex(null)}
           >
             <div
-              className={`map-marker-label${isCurrentHovered ? " active" : ""}`}
-              style={{
-                transform: `scale(${markerScale})`,
-                transformOrigin: "bottom center",
-                transition: "transform 0.15s ease-out",
-              }}
+              className={`map-marker-label map-marker-label--scaled${
+                isCurrentHovered ? " active" : ""
+              }`}
+              style={{ transform: `scale(${markerScale})` }}
             >
               <svg
                 viewBox="-4 0 36 36"
                 version="1.1"
                 xmlns="http://www.w3.org/2000/svg"
-                style={isDimmed ? { filter: "brightness(50%)" } : {}}
+                className={isDimmed ? "map-marker-svg--dimmed" : undefined}
               >
                 <g stroke="none" fill="none">
                   <g
@@ -516,111 +560,63 @@ function MapContent({
           position={{ lat: point.lat, lng: point.lng }}
           zIndex={90 + pointIndex}
         >
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              gap: "2px",
-              transform: "translate(0, 50%)",
-              pointerEvents: "none",
-            }}
-          >
-            <div
-              style={{
-                backgroundColor: "#212529",
-                color: "#ffffff",
-                padding: "2px 6px",
-                borderRadius: "4px",
-                fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
-                fontSize: "10px",
-                whiteSpace: "nowrap",
-                boxShadow: "0 2px 6px rgba(0, 0, 0, 0.25)",
-              }}
-            >
-              {point.lat.toFixed(6)}, {point.lng.toFixed(6)}
+          <div className="route-node-marker">
+            <div className="route-node-marker__label route-node-marker__label--debug">
+              {formatCoordLabel(point)}
             </div>
-            <div
-              style={{
-                width: "10px",
-                height: "10px",
-                borderRadius: "50%",
-                backgroundColor: "#212529",
-                border: "2px solid #ffffff",
-                boxShadow: "0 1px 4px rgba(0, 0, 0, 0.4)",
-              }}
-            />
+            <div className="route-node-marker__dot route-node-marker__dot--debug" />
           </div>
         </AdvancedMarker>
       ))}
 
       {/* Wszystkie punkty aktualnie klikniętej trasy */}
-      {selectedRoute?.path.map((point, pointIndex) => {
-        if (point.d) return null; // już wyrenderowany wyżej
+      {SHOW_SELECTED_ROUTE_COORDS &&
+        selectedRoute?.path.map((point, pointIndex) => {
+          if (point.d) return null;
 
-        return (
-          <AdvancedMarker
-            key={`selected-route-${selectedRoute.id}-${pointIndex}-${point.lat}-${point.lng}`}
-            position={{ lat: point.lat, lng: point.lng }}
-            zIndex={95 + pointIndex}
-          >
-            <div
-              style={{
-                display: "flex",
-                flexDirection: "column",
-                alignItems: "center",
-                gap: "2px",
-                transform: "translate(0, 50%)",
-                pointerEvents: "none",
-              }}
+          return (
+            <AdvancedMarker
+              key={`selected-route-${selectedRoute.id}-${pointIndex}-${point.lat}-${point.lng}`}
+              position={{ lat: point.lat, lng: point.lng }}
+              zIndex={95 + pointIndex}
             >
-              <div
-                style={{
-                  backgroundColor: "#1864ab",
-                  color: "#ffffff",
-                  padding: "2px 6px",
-                  borderRadius: "4px",
-                  fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
-                  fontSize: "10px",
-                  whiteSpace: "nowrap",
-                  boxShadow: "0 2px 6px rgba(0, 0, 0, 0.25)",
-                }}
-              >
-                {point.lat.toFixed(6)}, {point.lng.toFixed(6)}
+              <div className="route-node-marker">
+                <div className="route-node-marker__label route-node-marker__label--selected">
+                  {formatCoordLabel(point)}
+                </div>
+                <div className="route-node-marker__dot route-node-marker__dot--selected" />
               </div>
-              <div
-                style={{
-                  width: "8px",
-                  height: "8px",
-                  borderRadius: "50%",
-                  backgroundColor: "#1864ab",
-                  border: "2px solid #ffffff",
-                  boxShadow: "0 1px 4px rgba(0, 0, 0, 0.4)",
-                }}
-              />
-            </div>
-          </AdvancedMarker>
-        );
-      })}
+            </AdvancedMarker>
+          );
+        })}
 
-      {/* Małe czarne kropki w miejscach klikniętych PPM (widoczne też dla pojedynczego punktu) */}
+      {/* Przystanki (start, przesiadki, cel) z podświetlonych podróży */}
+      {highlightedStops.map((stop, index) => (
+        <AdvancedMarker
+          key={`trip-stop-${stop.name}-${stop.lat}-${stop.lng}-${index}`}
+          position={{ lat: stop.lat, lng: stop.lng }}
+          zIndex={150 + index}
+        >
+          <div className="route-node-marker">
+            <div className="route-node-marker__label route-node-marker__label--stop">
+              {stop.name}
+            </div>
+            <div
+              className="route-node-marker__dot route-node-marker__dot--stop"
+              style={{ backgroundColor: stop.color }}
+            />
+          </div>
+        </AdvancedMarker>
+      ))}
+
+      {/* Małe czarne kropki w miejscach klikniętych PPM */}
       {draftPath.map((point, index) => (
         <AdvancedMarker
           key={`draft-${point.lat}-${point.lng}-${index}`}
           position={point}
           zIndex={110 + index}
         >
-          <div
-            style={{
-              width: "10px",
-              height: "10px",
-              borderRadius: "50%",
-              backgroundColor: "#000000",
-              border: "2px solid #ffffff",
-              boxShadow: "0 1px 4px rgba(0, 0, 0, 0.4)",
-              transform: "translate(0, 50%)",
-            }}
-          />
+          <div className="route-node-marker__dot--draft" />
         </AdvancedMarker>
       ))}
     </>
@@ -630,6 +626,7 @@ function MapContent({
 export function RoutesMap({
   routes,
   points,
+  trips = [],
   defaultCenter = { lat: 50.28, lng: 18.85 },
   defaultZoom = 4,
   camera,
@@ -639,6 +636,30 @@ export function RoutesMap({
     typeof window !== "undefined" ? getMinZoomForHeight(window.innerHeight) : 3,
   );
   const [draftPath, setDraftPath] = useState<google.maps.LatLngLiteral[]>([]);
+  const [selectedRouteId, setSelectedRouteId] = useState<string | null>(null);
+  const [selectedTripIndex, setSelectedTripIndex] = useState<number | null>(
+    null,
+  );
+
+  // Wszystkie podróże przebiegające przez kliknięty odcinek
+  const relatedTrips = useMemo(() => {
+    if (!selectedRouteId) return [];
+    return trips.filter((trip) => trip.routeIds.includes(selectedRouteId));
+  }, [selectedRouteId, trips]);
+
+  // Podróże faktycznie podświetlane na mapie (wszystkie powiązane lub jedna wybrana z listy)
+  const highlightedTrips = useMemo(() => {
+    if (selectedTripIndex !== null && relatedTrips[selectedTripIndex]) {
+      return [relatedTrips[selectedTripIndex]];
+    }
+    return relatedTrips;
+  }, [relatedTrips, selectedTripIndex]);
+
+  // Reset wybranej podróży z listy przy zmianie/wyczyszczeniu klikniętego odcinka
+  const handleSelectRouteId = (routeId: string | null) => {
+    setSelectedRouteId(routeId);
+    setSelectedTripIndex(null);
+  };
 
   const resolvedCenter = camera?.center ?? defaultCenter;
   const resolvedZoom = Math.max(camera?.zoom ?? defaultZoom, minZoom);
@@ -666,8 +687,9 @@ export function RoutesMap({
 
   return (
     <APIProvider apiKey={API_KEY}>
-      <div style={{ position: "relative", width: "100%", height: "100%" }}>
+      <div className="map-wrapper">
         <GoogleMap
+          className="map-canvas"
           defaultCenter={resolvedCenter}
           defaultZoom={resolvedZoom}
           minZoom={minZoom}
@@ -678,19 +700,10 @@ export function RoutesMap({
               zoom: ev.detail.zoom,
             });
           }}
-          restriction={{
-            latLngBounds: {
-              north: 85,
-              south: -85,
-              west: -180,
-              east: 180,
-            },
-            strictBounds: true,
-          }}
+          restriction={WORLD_MAP_RESTRICTION}
           mapId={MAP_ID}
           disableDefaultUI={true}
           gestureHandling="all"
-          style={{ width: "100%", height: "100%" }}
         >
           <MapContent
             routes={routes}
@@ -698,11 +711,21 @@ export function RoutesMap({
             initialZoom={resolvedZoom}
             draftPath={draftPath}
             onAddDraftPoint={handleAddDraftPoint}
+            highlightedTrips={highlightedTrips}
+            onSelectRouteId={handleSelectRouteId}
           />
           <DraftRoutePanel
             draftPath={draftPath}
             onUndo={handleUndoDraftPoint}
             onClear={handleClearDraftPath}
+          />
+          <HighlightedTripsPanel
+            trips={relatedTrips}
+            selectedTripIndex={selectedTripIndex}
+            onSelectTrip={(index) =>
+              setSelectedTripIndex((prev) => (prev === index ? null : index))
+            }
+            onClear={() => handleSelectRouteId(null)}
           />
         </GoogleMap>
       </div>

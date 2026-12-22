@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const carLongPoints: RoutePoint[] = [
   // Data: 2014-08-03 -> 2014-08-05 (14:15 - 15:24) | UNKNOWN_ACTIVITY_TYPE | 206893 m
@@ -966,7 +966,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.240722, lng: 18.853989 },
     ],
   },
-  
+
   // Data: 2016-10-27 (08:42 - 08:56) | IN_PASSENGER_VEHICLE | 23297 m
   {
     id: "trip-2016-10-27-227-in_passenger_vehicle",
@@ -1076,7 +1076,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.21714, lng: 19.148782 },
     ],
   },
- 
+
   // Data: 2017-10-21 (17:51 - 18:00) | IN_PASSENGER_VEHICLE | 24199 m
   {
     id: "trip-2017-10-21-324-in_passenger_vehicle",
@@ -1089,10 +1089,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.222191, lng: 19.154068 },
     ],
   },
-  
- 
- 
-  
+
   // Data: 2018-08-06 (07:41 - 10:02) | IN_PASSENGER_VEHICLE | 199986 m
   {
     id: "trip-2018-08-06-419-in_passenger_vehicle",
@@ -1601,7 +1598,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.236169, lng: 19.134071 },
     ],
   },
- 
+
   // Data: 2019-04-17 (10:29 - 11:05) | IN_PASSENGER_VEHICLE | 21983 m
   {
     id: "trip-2019-04-17-551-in_passenger_vehicle",
@@ -1765,8 +1762,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.217007, lng: 19.148498 },
     ],
   },
- 
- 
+
   // Data: 2019-08-16 (14:07 - 15:14) | IN_PASSENGER_VEHICLE | 33291 m
   {
     id: "trip-2019-08-16-696-in_passenger_vehicle",
@@ -1808,8 +1804,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 43.204703, lng: 27.909886 },
     ],
   },
- 
-  
+
   // Data: 2019-08-26 (08:19 - 09:43) | IN_PASSENGER_VEHICLE | 22323 m
   {
     id: "trip-2019-08-26-718-in_passenger_vehicle",
@@ -3312,7 +3307,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.204577, lng: 19.156736 },
     ],
   },
-  
+
   // Data: 2022-10-31 (06:56 - 07:41) | IN_PASSENGER_VEHICLE | 21877 m
   {
     id: "trip-2022-10-31-1980-in_passenger_vehicle",
@@ -7493,8 +7488,7 @@ export const carLongPoints: RoutePoint[] = [
       { lat: 50.290033, lng: 18.926394 },
     ],
   },
- 
-  
+
   // Data: 2025-03-22 (17:47 - 18:11) | IN_PASSENGER_VEHICLE | 28027 m
   {
     id: "trip-2025-03-22-4201-in_passenger_vehicle",

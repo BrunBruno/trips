@@ -1,4 +1,4 @@
-import type { RoutePoint } from "../../map/RoutesMap";
+import type { RoutePoint } from "../../../map/map-types";
 
 export const mbPoints: RoutePoint[] = [
   // Data: 2019-08-20 (08:18 - 10:49) | IN_BUS | 133495 m
@@ -235,10 +235,6 @@ export const mbPoints: RoutePoint[] = [
       { lat: 46.211196, lng: 20.764289 },
     ],
   },
-
-  
-
- 
 
   // Data: 2018-07-09 (07:14 - 08:31) | IN_PASSENGER_VEHICLE | 76452 m
   {

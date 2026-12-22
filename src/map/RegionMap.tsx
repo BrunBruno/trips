@@ -5,36 +5,22 @@ import {
   Map as GoogleMap,
   useMap,
 } from "@vis.gl/react-google-maps";
-import type { SharedMapCameraProps } from "../types";
+import type {
+  BoundaryFeatureType,
+  RegionPoint,
+  RegionsMapProps,
+} from "./map-types";
+import {
+  WORLD_MAP_RESTRICTION,
+  getItemColor,
+  getMinZoomForHeight,
+} from "./map-helpers";
+import "./map-styles.css";
+
+export type { BoundaryFeatureType, RegionPoint } from "./map-types";
 
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID;
-
-export type RegionPoint = {
-  placeId: string;
-  cap: string;
-  typ?: "l" | "n" | "d" | "b";
-};
-
-export type BoundaryFeatureType =
-  | "COUNTRY"
-  | "ADMINISTRATIVE_AREA_LEVEL_1"
-  | "ADMINISTRATIVE_AREA_LEVEL_2"
-  | "LOCALITY"
-  | "POSTAL_CODE";
-
-type RegionsMapProps = SharedMapCameraProps & {
-  regions: RegionPoint[];
-  featureType?: BoundaryFeatureType;
-  defaultCenter?: { lat: number; lng: number };
-  defaultZoom?: number;
-};
-
-// Wylicza minimalny zoom, przy którym wysokość mapy świata >= wysokości kontenera
-function getMinZoomForHeight(heightPx: number): number {
-  const minZoom = Math.ceil(Math.log2(heightPx / 256));
-  return Math.max(2, minZoom);
-}
 
 function BoundaryLayer({
   regions,
@@ -72,15 +58,7 @@ function BoundaryLayer({
         if (!region) return null;
 
         const isHovered = hoveredPlaceIdRef.current === placeFeature.placeId;
-
-        const baseColor =
-          region.typ === "d"
-            ? "#12b886"
-            : region.typ === "n"
-              ? "#ff922b"
-              : region.typ === "l"
-                ? "#4c6ef5"
-                : "#fa5252";
+        const baseColor = getItemColor(region.typ);
 
         return {
           fillColor: baseColor,
@@ -154,6 +132,7 @@ export function RegionsMap({
   return (
     <APIProvider apiKey={API_KEY}>
       <GoogleMap
+        className="map-canvas"
         defaultCenter={resolvedCenter}
         defaultZoom={initialZoom}
         minZoom={minZoom}
@@ -163,19 +142,10 @@ export function RegionsMap({
             zoom: ev.detail.zoom,
           });
         }}
-        restriction={{
-          latLngBounds: {
-            north: 85,
-            south: -85,
-            west: -180,
-            east: 180,
-          },
-          strictBounds: true,
-        }}
+        restriction={WORLD_MAP_RESTRICTION}
         mapId={MAP_ID}
         disableDefaultUI={true}
         gestureHandling="all"
-        style={{ width: "100%", height: "100%" }}
       >
         <BoundaryLayer regions={regions} featureType={featureType} />
       </GoogleMap>

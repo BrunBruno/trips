@@ -1,5 +1,5 @@
-import type { RegionPoint } from "../map/RegionMap";
-import type { Point } from "../types";
+import type { RegionPoint } from "../../map/RegionMap";
+import type { Point } from "../../types";
 
 export const countriesAreas: RegionPoint[] = [
   { placeId: "ChIJuwtkpGSZAEcR6lXMScpzdQk", cap: "Polska", typ: "n" },
@@ -338,8 +338,8 @@ export const citiesMap: Point[] = [
 
   // NORWAY
   { lat: 59.913771, lng: 10.735704, cap: "Oslo", typ: "l" },
-  { lat: 59.131433, lng: 10.216031, cap: "Sandefjord" },
   { lat: 59.176836, lng: 10.217294, cap: "Torp", typ: "n" },
+  { lat: 60.185388, lng: 11.089354, cap: "Gardermoen", typ: "n" },
 
   // POLAND
   { lat: 50.062109, lng: 19.539823, cap: "Alwernia", typ: "n" },

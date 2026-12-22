@@ -1,7 +1,7 @@
-export default function TaxiSvg() {
+export default function TaxiSvg({ color }: { color?: string }) {
   return (
     <svg
-      fill="#000000"
+      fill={color ? color : "#000000"}
       viewBox="0 0 512 512"
       xmlns="http://www.w3.org/2000/svg"
     >
