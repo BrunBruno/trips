@@ -28,7 +28,8 @@ import "./map-styles.css";
 import type { Trip } from "../global-maps/routes/trips";
 import GetSvg from "../svg/svg/GetSvg";
 
-const SHOW_SELECTED_ROUTE_COORDS = false;
+const SHOW_SELECTED_ROUTE_COORDS = true;
+const SHOW_ROUTE_ENDPOINTS = false;
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
 
@@ -209,6 +210,55 @@ function MapContent({
     });
     return ids;
   }, [highlightedTrips]);
+
+  const routeEndpoints = useMemo(() => {
+    if (!SHOW_ROUTE_ENDPOINTS) return [];
+
+    return routes.flatMap((route, routeIndex) => {
+      let decodedPath: RoutePathPoint[] = [];
+
+      if (route.path && route.path.length > 0) {
+        decodedPath = route.path;
+      } else if (route.encodedPolyline && geometryLib) {
+        const decoded = geometryLib.encoding.decodePath(route.encodedPolyline);
+        decodedPath = decoded.map((latLng) => ({
+          lat: latLng.lat(),
+          lng: latLng.lng(),
+        }));
+      }
+
+      if (decodedPath.length === 0) return [];
+
+      const routeKey = route.id || `route-${routeIndex}`;
+      const start = decodedPath[0];
+      const end = decodedPath[decodedPath.length - 1];
+
+      const result: {
+        key: string;
+        position: google.maps.LatLngLiteral;
+        color: string;
+        label: string;
+      }[] = [
+        {
+          key: `${routeKey}-start`,
+          position: { lat: start.lat, lng: start.lng },
+          color: "#2563eb", // niebieski - początek
+          label: `Start (${routeKey}): ${formatCoordLabel(start)}`,
+        },
+      ];
+
+      if (decodedPath.length > 1) {
+        result.push({
+          key: `${routeKey}-end`,
+          position: { lat: end.lat, lng: end.lng },
+          color: "#dc2626", // czerwony - koniec
+          label: `Koniec (${routeKey}): ${formatCoordLabel(end)}`,
+        });
+      }
+
+      return result;
+    });
+  }, [routes, geometryLib]);
 
   const highlightedRouteIdsRef = useRef<Set<string>>(highlightedRouteIds);
   highlightedRouteIdsRef.current = highlightedRouteIds;
@@ -608,6 +658,28 @@ function MapContent({
           </div>
         </AdvancedMarker>
       ))}
+
+      {/* Początek (niebieski) i koniec (czerwony) każdej trasy */}
+      {SHOW_ROUTE_ENDPOINTS &&
+        routeEndpoints.map((endpoint, index) => (
+          <AdvancedMarker
+            key={endpoint.key}
+            position={endpoint.position}
+            zIndex={140 + index}
+            title={endpoint.label}
+          >
+            <div
+              style={{
+                width: 12,
+                height: 12,
+                borderRadius: "50%",
+                backgroundColor: endpoint.color,
+                border: "2px solid #ffffff",
+                boxShadow: "0 1px 4px rgba(0, 0, 0, 0.4)",
+              }}
+            />
+          </AdvancedMarker>
+        ))}
 
       {/* Małe czarne kropki w miejscach klikniętych PPM */}
       {draftPath.map((point, index) => (

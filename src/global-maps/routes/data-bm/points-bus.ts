@@ -1,8 +1,10 @@
-export const busPoints = [
+import type { RoutePoint } from "../../../map/map-types";
+
+export const busPoints: RoutePoint[] = [
   // Data: 2016-08-18 (17:44 - 18:31) | IN_BUS | 759 m
   {
     id: "trip-2016-08-18-1111-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263602, lng: 19.027897 },
       { lat: 50.263891, lng: 19.027469 },
@@ -19,7 +21,7 @@ export const busPoints = [
   // Data: 2016-12-01 (08:11 - 08:51) | IN_BUS | 2513 m
   {
     id: "trip-2016-12-01-1385-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223543, lng: 19.15314 },
       { lat: 50.222766, lng: 19.157239 },
@@ -36,7 +38,7 @@ export const busPoints = [
   // Data: 2018-09-03 (09:43 - 09:59) | IN_BUS | 3874 m
   {
     id: "trip-2018-09-03-1421-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223298, lng: 19.153489 },
@@ -59,7 +61,7 @@ export const busPoints = [
   // Data: 2018-09-03 (09:59 - 10:11) | IN_BUS | 6058 m
   {
     id: "trip-2018-09-03-1422-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248667, lng: 19.119448 },
       { lat: 50.254642, lng: 19.093774 },
@@ -80,7 +82,7 @@ export const busPoints = [
   // Data: 2018-09-03 (12:12 - 12:39) | IN_BUS | 11113 m
   {
     id: "trip-2018-09-03-1425-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.023004 },
       { lat: 50.261795, lng: 19.022865 },
@@ -109,7 +111,7 @@ export const busPoints = [
   // Data: 2018-09-04 (08:04 - 08:31) | IN_BUS | 7728 m
   {
     id: "trip-2018-09-04-1433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.224712, lng: 19.150633 },
@@ -139,7 +141,7 @@ export const busPoints = [
   // Data: 2018-09-04 (08:31 - 08:51) | IN_BUS | 3781 m
   {
     id: "trip-2018-09-04-1434-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259992, lng: 19.067373 },
       { lat: 50.259433, lng: 19.061681 },
@@ -159,7 +161,7 @@ export const busPoints = [
   // Data: 2018-09-04 (13:52 - 14:15) | IN_BUS | 3597 m
   {
     id: "trip-2018-09-04-1436-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259585, lng: 19.017612 },
       { lat: 50.259916, lng: 19.018219 },
@@ -174,7 +176,7 @@ export const busPoints = [
   // Data: 2018-09-04 (14:15 - 14:48) | IN_BUS | 7763 m
   {
     id: "trip-2018-09-04-1437-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259736, lng: 19.0694 },
       { lat: 50.26074, lng: 19.069356 },
@@ -196,7 +198,7 @@ export const busPoints = [
   // Data: 2018-09-11 (07:52 - 08:47) | IN_TRAM | 12595 m
   {
     id: "trip-2018-09-11-1447-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.222218, lng: 19.158968 },
       { lat: 50.228732, lng: 19.146018 },
@@ -221,7 +223,7 @@ export const busPoints = [
   // Data: 2018-09-11 (13:50 - 14:01) | IN_BUS | 2727 m
   {
     id: "trip-2018-09-11-1450-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259309, lng: 19.023079 },
       { lat: 50.259291, lng: 19.022907 },
@@ -234,7 +236,7 @@ export const busPoints = [
   // Data: 2018-09-11 (14:01 - 14:26) | IN_BUS | 8339 m
   {
     id: "trip-2018-09-11-1451-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259422, lng: 19.060748 },
       { lat: 50.260752, lng: 19.069382 },
@@ -257,7 +259,7 @@ export const busPoints = [
   // Data: 2018-09-12 (12:59 - 13:17) | IN_BUS | 7763 m
   {
     id: "trip-2018-09-12-1455-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259736, lng: 19.0694 },
       { lat: 50.259746, lng: 19.068705 },
@@ -270,7 +272,7 @@ export const busPoints = [
   // Data: 2018-09-17 (19:25 - 19:36) | IN_BUS | 3543 m
   {
     id: "trip-2018-09-17-1471-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222582, lng: 19.153595 },
       { lat: 50.222443, lng: 19.15383 },
@@ -284,7 +286,7 @@ export const busPoints = [
   // Data: 2018-09-17 (21:53 - 22:03) | IN_BUS | 3666 m
   {
     id: "trip-2018-09-17-1472-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191249, lng: 19.162768 },
       { lat: 50.191379, lng: 19.162429 },
@@ -297,7 +299,7 @@ export const busPoints = [
   // Data: 2018-09-18 -> 2018-09-19 (20:23 - 13:29) | IN_BUS | 841 m
   {
     id: "trip-2018-09-18-1480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.217314, lng: 19.157112 },
@@ -324,7 +326,7 @@ export const busPoints = [
   // Data: 2018-09-26 (22:06 - 22:19) | IN_BUS | 3813 m
   {
     id: "trip-2018-09-26-1508-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19151, lng: 19.16263 },
       { lat: 50.191368, lng: 19.16245 },
@@ -341,7 +343,7 @@ export const busPoints = [
   // Data: 2018-09-27 (07:21 - 08:03) | IN_BUS | 80532 m
   {
     id: "trip-2018-09-27-1510-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223359, lng: 19.153373 },
@@ -366,7 +368,7 @@ export const busPoints = [
   // Data: 2018-09-27 (15:46 - 16:40) | IN_BUS | 13064 m
   {
     id: "trip-2018-09-27-1511-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263974, lng: 19.015798 },
       { lat: 50.261149, lng: 19.018435 },
@@ -396,7 +398,7 @@ export const busPoints = [
   // Data: 2018-09-28 (16:44 - 17:16) | IN_BUS | 8339 m
   {
     id: "trip-2018-09-28-1519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259422, lng: 19.060748 },
       { lat: 50.254059, lng: 19.088319 },
@@ -413,7 +415,7 @@ export const busPoints = [
   // Data: 2018-10-01 (07:56 - 08:29) | IN_BUS | 10743 m
   {
     id: "trip-2018-10-01-1521-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22341, lng: 19.153297 },
@@ -435,7 +437,7 @@ export const busPoints = [
   // Data: 2018-10-01 (14:10 - 14:59) | IN_BUS | 12404 m
   {
     id: "trip-2018-10-01-1523-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263948, lng: 19.016151 },
       { lat: 50.260895, lng: 19.019232 },
@@ -460,7 +462,7 @@ export const busPoints = [
   // Data: 2018-10-01 (15:29 - 15:54) | IN_BUS | 3889 m
   {
     id: "trip-2018-10-01-1524-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222515, lng: 19.160416 },
       { lat: 50.222534, lng: 19.160255 },
@@ -477,7 +479,7 @@ export const busPoints = [
   // Data: 2018-10-02 (08:07 - 08:59) | IN_BUS | 11678 m
   {
     id: "trip-2018-10-02-1532-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223325, lng: 19.153097 },
@@ -501,7 +503,7 @@ export const busPoints = [
   // Data: 2018-10-03 (15:43 - 15:53) | IN_BUS | 3063 m
   {
     id: "trip-2018-10-03-1537-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2236, lng: 19.153129 },
       { lat: 50.224727, lng: 19.150651 },
@@ -518,7 +520,7 @@ export const busPoints = [
   // Data: 2018-10-03 (17:25 - 18:04) | IN_BUS | 693 m
   {
     id: "trip-2018-10-03-1539-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243164, lng: 19.13695 },
       { lat: 50.237536, lng: 19.140697 },
@@ -542,7 +544,7 @@ export const busPoints = [
   // Data: 2018-10-06 (12:07 - 12:16) | IN_BUS | 3656 m
   {
     id: "trip-2018-10-06-1543-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221464, lng: 19.154466 },
       { lat: 50.21523, lng: 19.157563 },
@@ -556,7 +558,7 @@ export const busPoints = [
   // Data: 2018-10-06 (14:36 - 14:48) | IN_BUS | 3769 m
   {
     id: "trip-2018-10-06-1544-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19128, lng: 19.16247 },
       { lat: 50.202698, lng: 19.158282 },
@@ -569,7 +571,7 @@ export const busPoints = [
   // Data: 2018-10-06 (16:28 - 17:16) | IN_BUS | 14934 m
   {
     id: "trip-2018-10-06-1547-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.219166, lng: 19.15488 },
       { lat: 50.231114, lng: 19.143629 },
@@ -607,7 +609,7 @@ export const busPoints = [
   // Data: 2018-10-06 (18:21 - 18:24) | IN_BUS | 2052 m
   {
     id: "trip-2018-10-06-1549-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.268168, lng: 19.055416 },
       { lat: 50.263076, lng: 19.046285 },
@@ -619,7 +621,7 @@ export const busPoints = [
   // Data: 2018-10-08 (07:15 - 07:37) | IN_BUS | 4715 m
   {
     id: "trip-2018-10-08-1556-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.217622, lng: 19.158248 },
@@ -636,7 +638,7 @@ export const busPoints = [
   // Data: 2018-10-08 (07:44 - 08:03) | IN_BUS | 3868 m
   {
     id: "trip-2018-10-08-1557-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2487, lng: 19.118675 },
       { lat: 50.249734, lng: 19.118847 },
@@ -656,7 +658,7 @@ export const busPoints = [
   // Data: 2018-10-08 (08:03 - 08:29) | IN_TRAM | 4491 m
   {
     id: "trip-2018-10-08-1558-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259948, lng: 19.068204 },
       { lat: 50.259211, lng: 19.069046 },
@@ -679,7 +681,7 @@ export const busPoints = [
   // Data: 2018-10-08 (13:49 - 20:07) | IN_BUS | 16345 m
   {
     id: "trip-2018-10-08-1559-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265142, lng: 19.015635 },
       { lat: 50.264703, lng: 19.015419 },
@@ -711,7 +713,7 @@ export const busPoints = [
   // Data: 2018-10-08 (21:46 - 22:05) | IN_BUS | 4528 m
   {
     id: "trip-2018-10-08-1560-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.190918, lng: 19.160282 },
       { lat: 50.19118, lng: 19.160776 },
@@ -726,7 +728,7 @@ export const busPoints = [
   // Data: 2018-10-09 (05:59 - 06:45) | IN_BUS | 25358 m
   {
     id: "trip-2018-10-09-1561-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22208, lng: 19.15897 },
       { lat: 50.222306, lng: 19.15392 },
@@ -756,7 +758,7 @@ export const busPoints = [
   // Data: 2018-10-09 (16:35 - 17:20) | IN_BUS | 11713 m
   {
     id: "trip-2018-10-09-1572-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 51.11633, lng: 17.05123 },
       { lat: 51.116266, lng: 17.051398 },
@@ -791,7 +793,7 @@ export const busPoints = [
   // Data: 2018-10-11 (16:08 - 16:26) | IN_BUS | 8200 m
   {
     id: "trip-2018-10-11-1579-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262528, lng: 19.022061 },
       { lat: 50.262328, lng: 19.046759 },
@@ -805,7 +807,7 @@ export const busPoints = [
   // Data: 2018-10-11 (18:04 - 18:28) | IN_BUS | 4711 m
   {
     id: "trip-2018-10-11-1581-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222515, lng: 19.160416 },
       { lat: 50.222476, lng: 19.160217 },
@@ -821,7 +823,7 @@ export const busPoints = [
   // Data: 2018-10-11 (18:47 - 19:26) | IN_BUS | 5175 m
   {
     id: "trip-2018-10-11-1582-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.250391, lng: 19.119465 },
       { lat: 50.245933, lng: 19.115667 },
@@ -837,7 +839,7 @@ export const busPoints = [
   // Data: 2018-10-11 (20:01 - 20:10) | IN_BUS | 2991 m
   {
     id: "trip-2018-10-11-1584-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216791, lng: 19.157122 },
       { lat: 50.196111, lng: 19.186438 },
@@ -849,7 +851,7 @@ export const busPoints = [
   // Data: 2018-10-11 (21:52 - 22:00) | IN_BUS | 2887 m
   {
     id: "trip-2018-10-11-1585-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191089, lng: 19.162567 },
       { lat: 50.205962, lng: 19.158432 },
@@ -860,7 +862,7 @@ export const busPoints = [
   // Data: 2018-10-13 (13:37 - 13:46) | IN_BUS | 3691 m
   {
     id: "trip-2018-10-13-1587-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191091, lng: 19.162548 },
       { lat: 50.199126, lng: 19.159279 },
@@ -874,7 +876,7 @@ export const busPoints = [
   // Data: 2018-10-13 (17:13 - 17:35) | IN_BUS | 11658 m
   {
     id: "trip-2018-10-13-1590-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223542, lng: 19.153448 },
       { lat: 50.249734, lng: 19.118847 },
@@ -894,7 +896,7 @@ export const busPoints = [
   // Data: 2018-10-13 (20:44 - 21:16) | IN_BUS | 12262 m
   {
     id: "trip-2018-10-13-1595-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262052, lng: 19.023073 },
       { lat: 50.264903, lng: 19.024854 },
@@ -923,7 +925,7 @@ export const busPoints = [
   // Data: 2018-10-14 (15:12 - 15:46) | IN_BUS | 10923 m
   {
     id: "trip-2018-10-14-1601-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224842, lng: 19.22945 },
       { lat: 50.224061, lng: 19.218236 },
@@ -945,7 +947,7 @@ export const busPoints = [
   // Data: 2018-10-14 (17:51 - 18:04) | IN_BUS | 5231 m
   {
     id: "trip-2018-10-14-1603-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216843, lng: 19.157131 },
       { lat: 50.216935, lng: 19.15718 },
@@ -958,7 +960,7 @@ export const busPoints = [
   // Data: 2018-10-14 (19:14 - 19:23) | IN_TRAM | 1439 m
   {
     id: "trip-2018-10-14-1605-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.241699, lng: 19.159087 },
       { lat: 50.239519, lng: 19.158611 },
@@ -971,7 +973,7 @@ export const busPoints = [
   // Data: 2018-10-14 (19:29 - 19:38) | IN_BUS | 2554 m
   {
     id: "trip-2018-10-14-1606-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.238095, lng: 19.140207 },
       { lat: 50.236992, lng: 19.139695 },
@@ -985,7 +987,7 @@ export const busPoints = [
   // Data: 2018-10-15 (14:44 - 15:43) | IN_BUS | 7778 m
   {
     id: "trip-2018-10-15-1610-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259889, lng: 19.068419 },
       { lat: 50.259678, lng: 19.068519 },
@@ -997,7 +999,7 @@ export const busPoints = [
   // Data: 2018-10-15 (19:25 - 19:34) | IN_BUS | 3602 m
   {
     id: "trip-2018-10-15-1613-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222388, lng: 19.154135 },
       { lat: 50.217846, lng: 19.157266 },
@@ -1010,7 +1012,7 @@ export const busPoints = [
   // Data: 2018-10-16 (14:10 - 14:38) | IN_BUS | 10987 m
   {
     id: "trip-2018-10-16-1615-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.023004 },
       { lat: 50.262093, lng: 19.022898 },
@@ -1029,7 +1031,7 @@ export const busPoints = [
   // Data: 2018-10-16 (17:14 - 17:22) | IN_BUS | 3300 m
   {
     id: "trip-2018-10-16-1618-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241843, lng: 19.135953 },
       { lat: 50.238779, lng: 19.140185 },
@@ -1042,7 +1044,7 @@ export const busPoints = [
   // Data: 2018-10-17 (06:54 - 07:48) | IN_BUS | 13324 m
   {
     id: "trip-2018-10-17-1623-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222271, lng: 19.159162 },
       { lat: 50.222077, lng: 19.156292 },
@@ -1078,7 +1080,7 @@ export const busPoints = [
   // Data: 2018-10-17 (15:49 - 15:55) | IN_BUS | 1753 m
   {
     id: "trip-2018-10-17-1627-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223519, lng: 19.153116 },
       { lat: 50.229601, lng: 19.144514 },
@@ -1089,7 +1091,7 @@ export const busPoints = [
   // Data: 2018-10-17 (18:27 - 18:34) | IN_BUS | 2243 m
   {
     id: "trip-2018-10-17-1631-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.235711, lng: 19.141708 },
       { lat: 50.228761, lng: 19.146127 },
@@ -1102,7 +1104,7 @@ export const busPoints = [
   // Data: 2018-10-17 (19:25 - 19:33) | IN_BUS | 3712 m
   {
     id: "trip-2018-10-17-1633-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22251, lng: 19.15383 },
       { lat: 50.219091, lng: 19.156782 },
@@ -1115,7 +1117,7 @@ export const busPoints = [
   // Data: 2018-10-17 (21:53 - 22:00) | IN_BUS | 3552 m
   {
     id: "trip-2018-10-17-1634-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191516, lng: 19.162301 },
       { lat: 50.204841, lng: 19.166626 },
@@ -1128,7 +1130,7 @@ export const busPoints = [
   // Data: 2018-10-18 (07:35 - 08:15) | IN_BUS | 14227 m
   {
     id: "trip-2018-10-18-1636-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222515, lng: 19.160416 },
       { lat: 50.222297, lng: 19.159935 },
@@ -1161,7 +1163,7 @@ export const busPoints = [
   // Data: 2018-10-18 (16:03 - 16:34) | IN_BUS | 11624 m
   {
     id: "trip-2018-10-18-1641-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.023004 },
       { lat: 50.262054, lng: 19.023431 },
@@ -1190,7 +1192,7 @@ export const busPoints = [
   // Data: 2018-10-19 (07:22 - 08:07) | IN_BUS | 12798 m
   {
     id: "trip-2018-10-19-1646-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223342, lng: 19.153223 },
       { lat: 50.228732, lng: 19.146018 },
@@ -1226,7 +1228,7 @@ export const busPoints = [
   // Data: 2018-10-19 (13:11 - 13:41) | IN_BUS | 13839 m
   {
     id: "trip-2018-10-19-1649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.023004 },
       { lat: 50.262223, lng: 19.022443 },
@@ -1256,7 +1258,7 @@ export const busPoints = [
   // Data: 2018-10-20 (20:34 - 21:09) | IN_TRAM | 3520 m
   {
     id: "trip-2018-10-20-1666-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259789, lng: 19.022799 },
       { lat: 50.259598, lng: 19.060877 },
@@ -1268,7 +1270,7 @@ export const busPoints = [
   // Data: 2018-10-20 (21:09 - 21:28) | IN_BUS | 8304 m
   {
     id: "trip-2018-10-20-1667-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260754, lng: 19.069359 },
       { lat: 50.258154, lng: 19.073299 },
@@ -1287,7 +1289,7 @@ export const busPoints = [
   // Data: 2018-10-21 (12:48 - 13:02) | IN_BUS | 7120 m
   {
     id: "trip-2018-10-21-1672-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.242319, lng: 19.139492 },
@@ -1303,7 +1305,7 @@ export const busPoints = [
   // Data: 2018-10-21 (14:32 - 14:49) | IN_BUS | 7678 m
   {
     id: "trip-2018-10-21-1675-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225871, lng: 19.229806 },
       { lat: 50.224096, lng: 19.22777 },
@@ -1319,7 +1321,7 @@ export const busPoints = [
   // Data: 2018-10-21 (15:04 - 15:16) | IN_BUS | 9259 m
   {
     id: "trip-2018-10-21-1676-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242702, lng: 19.134211 },
       { lat: 50.237803, lng: 19.140447 },
@@ -1334,7 +1336,7 @@ export const busPoints = [
   // Data: 2018-10-29 (14:23 - 14:55) | IN_BUS | 9288 m
   {
     id: "trip-2018-10-29-1696-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258187, lng: 19.047334 },
       { lat: 50.258933, lng: 19.045717 },
@@ -1354,7 +1356,7 @@ export const busPoints = [
   // Data: 2018-10-29 (15:52 - 15:56) | IN_BUS | 1888 m
   {
     id: "trip-2018-10-29-1699-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223561, lng: 19.153097 },
       { lat: 50.229363, lng: 19.144942 },
@@ -1365,7 +1367,7 @@ export const busPoints = [
   // Data: 2018-10-29 (18:37 - 18:47) | IN_BUS | 2453 m
   {
     id: "trip-2018-10-29-1704-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237775, lng: 19.140376 },
       { lat: 50.229189, lng: 19.145214 },
@@ -1378,7 +1380,7 @@ export const busPoints = [
   // Data: 2018-10-29 (19:43 - 19:54) | IN_BUS | 3600 m
   {
     id: "trip-2018-10-29-1706-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222476, lng: 19.153866 },
       { lat: 50.217924, lng: 19.157424 },
@@ -1390,7 +1392,7 @@ export const busPoints = [
   // Data: 2018-10-30 (08:00 - 09:35) | IN_BUS | 22424 m
   {
     id: "trip-2018-10-30-1709-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223533, lng: 19.153187 },
@@ -1416,7 +1418,7 @@ export const busPoints = [
   // Data: 2018-10-30 (13:08 - 13:57) | IN_BUS | 12148 m
   {
     id: "trip-2018-10-30-1710-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263979, lng: 19.016087 },
       { lat: 50.261175, lng: 19.018538 },
@@ -1437,7 +1439,7 @@ export const busPoints = [
   // Data: 2018-10-31 (07:53 - 08:22) | IN_BUS | 27406 m
   {
     id: "trip-2018-10-31-1719-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225373, lng: 19.150396 },
       { lat: 50.244234, lng: 19.133465 },
@@ -1453,7 +1455,7 @@ export const busPoints = [
   // Data: 2018-10-31 (15:29 - 15:54) | IN_BUS | 2873 m
   {
     id: "trip-2018-10-31-1723-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222515, lng: 19.160419 },
       { lat: 50.222507, lng: 19.160103 },
@@ -1468,7 +1470,7 @@ export const busPoints = [
   // Data: 2018-10-31 (18:08 - 18:29) | IN_BUS | 3176 m
   {
     id: "trip-2018-10-31-1724-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237321, lng: 19.137888 },
       { lat: 50.238238, lng: 19.140581 },
@@ -1481,7 +1483,7 @@ export const busPoints = [
   // Data: 2018-10-31 (19:58 - 22:14) | IN_BUS | 841 m
   {
     id: "trip-2018-10-31-1727-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.222502, lng: 19.15373 },
@@ -1500,7 +1502,7 @@ export const busPoints = [
   // Data: 2018-11-01 (18:46 - 18:55) | IN_BUS | 7005 m
   {
     id: "trip-2018-11-01-1734-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.28707, lng: 19.121666 },
       { lat: 50.287169, lng: 19.121903 },
@@ -1514,7 +1516,7 @@ export const busPoints = [
   // Data: 2018-11-02 (11:09 - 11:16) | IN_BUS | 2787 m
   {
     id: "trip-2018-11-02-1739-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222408, lng: 19.153889 },
       { lat: 50.218337, lng: 19.157229 },
@@ -1527,7 +1529,7 @@ export const busPoints = [
   // Data: 2018-11-02 (13:17 - 13:36) | IN_BUS | 4225 m
   {
     id: "trip-2018-11-02-1741-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.190834, lng: 19.162611 },
       { lat: 50.206548, lng: 19.158223 },
@@ -1539,7 +1541,7 @@ export const busPoints = [
   // Data: 2018-11-02 (13:54 - 14:15) | IN_BUS | 683 m
   {
     id: "trip-2018-11-02-1743-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222582, lng: 19.153595 },
       { lat: 50.223592, lng: 19.153065 },
@@ -1557,7 +1559,7 @@ export const busPoints = [
   // Data: 2018-11-02 (17:12 - 17:49) | IN_BUS | 10108 m
   {
     id: "trip-2018-11-02-1747-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291524, lng: 19.159285 },
       { lat: 50.291687, lng: 19.159662 },
@@ -1574,7 +1576,7 @@ export const busPoints = [
   // Data: 2018-11-04 (00:08 - 18:46) | IN_BUS | 2627 m
   {
     id: "trip-2018-11-04-1755-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.222519, lng: 19.159576 },
@@ -1590,7 +1592,7 @@ export const busPoints = [
   // Data: 2018-11-04 (18:55 - 19:08) | IN_BUS | 2367 m
   {
     id: "trip-2018-11-04-1756-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237473, lng: 19.140298 },
       { lat: 50.222581, lng: 19.153769 },
@@ -1601,7 +1603,7 @@ export const busPoints = [
   // Data: 2018-11-05 (19:12 - 19:24) | IN_BUS | 3556 m
   {
     id: "trip-2018-11-05-1761-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222489, lng: 19.153799 },
       { lat: 50.202852, lng: 19.158336 },
@@ -1613,7 +1615,7 @@ export const busPoints = [
   // Data: 2018-11-05 (21:31 - 21:46) | IN_BUS | 4174 m
   {
     id: "trip-2018-11-05-1763-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191405, lng: 19.16234 },
       { lat: 50.216455, lng: 19.157362 },
@@ -1625,7 +1627,7 @@ export const busPoints = [
   // Data: 2018-11-05 -> 2018-11-06 (22:48 - 08:43) | IN_BUS | 13328 m
   {
     id: "trip-2018-11-05-1764-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222532, lng: 19.160191 },
       { lat: 50.223523, lng: 19.153087 },
@@ -1651,7 +1653,7 @@ export const busPoints = [
   // Data: 2018-11-06 (13:17 - 13:28) | IN_TRAM | 2932 m
   {
     id: "trip-2018-11-06-1766-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259623, lng: 19.01783 },
       { lat: 50.258828, lng: 19.026039 },
@@ -1662,7 +1664,7 @@ export const busPoints = [
   // Data: 2018-11-06 (13:41 - 14:11) | IN_BUS | 8820 m
   {
     id: "trip-2018-11-06-1768-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2598, lng: 19.061205 },
       { lat: 50.260762, lng: 19.069328 },
@@ -1681,7 +1683,7 @@ export const busPoints = [
   // Data: 2018-11-07 (18:09 - 18:31) | IN_BUS | 2932 m
   {
     id: "trip-2018-11-07-1775-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237231, lng: 19.137299 },
       { lat: 50.237623, lng: 19.140415 },
@@ -1696,7 +1698,7 @@ export const busPoints = [
   // Data: 2018-11-07 (22:05 - 22:20) | IN_BUS | 4199 m
   {
     id: "trip-2018-11-07-1778-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191427, lng: 19.162424 },
       { lat: 50.216413, lng: 19.157359 },
@@ -1708,7 +1710,7 @@ export const busPoints = [
   // Data: 2018-11-08 (07:23 - 08:07) | IN_BUS | 11821 m
   {
     id: "trip-2018-11-08-1780-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223832, lng: 19.152742 },
       { lat: 50.228732, lng: 19.146018 },
@@ -1730,7 +1732,7 @@ export const busPoints = [
   // Data: 2018-11-09 (07:11 - 08:12) | IN_BUS | 12589 m
   {
     id: "trip-2018-11-09-1785-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222515, lng: 19.16019 },
       { lat: 50.222459, lng: 19.155427 },
@@ -1755,7 +1757,7 @@ export const busPoints = [
   // Data: 2018-11-09 (11:20 - 12:15) | IN_BUS | 12478 m
   {
     id: "trip-2018-11-09-1786-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2649, lng: 19.015594 },
       { lat: 50.262534, lng: 19.017535 },
@@ -1779,7 +1781,7 @@ export const busPoints = [
   // Data: 2018-11-10 (17:08 - 17:47) | IN_BUS | 12726 m
   {
     id: "trip-2018-11-10-1796-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216429, lng: 19.157369 },
       { lat: 50.22352, lng: 19.153075 },
@@ -1801,7 +1803,7 @@ export const busPoints = [
   // Data: 2018-11-10 (21:14 - 21:49) | IN_BUS | 11220 m
   {
     id: "trip-2018-11-10-1801-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261868, lng: 19.018703 },
       { lat: 50.263287, lng: 19.02761 },
@@ -1821,7 +1823,7 @@ export const busPoints = [
   // Data: 2018-11-11 (12:52 - 13:00) | IN_BUS | 3215 m
   {
     id: "trip-2018-11-11-1804-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216487, lng: 19.157336 },
       { lat: 50.223298, lng: 19.153489 },
@@ -1833,7 +1835,7 @@ export const busPoints = [
   // Data: 2018-11-11 (13:11 - 13:25) | IN_BUS | 5749 m
   {
     id: "trip-2018-11-11-1805-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.242511, lng: 19.138097 },
@@ -1847,7 +1849,7 @@ export const busPoints = [
   // Data: 2018-11-11 (15:13 - 15:27) | IN_BUS | 11184 m
   {
     id: "trip-2018-11-11-1807-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.226387, lng: 19.231599 },
       { lat: 50.225961, lng: 19.222681 },
@@ -1862,7 +1864,7 @@ export const busPoints = [
   // Data: 2018-11-17 (21:19 - 21:50) | IN_BUS | 11445 m
   {
     id: "trip-2018-11-17-1818-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260861, lng: 19.018872 },
       { lat: 50.261108, lng: 19.022564 },
@@ -1880,7 +1882,7 @@ export const busPoints = [
   // Data: 2018-11-18 -> 2018-11-19 (23:50 - 16:01) | IN_BUS | 7256 m
   {
     id: "trip-2018-11-18-1822-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222508, lng: 19.160281 },
       { lat: 50.222472, lng: 19.153764 },
@@ -1898,7 +1900,7 @@ export const busPoints = [
   // Data: 2018-11-19 (21:10 - 21:32) | IN_BUS | 4881 m
   {
     id: "trip-2018-11-19-1828-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247013, lng: 19.11658 },
       { lat: 50.246743, lng: 19.116407 },
@@ -1915,7 +1917,7 @@ export const busPoints = [
   // Data: 2018-11-20 (08:54 - 09:21) | IN_BUS | 10117 m
   {
     id: "trip-2018-11-20-1830-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.227583, lng: 19.147805 },
       { lat: 50.228732, lng: 19.146018 },
@@ -1933,7 +1935,7 @@ export const busPoints = [
   // Data: 2018-11-20 (13:38 - 14:22) | IN_BUS | 11699 m
   {
     id: "trip-2018-11-20-1834-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259652, lng: 19.020753 },
       { lat: 50.257995, lng: 19.030934 },
@@ -1951,7 +1953,7 @@ export const busPoints = [
   // Data: 2018-11-20 (16:00 - 16:10) | IN_BUS | 2668 m
   {
     id: "trip-2018-11-20-1836-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.205733, lng: 19.15833 },
       { lat: 50.204765, lng: 19.167071 },
@@ -1964,7 +1966,7 @@ export const busPoints = [
   // Data: 2018-11-21 (06:45 - 07:26) | IN_BUS | 11529 m
   {
     id: "trip-2018-11-21-1839-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222522, lng: 19.160125 },
       { lat: 50.221956, lng: 19.157335 },
@@ -1988,7 +1990,7 @@ export const busPoints = [
   // Data: 2018-11-21 (12:29 - 13:07) | IN_BUS | 11843 m
   {
     id: "trip-2018-11-21-1842-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261933, lng: 19.022833 },
@@ -2009,7 +2011,7 @@ export const busPoints = [
   // Data: 2018-11-21 (15:32 - 15:51) | IN_BUS | 3319 m
   {
     id: "trip-2018-11-21-1843-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222497, lng: 19.160264 },
       { lat: 50.222052, lng: 19.157314 },
@@ -2023,7 +2025,7 @@ export const busPoints = [
   // Data: 2018-11-21 (18:17 - 18:39) | IN_BUS | 2204 m
   {
     id: "trip-2018-11-21-1846-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237641, lng: 19.140242 },
       { lat: 50.220362, lng: 19.169599 },
@@ -2033,7 +2035,7 @@ export const busPoints = [
   // Data: 2018-11-21 (19:49 - 19:55) | IN_BUS | 1880 m
   {
     id: "trip-2018-11-21-1848-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.205405, lng: 19.158472 },
       { lat: 50.200417, lng: 19.158501 },
@@ -2046,7 +2048,7 @@ export const busPoints = [
   // Data: 2018-11-21 (21:49 - 22:08) | IN_BUS | 4397 m
   {
     id: "trip-2018-11-21-1849-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.190927, lng: 19.160238 },
       { lat: 50.216464, lng: 19.157107 },
@@ -2059,7 +2061,7 @@ export const busPoints = [
   // Data: 2018-11-22 (07:12 - 08:10) | IN_BUS | 12348 m
   {
     id: "trip-2018-11-22-1850-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222518, lng: 19.160157 },
       { lat: 50.22205, lng: 19.157295 },
@@ -2084,7 +2086,7 @@ export const busPoints = [
   // Data: 2018-11-22 (15:57 - 16:36) | IN_BUS | 11935 m
   {
     id: "trip-2018-11-22-1852-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261985, lng: 19.022361 },
@@ -2108,7 +2110,7 @@ export const busPoints = [
   // Data: 2018-11-23 (07:16 - 08:01) | IN_BUS | 12014 m
   {
     id: "trip-2018-11-23-1853-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222485, lng: 19.160248 },
       { lat: 50.22208, lng: 19.15714 },
@@ -2135,7 +2137,7 @@ export const busPoints = [
   // Data: 2018-11-23 (09:23 - 16:01) | IN_BUS | 12386 m
   {
     id: "trip-2018-11-23-1855-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2649, lng: 19.014526 },
       { lat: 50.26484, lng: 19.014537 },
@@ -2155,7 +2157,7 @@ export const busPoints = [
   // Data: 2018-11-23 (18:30 - 19:13) | IN_BUS | 12533 m
   {
     id: "trip-2018-11-23-1857-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.219161, lng: 19.160371 },
       { lat: 50.216653, lng: 19.157543 },
@@ -2177,7 +2179,7 @@ export const busPoints = [
   // Data: 2018-11-23 (20:38 - 21:28) | IN_BUS | 11573 m
   {
     id: "trip-2018-11-23-1859-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259633, lng: 19.017739 },
       { lat: 50.258235, lng: 19.070858 },
@@ -2193,7 +2195,7 @@ export const busPoints = [
   // Data: 2018-11-23 -> 2018-11-24 (22:07 - 15:19) | IN_BUS | 6401 m
   {
     id: "trip-2018-11-23-1862-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222518, lng: 19.160164 },
       { lat: 50.191079, lng: 19.162427 },
@@ -2205,7 +2207,7 @@ export const busPoints = [
   // Data: 2018-11-25 (09:57 - 10:24) | IN_BUS | 1639 m
   {
     id: "trip-2018-11-25-1868-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237818, lng: 19.156659 },
       { lat: 50.222505, lng: 19.160311 },
@@ -2222,7 +2224,7 @@ export const busPoints = [
   // Data: 2018-11-25 (14:26 - 14:53) | IN_BUS | 10815 m
   {
     id: "trip-2018-11-25-1872-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216498, lng: 19.157183 },
       { lat: 50.235881, lng: 19.14142 },
@@ -2240,7 +2242,7 @@ export const busPoints = [
   // Data: 2018-11-25 (20:04 - 20:33) | IN_BUS | 11722 m
   {
     id: "trip-2018-11-25-1875-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262786, lng: 19.022046 },
@@ -2258,7 +2260,7 @@ export const busPoints = [
   // Data: 2018-11-26 (07:17 - 07:57) | IN_BUS | 11202 m
   {
     id: "trip-2018-11-26-1878-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223015, lng: 19.154691 },
       { lat: 50.236858, lng: 19.141658 },
@@ -2276,7 +2278,7 @@ export const busPoints = [
   // Data: 2018-11-26 (14:07 - 14:35) | IN_TRAM | 4053 m
   {
     id: "trip-2018-11-26-1880-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264075, lng: 19.01528 },
       { lat: 50.260731, lng: 19.014382 },
@@ -2288,7 +2290,7 @@ export const busPoints = [
   // Data: 2018-11-26 (14:35 - 14:58) | IN_BUS | 8061 m
   {
     id: "trip-2018-11-26-1881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259746, lng: 19.06337 },
       { lat: 50.251331, lng: 19.111595 },
@@ -2302,7 +2304,7 @@ export const busPoints = [
   // Data: 2018-11-26 (17:20 - 17:32) | IN_BUS | 2524 m
   {
     id: "trip-2018-11-26-1885-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236976, lng: 19.140922 },
       { lat: 50.237379, lng: 19.140891 },
@@ -2316,7 +2318,7 @@ export const busPoints = [
   // Data: 2018-11-26 (17:55 - 18:27) | IN_BUS | 5496 m
   {
     id: "trip-2018-11-26-1886-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.250157, lng: 19.116188 },
       { lat: 50.247245, lng: 19.130554 },
@@ -2334,7 +2336,7 @@ export const busPoints = [
   // Data: 2018-11-26 (21:14 - 21:22) | IN_BUS | 3682 m
   {
     id: "trip-2018-11-26-1889-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191316, lng: 19.162433 },
       { lat: 50.187385, lng: 19.163282 },
@@ -2349,7 +2351,7 @@ export const busPoints = [
   // Data: 2018-11-27 (07:50 - 08:29) | IN_BUS | 11301 m
   {
     id: "trip-2018-11-27-1891-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222283, lng: 19.160025 },
       { lat: 50.223117, lng: 19.154692 },
@@ -2373,7 +2375,7 @@ export const busPoints = [
   // Data: 2018-11-27 (13:26 - 13:53) | IN_BUS | 5570 m
   {
     id: "trip-2018-11-27-1894-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258715, lng: 19.017184 },
       { lat: 50.252231, lng: 19.00807 },
@@ -2388,7 +2390,7 @@ export const busPoints = [
   // Data: 2018-11-27 (14:04 - 15:04) | IN_BUS | 15304 m
   {
     id: "trip-2018-11-27-1895-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264383, lng: 18.976601 },
       { lat: 50.266844, lng: 18.977975 },
@@ -2412,7 +2414,7 @@ export const busPoints = [
   // Data: 2018-11-28 (12:29 - 15:56) | IN_BUS | 14373 m
   {
     id: "trip-2018-11-28-1898-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262171, lng: 19.022541 },
@@ -2434,7 +2436,7 @@ export const busPoints = [
   // Data: 2018-11-28 (17:58 - 18:17) | IN_BUS | 2876 m
   {
     id: "trip-2018-11-28-1900-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237657, lng: 19.136892 },
       { lat: 50.237363, lng: 19.139933 },
@@ -2447,7 +2449,7 @@ export const busPoints = [
   // Data: 2018-11-28 (19:20 - 19:37) | IN_BUS | 4220 m
   {
     id: "trip-2018-11-28-1901-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22231, lng: 19.159974 },
       { lat: 50.222108, lng: 19.156869 },
@@ -2461,7 +2463,7 @@ export const busPoints = [
   // Data: 2018-11-28 (21:56 - 22:04) | IN_BUS | 3752 m
   {
     id: "trip-2018-11-28-1902-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191417, lng: 19.16246 },
       { lat: 50.216904, lng: 19.157044 },
@@ -2472,7 +2474,7 @@ export const busPoints = [
   // Data: 2018-11-30 (07:15 - 08:08) | IN_BUS | 12391 m
   {
     id: "trip-2018-11-30-1906-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222487, lng: 19.160213 },
       { lat: 50.222063, lng: 19.157381 },
@@ -2498,7 +2500,7 @@ export const busPoints = [
   // Data: 2018-11-30 (14:52 - 15:34) | IN_BUS | 12180 m
   {
     id: "trip-2018-11-30-1907-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264788, lng: 19.014571 },
       { lat: 50.263557, lng: 19.016981 },
@@ -2530,7 +2532,7 @@ export const busPoints = [
   // Data: 2018-12-01 (14:35 - 14:45) | IN_BUS | 3723 m
   {
     id: "trip-2018-12-01-1919-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191345, lng: 19.162983 },
       { lat: 50.205824, lng: 19.158251 },
@@ -2542,7 +2544,7 @@ export const busPoints = [
   // Data: 2018-12-01 (18:24 - 18:43) | IN_BUS | 5006 m
   {
     id: "trip-2018-12-01-1923-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216517, lng: 19.157349 },
       { lat: 50.237527, lng: 19.140329 },
@@ -2560,7 +2562,7 @@ export const busPoints = [
   // Data: 2018-12-01 (20:37 - 21:05) | IN_BUS | 5189 m
   {
     id: "trip-2018-12-01-1924-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.250228, lng: 19.118071 },
       { lat: 50.249657, lng: 19.119293 },
@@ -2578,7 +2580,7 @@ export const busPoints = [
   // Data: 2018-12-03 (07:26 - 08:20) | IN_BUS | 12737 m
   {
     id: "trip-2018-12-03-1932-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223656, lng: 19.152846 },
       { lat: 50.227764, lng: 19.148161 },
@@ -2613,7 +2615,7 @@ export const busPoints = [
   // Data: 2018-12-03 (13:27 - 14:02) | IN_BUS | 16199 m
   {
     id: "trip-2018-12-03-1934-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259268, lng: 19.0232 },
       { lat: 50.257916, lng: 19.0311 },
@@ -2639,7 +2641,7 @@ export const busPoints = [
   // Data: 2018-12-03 (18:09 - 18:27) | IN_BUS | 2969 m
   {
     id: "trip-2018-12-03-1939-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236682, lng: 19.135596 },
       { lat: 50.237689, lng: 19.140187 },
@@ -2653,7 +2655,7 @@ export const busPoints = [
   // Data: 2018-12-03 (19:16 - 19:33) | IN_BUS | 4147 m
   {
     id: "trip-2018-12-03-1940-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22209, lng: 19.158732 },
       { lat: 50.222512, lng: 19.15375 },
@@ -2671,7 +2673,7 @@ export const busPoints = [
   // Data: 2018-12-03 (21:34 - 21:41) | IN_BUS | 3739 m
   {
     id: "trip-2018-12-03-1941-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191139, lng: 19.161286 },
       { lat: 50.191123, lng: 19.16155 },
@@ -2684,7 +2686,7 @@ export const busPoints = [
   // Data: 2018-12-04 (08:45 - 09:17) | IN_BUS | 12263 m
   {
     id: "trip-2018-12-04-1943-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222227, lng: 19.159298 },
       { lat: 50.22212, lng: 19.156444 },
@@ -2713,7 +2715,7 @@ export const busPoints = [
   // Data: 2018-12-04 (13:21 - 13:58) | IN_BUS | 11235 m
   {
     id: "trip-2018-12-04-1946-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258032, lng: 19.030753 },
       { lat: 50.258012, lng: 19.030742 },
@@ -2740,7 +2742,7 @@ export const busPoints = [
   // Data: 2018-12-04 (17:13 - 17:57) | IN_BUS | 11741 m
   {
     id: "trip-2018-12-04-1950-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262287, lng: 19.022898 },
       { lat: 50.263424, lng: 19.026681 },
@@ -2762,7 +2764,7 @@ export const busPoints = [
   // Data: 2018-12-04 -> 2018-12-05 (23:27 - 07:38) | IN_BUS | 8667 m
   {
     id: "trip-2018-12-04-1953-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222378, lng: 19.160181 },
       { lat: 50.221916, lng: 19.155619 },
@@ -2781,7 +2783,7 @@ export const busPoints = [
   // Data: 2018-12-05 (07:38 - 07:55) | IN_TRAM | 5278 m
   {
     id: "trip-2018-12-05-1954-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.254633, lng: 19.091845 },
       { lat: 50.253566, lng: 19.084561 },
@@ -2806,7 +2808,7 @@ export const busPoints = [
   // Data: 2018-12-05 (13:24 - 13:53) | IN_BUS | 11116 m
   {
     id: "trip-2018-12-05-1958-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262201, lng: 19.02211 },
       { lat: 50.260282, lng: 19.048624 },
@@ -2829,7 +2831,7 @@ export const busPoints = [
   // Data: 2018-12-05 (14:33 - 19:38) | IN_BUS | 4114 m
   {
     id: "trip-2018-12-05-1960-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222476, lng: 19.160324 },
       { lat: 50.210051, lng: 19.171308 },
@@ -2848,7 +2850,7 @@ export const busPoints = [
   // Data: 2018-12-05 (21:33 - 21:43) | IN_BUS | 3877 m
   {
     id: "trip-2018-12-05-1962-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191394, lng: 19.162386 },
       { lat: 50.194623, lng: 19.163901 },
@@ -2863,7 +2865,7 @@ export const busPoints = [
   // Data: 2018-12-07 (06:13 - 06:59) | IN_BUS | 9229 m
   {
     id: "trip-2018-12-07-1964-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22787, lng: 19.17221 },
       { lat: 50.248142, lng: 19.121473 },
@@ -2874,7 +2876,7 @@ export const busPoints = [
   // Data: 2018-12-08 (17:47 - 19:31) | IN_BUS | 4889 m
   {
     id: "trip-2018-12-08-1976-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22963, lng: 19.145129 },
       { lat: 50.254843, lng: 19.093984 },
@@ -2885,7 +2887,7 @@ export const busPoints = [
   // Data: 2018-12-10 (07:23 - 08:16) | IN_BUS | 173456 m
   {
     id: "trip-2018-12-10-1984-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223399, lng: 19.153406 },
       { lat: 50.237497, lng: 19.140761 },
@@ -2911,7 +2913,7 @@ export const busPoints = [
   // Data: 2018-12-10 (14:21 - 14:54) | IN_BUS | 11268 m
   {
     id: "trip-2018-12-10-1986-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262138, lng: 19.022601 },
       { lat: 50.262759, lng: 19.054055 },
@@ -2940,7 +2942,7 @@ export const busPoints = [
   // Data: 2018-12-10 (15:45 - 15:59) | IN_BUS | 2783 m
   {
     id: "trip-2018-12-10-1989-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222262, lng: 19.155957 },
       { lat: 50.223694, lng: 19.152963 },
@@ -2953,7 +2955,7 @@ export const busPoints = [
   // Data: 2018-12-11 (07:45 - 08:27) | IN_BUS | 12539 m
   {
     id: "trip-2018-12-11-1996-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222523, lng: 19.160366 },
       { lat: 50.222314, lng: 19.160027 },
@@ -2985,7 +2987,7 @@ export const busPoints = [
   // Data: 2018-12-11 (13:29 - 13:43) | IN_TRAM | 2320 m
   {
     id: "trip-2018-12-11-1999-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26197, lng: 19.019121 },
       { lat: 50.259866, lng: 19.022593 },
@@ -2997,7 +2999,7 @@ export const busPoints = [
   // Data: 2018-12-11 (13:43 - 14:11) | IN_BUS | 9539 m
   {
     id: "trip-2018-12-11-2000-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258914, lng: 19.046331 },
       { lat: 50.259244, lng: 19.055082 },
@@ -3019,7 +3021,7 @@ export const busPoints = [
   // Data: 2018-12-11 (22:25 - 22:36) | IN_BUS | 3922 m
   {
     id: "trip-2018-12-11-2006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191046, lng: 19.162587 },
       { lat: 50.203254, lng: 19.172 },
@@ -3032,7 +3034,7 @@ export const busPoints = [
   // Data: 2018-12-12 (06:44 - 07:29) | IN_BUS | 12706 m
   {
     id: "trip-2018-12-12-2008-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222308, lng: 19.159536 },
       { lat: 50.228732, lng: 19.146018 },
@@ -3070,7 +3072,7 @@ export const busPoints = [
   // Data: 2018-12-12 (12:38 - 13:16) | IN_BUS | 12276 m
   {
     id: "trip-2018-12-12-2011-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262238, lng: 19.022634 },
@@ -3100,7 +3102,7 @@ export const busPoints = [
   // Data: 2018-12-12 (15:34 - 15:46) | IN_BUS | 3163 m
   {
     id: "trip-2018-12-12-2012-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222172, lng: 19.158827 },
       { lat: 50.222267, lng: 19.155743 },
@@ -3114,7 +3116,7 @@ export const busPoints = [
   // Data: 2018-12-13 (11:05 - 11:54) | IN_BUS | 13817 m
   {
     id: "trip-2018-12-13-2020-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222523, lng: 19.160366 },
       { lat: 50.222514, lng: 19.160207 },
@@ -3155,7 +3157,7 @@ export const busPoints = [
   // Data: 2018-12-13 (16:02 - 16:36) | IN_BUS | 11390 m
   {
     id: "trip-2018-12-13-2023-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26268, lng: 19.029944 },
       { lat: 50.261257, lng: 19.039576 },
@@ -3185,7 +3187,7 @@ export const busPoints = [
   // Data: 2018-12-14 (07:26 - 08:04) | IN_BUS | 11108 m
   {
     id: "trip-2018-12-14-2029-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223586, lng: 19.153028 },
@@ -3218,7 +3220,7 @@ export const busPoints = [
   // Data: 2018-12-14 (15:16 - 15:48) | IN_BUS | 8232 m
   {
     id: "trip-2018-12-14-2032-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262422, lng: 19.028495 },
       { lat: 50.2619, lng: 19.037468 },
@@ -3234,7 +3236,7 @@ export const busPoints = [
   // Data: 2018-12-14 (15:58 - 16:09) | IN_BUS | 2959 m
   {
     id: "trip-2018-12-14-2033-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24241, lng: 19.1352 },
       { lat: 50.242306, lng: 19.135238 },
@@ -3248,7 +3250,7 @@ export const busPoints = [
   // Data: 2018-12-14 -> 2018-12-15 (23:19 - 00:12) | IN_BUS | 13194 m
   {
     id: "trip-2018-12-14-2038-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222234, lng: 19.15878 },
       { lat: 50.222346, lng: 19.155826 },
@@ -3280,7 +3282,7 @@ export const busPoints = [
   // Data: 2018-12-15 (01:47 - 02:12) | IN_BUS | 11460 m
   {
     id: "trip-2018-12-15-2041-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262082, lng: 19.022249 },
       { lat: 50.262987, lng: 19.02762 },
@@ -3306,7 +3308,7 @@ export const busPoints = [
   // Data: 2018-12-15 (15:10 - 15:19) | IN_BUS | 3743 m
   {
     id: "trip-2018-12-15-2046-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19105, lng: 19.1627 },
       { lat: 50.213787, lng: 19.156875 },
@@ -3319,7 +3321,7 @@ export const busPoints = [
   // Data: 2018-12-15 (21:03 - 21:14) | IN_BUS | 4158 m
   {
     id: "trip-2018-12-15-2051-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248619, lng: 19.118911 },
       { lat: 50.246264, lng: 19.129398 },
@@ -3334,7 +3336,7 @@ export const busPoints = [
   // Data: 2018-12-17 (07:18 - 08:17) | IN_BUS | 26613 m
   {
     id: "trip-2018-12-17-2056-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22233, lng: 19.159513 },
       { lat: 50.222596, lng: 19.155381 },
@@ -3365,7 +3367,7 @@ export const busPoints = [
   // Data: 2018-12-17 (13:23 - 14:09) | IN_BUS | 11740 m
   {
     id: "trip-2018-12-17-2060-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259276, lng: 19.022777 },
       { lat: 50.257633, lng: 19.035994 },
@@ -3389,7 +3391,7 @@ export const busPoints = [
   // Data: 2018-12-17 (15:49 - 15:56) | IN_BUS | 2329 m
   {
     id: "trip-2018-12-17-2062-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223457, lng: 19.153177 },
@@ -3402,7 +3404,7 @@ export const busPoints = [
   // Data: 2018-12-18 (08:45 - 09:21) | IN_BUS | 12416 m
   {
     id: "trip-2018-12-18-2070-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222331, lng: 19.159451 },
       { lat: 50.222048, lng: 19.156444 },
@@ -3430,7 +3432,7 @@ export const busPoints = [
   // Data: 2018-12-18 (13:45 - 13:53) | IN_TRAM | 2333 m
   {
     id: "trip-2018-12-18-2074-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259488, lng: 19.022919 },
       { lat: 50.258024, lng: 19.030726 },
@@ -3442,7 +3444,7 @@ export const busPoints = [
   // Data: 2018-12-18 (13:53 - 14:13) | IN_BUS | 5403 m
   {
     id: "trip-2018-12-18-2075-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259527, lng: 19.052811 },
       { lat: 50.260732, lng: 19.069361 },
@@ -3454,7 +3456,7 @@ export const busPoints = [
   // Data: 2018-12-18 (15:37 - 15:58) | IN_BUS | 4557 m
   {
     id: "trip-2018-12-18-2078-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248089, lng: 19.119023 },
       { lat: 50.245211, lng: 19.131655 },
@@ -3474,7 +3476,7 @@ export const busPoints = [
   // Data: 2018-12-19 (07:08 - 07:53) | IN_BUS | 12290 m
   {
     id: "trip-2018-12-19-2083-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223746, lng: 19.152935 },
       { lat: 50.241721, lng: 19.136086 },
@@ -3499,7 +3501,7 @@ export const busPoints = [
   // Data: 2018-12-19 (12:32 - 13:13) | IN_BUS | 11661 m
   {
     id: "trip-2018-12-19-2087-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259208, lng: 19.023833 },
       { lat: 50.257368, lng: 19.03441 },
@@ -3526,7 +3528,7 @@ export const busPoints = [
   // Data: 2018-12-19 (15:36 - 15:53) | IN_BUS | 2974 m
   {
     id: "trip-2018-12-19-2088-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222289, lng: 19.159555 },
       { lat: 50.222067, lng: 19.156429 },
@@ -3541,7 +3543,7 @@ export const busPoints = [
   // Data: 2018-12-19 (17:24 - 17:33) | IN_BUS | 2069 m
   {
     id: "trip-2018-12-19-2090-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237481, lng: 19.140525 },
       { lat: 50.242394, lng: 19.148167 },
@@ -3554,7 +3556,7 @@ export const busPoints = [
   // Data: 2018-12-19 (18:17 - 18:31) | IN_BUS | 3037 m
   {
     id: "trip-2018-12-19-2092-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247482, lng: 19.119916 },
       { lat: 50.246227, lng: 19.126642 },
@@ -3571,7 +3573,7 @@ export const busPoints = [
   // Data: 2018-12-19 (18:44 - 18:55) | IN_BUS | 2200 m
   {
     id: "trip-2018-12-19-2093-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237684, lng: 19.140412 },
       { lat: 50.2375, lng: 19.140618 },
@@ -3581,7 +3583,7 @@ export const busPoints = [
   // Data: 2018-12-20 (10:43 - 11:18) | IN_BUS | 11617 m
   {
     id: "trip-2018-12-20-2097-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22351, lng: 19.153202 },
       { lat: 50.228732, lng: 19.146018 },
@@ -3611,7 +3613,7 @@ export const busPoints = [
   // Data: 2018-12-20 (15:56 - 16:53) | IN_BUS | 12939 m
   {
     id: "trip-2018-12-20-2100-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262022, lng: 19.02272 },
@@ -3649,7 +3651,7 @@ export const busPoints = [
   // Data: 2018-12-21 (09:34 - 10:10) | IN_BUS | 10451 m
   {
     id: "trip-2018-12-21-2103-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222114, lng: 19.158543 },
       { lat: 50.222298, lng: 19.155256 },
@@ -3667,7 +3669,7 @@ export const busPoints = [
   // Data: 2018-12-21 (10:10 - 10:19) | IN_TRAM | 1629 m
   {
     id: "trip-2018-12-21-2104-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258032, lng: 19.040086 },
       { lat: 50.257523, lng: 19.036044 },
@@ -3678,7 +3680,7 @@ export const busPoints = [
   // Data: 2018-12-21 (12:29 - 13:05) | IN_BUS | 11206 m
   {
     id: "trip-2018-12-21-2107-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262516, lng: 19.021712 },
       { lat: 50.263, lng: 19.028348 },
@@ -3711,7 +3713,7 @@ export const busPoints = [
   // Data: 2018-12-21 (13:35 - 14:19) | IN_BUS | 12369 m
   {
     id: "trip-2018-12-21-2109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222127, lng: 19.158857 },
       { lat: 50.222367, lng: 19.15544 },
@@ -3737,7 +3739,7 @@ export const busPoints = [
   // Data: 2018-12-21 (14:46 - 15:05) | IN_BUS | 5695 m
   {
     id: "trip-2018-12-21-2110-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258693, lng: 19.016629 },
       { lat: 50.258722, lng: 19.016619 },
@@ -3761,7 +3763,7 @@ export const busPoints = [
   // Data: 2018-12-21 (15:14 - 16:24) | IN_BUS | 18339 m
   {
     id: "trip-2018-12-21-2111-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263351, lng: 18.976312 },
       { lat: 50.265548, lng: 18.977252 },
@@ -3805,7 +3807,7 @@ export const busPoints = [
   // Data: 2018-12-27 (14:51 - 15:11) | IN_BUS | 4774 m
   {
     id: "trip-2018-12-27-2125-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22219, lng: 19.158706 },
       { lat: 50.223197, lng: 19.154902 },
@@ -3821,7 +3823,7 @@ export const busPoints = [
   // Data: 2018-12-27 (16:33 - 16:50) | IN_BUS | 4429 m
   {
     id: "trip-2018-12-27-2129-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247715, lng: 19.119646 },
       { lat: 50.245519, lng: 19.130577 },
@@ -3835,7 +3837,7 @@ export const busPoints = [
   // Data: 2018-12-27 (18:08 - 18:37) | IN_BUS | 12462 m
   {
     id: "trip-2018-12-27-2131-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216436, lng: 19.15732 },
       { lat: 50.222764, lng: 19.153596 },
@@ -3860,7 +3862,7 @@ export const busPoints = [
   // Data: 2018-12-27 (21:14 - 21:46) | IN_BUS | 12291 m
   {
     id: "trip-2018-12-27-2135-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261942, lng: 19.022572 },
       { lat: 50.264018, lng: 19.024974 },
@@ -3892,7 +3894,7 @@ export const busPoints = [
   // Data: 2018-12-29 (15:23 - 15:41) | IN_BUS | 4955 m
   {
     id: "trip-2018-12-29-2140-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216495, lng: 19.157723 },
       { lat: 50.23895, lng: 19.140601 },
@@ -3906,7 +3908,7 @@ export const busPoints = [
   // Data: 2018-12-29 (16:42 - 16:56) | IN_BUS | 4230 m
   {
     id: "trip-2018-12-29-2141-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248623, lng: 19.118874 },
       { lat: 50.240891, lng: 19.138287 },
@@ -3921,7 +3923,7 @@ export const busPoints = [
   // Data: 2018-12-30 (12:12 - 12:43) | IN_BUS | 11146 m
   {
     id: "trip-2018-12-30-2144-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222279, lng: 19.159938 },
@@ -3953,7 +3955,7 @@ export const busPoints = [
   // Data: 2018-12-30 (15:14 - 15:47) | IN_BUS | 11331 m
   {
     id: "trip-2018-12-30-2147-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291148, lng: 19.160374 },
       { lat: 50.287321, lng: 19.143142 },
@@ -3983,7 +3985,7 @@ export const busPoints = [
   // Data: 2018-12-31 (11:51 - 12:00) | IN_BUS | 2525 m
   {
     id: "trip-2018-12-31-2154-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223492, lng: 19.153158 },
@@ -3995,7 +3997,7 @@ export const busPoints = [
   // Data: 2018-12-31 (12:11 - 12:20) | IN_BUS | 2664 m
   {
     id: "trip-2018-12-31-2155-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242571, lng: 19.134645 },
       { lat: 50.239756, lng: 19.140529 },
@@ -4008,7 +4010,7 @@ export const busPoints = [
   // Data: 2018-12-31 (17:00 - 17:17) | IN_BUS | 7713 m
   {
     id: "trip-2018-12-31-2161-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223587, lng: 19.153095 },
@@ -4024,7 +4026,7 @@ export const busPoints = [
   // Data: 2019-01-02 (07:12 - 08:11) | IN_BUS | 13015 m
   {
     id: "trip-2019-01-02-2165-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22252, lng: 19.160481 },
       { lat: 50.179417, lng: 19.200481 },
@@ -4064,7 +4066,7 @@ export const busPoints = [
   // Data: 2019-01-02 (12:49 - 13:16) | IN_BUS | 6972 m
   {
     id: "trip-2019-01-02-2167-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25826, lng: 19.014769 },
       { lat: 50.250189, lng: 19.004797 },
@@ -4082,7 +4084,7 @@ export const busPoints = [
   // Data: 2019-01-02 (13:24 - 13:56) | IN_BUS | 6600 m
   {
     id: "trip-2019-01-02-2168-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224252, lng: 18.954289 },
       { lat: 50.224042, lng: 18.954894 },
@@ -4113,7 +4115,7 @@ export const busPoints = [
   // Data: 2019-01-02 (14:15 - 14:42) | IN_BUS | 10273 m
   {
     id: "trip-2019-01-02-2170-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258231, lng: 19.02894 },
       { lat: 50.257412, lng: 19.035156 },
@@ -4137,7 +4139,7 @@ export const busPoints = [
   // Data: 2019-01-02 (20:18 - 20:45) | IN_BUS | 12232 m
   {
     id: "trip-2019-01-02-2174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216676, lng: 19.15728 },
       { lat: 50.223524, lng: 19.153177 },
@@ -4164,7 +4166,7 @@ export const busPoints = [
   // Data: 2019-01-03 (17:16 - 17:25) | IN_BUS | 2145 m
   {
     id: "trip-2019-01-03-2179-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216493, lng: 19.157345 },
       { lat: 50.230228, lng: 19.145076 },
@@ -4175,7 +4177,7 @@ export const busPoints = [
   // Data: 2019-01-04 (07:05 - 07:51) | IN_BUS | 12746 m
   {
     id: "trip-2019-01-04-2182-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222381, lng: 19.159456 },
       { lat: 50.221981, lng: 19.156478 },
@@ -4211,7 +4213,7 @@ export const busPoints = [
   // Data: 2019-01-04 (14:07 - 14:53) | IN_BUS | 11681 m
   {
     id: "trip-2019-01-04-2184-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264992, lng: 19.014353 },
       { lat: 50.26516, lng: 19.014291 },
@@ -4248,7 +4250,7 @@ export const busPoints = [
   // Data: 2019-01-04 (17:47 - 18:43) | IN_BUS | 14799 m
   {
     id: "trip-2019-01-04-2187-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216546, lng: 19.157363 },
       { lat: 50.231267, lng: 19.14382 },
@@ -4276,7 +4278,7 @@ export const busPoints = [
   // Data: 2019-01-05 (17:45 - 18:31) | IN_BUS | 14550 m
   {
     id: "trip-2019-01-05-2194-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216843, lng: 19.157131 },
       { lat: 50.217173, lng: 19.157041 },
@@ -4318,7 +4320,7 @@ export const busPoints = [
   // Data: 2019-01-05 (21:25 - 22:09) | IN_BUS | 13216 m
   {
     id: "trip-2019-01-05-2196-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263282, lng: 19.021375 },
       { lat: 50.26371, lng: 19.027245 },
@@ -4347,7 +4349,7 @@ export const busPoints = [
   // Data: 2019-01-07 (07:24 - 07:43) | IN_BUS | 4393 m
   {
     id: "trip-2019-01-07-2203-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223522, lng: 19.153146 },
       { lat: 50.228732, lng: 19.146018 },
@@ -4365,7 +4367,7 @@ export const busPoints = [
   // Data: 2019-01-07 (07:53 - 08:13) | IN_BUS | 7315 m
   {
     id: "trip-2019-01-07-2204-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248618, lng: 19.118929 },
       { lat: 50.26074, lng: 19.069409 },
@@ -4382,7 +4384,7 @@ export const busPoints = [
   // Data: 2019-01-07 (14:27 - 15:07) | IN_BUS | 11685 m
   {
     id: "trip-2019-01-07-2207-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259214, lng: 19.022972 },
       { lat: 50.257978, lng: 19.030933 },
@@ -4403,7 +4405,7 @@ export const busPoints = [
   // Data: 2019-01-07 (17:17 - 17:22) | IN_BUS | 2119 m
   {
     id: "trip-2019-01-07-2210-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.141102 },
       { lat: 50.237263, lng: 19.141009 },
@@ -4417,7 +4419,7 @@ export const busPoints = [
   // Data: 2019-01-07 (17:54 - 18:07) | IN_BUS | 4192 m
   {
     id: "trip-2019-01-07-2213-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.249971, lng: 19.116534 },
       { lat: 50.250113, lng: 19.116186 },
@@ -4430,7 +4432,7 @@ export const busPoints = [
   // Data: 2019-01-08 (09:49 - 10:40) | IN_BUS | 12830 m
   {
     id: "trip-2019-01-08-2217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222323, lng: 19.159624 },
@@ -4461,7 +4463,7 @@ export const busPoints = [
   // Data: 2019-01-08 (14:18 - 14:30) | IN_BUS | 4267 m
   {
     id: "trip-2019-01-08-2221-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265445, lng: 18.973149 },
       { lat: 50.259022, lng: 18.969712 },
@@ -4477,7 +4479,7 @@ export const busPoints = [
   // Data: 2019-01-08 (15:25 - 16:11) | IN_BUS | 12167 m
   {
     id: "trip-2019-01-08-2223-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259643, lng: 19.017783 },
       { lat: 50.25746, lng: 19.035602 },
@@ -4505,7 +4507,7 @@ export const busPoints = [
   // Data: 2019-01-09 (07:22 - 07:44) | IN_BUS | 8111 m
   {
     id: "trip-2019-01-09-2229-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223512, lng: 19.153162 },
       { lat: 50.228732, lng: 19.146018 },
@@ -4526,7 +4528,7 @@ export const busPoints = [
   // Data: 2019-01-09 (07:44 - 08:08) | IN_TRAM | 4409 m
   {
     id: "trip-2019-01-09-2230-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259709, lng: 19.069023 },
       { lat: 50.259059, lng: 19.069938 },
@@ -4549,7 +4551,7 @@ export const busPoints = [
   // Data: 2019-01-09 (10:25 - 12:06) | IN_BUS | 23585 m
   {
     id: "trip-2019-01-09-2231-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263935, lng: 19.015407 },
       { lat: 50.260192, lng: 19.012588 },
@@ -4597,7 +4599,7 @@ export const busPoints = [
   // Data: 2019-01-09 (15:37 - 15:56) | IN_BUS | 2914 m
   {
     id: "trip-2019-01-09-2232-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222122, lng: 19.158927 },
       { lat: 50.222479, lng: 19.155151 },
@@ -4611,7 +4613,7 @@ export const busPoints = [
   // Data: 2019-01-09 (17:19 - 17:31) | IN_BUS | 2462 m
   {
     id: "trip-2019-01-09-2234-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237476, lng: 19.140488 },
       { lat: 50.240885, lng: 19.138254 },
@@ -4622,7 +4624,7 @@ export const busPoints = [
   // Data: 2019-01-09 (17:52 - 18:28) | IN_BUS | 5963 m
   {
     id: "trip-2019-01-09-2236-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.250228, lng: 19.118071 },
       { lat: 50.250221, lng: 19.117597 },
@@ -4645,7 +4647,7 @@ export const busPoints = [
   // Data: 2019-01-10 (08:10 - 08:50) | IN_BUS | 12624 m
   {
     id: "trip-2019-01-10-2241-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222501, lng: 19.160256 },
       { lat: 50.226959, lng: 19.162264 },
@@ -4667,7 +4669,7 @@ export const busPoints = [
   // Data: 2019-01-10 (15:08 - 15:15) | IN_BUS | 2674 m
   {
     id: "trip-2019-01-10-2244-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262281, lng: 19.016054 },
       { lat: 50.260568, lng: 19.014123 },
@@ -4681,7 +4683,7 @@ export const busPoints = [
   // Data: 2019-01-10 (15:25 - 15:44) | IN_BUS | 4601 m
   {
     id: "trip-2019-01-10-2245-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.254618, lng: 19.010379 },
       { lat: 50.254542, lng: 19.010426 },
@@ -4698,7 +4700,7 @@ export const busPoints = [
   // Data: 2019-01-11 (07:27 - 08:12) | IN_BUS | 12513 m
   {
     id: "trip-2019-01-11-2248-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223655, lng: 19.152844 },
       { lat: 50.231997, lng: 19.142793 },
@@ -4725,7 +4727,7 @@ export const busPoints = [
   // Data: 2019-01-11 (14:22 - 14:33) | IN_BUS | 4126 m
   {
     id: "trip-2019-01-11-2250-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.252538, lng: 19.008482 },
       { lat: 50.250927, lng: 18.991844 },
@@ -4740,7 +4742,7 @@ export const busPoints = [
   // Data: 2019-01-11 (14:48 - 16:03) | IN_BUS | 17676 m
   {
     id: "trip-2019-01-11-2251-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266117, lng: 18.973042 },
       { lat: 50.260101, lng: 18.969833 },
@@ -4774,7 +4776,7 @@ export const busPoints = [
   // Data: 2019-01-14 (07:28 - 08:17) | IN_BUS | 12556 m
   {
     id: "trip-2019-01-14-2261-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223512, lng: 19.152711 },
@@ -4800,7 +4802,7 @@ export const busPoints = [
   // Data: 2019-01-14 (15:44 - 16:00) | IN_BUS | 2842 m
   {
     id: "trip-2019-01-14-2263-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222115, lng: 19.158738 },
       { lat: 50.222691, lng: 19.155068 },
@@ -4815,7 +4817,7 @@ export const busPoints = [
   // Data: 2019-01-14 (17:55 - 18:32) | IN_BUS | 4918 m
   {
     id: "trip-2019-01-14-2267-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247663, lng: 19.119744 },
       { lat: 50.245031, lng: 19.131357 },
@@ -4835,7 +4837,7 @@ export const busPoints = [
   // Data: 2019-01-15 (09:35 - 10:11) | IN_BUS | 12025 m
   {
     id: "trip-2019-01-15-2268-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222158, lng: 19.159092 },
       { lat: 50.222255, lng: 19.156076 },
@@ -4864,7 +4866,7 @@ export const busPoints = [
   // Data: 2019-01-15 (14:37 - 15:12) | IN_BUS | 11084 m
   {
     id: "trip-2019-01-15-2272-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258051, lng: 19.030888 },
       { lat: 50.257394, lng: 19.034048 },
@@ -4896,7 +4898,7 @@ export const busPoints = [
   // Data: 2019-01-16 (06:59 - 07:50) | IN_BUS | 13238 m
   {
     id: "trip-2019-01-16-2275-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222356, lng: 19.159442 },
       { lat: 50.224747, lng: 19.150174 },
@@ -4931,7 +4933,7 @@ export const busPoints = [
   // Data: 2019-01-16 (12:28 - 13:01) | IN_BUS | 12309 m
   {
     id: "trip-2019-01-16-2278-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262078, lng: 19.022943 },
       { lat: 50.264682, lng: 19.024774 },
@@ -4960,7 +4962,7 @@ export const busPoints = [
   // Data: 2019-01-16 (15:44 - 15:52) | IN_BUS | 2722 m
   {
     id: "trip-2019-01-16-2280-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223523, lng: 19.153151 },
@@ -4974,7 +4976,7 @@ export const busPoints = [
   // Data: 2019-01-16 (16:02 - 17:15) | IN_BUS | 4893 m
   {
     id: "trip-2019-01-16-2281-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236771, lng: 19.13393 },
       { lat: 50.236221, lng: 19.134454 },
@@ -4995,7 +4997,7 @@ export const busPoints = [
   // Data: 2019-01-16 (20:18 - 20:47) | IN_BUS | 10289 m
   {
     id: "trip-2019-01-16-2284-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223709, lng: 19.152793 },
@@ -5020,7 +5022,7 @@ export const busPoints = [
   // Data: 2019-01-17 (09:55 - 10:28) | IN_BUS | 11550 m
   {
     id: "trip-2019-01-17-2289-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223529, lng: 19.153129 },
       { lat: 50.23738, lng: 19.141058 },
@@ -5047,7 +5049,7 @@ export const busPoints = [
   // Data: 2019-01-17 (15:09 - 15:49) | IN_BUS | 11875 m
   {
     id: "trip-2019-01-17-2292-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262068, lng: 19.023086 },
       { lat: 50.263362, lng: 19.026669 },
@@ -5075,7 +5077,7 @@ export const busPoints = [
   // Data: 2019-01-18 (07:25 - 07:55) | IN_BUS | 9005 m
   {
     id: "trip-2019-01-18-2297-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223635, lng: 19.152858 },
@@ -5105,7 +5107,7 @@ export const busPoints = [
   // Data: 2019-01-18 (14:25 - 15:10) | IN_BUS | 11939 m
   {
     id: "trip-2019-01-18-2300-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262039, lng: 19.022766 },
       { lat: 50.264092, lng: 19.021898 },
@@ -5135,7 +5137,7 @@ export const busPoints = [
   // Data: 2019-01-19 (12:09 - 12:54) | IN_BUS | 11339 m
   {
     id: "trip-2019-01-19-2307-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222175, lng: 19.158603 },
       { lat: 50.222716, lng: 19.155036 },
@@ -5166,7 +5168,7 @@ export const busPoints = [
   // Data: 2019-01-19 (15:15 - 15:49) | IN_BUS | 11588 m
   {
     id: "trip-2019-01-19-2309-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.291314, lng: 19.159025 },
@@ -5193,7 +5195,7 @@ export const busPoints = [
   // Data: 2019-01-19 (16:30 - 16:36) | IN_BUS | 2885 m
   {
     id: "trip-2019-01-19-2311-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241987, lng: 19.137974 },
       { lat: 50.242944, lng: 19.14123 },
@@ -5208,7 +5210,7 @@ export const busPoints = [
   // Data: 2019-01-19 (18:42 - 18:50) | IN_BUS | 2661 m
   {
     id: "trip-2019-01-19-2314-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.230057, lng: 19.167938 },
       { lat: 50.225881, lng: 19.192007 },
@@ -5228,7 +5230,7 @@ export const busPoints = [
   // Data: 2019-01-19 (18:56 - 19:03) | IN_BUS | 3024 m
   {
     id: "trip-2019-01-19-2315-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242642, lng: 19.137786 },
       { lat: 50.240732, lng: 19.138358 },
@@ -5240,7 +5242,7 @@ export const busPoints = [
   // Data: 2019-01-20 (18:16 - 18:23) | IN_BUS | 2133 m
   {
     id: "trip-2019-01-20-2319-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217548, lng: 19.15715 },
       { lat: 50.223529, lng: 19.153129 },
@@ -5252,7 +5254,7 @@ export const busPoints = [
   // Data: 2019-01-21 (06:53 - 07:30) | IN_BUS | 10475 m
   {
     id: "trip-2019-01-21-2323-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.229585, lng: 19.145076 },
@@ -5285,7 +5287,7 @@ export const busPoints = [
   // Data: 2019-01-21 (12:58 - 13:27) | IN_BUS | 12065 m
   {
     id: "trip-2019-01-21-2326-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262068, lng: 19.023086 },
@@ -5318,7 +5320,7 @@ export const busPoints = [
   // Data: 2019-01-21 (15:36 - 15:58) | IN_BUS | 3269 m
   {
     id: "trip-2019-01-21-2328-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222323, lng: 19.159417 },
       { lat: 50.222638, lng: 19.155073 },
@@ -5335,7 +5337,7 @@ export const busPoints = [
   // Data: 2019-01-21 (17:26 - 17:40) | IN_BUS | 3157 m
   {
     id: "trip-2019-01-21-2330-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.243123, lng: 19.138133 },
@@ -5356,7 +5358,7 @@ export const busPoints = [
   // Data: 2019-01-21 (19:32 - 20:09) | IN_BUS | 6220 m
   {
     id: "trip-2019-01-21-2331-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228466, lng: 19.173317 },
       { lat: 50.269905, lng: 19.078526 },
@@ -5373,7 +5375,7 @@ export const busPoints = [
   // Data: 2019-01-22 (08:00 - 08:41) | IN_BUS | 12113 m
   {
     id: "trip-2019-01-22-2333-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222432, lng: 19.1596 },
       { lat: 50.222047, lng: 19.156418 },
@@ -5400,7 +5402,7 @@ export const busPoints = [
   // Data: 2019-01-22 (14:25 - 14:51) | IN_BUS | 8928 m
   {
     id: "trip-2019-01-22-2336-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262438, lng: 19.022158 },
       { lat: 50.261472, lng: 19.053611 },
@@ -5424,7 +5426,7 @@ export const busPoints = [
   // Data: 2019-01-22 (14:58 - 15:04) | IN_BUS | 2771 m
   {
     id: "trip-2019-01-22-2337-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242135, lng: 19.135494 },
       { lat: 50.229416, lng: 19.14491 },
@@ -5437,7 +5439,7 @@ export const busPoints = [
   // Data: 2019-01-23 (06:58 - 07:57) | IN_BUS | 12727 m
   {
     id: "trip-2019-01-23-2346-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222195, lng: 19.158933 },
       { lat: 50.222592, lng: 19.155137 },
@@ -5463,7 +5465,7 @@ export const busPoints = [
   // Data: 2019-01-23 (15:40 - 15:59) | IN_BUS | 4600 m
   {
     id: "trip-2019-01-23-2349-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22232, lng: 19.15946 },
       { lat: 50.222087, lng: 19.156387 },
@@ -5481,7 +5483,7 @@ export const busPoints = [
   // Data: 2019-01-23 (17:10 - 17:28) | IN_BUS | 3369 m
   {
     id: "trip-2019-01-23-2350-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236638, lng: 19.135551 },
       { lat: 50.236563, lng: 19.135266 },
@@ -5496,7 +5498,7 @@ export const busPoints = [
   // Data: 2019-01-23 (18:18 - 18:24) | IN_BUS | 2173 m
   {
     id: "trip-2019-01-23-2352-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.23758, lng: 19.14036 },
       { lat: 50.22932, lng: 19.144787 },
@@ -5507,7 +5509,7 @@ export const busPoints = [
   // Data: 2019-01-24 (09:44 - 10:31) | IN_BUS | 12632 m
   {
     id: "trip-2019-01-24-2355-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223546, lng: 19.153105 },
       { lat: 50.224381, lng: 19.150271 },
@@ -5536,7 +5538,7 @@ export const busPoints = [
   // Data: 2019-01-24 (14:12 - 14:30) | IN_BUS | 5910 m
   {
     id: "trip-2019-01-24-2357-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262549, lng: 19.01613 },
       { lat: 50.262179, lng: 19.015702 },
@@ -5557,7 +5559,7 @@ export const busPoints = [
   // Data: 2019-01-24 (14:39 - 14:57) | IN_BUS | 5549 m
   {
     id: "trip-2019-01-24-2358-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266191, lng: 18.973524 },
       { lat: 50.256621, lng: 18.971562 },
@@ -5575,7 +5577,7 @@ export const busPoints = [
   // Data: 2019-01-24 (15:26 - 15:43) | IN_TRAM | 2638 m
   {
     id: "trip-2019-01-24-2359-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259636, lng: 19.018591 },
       { lat: 50.259395, lng: 19.023105 },
@@ -5588,7 +5590,7 @@ export const busPoints = [
   // Data: 2019-01-24 (15:43 - 15:46) | IN_BUS | 1208 m
   {
     id: "trip-2019-01-24-2360-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259302, lng: 19.054983 },
       { lat: 50.260793, lng: 19.066594 },
@@ -5599,7 +5601,7 @@ export const busPoints = [
   // Data: 2019-01-25 (07:00 - 07:48) | IN_BUS | 12608 m
   {
     id: "trip-2019-01-25-2366-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222235, lng: 19.158824 },
       { lat: 50.222356, lng: 19.155694 },
@@ -5632,7 +5634,7 @@ export const busPoints = [
   // Data: 2019-01-25 (14:24 - 14:59) | IN_BUS | 12317 m
   {
     id: "trip-2019-01-25-2370-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262221, lng: 19.022859 },
       { lat: 50.265471, lng: 19.024285 },
@@ -5664,7 +5666,7 @@ export const busPoints = [
   // Data: 2019-01-28 (07:00 - 07:58) | IN_BUS | 12343 m
   {
     id: "trip-2019-01-28-2386-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222265, lng: 19.159879 },
       { lat: 50.222145, lng: 19.156707 },
@@ -5687,7 +5689,7 @@ export const busPoints = [
   // Data: 2019-01-28 (14:24 - 15:04) | IN_BUS | 12359 m
   {
     id: "trip-2019-01-28-2388-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262154, lng: 19.023585 },
@@ -5720,7 +5722,7 @@ export const busPoints = [
   // Data: 2019-01-28 (15:41 - 16:03) | IN_BUS | 13692 m
   {
     id: "trip-2019-01-28-2389-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222326, lng: 19.159475 },
       { lat: 50.222185, lng: 19.156052 },
@@ -5737,7 +5739,7 @@ export const busPoints = [
   // Data: 2019-01-28 (18:22 - 18:50) | IN_BUS | 9541 m
   {
     id: "trip-2019-01-28-2392-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.141102 },
       { lat: 50.237774, lng: 19.14039 },
@@ -5767,7 +5769,7 @@ export const busPoints = [
   // Data: 2019-01-29 (08:06 - 08:50) | IN_TRAM | 10300 m
   {
     id: "trip-2019-01-29-2395-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.238436, lng: 19.142491 },
       { lat: 50.223565, lng: 19.153048 },
@@ -5786,7 +5788,7 @@ export const busPoints = [
   // Data: 2019-01-29 (13:53 - 14:35) | IN_BUS | 12191 m
   {
     id: "trip-2019-01-29-2396-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263975, lng: 19.016477 },
       { lat: 50.263523, lng: 19.019682 },
@@ -5812,7 +5814,7 @@ export const busPoints = [
   // Data: 2019-01-30 (07:23 - 07:59) | IN_BUS | 10313 m
   {
     id: "trip-2019-01-30-2402-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.229678, lng: 19.144652 },
@@ -5845,7 +5847,7 @@ export const busPoints = [
   // Data: 2019-01-30 (12:36 - 13:15) | IN_BUS | 12378 m
   {
     id: "trip-2019-01-30-2405-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262446, lng: 19.02248 },
       { lat: 50.2646, lng: 19.02471 },
@@ -5875,7 +5877,7 @@ export const busPoints = [
   // Data: 2019-01-30 (15:35 - 15:51) | IN_BUS | 2911 m
   {
     id: "trip-2019-01-30-2406-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222173, lng: 19.158893 },
       { lat: 50.222169, lng: 19.15605 },
@@ -5890,7 +5892,7 @@ export const busPoints = [
   // Data: 2019-01-30 (17:26 - 17:31) | IN_BUS | 2687 m
   {
     id: "trip-2019-01-30-2408-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237565, lng: 19.140295 },
       { lat: 50.229803, lng: 19.144211 },
@@ -5903,7 +5905,7 @@ export const busPoints = [
   // Data: 2019-01-31 (09:47 - 10:39) | IN_BUS | 12681 m
   {
     id: "trip-2019-01-31-2412-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222517, lng: 19.160479 },
       { lat: 50.222121, lng: 19.157343 },
@@ -5926,7 +5928,7 @@ export const busPoints = [
   // Data: 2019-02-01 (07:14 - 08:03) | IN_BUS | 13456 m
   {
     id: "trip-2019-02-01-2418-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222307, lng: 19.159439 },
       { lat: 50.222156, lng: 19.156393 },
@@ -5960,7 +5962,7 @@ export const busPoints = [
   // Data: 2019-02-01 (13:00 - 14:08) | IN_BUS | 12505 m
   {
     id: "trip-2019-02-01-2419-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264728, lng: 19.014348 },
       { lat: 50.263951, lng: 19.017888 },
@@ -5982,7 +5984,7 @@ export const busPoints = [
   // Data: 2019-02-02 (16:22 - 16:57) | IN_BUS | 12129 m
   {
     id: "trip-2019-02-02-2426-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216843, lng: 19.157131 },
       { lat: 50.216573, lng: 19.15738 },
@@ -6005,7 +6007,7 @@ export const busPoints = [
   // Data: 2019-02-02 (20:43 - 21:17) | IN_BUS | 12223 m
   {
     id: "trip-2019-02-02-2430-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261968, lng: 19.023064 },
       { lat: 50.264099, lng: 19.021712 },
@@ -6028,7 +6030,7 @@ export const busPoints = [
   // Data: 2019-02-03 (13:54 - 14:17) | IN_BUS | 9769 m
   {
     id: "trip-2019-02-03-2433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223653, lng: 19.152932 },
       { lat: 50.223735, lng: 19.149793 },
@@ -6055,7 +6057,7 @@ export const busPoints = [
   // Data: 2019-02-04 (07:19 - 08:10) | IN_BUS | 11889 m
   {
     id: "trip-2019-02-04-2439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22312, lng: 19.153517 },
       { lat: 50.223119, lng: 19.15352 },
@@ -6079,7 +6081,7 @@ export const busPoints = [
   // Data: 2019-02-04 (14:24 - 15:02) | IN_BUS | 11679 m
   {
     id: "trip-2019-02-04-2441-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263131, lng: 19.021971 },
       { lat: 50.261718, lng: 19.053025 },
@@ -6096,7 +6098,7 @@ export const busPoints = [
   // Data: 2019-02-04 (15:34 - 15:45) | IN_BUS | 2341 m
   {
     id: "trip-2019-02-04-2442-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222467, lng: 19.160468 },
@@ -6110,7 +6112,7 @@ export const busPoints = [
   // Data: 2019-02-05 (08:06 - 08:48) | IN_BUS | 11774 m
   {
     id: "trip-2019-02-05-2448-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22351, lng: 19.153199 },
       { lat: 50.228732, lng: 19.146018 },
@@ -6130,7 +6132,7 @@ export const busPoints = [
   // Data: 2019-02-05 (14:26 - 14:57) | IN_BUS | 11590 m
   {
     id: "trip-2019-02-05-2450-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262059, lng: 19.023083 },
@@ -6148,7 +6150,7 @@ export const busPoints = [
   // Data: 2019-02-06 (07:20 - 07:59) | IN_BUS | 11588 m
   {
     id: "trip-2019-02-06-2457-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223255, lng: 19.153249 },
       { lat: 50.241982, lng: 19.136876 },
@@ -6166,7 +6168,7 @@ export const busPoints = [
   // Data: 2019-02-06 (12:17 - 12:51) | IN_TRAM | 3452 m
   {
     id: "trip-2019-02-06-2459-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26474, lng: 19.015141 },
       { lat: 50.265308, lng: 19.015393 },
@@ -6182,7 +6184,7 @@ export const busPoints = [
   // Data: 2019-02-06 (12:51 - 13:10) | IN_BUS | 8764 m
   {
     id: "trip-2019-02-06-2460-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259329, lng: 19.055273 },
       { lat: 50.24783, lng: 19.123674 },
@@ -6196,7 +6198,7 @@ export const busPoints = [
   // Data: 2019-02-06 (15:40 - 17:18) | IN_BUS | 4319 m
   {
     id: "trip-2019-02-06-2462-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222463, lng: 19.160453 },
@@ -6216,7 +6218,7 @@ export const busPoints = [
   // Data: 2019-02-06 (18:19 - 18:50) | IN_BUS | 8394 m
   {
     id: "trip-2019-02-06-2464-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237414, lng: 19.140536 },
       { lat: 50.241147, lng: 19.137441 },
@@ -6236,7 +6238,7 @@ export const busPoints = [
   // Data: 2019-02-07 (15:10 - 15:43) | IN_BUS | 11543 m
   {
     id: "trip-2019-02-07-2469-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262284, lng: 19.022474 },
       { lat: 50.264522, lng: 19.023766 },
@@ -6256,7 +6258,7 @@ export const busPoints = [
   // Data: 2019-02-08 (09:39 - 10:15) | IN_BUS | 11024 m
   {
     id: "trip-2019-02-08-2476-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223431, lng: 19.153223 },
       { lat: 50.223527, lng: 19.153135 },
@@ -6276,7 +6278,7 @@ export const busPoints = [
   // Data: 2019-02-08 (14:25 - 15:01) | IN_BUS | 16631 m
   {
     id: "trip-2019-02-08-2479-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262024, lng: 19.023182 },
@@ -6300,7 +6302,7 @@ export const busPoints = [
   // Data: 2019-02-09 (12:10 - 12:52) | IN_BUS | 10518 m
   {
     id: "trip-2019-02-09-2484-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222362, lng: 19.159672 },
       { lat: 50.222337, lng: 19.155821 },
@@ -6323,7 +6325,7 @@ export const busPoints = [
   // Data: 2019-02-09 (15:16 - 15:46) | IN_BUS | 26800 m
   {
     id: "trip-2019-02-09-2486-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291788, lng: 19.159459 },
       { lat: 50.287484, lng: 19.143266 },
@@ -6341,7 +6343,7 @@ export const busPoints = [
   // Data: 2019-02-10 (18:16 - 18:22) | IN_BUS | 2152 m
   {
     id: "trip-2019-02-10-2497-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21684, lng: 19.157154 },
       { lat: 50.229663, lng: 19.144548 },
@@ -6353,7 +6355,7 @@ export const busPoints = [
   // Data: 2019-02-10 (19:40 - 19:44) | IN_BUS | 1762 m
   {
     id: "trip-2019-02-10-2500-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229375, lng: 19.144688 },
       { lat: 50.224524, lng: 19.150558 },
@@ -6365,7 +6367,7 @@ export const busPoints = [
   // Data: 2019-02-12 (17:08 - 17:46) | IN_BUS | 7318 m
   {
     id: "trip-2019-02-12-2509-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216272, lng: 19.151989 },
       { lat: 50.217133, lng: 19.154776 },
@@ -6395,7 +6397,7 @@ export const busPoints = [
   // Data: 2019-02-12 (19:11 - 19:29) | IN_BUS | 9607 m
   {
     id: "trip-2019-02-12-2510-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248621, lng: 19.118902 },
       { lat: 50.247724, lng: 19.123496 },
@@ -6410,7 +6412,7 @@ export const busPoints = [
   // Data: 2019-02-13 (20:07 - 20:58) | IN_BUS | 11361 m
   {
     id: "trip-2019-02-13-2517-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217156, lng: 19.148684 },
       { lat: 50.216942, lng: 19.154969 },
@@ -6435,7 +6437,7 @@ export const busPoints = [
   // Data: 2019-02-14 (11:09 - 11:39) | IN_BUS | 11336 m
   {
     id: "trip-2019-02-14-2521-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216372, lng: 19.157214 },
       { lat: 50.235152, lng: 19.141234 },
@@ -6449,7 +6451,7 @@ export const busPoints = [
   // Data: 2019-02-14 (13:36 - 13:53) | IN_BUS | 6647 m
   {
     id: "trip-2019-02-14-2523-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.252889, lng: 19.091145 },
       { lat: 50.247307, lng: 19.121389 },
@@ -6461,7 +6463,7 @@ export const busPoints = [
   // Data: 2019-02-16 (12:18 - 12:54) | IN_BUS | 10331 m
   {
     id: "trip-2019-02-16-2536-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223513, lng: 19.153101 },
       { lat: 50.229709, lng: 19.144269 },
@@ -6481,7 +6483,7 @@ export const busPoints = [
   // Data: 2019-02-16 (15:17 - 15:51) | IN_BUS | 9906 m
   {
     id: "trip-2019-02-16-2538-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.291475, lng: 19.159786 },
@@ -6503,7 +6505,7 @@ export const busPoints = [
   // Data: 2019-02-18 (20:16 - 20:52) | IN_BUS | 9834 m
   {
     id: "trip-2019-02-18-2544-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223528, lng: 19.153074 },
@@ -6526,7 +6528,7 @@ export const busPoints = [
   // Data: 2019-02-18 (22:24 - 22:32) | IN_BUS | 2584 m
   {
     id: "trip-2019-02-18-2546-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.292747, lng: 19.159463 },
       { lat: 50.292749, lng: 19.159463 },
@@ -6539,7 +6541,7 @@ export const busPoints = [
   // Data: 2019-02-23 (18:22 - 18:41) | IN_BUS | 5144 m
   {
     id: "trip-2019-02-23-2568-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216467, lng: 19.157407 },
       { lat: 50.229673, lng: 19.1445 },
@@ -6553,7 +6555,7 @@ export const busPoints = [
   // Data: 2019-02-25 (07:25 - 07:38) | IN_BUS | 3875 m
   {
     id: "trip-2019-02-25-2581-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22358, lng: 19.153078 },
@@ -6567,7 +6569,7 @@ export const busPoints = [
   // Data: 2019-02-25 (07:49 - 08:06) | IN_BUS | 6753 m
   {
     id: "trip-2019-02-25-2582-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248759, lng: 19.118748 },
       { lat: 50.259211, lng: 19.069046 },
@@ -6578,7 +6580,7 @@ export const busPoints = [
   // Data: 2019-02-25 (14:16 - 14:38) | IN_TRAM | 6828 m
   {
     id: "trip-2019-02-25-2585-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260794, lng: 19.018328 },
       { lat: 50.259588, lng: 19.020725 },
@@ -6593,7 +6595,7 @@ export const busPoints = [
   // Data: 2019-02-25 (14:38 - 15:02) | IN_BUS | 6142 m
   {
     id: "trip-2019-02-25-2586-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.252415, lng: 19.095694 },
       { lat: 50.252837, lng: 19.090849 },
@@ -6611,7 +6613,7 @@ export const busPoints = [
   // Data: 2019-02-25 (18:20 - 18:26) | IN_BUS | 2160 m
   {
     id: "trip-2019-02-25-2591-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237705, lng: 19.140463 },
       { lat: 50.22931, lng: 19.145057 },
@@ -6623,7 +6625,7 @@ export const busPoints = [
   // Data: 2019-02-26 (08:04 - 08:42) | IN_BUS | 11183 m
   {
     id: "trip-2019-02-26-2596-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228401, lng: 19.147673 },
       { lat: 50.240505, lng: 19.139086 },
@@ -6642,7 +6644,7 @@ export const busPoints = [
   // Data: 2019-02-26 (14:10 - 14:44) | IN_BUS | 11532 m
   {
     id: "trip-2019-02-26-2598-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262213, lng: 19.022713 },
       { lat: 50.26285, lng: 19.026952 },
@@ -6662,7 +6664,7 @@ export const busPoints = [
   // Data: 2019-02-26 (20:16 - 20:46) | IN_BUS | 9646 m
   {
     id: "trip-2019-02-26-2602-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223634, lng: 19.15296 },
       { lat: 50.223637, lng: 19.152744 },
@@ -6682,7 +6684,7 @@ export const busPoints = [
   // Data: 2019-02-27 (07:14 - 08:04) | IN_BUS | 11732 m
   {
     id: "trip-2019-02-27-2604-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222352, lng: 19.159458 },
       { lat: 50.222137, lng: 19.156434 },
@@ -6703,7 +6705,7 @@ export const busPoints = [
   // Data: 2019-02-27 (12:38 - 13:14) | IN_BUS | 11742 m
   {
     id: "trip-2019-02-27-2607-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262172, lng: 19.022649 },
       { lat: 50.264094, lng: 19.024527 },
@@ -6726,7 +6728,7 @@ export const busPoints = [
   // Data: 2019-02-27 (15:34 - 15:53) | IN_BUS | 2811 m
   {
     id: "trip-2019-02-27-2608-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222318, lng: 19.159492 },
       { lat: 50.22261, lng: 19.155076 },
@@ -6741,7 +6743,7 @@ export const busPoints = [
   // Data: 2019-02-27 (18:14 - 18:56) | IN_BUS | 8737 m
   {
     id: "trip-2019-02-27-2610-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.23706, lng: 19.139189 },
       { lat: 50.247532, lng: 19.134412 },
@@ -6759,7 +6761,7 @@ export const busPoints = [
   // Data: 2019-02-27 (21:14 - 21:43) | IN_BUS | 9609 m
   {
     id: "trip-2019-02-27-2612-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291845, lng: 19.158903 },
       { lat: 50.287226, lng: 19.143227 },
@@ -6779,7 +6781,7 @@ export const busPoints = [
   // Data: 2019-02-28 (07:13 - 08:02) | IN_BUS | 9635 m
   {
     id: "trip-2019-02-28-2614-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222572, lng: 19.160228 },
       { lat: 50.222064, lng: 19.157155 },
@@ -6801,7 +6803,7 @@ export const busPoints = [
   // Data: 2019-02-28 (15:41 - 15:50) | IN_TRAM | 1987 m
   {
     id: "trip-2019-02-28-2618-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259572, lng: 19.018993 },
       { lat: 50.257496, lng: 19.03585 },
@@ -6812,7 +6814,7 @@ export const busPoints = [
   // Data: 2019-02-28 (15:50 - 16:20) | IN_BUS | 9679 m
   {
     id: "trip-2019-02-28-2619-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258499, lng: 19.043741 },
       { lat: 50.260778, lng: 19.066513 },
@@ -6829,7 +6831,7 @@ export const busPoints = [
   // Data: 2019-03-01 (08:43 - 09:17) | IN_BUS | 11160 m
   {
     id: "trip-2019-03-01-2624-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222145, lng: 19.159239 },
       { lat: 50.222243, lng: 19.156158 },
@@ -6850,7 +6852,7 @@ export const busPoints = [
   // Data: 2019-03-01 (13:20 - 14:00) | IN_BUS | 11569 m
   {
     id: "trip-2019-03-01-2627-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259537, lng: 19.0206 },
       { lat: 50.258094, lng: 19.039997 },
@@ -6870,7 +6872,7 @@ export const busPoints = [
   // Data: 2019-03-02 (17:36 - 17:48) | IN_BUS | 2716 m
   {
     id: "trip-2019-03-02-2634-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223633, lng: 19.152894 },
       { lat: 50.231252, lng: 19.143778 },
@@ -6883,7 +6885,7 @@ export const busPoints = [
   // Data: 2019-03-02 (18:50 - 19:02) | IN_BUS | 2755 m
   {
     id: "trip-2019-03-02-2636-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.244361, lng: 19.139208 },
       { lat: 50.244241, lng: 19.139641 },
@@ -6896,7 +6898,7 @@ export const busPoints = [
   // Data: 2019-03-03 (12:12 - 12:54) | IN_BUS | 10854 m
   {
     id: "trip-2019-03-03-2639-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222187, lng: 19.159656 },
       { lat: 50.222531, lng: 19.155109 },
@@ -6916,7 +6918,7 @@ export const busPoints = [
   // Data: 2019-03-03 (14:59 - 15:49) | IN_BUS | 23378 m
   {
     id: "trip-2019-03-03-2640-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.295346, lng: 19.156646 },
       { lat: 50.293208, lng: 19.158793 },
@@ -6940,7 +6942,7 @@ export const busPoints = [
   // Data: 2019-03-04 (06:59 - 08:02) | IN_BUS | 12578 m
   {
     id: "trip-2019-03-04-2644-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22225, lng: 19.159911 },
       { lat: 50.222152, lng: 19.15651 },
@@ -6964,7 +6966,7 @@ export const busPoints = [
   // Data: 2019-03-04 (14:22 - 15:04) | IN_BUS | 11858 m
   {
     id: "trip-2019-03-04-2646-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26281, lng: 19.02212 },
       { lat: 50.261753, lng: 19.036366 },
@@ -6985,7 +6987,7 @@ export const busPoints = [
   // Data: 2019-03-04 (15:32 - 15:45) | IN_BUS | 3205 m
   {
     id: "trip-2019-03-04-2647-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22252, lng: 19.160229 },
       { lat: 50.222078, lng: 19.157371 },
@@ -6997,7 +6999,7 @@ export const busPoints = [
   // Data: 2019-03-04 (18:11 - 18:28) | IN_BUS | 3001 m
   {
     id: "trip-2019-03-04-2650-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236567, lng: 19.13644 },
       { lat: 50.23695, lng: 19.139273 },
@@ -7010,7 +7012,7 @@ export const busPoints = [
   // Data: 2019-03-05 (07:59 - 08:46) | IN_BUS | 25548 m
   {
     id: "trip-2019-03-05-2654-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222383, lng: 19.159903 },
       { lat: 50.222108, lng: 19.15712 },
@@ -7033,7 +7035,7 @@ export const busPoints = [
   // Data: 2019-03-05 (16:39 - 17:12) | IN_BUS | 15388 m
   {
     id: "trip-2019-03-05-2656-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.126818, lng: 19.106224 },
       { lat: 50.130861, lng: 19.102049 },
@@ -7055,7 +7057,7 @@ export const busPoints = [
   // Data: 2019-03-06 (07:23 - 07:54) | IN_BUS | 10960 m
   {
     id: "trip-2019-03-06-2663-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223544, lng: 19.153083 },
       { lat: 50.229315, lng: 19.144827 },
@@ -7074,7 +7076,7 @@ export const busPoints = [
   // Data: 2019-03-06 (11:37 - 12:13) | IN_BUS | 48014 m
   {
     id: "trip-2019-03-06-2666-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261899, lng: 19.022931 },
       { lat: 50.262815, lng: 19.026399 },
@@ -7094,7 +7096,7 @@ export const busPoints = [
   // Data: 2019-03-06 (15:36 - 15:43) | IN_BUS | 2467 m
   {
     id: "trip-2019-03-06-2668-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216516, lng: 19.15739 },
       { lat: 50.223504, lng: 19.153249 },
@@ -7105,7 +7107,7 @@ export const busPoints = [
   // Data: 2019-03-06 (18:06 - 18:28) | IN_BUS | 3287 m
   {
     id: "trip-2019-03-06-2671-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236431, lng: 19.137286 },
       { lat: 50.236194, lng: 19.134305 },
@@ -7118,7 +7120,7 @@ export const busPoints = [
   // Data: 2019-03-07 (07:15 - 07:56) | IN_BUS | 8874 m
   {
     id: "trip-2019-03-07-2672-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222279, lng: 19.159613 },
@@ -7141,7 +7143,7 @@ export const busPoints = [
   // Data: 2019-03-07 (07:56 - 08:38) | IN_TRAM | 3597 m
   {
     id: "trip-2019-03-07-2673-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259605, lng: 19.060997 },
       { lat: 50.257875, lng: 19.038155 },
@@ -7156,7 +7158,7 @@ export const busPoints = [
   // Data: 2019-03-07 (14:56 - 15:51) | IN_BUS | 12280 m
   {
     id: "trip-2019-03-07-2674-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264378, lng: 19.014594 },
       { lat: 50.263558, lng: 19.019929 },
@@ -7178,7 +7180,7 @@ export const busPoints = [
   // Data: 2019-03-07 (20:08 - 20:53) | IN_BUS | 11135 m
   {
     id: "trip-2019-03-07-2677-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222542, lng: 19.160245 },
       { lat: 50.222048, lng: 19.157357 },
@@ -7200,7 +7202,7 @@ export const busPoints = [
   // Data: 2019-03-08 (07:23 - 07:58) | IN_BUS | 11163 m
   {
     id: "trip-2019-03-08-2681-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223574, lng: 19.153082 },
       { lat: 50.229042, lng: 19.142239 },
@@ -7221,7 +7223,7 @@ export const busPoints = [
   // Data: 2019-03-08 (14:32 - 14:53) | IN_BUS | 16439 m
   {
     id: "trip-2019-03-08-2684-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245592, lng: 19.125517 },
       { lat: 50.259333, lng: 19.054709 },
@@ -7237,7 +7239,7 @@ export const busPoints = [
   // Data: 2019-03-09 (12:18 - 12:43) | IN_BUS | 9647 m
   {
     id: "trip-2019-03-09-2692-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.226266, lng: 19.149132 },
       { lat: 50.228938, lng: 19.145308 },
@@ -7254,7 +7256,7 @@ export const busPoints = [
   // Data: 2019-03-09 (15:17 - 15:50) | IN_BUS | 10101 m
   {
     id: "trip-2019-03-09-2695-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.291792, lng: 19.158724 },
@@ -7273,7 +7275,7 @@ export const busPoints = [
   // Data: 2019-03-11 (09:17 - 10:02) | IN_BUS | 12200 m
   {
     id: "trip-2019-03-11-2706-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223509, lng: 19.153138 },
       { lat: 50.239969, lng: 19.158456 },
@@ -7308,7 +7310,7 @@ export const busPoints = [
   // Data: 2019-03-11 (16:09 - 16:20) | IN_BUS | 2443 m
   {
     id: "trip-2019-03-11-2712-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.2235, lng: 19.153144 },
@@ -7322,7 +7324,7 @@ export const busPoints = [
   // Data: 2019-03-11 (17:20 - 17:28) | IN_BUS | 2449 m
   {
     id: "trip-2019-03-11-2714-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237642, lng: 19.140358 },
       { lat: 50.229408, lng: 19.144891 },
@@ -7336,7 +7338,7 @@ export const busPoints = [
   // Data: 2019-03-13 (07:15 - 08:17) | IN_BUS | 13563 m
   {
     id: "trip-2019-03-13-2719-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222288, lng: 19.159441 },
       { lat: 50.22217, lng: 19.156272 },
@@ -7365,7 +7367,7 @@ export const busPoints = [
   // Data: 2019-03-16 (16:40 - 16:49) | IN_BUS | 5113 m
   {
     id: "trip-2019-03-16-2726-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216965, lng: 19.157629 },
       { lat: 50.185381, lng: 19.160823 },
@@ -7377,7 +7379,7 @@ export const busPoints = [
   // Data: 2019-03-16 (21:25 - 21:51) | IN_BUS | 4277 m
   {
     id: "trip-2019-03-16-2729-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183427, lng: 19.140929 },
       { lat: 50.19846, lng: 19.159636 },
@@ -7388,7 +7390,7 @@ export const busPoints = [
   // Data: 2019-03-17 (18:30 - 18:50) | IN_BUS | 2894 m
   {
     id: "trip-2019-03-17-2731-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222337, lng: 19.159409 },
       { lat: 50.222417, lng: 19.155229 },
@@ -7402,7 +7404,7 @@ export const busPoints = [
   // Data: 2019-03-18 (14:24 - 14:59) | IN_BUS | 11481 m
   {
     id: "trip-2019-03-18-2738-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262069, lng: 19.023092 },
       { lat: 50.26328, lng: 19.054921 },
@@ -7421,7 +7423,7 @@ export const busPoints = [
   // Data: 2019-03-18 (16:00 - 16:12) | IN_BUS | 2246 m
   {
     id: "trip-2019-03-18-2740-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22349, lng: 19.153197 },
       { lat: 50.236812, lng: 19.141035 },
@@ -7433,7 +7435,7 @@ export const busPoints = [
   // Data: 2019-03-18 (18:12 - 18:26) | IN_BUS | 2445 m
   {
     id: "trip-2019-03-18-2743-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236791, lng: 19.137712 },
       { lat: 50.23812, lng: 19.140271 },
@@ -7447,7 +7449,7 @@ export const busPoints = [
   // Data: 2019-03-19 (07:57 - 08:43) | IN_BUS | 12043 m
   {
     id: "trip-2019-03-19-2745-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222241, lng: 19.159983 },
@@ -7468,7 +7470,7 @@ export const busPoints = [
   // Data: 2019-03-19 (13:08 - 13:47) | IN_TRAM | 4193 m
   {
     id: "trip-2019-03-19-2747-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.263722, lng: 19.016841 },
       { lat: 50.26174, lng: 19.017499 },
@@ -7483,7 +7485,7 @@ export const busPoints = [
   // Data: 2019-03-20 (07:12 - 07:50) | IN_BUS | 11912 m
   {
     id: "trip-2019-03-20-2754-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223563, lng: 19.153087 },
@@ -7502,7 +7504,7 @@ export const busPoints = [
   // Data: 2019-03-20 (12:18 - 12:58) | IN_BUS | 11597 m
   {
     id: "trip-2019-03-20-2755-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263901, lng: 19.015997 },
       { lat: 50.262969, lng: 19.021401 },
@@ -7520,7 +7522,7 @@ export const busPoints = [
   // Data: 2019-03-20 (16:14 - 16:31) | IN_BUS | 2817 m
   {
     id: "trip-2019-03-20-2757-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22222, lng: 19.159931 },
       { lat: 50.22358, lng: 19.153094 },
@@ -7534,7 +7536,7 @@ export const busPoints = [
   // Data: 2019-03-20 (18:08 - 18:29) | IN_BUS | 2955 m
   {
     id: "trip-2019-03-20-2759-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236457, lng: 19.136637 },
       { lat: 50.237833, lng: 19.140353 },
@@ -7548,7 +7550,7 @@ export const busPoints = [
   // Data: 2019-03-21 (07:12 - 07:43) | IN_BUS | 8329 m
   {
     id: "trip-2019-03-21-2760-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222301, lng: 19.159597 },
@@ -7567,7 +7569,7 @@ export const busPoints = [
   // Data: 2019-03-21 (07:49 - 08:03) | IN_TRAM | 3320 m
   {
     id: "trip-2019-03-21-2761-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259889, lng: 19.068419 },
       { lat: 50.259737, lng: 19.067917 },
@@ -7579,7 +7581,7 @@ export const busPoints = [
   // Data: 2019-03-21 (15:10 - 15:23) | IN_BUS | 15658 m
   {
     id: "trip-2019-03-21-2764-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.018313 },
       { lat: 50.262182, lng: 19.017738 },
@@ -7593,7 +7595,7 @@ export const busPoints = [
   // Data: 2019-03-21 (17:21 - 17:50) | IN_BUS | 10747 m
   {
     id: "trip-2019-03-21-2767-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26187, lng: 19.036757 },
       { lat: 50.261747, lng: 19.037124 },
@@ -7609,7 +7611,7 @@ export const busPoints = [
   // Data: 2019-03-21 (20:16 - 20:52) | IN_BUS | 10546 m
   {
     id: "trip-2019-03-21-2769-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217904, lng: 19.157462 },
       { lat: 50.243122, lng: 19.138228 },
@@ -7626,7 +7628,7 @@ export const busPoints = [
   // Data: 2019-03-22 (07:45 - 08:11) | IN_TRAM | 5944 m
   {
     id: "trip-2019-03-22-2773-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256233, lng: 19.091685 },
       { lat: 50.253973, lng: 19.090267 },
@@ -7642,7 +7644,7 @@ export const busPoints = [
   // Data: 2019-03-22 (14:23 - 15:01) | IN_BUS | 11608 m
   {
     id: "trip-2019-03-22-2775-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262884, lng: 19.021351 },
       { lat: 50.263772, lng: 19.02826 },
@@ -7660,7 +7662,7 @@ export const busPoints = [
   // Data: 2019-03-23 (17:55 - 18:07) | IN_TRAM | 1755 m
   {
     id: "trip-2019-03-23-2784-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255243, lng: 19.03621 },
       { lat: 50.257441, lng: 19.035853 },
@@ -7672,7 +7674,7 @@ export const busPoints = [
   // Data: 2019-03-23 (19:08 - 19:49) | IN_BUS | 11505 m
   {
     id: "trip-2019-03-23-2786-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261617, lng: 19.022509 },
       { lat: 50.25112, lng: 19.109355 },
@@ -7687,7 +7689,7 @@ export const busPoints = [
   // Data: 2019-03-24 (12:10 - 12:43) | IN_BUS | 12489 m
   {
     id: "trip-2019-03-24-2790-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222196, lng: 19.158762 },
       { lat: 50.222313, lng: 19.155379 },
@@ -7707,7 +7709,7 @@ export const busPoints = [
   // Data: 2019-03-24 (14:51 - 15:02) | IN_TRAM | 3365 m
   {
     id: "trip-2019-03-24-2793-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.291687, lng: 19.160696 },
@@ -7723,7 +7725,7 @@ export const busPoints = [
   // Data: 2019-03-24 (15:23 - 15:49) | IN_BUS | 7366 m
   {
     id: "trip-2019-03-24-2794-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.272407, lng: 19.129045 },
       { lat: 50.269824, lng: 19.128247 },
@@ -7745,7 +7747,7 @@ export const busPoints = [
   // Data: 2019-03-25 (07:15 - 08:05) | IN_BUS | 12273 m
   {
     id: "trip-2019-03-25-2800-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222223, lng: 19.159153 },
       { lat: 50.222321, lng: 19.155566 },
@@ -7771,7 +7773,7 @@ export const busPoints = [
   // Data: 2019-03-25 (14:34 - 15:11) | IN_BUS | 37766 m
   {
     id: "trip-2019-03-25-2803-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259565, lng: 19.051068 },
       { lat: 50.258862, lng: 19.04661 },
@@ -7812,7 +7814,7 @@ export const busPoints = [
   // Data: 2019-03-25 (15:45 - 16:00) | IN_BUS | 4347 m
   {
     id: "trip-2019-03-25-2805-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222508, lng: 19.155156 },
       { lat: 50.224685, lng: 19.150159 },
@@ -7833,7 +7835,7 @@ export const busPoints = [
   // Data: 2019-03-25 (18:19 - 18:26) | IN_BUS | 2086 m
   {
     id: "trip-2019-03-25-2808-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.141102 },
       { lat: 50.237586, lng: 19.140617 },
@@ -7846,7 +7848,7 @@ export const busPoints = [
   // Data: 2019-03-26 (08:10 - 08:33) | IN_BUS | 8289 m
   {
     id: "trip-2019-03-26-2811-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223465, lng: 19.153201 },
@@ -7865,7 +7867,7 @@ export const busPoints = [
   // Data: 2019-03-26 (08:33 - 08:54) | IN_TRAM | 3777 m
   {
     id: "trip-2019-03-26-2812-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259587, lng: 19.061 },
       { lat: 50.257367, lng: 19.034145 },
@@ -7878,7 +7880,7 @@ export const busPoints = [
   // Data: 2019-03-26 (14:30 - 15:12) | IN_BUS | 15346 m
   {
     id: "trip-2019-03-26-2814-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262331, lng: 19.022446 },
       { lat: 50.259737, lng: 19.067917 },
@@ -7896,7 +7898,7 @@ export const busPoints = [
   // Data: 2019-03-27 (13:55 - 14:20) | IN_BUS | 10156 m
   {
     id: "trip-2019-03-27-2826-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260791, lng: 19.022264 },
       { lat: 50.248789, lng: 19.016391 },
@@ -7910,7 +7912,7 @@ export const busPoints = [
   // Data: 2019-03-27 (19:54 - 20:02) | IN_BUS | 2591 m
   {
     id: "trip-2019-03-27-2830-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.238234, lng: 19.140418 },
       { lat: 50.217914, lng: 19.15739 },
@@ -7920,7 +7922,7 @@ export const busPoints = [
   // Data: 2019-03-28 (14:25 - 14:41) | IN_TRAM | 3613 m
   {
     id: "trip-2019-03-28-2835-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259405, lng: 19.065704 },
       { lat: 50.25947, lng: 19.055041 },
@@ -7934,7 +7936,7 @@ export const busPoints = [
   // Data: 2019-03-28 (15:57 - 17:09) | IN_BUS | 8480 m
   {
     id: "trip-2019-03-28-2836-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258711, lng: 19.016646 },
       { lat: 50.259134, lng: 19.019755 },
@@ -7949,7 +7951,7 @@ export const busPoints = [
   // Data: 2019-04-01 (08:51 - 09:32) | IN_BUS | 14077 m
   {
     id: "trip-2019-04-01-2855-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217306, lng: 19.157107 },
       { lat: 50.219289, lng: 19.15601 },
@@ -7993,7 +7995,7 @@ export const busPoints = [
   // Data: 2019-04-01 (12:53 - 13:48) | IN_BUS | 12197 m
   {
     id: "trip-2019-04-01-2857-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259643, lng: 19.018482 },
       { lat: 50.257667, lng: 19.036096 },
@@ -8010,7 +8012,7 @@ export const busPoints = [
   // Data: 2019-04-01 (15:33 - 15:51) | IN_BUS | 3509 m
   {
     id: "trip-2019-04-01-2858-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222277, lng: 19.159519 },
       { lat: 50.222566, lng: 19.155107 },
@@ -8023,7 +8025,7 @@ export const busPoints = [
   // Data: 2019-04-01 (17:16 - 17:32) | IN_BUS | 2672 m
   {
     id: "trip-2019-04-01-2860-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237609, lng: 19.140406 },
       { lat: 50.229793, lng: 19.14424 },
@@ -8036,7 +8038,7 @@ export const busPoints = [
   // Data: 2019-04-01 (18:08 - 18:14) | IN_BUS | 2208 m
   {
     id: "trip-2019-04-01-2862-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22353, lng: 19.153109 },
@@ -8047,7 +8049,7 @@ export const busPoints = [
   // Data: 2019-04-02 (07:57 - 08:35) | IN_BUS | 11072 m
   {
     id: "trip-2019-04-02-2868-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222458, lng: 19.160626 },
       { lat: 50.22353, lng: 19.153134 },
@@ -8067,7 +8069,7 @@ export const busPoints = [
   // Data: 2019-04-02 (12:32 - 12:44) | IN_TRAM | 2910 m
   {
     id: "trip-2019-04-02-2871-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259271, lng: 19.023002 },
       { lat: 50.258095, lng: 19.040029 },
@@ -8078,7 +8080,7 @@ export const busPoints = [
   // Data: 2019-04-02 (12:50 - 13:10) | IN_BUS | 18089 m
   {
     id: "trip-2019-04-02-2872-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259687, lng: 19.061761 },
       { lat: 50.259462, lng: 19.061905 },
@@ -8092,7 +8094,7 @@ export const busPoints = [
   // Data: 2019-04-02 (15:23 - 15:43) | IN_BUS | 2726 m
   {
     id: "trip-2019-04-02-2874-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.22249, lng: 19.160567 },
@@ -8107,7 +8109,7 @@ export const busPoints = [
   // Data: 2019-04-02 (15:58 - 16:07) | IN_BUS | 2193 m
   {
     id: "trip-2019-04-02-2875-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.238152, lng: 19.140333 },
       { lat: 50.229352, lng: 19.144954 },
@@ -8119,7 +8121,7 @@ export const busPoints = [
   // Data: 2019-04-03 (07:26 - 08:14) | IN_BUS | 9811 m
   {
     id: "trip-2019-04-03-2880-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237453, lng: 19.141139 },
       { lat: 50.237318, lng: 19.14121 },
@@ -8144,7 +8146,7 @@ export const busPoints = [
   // Data: 2019-04-03 (12:17 - 12:38) | IN_BUS | 3221 m
   {
     id: "trip-2019-04-03-2881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263937, lng: 19.016092 },
       { lat: 50.262541, lng: 19.022345 },
@@ -8158,7 +8160,7 @@ export const busPoints = [
   // Data: 2019-04-03 (12:45 - 13:14) | IN_BUS | 8821 m
   {
     id: "trip-2019-04-03-2882-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259034, lng: 19.056368 },
       { lat: 50.259737, lng: 19.067917 },
@@ -8173,7 +8175,7 @@ export const busPoints = [
   // Data: 2019-04-03 (15:36 - 15:54) | IN_BUS | 2766 m
   {
     id: "trip-2019-04-03-2883-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222304, lng: 19.159893 },
       { lat: 50.223568, lng: 19.152985 },
@@ -8186,7 +8188,7 @@ export const busPoints = [
   // Data: 2019-04-03 (18:26 - 18:34) | IN_BUS | 2463 m
   {
     id: "trip-2019-04-03-2886-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237758, lng: 19.140291 },
       { lat: 50.224704, lng: 19.150346 },
@@ -8198,7 +8200,7 @@ export const busPoints = [
   // Data: 2019-04-04 (07:58 - 08:51) | IN_BUS | 12591 m
   {
     id: "trip-2019-04-04-2889-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222524, lng: 19.160072 },
@@ -8221,7 +8223,7 @@ export const busPoints = [
   // Data: 2019-04-04 (14:56 - 16:03) | IN_BUS | 11627 m
   {
     id: "trip-2019-04-04-2890-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264422, lng: 19.014538 },
       { lat: 50.263364, lng: 19.020192 },
@@ -8243,7 +8245,7 @@ export const busPoints = [
   // Data: 2019-04-04 (20:15 - 20:45) | IN_BUS | 10480 m
   {
     id: "trip-2019-04-04-2896-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216551, lng: 19.157568 },
       { lat: 50.223498, lng: 19.152967 },
@@ -8262,7 +8264,7 @@ export const busPoints = [
   // Data: 2019-04-05 (08:23 - 09:08) | IN_BUS | 12289 m
   {
     id: "trip-2019-04-05-2899-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222302, lng: 19.159437 },
       { lat: 50.222328, lng: 19.15581 },
@@ -8284,7 +8286,7 @@ export const busPoints = [
   // Data: 2019-04-05 (14:59 - 15:08) | IN_BUS | 613 m
   {
     id: "trip-2019-04-05-2902-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22318, lng: 19.153184 },
       { lat: 50.22247, lng: 19.153864 },
@@ -8295,7 +8297,7 @@ export const busPoints = [
   // Data: 2019-04-08 (15:43 - 15:47) | IN_BUS | 1727 m
   {
     id: "trip-2019-04-08-2921-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223534, lng: 19.153576 },
       { lat: 50.223555, lng: 19.153102 },
@@ -8308,7 +8310,7 @@ export const busPoints = [
   // Data: 2019-04-08 (18:07 - 18:12) | IN_BUS | 2008 m
   {
     id: "trip-2019-04-08-2926-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237441, lng: 19.140039 },
       { lat: 50.237565, lng: 19.139901 },
@@ -8320,7 +8322,7 @@ export const busPoints = [
   // Data: 2019-04-10 (15:38 - 15:48) | IN_BUS | 11544 m
   {
     id: "trip-2019-04-10-2938-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22329, lng: 19.154413 },
       { lat: 50.223194, lng: 19.154997 },
@@ -8333,7 +8335,7 @@ export const busPoints = [
   // Data: 2019-04-10 (18:21 - 18:29) | IN_BUS | 2124 m
   {
     id: "trip-2019-04-10-2940-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.238076, lng: 19.140364 },
       { lat: 50.22933, lng: 19.144963 },
@@ -8345,7 +8347,7 @@ export const busPoints = [
   // Data: 2019-04-11 (14:08 - 14:51) | IN_BUS | 7918 m
   {
     id: "trip-2019-04-11-2948-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222524, lng: 19.153691 },
       { lat: 50.219332, lng: 19.15621 },
@@ -8365,7 +8367,7 @@ export const busPoints = [
   // Data: 2019-04-11 (14:57 - 15:05) | IN_BUS | 4346 m
   {
     id: "trip-2019-04-11-2949-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18542, lng: 19.160836 },
       { lat: 50.216492, lng: 19.157245 },
@@ -8376,7 +8378,7 @@ export const busPoints = [
   // Data: 2019-04-13 (13:36 - 14:17) | IN_BUS | 10813 m
   {
     id: "trip-2019-04-13-2957-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222362, lng: 19.160057 },
@@ -8400,7 +8402,7 @@ export const busPoints = [
   // Data: 2019-04-13 (14:26 - 14:45) | IN_TRAM | 3163 m
   {
     id: "trip-2019-04-13-2958-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256536, lng: 19.035706 },
       { lat: 50.259468, lng: 19.058205 },
@@ -8412,7 +8414,7 @@ export const busPoints = [
   // Data: 2019-04-13 (14:51 - 15:13) | IN_BUS | 8460 m
   {
     id: "trip-2019-04-13-2959-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259682, lng: 19.061394 },
       { lat: 50.252863, lng: 19.091298 },
@@ -8425,7 +8427,7 @@ export const busPoints = [
   // Data: 2019-04-13 (17:22 - 17:39) | IN_BUS | 4998 m
   {
     id: "trip-2019-04-13-2962-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21638, lng: 19.15729 },
       { lat: 50.223505, lng: 19.153119 },
@@ -8440,7 +8442,7 @@ export const busPoints = [
   // Data: 2019-04-13 (18:42 - 18:59) | IN_BUS | 4459 m
   {
     id: "trip-2019-04-13-2964-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248749, lng: 19.118792 },
       { lat: 50.244311, lng: 19.133019 },
@@ -8453,7 +8455,7 @@ export const busPoints = [
   // Data: 2019-04-15 (15:36 - 15:53) | IN_BUS | 2845 m
   {
     id: "trip-2019-04-15-2972-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222272, lng: 19.159844 },
@@ -8467,7 +8469,7 @@ export const busPoints = [
   // Data: 2019-04-15 (17:10 - 17:21) | IN_BUS | 2333 m
   {
     id: "trip-2019-04-15-2973-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236494, lng: 19.13636 },
       { lat: 50.237734, lng: 19.140455 },
@@ -8478,7 +8480,7 @@ export const busPoints = [
   // Data: 2019-04-15 (18:19 - 18:51) | IN_BUS | 10394 m
   {
     id: "trip-2019-04-15-2976-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224243, lng: 19.151238 },
       { lat: 50.224601, lng: 19.150302 },
@@ -8501,7 +8503,7 @@ export const busPoints = [
   // Data: 2019-04-16 (11:00 - 11:18) | IN_BUS | 3381 m
   {
     id: "trip-2019-04-16-2980-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222485, lng: 19.160628 },
@@ -8517,7 +8519,7 @@ export const busPoints = [
   // Data: 2019-04-16 (11:26 - 11:46) | IN_BUS | 9899 m
   {
     id: "trip-2019-04-16-2981-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.242148, lng: 19.13827 },
@@ -8534,7 +8536,7 @@ export const busPoints = [
   // Data: 2019-04-16 (12:23 - 13:40) | IN_BUS | 16169 m
   {
     id: "trip-2019-04-16-2983-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.206168, lng: 19.282826 },
       { lat: 50.203791, lng: 19.274173 },
@@ -8557,7 +8559,7 @@ export const busPoints = [
   // Data: 2019-04-17 (18:16 - 18:47) | IN_BUS | 9701 m
   {
     id: "trip-2019-04-17-2990-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223538, lng: 19.153065 },
       { lat: 50.241328, lng: 19.136571 },
@@ -8575,7 +8577,7 @@ export const busPoints = [
   // Data: 2019-04-19 (17:16 - 17:26) | IN_BUS | 3833 m
   {
     id: "trip-2019-04-19-3002-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223478, lng: 19.153102 },
       { lat: 50.230159, lng: 19.143527 },
@@ -8589,7 +8591,7 @@ export const busPoints = [
   // Data: 2019-04-19 (17:49 - 18:02) | IN_BUS | 4020 m
   {
     id: "trip-2019-04-19-3005-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2486, lng: 19.119011 },
       { lat: 50.248866, lng: 19.121695 },
@@ -8604,7 +8606,7 @@ export const busPoints = [
   // Data: 2019-04-20 (16:01 - 16:14) | IN_TRAM | 2586 m
   {
     id: "trip-2019-04-20-3011-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223472, lng: 19.153125 },
@@ -8617,7 +8619,7 @@ export const busPoints = [
   // Data: 2019-04-20 (16:30 - 16:44) | IN_BUS | 3139 m
   {
     id: "trip-2019-04-20-3012-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242877, lng: 19.137647 },
       { lat: 50.234271, lng: 19.126456 },
@@ -8631,7 +8633,7 @@ export const busPoints = [
   // Data: 2019-04-20 (19:31 - 19:53) | IN_BUS | 5769 m
   {
     id: "trip-2019-04-20-3017-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222461, lng: 19.153864 },
       { lat: 50.199073, lng: 19.159011 },
@@ -8646,7 +8648,7 @@ export const busPoints = [
   // Data: 2019-04-20 (21:21 - 21:27) | IN_BUS | 4368 m
   {
     id: "trip-2019-04-20-3019-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.184996, lng: 19.160819 },
       { lat: 50.223637, lng: 19.152962 },
@@ -8656,7 +8658,7 @@ export const busPoints = [
   // Data: 2019-04-22 (20:06 - 20:46) | IN_BUS | 10362 m
   {
     id: "trip-2019-04-22-3035-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223472, lng: 19.153275 },
@@ -8676,7 +8678,7 @@ export const busPoints = [
   // Data: 2019-04-22 (21:31 - 22:11) | IN_BUS | 12062 m
   {
     id: "trip-2019-04-22-3037-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260419, lng: 19.036898 },
       { lat: 50.261995, lng: 19.052939 },
@@ -8700,7 +8702,7 @@ export const busPoints = [
   // Data: 2019-04-24 (11:54 - 12:25) | IN_BUS | 8683 m
   {
     id: "trip-2019-04-24-3047-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216411, lng: 19.157439 },
       { lat: 50.223223, lng: 19.153456 },
@@ -8715,7 +8717,7 @@ export const busPoints = [
   // Data: 2019-04-24 (12:33 - 13:09) | IN_BUS | 4728 m
   {
     id: "trip-2019-04-24-3048-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260892, lng: 19.066998 },
       { lat: 50.260829, lng: 19.0665 },
@@ -8735,7 +8737,7 @@ export const busPoints = [
   // Data: 2019-04-24 (13:28 - 13:40) | IN_BUS | 1522 m
   {
     id: "trip-2019-04-24-3049-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243405, lng: 19.037758 },
       { lat: 50.242479, lng: 19.033824 },
@@ -8749,7 +8751,7 @@ export const busPoints = [
   // Data: 2019-04-25 (20:08 - 20:53) | IN_BUS | 11253 m
   {
     id: "trip-2019-04-25-3062-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222496, lng: 19.160228 },
@@ -8776,7 +8778,7 @@ export const busPoints = [
   // Data: 2019-04-26 (11:32 - 11:51) | IN_BUS | 2782 m
   {
     id: "trip-2019-04-26-3068-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221802, lng: 19.154985 },
       { lat: 50.223557, lng: 19.153106 },
@@ -8790,7 +8792,7 @@ export const busPoints = [
   // Data: 2019-04-26 (12:09 - 12:38) | IN_BUS | 9573 m
   {
     id: "trip-2019-04-26-3070-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237387, lng: 19.140433 },
       { lat: 50.240926, lng: 19.138093 },
@@ -8806,7 +8808,7 @@ export const busPoints = [
   // Data: 2019-04-26 (13:14 - 14:03) | IN_BUS | 12313 m
   {
     id: "trip-2019-04-26-3072-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263462, lng: 19.019604 },
       { lat: 50.263493, lng: 19.018781 },
@@ -8831,7 +8833,7 @@ export const busPoints = [
   // Data: 2019-04-29 (19:35 - 19:42) | IN_BUS | 3162 m
   {
     id: "trip-2019-04-29-3094-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216482, lng: 19.157372 },
       { lat: 50.241086, lng: 19.13773 },
@@ -8841,7 +8843,7 @@ export const busPoints = [
   // Data: 2019-04-30 (13:22 - 13:57) | IN_BUS | 10355 m
   {
     id: "trip-2019-04-30-3105-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223266, lng: 19.153284 },
       { lat: 50.227911, lng: 19.145238 },
@@ -8861,7 +8863,7 @@ export const busPoints = [
   // Data: 2019-04-30 (15:05 - 15:11) | IN_TRAM | 1597 m
   {
     id: "trip-2019-04-30-3108-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255961, lng: 19.035301 },
       { lat: 50.257838, lng: 19.037165 },
@@ -8874,7 +8876,7 @@ export const busPoints = [
   // Data: 2019-04-30 (15:19 - 15:46) | IN_BUS | 8641 m
   {
     id: "trip-2019-04-30-3109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259365, lng: 19.055671 },
       { lat: 50.258949, lng: 19.062682 },
@@ -8893,7 +8895,7 @@ export const busPoints = [
   // Data: 2019-04-30 (20:15 - 20:47) | IN_BUS | 10440 m
   {
     id: "trip-2019-04-30-3115-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21666, lng: 19.157232 },
       { lat: 50.22948, lng: 19.145547 },
@@ -8912,7 +8914,7 @@ export const busPoints = [
   // Data: 2019-05-01 (16:44 - 16:53) | IN_BUS | 5204 m
   {
     id: "trip-2019-05-01-3119-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216721, lng: 19.157077 },
       { lat: 50.189679, lng: 19.162274 },
@@ -8924,7 +8926,7 @@ export const busPoints = [
   // Data: 2019-05-02 (12:13 - 12:26) | IN_BUS | 2926 m
   {
     id: "trip-2019-05-02-3123-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216494, lng: 19.157333 },
@@ -8936,7 +8938,7 @@ export const busPoints = [
   // Data: 2019-05-02 (12:58 - 13:11) | IN_BUS | 3427 m
   {
     id: "trip-2019-05-02-3125-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241771, lng: 19.148654 },
       { lat: 50.241199, lng: 19.137119 },
@@ -8947,7 +8949,7 @@ export const busPoints = [
   // Data: 2019-05-04 (09:34 - 10:49) | IN_BUS | 7878 m
   {
     id: "trip-2019-05-04-3139-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222422, lng: 19.159459 },
@@ -8969,7 +8971,7 @@ export const busPoints = [
   // Data: 2019-05-05 (02:48 - 03:22) | IN_BUS | 7395 m
   {
     id: "trip-2019-05-05-3148-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185712, lng: 19.134369 },
       { lat: 50.185693, lng: 19.13465 },
@@ -8988,7 +8990,7 @@ export const busPoints = [
   // Data: 2019-05-06 (08:16 - 09:06) | IN_BUS | 12703 m
   {
     id: "trip-2019-05-06-3151-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222286, lng: 19.15941 },
       { lat: 50.222293, lng: 19.155981 },
@@ -9015,7 +9017,7 @@ export const busPoints = [
   // Data: 2019-05-06 (09:20 - 09:43) | IN_BUS | 4864 m
   {
     id: "trip-2019-05-06-3152-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259098, lng: 19.017699 },
       { lat: 50.257379, lng: 19.01882 },
@@ -9032,7 +9034,7 @@ export const busPoints = [
   // Data: 2019-05-06 (12:12 - 13:15) | IN_BUS | 15813 m
   {
     id: "trip-2019-05-06-3154-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258358, lng: 18.971775 },
       { lat: 50.260073, lng: 18.973303 },
@@ -9058,7 +9060,7 @@ export const busPoints = [
   // Data: 2019-05-06 (15:49 - 15:54) | IN_BUS | 1803 m
   {
     id: "trip-2019-05-06-3156-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223481, lng: 19.15313 },
       { lat: 50.226072, lng: 19.149867 },
@@ -9070,7 +9072,7 @@ export const busPoints = [
   // Data: 2019-05-06 (17:25 - 17:33) | IN_BUS | 2169 m
   {
     id: "trip-2019-05-06-3159-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237291, lng: 19.140438 },
       { lat: 50.229778, lng: 19.144565 },
@@ -9082,7 +9084,7 @@ export const busPoints = [
   // Data: 2019-05-06 (19:53 - 20:00) | IN_BUS | 2669 m
   {
     id: "trip-2019-05-06-3162-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.238227, lng: 19.140417 },
       { lat: 50.228364, lng: 19.144259 },
@@ -9094,7 +9096,7 @@ export const busPoints = [
   // Data: 2019-05-07 (07:57 - 08:51) | IN_BUS | 12207 m
   {
     id: "trip-2019-05-07-3167-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222513, lng: 19.16045 },
@@ -9120,7 +9122,7 @@ export const busPoints = [
   // Data: 2019-05-07 (09:04 - 09:15) | IN_BUS | 5479 m
   {
     id: "trip-2019-05-07-3168-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258619, lng: 19.017654 },
       { lat: 50.250825, lng: 19.00112 },
@@ -9136,7 +9138,7 @@ export const busPoints = [
   // Data: 2019-05-07 (11:57 - 12:20) | IN_BUS | 5314 m
   {
     id: "trip-2019-05-07-3170-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266067, lng: 18.97501 },
       { lat: 50.260966, lng: 18.969096 },
@@ -9152,7 +9154,7 @@ export const busPoints = [
   // Data: 2019-05-07 (12:31 - 13:01) | IN_BUS | 8837 m
   {
     id: "trip-2019-05-07-3171-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259631, lng: 19.017671 },
       { lat: 50.258815, lng: 19.046088 },
@@ -9168,7 +9170,7 @@ export const busPoints = [
   // Data: 2019-05-07 (13:45 - 14:31) | IN_BUS | 8925 m
   {
     id: "trip-2019-05-07-3174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.276341, lng: 19.146113 },
       { lat: 50.274832, lng: 19.146361 },
@@ -9186,7 +9188,7 @@ export const busPoints = [
   // Data: 2019-05-07 (20:15 - 20:47) | IN_BUS | 10840 m
   {
     id: "trip-2019-05-07-3179-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216686, lng: 19.157191 },
       { lat: 50.225256, lng: 19.150704 },
@@ -9204,7 +9206,7 @@ export const busPoints = [
   // Data: 2019-05-08 (08:21 - 09:07) | IN_BUS | 11971 m
   {
     id: "trip-2019-05-08-3182-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222512, lng: 19.160438 },
@@ -9226,7 +9228,7 @@ export const busPoints = [
   // Data: 2019-05-08 (09:33 - 09:49) | IN_BUS | 4052 m
   {
     id: "trip-2019-05-08-3185-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258251, lng: 19.014746 },
       { lat: 50.251358, lng: 19.004628 },
@@ -9240,7 +9242,7 @@ export const busPoints = [
   // Data: 2019-05-08 (11:57 - 13:14) | IN_BUS | 17859 m
   {
     id: "trip-2019-05-08-3187-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26278, lng: 18.975616 },
       { lat: 50.264567, lng: 18.973754 },
@@ -9268,7 +9270,7 @@ export const busPoints = [
   // Data: 2019-05-08 (15:38 - 15:52) | IN_BUS | 2802 m
   {
     id: "trip-2019-05-08-3189-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222215, lng: 19.158851 },
       { lat: 50.223271, lng: 19.154905 },
@@ -9281,7 +9283,7 @@ export const busPoints = [
   // Data: 2019-05-08 (18:17 - 18:27) | IN_BUS | 2393 m
   {
     id: "trip-2019-05-08-3191-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237408, lng: 19.140287 },
       { lat: 50.229256, lng: 19.145111 },
@@ -9293,7 +9295,7 @@ export const busPoints = [
   // Data: 2019-05-09 (12:26 - 12:43) | IN_BUS | 4928 m
   {
     id: "trip-2019-05-09-3198-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265968, lng: 18.973484 },
       { lat: 50.260126, lng: 18.970117 },
@@ -9310,7 +9312,7 @@ export const busPoints = [
   // Data: 2019-05-09 (14:25 - 14:41) | IN_TRAM | 2694 m
   {
     id: "trip-2019-05-09-3199-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259715, lng: 19.017626 },
       { lat: 50.257956, lng: 19.030861 },
@@ -9323,7 +9325,7 @@ export const busPoints = [
   // Data: 2019-05-09 (14:49 - 15:17) | IN_BUS | 14093 m
   {
     id: "trip-2019-05-09-3200-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259241, lng: 19.055861 },
       { lat: 50.259462, lng: 19.061896 },
@@ -9346,7 +9348,7 @@ export const busPoints = [
   // Data: 2019-05-09 (17:27 - 17:43) | IN_BUS | 5089 m
   {
     id: "trip-2019-05-09-3202-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216496, lng: 19.157232 },
       { lat: 50.219405, lng: 19.156468 },
@@ -9362,7 +9364,7 @@ export const busPoints = [
   // Data: 2019-05-10 (08:21 - 09:01) | IN_BUS | 12027 m
   {
     id: "trip-2019-05-10-3208-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22348, lng: 19.15313 },
       { lat: 50.240849, lng: 19.139088 },
@@ -9384,7 +9386,7 @@ export const busPoints = [
   // Data: 2019-05-10 (12:19 - 12:38) | IN_BUS | 5196 m
   {
     id: "trip-2019-05-10-3211-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265067, lng: 18.97334 },
       { lat: 50.260034, lng: 18.970327 },
@@ -9402,7 +9404,7 @@ export const busPoints = [
   // Data: 2019-05-10 (12:55 - 13:33) | IN_BUS | 11735 m
   {
     id: "trip-2019-05-10-3213-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26345, lng: 19.021784 },
       { lat: 50.261751, lng: 19.025094 },
@@ -9424,7 +9426,7 @@ export const busPoints = [
   // Data: 2019-05-10 (14:29 - 15:15) | IN_BUS | 12248 m
   {
     id: "trip-2019-05-10-3214-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.22239, lng: 19.160094 },
@@ -9447,7 +9449,7 @@ export const busPoints = [
   // Data: 2019-05-10 (16:46 - 16:57) | IN_BUS | 4110 m
   {
     id: "trip-2019-05-10-3220-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24845, lng: 19.11899 },
       { lat: 50.247284, lng: 19.121426 },
@@ -9461,7 +9463,7 @@ export const busPoints = [
   // Data: 2019-05-13 (07:58 - 08:52) | IN_BUS | 19903 m
   {
     id: "trip-2019-05-13-3241-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222527, lng: 19.160122 },
       { lat: 50.222276, lng: 19.159872 },
@@ -9486,7 +9488,7 @@ export const busPoints = [
   // Data: 2019-05-13 (09:00 - 09:18) | IN_BUS | 4930 m
   {
     id: "trip-2019-05-13-3242-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258541, lng: 19.017624 },
       { lat: 50.258695, lng: 19.014585 },
@@ -9502,7 +9504,7 @@ export const busPoints = [
   // Data: 2019-05-13 (12:05 - 12:42) | IN_BUS | 7358 m
   {
     id: "trip-2019-05-13-3244-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265557, lng: 18.972923 },
       { lat: 50.2659, lng: 18.972925 },
@@ -9521,7 +9523,7 @@ export const busPoints = [
   // Data: 2019-05-13 (12:49 - 13:17) | IN_BUS | 9029 m
   {
     id: "trip-2019-05-13-3245-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259175, lng: 19.055715 },
       { lat: 50.259196, lng: 19.056083 },
@@ -9538,7 +9540,7 @@ export const busPoints = [
   // Data: 2019-05-13 (15:44 - 16:01) | IN_BUS | 3975 m
   {
     id: "trip-2019-05-13-3247-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222401, lng: 19.155814 },
       { lat: 50.222165, lng: 19.156046 },
@@ -9555,7 +9557,7 @@ export const busPoints = [
   // Data: 2019-05-13 (18:10 - 18:20) | IN_BUS | 2421 m
   {
     id: "trip-2019-05-13-3249-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237346, lng: 19.139216 },
       { lat: 50.222212, lng: 19.155209 },
@@ -9566,7 +9568,7 @@ export const busPoints = [
   // Data: 2019-05-15 (08:20 - 09:15) | IN_BUS | 15393 m
   {
     id: "trip-2019-05-15-3263-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223507, lng: 19.153121 },
       { lat: 50.229672, lng: 19.144396 },
@@ -9590,7 +9592,7 @@ export const busPoints = [
   // Data: 2019-05-15 (12:02 - 12:20) | IN_BUS | 4963 m
   {
     id: "trip-2019-05-15-3265-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261965, lng: 18.971454 },
       { lat: 50.258884, lng: 19.017692 },
@@ -9599,7 +9601,7 @@ export const busPoints = [
   // Data: 2019-05-15 (15:44 - 15:47) | IN_BUS | 1789 m
   {
     id: "trip-2019-05-15-3267-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223335, lng: 19.153264 },
       { lat: 50.23727, lng: 19.140665 },
@@ -9608,7 +9610,7 @@ export const busPoints = [
   // Data: 2019-05-16 (08:06 - 08:41) | IN_BUS | 11545 m
   {
     id: "trip-2019-05-16-3274-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223546, lng: 19.153153 },
       { lat: 50.230917, lng: 19.14402 },
@@ -9628,7 +9630,7 @@ export const busPoints = [
   // Data: 2019-05-16 (08:49 - 09:05) | IN_BUS | 4915 m
   {
     id: "trip-2019-05-16-3275-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258611, lng: 19.017825 },
       { lat: 50.253097, lng: 19.009012 },
@@ -9643,7 +9645,7 @@ export const busPoints = [
   // Data: 2019-05-16 (12:10 - 13:07) | IN_BUS | 16520 m
   {
     id: "trip-2019-05-16-3276-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265274, lng: 18.972985 },
       { lat: 50.265681, lng: 18.971738 },
@@ -9673,7 +9675,7 @@ export const busPoints = [
   // Data: 2019-05-16 (18:39 - 18:50) | IN_BUS | 4602 m
   {
     id: "trip-2019-05-16-3281-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216728, lng: 19.157364 },
       { lat: 50.241082, lng: 19.137594 },
@@ -9685,7 +9687,7 @@ export const busPoints = [
   // Data: 2019-05-17 (08:06 - 08:40) | IN_BUS | 11537 m
   {
     id: "trip-2019-05-17-3287-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223506, lng: 19.153121 },
       { lat: 50.229423, lng: 19.144733 },
@@ -9711,7 +9713,7 @@ export const busPoints = [
   // Data: 2019-05-17 (08:50 - 09:05) | IN_BUS | 4939 m
   {
     id: "trip-2019-05-17-3288-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258564, lng: 19.018215 },
       { lat: 50.258626, lng: 19.017452 },
@@ -9727,7 +9729,7 @@ export const busPoints = [
   // Data: 2019-05-17 (12:12 - 12:29) | IN_TRAM | 1862 m
   {
     id: "trip-2019-05-17-3290-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259849, lng: 19.013095 },
       { lat: 50.259719, lng: 19.013395 },
@@ -9741,7 +9743,7 @@ export const busPoints = [
   // Data: 2019-05-17 (12:42 - 13:19) | IN_BUS | 10578 m
   {
     id: "trip-2019-05-17-3291-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256322, lng: 19.036116 },
       { lat: 50.259566, lng: 19.060818 },
@@ -9758,7 +9760,7 @@ export const busPoints = [
   // Data: 2019-05-18 (17:54 - 18:00) | IN_TRAM | 3676 m
   {
     id: "trip-2019-05-18-3299-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.254233, lng: 19.083769 },
       { lat: 50.255804, lng: 19.083551 },
@@ -9771,7 +9773,7 @@ export const busPoints = [
   // Data: 2019-05-18 (18:52 - 18:59) | IN_TRAM | 1369 m
   {
     id: "trip-2019-05-18-3301-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257526, lng: 19.036138 },
       { lat: 50.25948, lng: 19.018878 },
@@ -9782,7 +9784,7 @@ export const busPoints = [
   // Data: 2019-05-18 (20:44 - 21:14) | IN_BUS | 11608 m
   {
     id: "trip-2019-05-18-3303-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262205, lng: 19.022841 },
       { lat: 50.263764, lng: 19.027175 },
@@ -9804,7 +9806,7 @@ export const busPoints = [
   // Data: 2019-05-19 (12:10 - 12:43) | IN_BUS | 10066 m
   {
     id: "trip-2019-05-19-3305-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222538, lng: 19.160124 },
       { lat: 50.222515, lng: 19.160536 },
@@ -9826,7 +9828,7 @@ export const busPoints = [
   // Data: 2019-05-19 (15:15 - 15:52) | IN_BUS | 11748 m
   {
     id: "trip-2019-05-19-3308-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.292055, lng: 19.160256 },
       { lat: 50.278942, lng: 19.128871 },
@@ -9850,7 +9852,7 @@ export const busPoints = [
   // Data: 2019-05-20 (07:19 - 07:58) | IN_BUS | 17200 m
   {
     id: "trip-2019-05-20-3313-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223507, lng: 19.153121 },
@@ -9875,7 +9877,7 @@ export const busPoints = [
   // Data: 2019-05-20 (18:01 - 18:08) | IN_BUS | 2145 m
   {
     id: "trip-2019-05-20-3319-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237155, lng: 19.139942 },
       { lat: 50.237272, lng: 19.140354 },
@@ -9889,7 +9891,7 @@ export const busPoints = [
   // Data: 2019-05-21 (07:00 - 07:38) | IN_BUS | 10761 m
   {
     id: "trip-2019-05-21-3323-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222273, lng: 19.159014 },
       { lat: 50.222315, lng: 19.159482 },
@@ -9911,7 +9913,7 @@ export const busPoints = [
   // Data: 2019-05-21 (07:38 - 07:53) | IN_TRAM | 1782 m
   {
     id: "trip-2019-05-21-3324-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257648, lng: 19.033446 },
       { lat: 50.257653, lng: 19.032629 },
@@ -9923,7 +9925,7 @@ export const busPoints = [
   // Data: 2019-05-21 (14:33 - 14:53) | IN_BUS | 8590 m
   {
     id: "trip-2019-05-21-3326-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259393, lng: 19.054985 },
       { lat: 50.254457, lng: 19.088263 },
@@ -9937,7 +9939,7 @@ export const busPoints = [
   // Data: 2019-05-22 (07:05 - 07:37) | IN_BUS | 10220 m
   {
     id: "trip-2019-05-22-3334-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223505, lng: 19.153164 },
       { lat: 50.229341, lng: 19.14245 },
@@ -9957,7 +9959,7 @@ export const busPoints = [
   // Data: 2019-05-22 (07:37 - 07:57) | IN_TRAM | 1539 m
   {
     id: "trip-2019-05-22-3335-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257983, lng: 19.030823 },
       { lat: 50.257989, lng: 19.030729 },
@@ -9971,7 +9973,7 @@ export const busPoints = [
   // Data: 2019-05-22 (12:26 - 12:56) | IN_BUS | 11148 m
   {
     id: "trip-2019-05-22-3337-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262069, lng: 19.022205 },
       { lat: 50.261789, lng: 19.022912 },
@@ -9992,7 +9994,7 @@ export const busPoints = [
   // Data: 2019-05-22 (15:36 - 15:52) | IN_BUS | 3080 m
   {
     id: "trip-2019-05-22-3339-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222538, lng: 19.160124 },
       { lat: 50.222521, lng: 19.160382 },
@@ -10007,7 +10009,7 @@ export const busPoints = [
   // Data: 2019-05-22 (17:59 - 18:05) | IN_BUS | 1683 m
   {
     id: "trip-2019-05-22-3344-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248662, lng: 19.118951 },
       { lat: 50.24641, lng: 19.130501 },
@@ -10019,7 +10021,7 @@ export const busPoints = [
   // Data: 2019-05-22 (18:22 - 18:31) | IN_BUS | 2206 m
   {
     id: "trip-2019-05-22-3346-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236382, lng: 19.137604 },
       { lat: 50.237231, lng: 19.140084 },
@@ -10032,7 +10034,7 @@ export const busPoints = [
   // Data: 2019-05-23 (08:01 - 08:43) | IN_BUS | 12204 m
   {
     id: "trip-2019-05-23-3351-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222538, lng: 19.160124 },
       { lat: 50.222536, lng: 19.160378 },
@@ -10055,7 +10057,7 @@ export const busPoints = [
   // Data: 2019-05-23 (14:54 - 15:15) | IN_TRAM | 2017 m
   {
     id: "trip-2019-05-23-3353-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264805, lng: 19.014914 },
       { lat: 50.264455, lng: 19.014656 },
@@ -10069,7 +10071,7 @@ export const busPoints = [
   // Data: 2019-05-24 (06:18 - 06:54) | IN_BUS | 11277 m
   {
     id: "trip-2019-05-24-3363-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223183, lng: 19.153339 },
       { lat: 50.223475, lng: 19.153139 },
@@ -10088,7 +10090,7 @@ export const busPoints = [
   // Data: 2019-05-24 (12:42 - 12:58) | IN_TRAM | 2812 m
   {
     id: "trip-2019-05-24-3367-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259247, lng: 19.022666 },
       { lat: 50.258047, lng: 19.03988 },
@@ -10102,7 +10104,7 @@ export const busPoints = [
   // Data: 2019-05-24 (13:04 - 13:24) | IN_BUS | 8331 m
   {
     id: "trip-2019-05-24-3368-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.25939, lng: 19.061347 },
@@ -10119,7 +10121,7 @@ export const busPoints = [
   // Data: 2019-05-25 (14:16 - 14:53) | IN_BUS | 10496 m
   {
     id: "trip-2019-05-25-3375-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223609, lng: 19.15298 },
       { lat: 50.229582, lng: 19.144554 },
@@ -10141,7 +10143,7 @@ export const busPoints = [
   // Data: 2019-05-25 (16:36 - 16:44) | IN_BUS | 3333 m
   {
     id: "trip-2019-05-25-3377-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.292097, lng: 19.159787 },
       { lat: 50.287749, lng: 19.150682 },
@@ -10153,7 +10155,7 @@ export const busPoints = [
   // Data: 2019-05-25 (17:22 - 17:43) | IN_BUS | 6391 m
   {
     id: "trip-2019-05-25-3380-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.272348, lng: 19.128674 },
       { lat: 50.272356, lng: 19.129102 },
@@ -10169,7 +10171,7 @@ export const busPoints = [
   // Data: 2019-05-27 (07:23 - 08:24) | IN_BUS | 12804 m
   {
     id: "trip-2019-05-27-3393-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216679, lng: 19.157416 },
@@ -10198,7 +10200,7 @@ export const busPoints = [
   // Data: 2019-05-27 (14:28 - 14:59) | IN_BUS | 11646 m
   {
     id: "trip-2019-05-27-3395-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262204, lng: 19.023496 },
       { lat: 50.261458, lng: 19.040218 },
@@ -10218,7 +10220,7 @@ export const busPoints = [
   // Data: 2019-05-27 (15:37 - 15:54) | IN_BUS | 2822 m
   {
     id: "trip-2019-05-27-3397-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222538, lng: 19.160124 },
       { lat: 50.222478, lng: 19.160349 },
@@ -10232,7 +10234,7 @@ export const busPoints = [
   // Data: 2019-05-27 (18:18 - 18:30) | IN_BUS | 2456 m
   {
     id: "trip-2019-05-27-3400-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237909, lng: 19.140608 },
       { lat: 50.230457, lng: 19.143738 },
@@ -10244,7 +10246,7 @@ export const busPoints = [
   // Data: 2019-05-28 (07:14 - 07:47) | IN_BUS | 12024 m
   {
     id: "trip-2019-05-28-3402-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224978, lng: 19.150091 },
       { lat: 50.224695, lng: 19.150426 },
@@ -10272,7 +10274,7 @@ export const busPoints = [
   // Data: 2019-05-28 (14:27 - 15:04) | IN_BUS | 11110 m
   {
     id: "trip-2019-05-28-3405-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.259759, lng: 19.017637 },
@@ -10291,7 +10293,7 @@ export const busPoints = [
   // Data: 2019-05-29 (07:15 - 07:23) | IN_BUS | 2502 m
   {
     id: "trip-2019-05-29-3410-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223065, lng: 19.153769 },
@@ -10304,7 +10306,7 @@ export const busPoints = [
   // Data: 2019-05-29 (07:23 - 07:54) | IN_BUS | 8411 m
   {
     id: "trip-2019-05-29-3411-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24241, lng: 19.1352 },
       { lat: 50.245572, lng: 19.130471 },
@@ -10324,7 +10326,7 @@ export const busPoints = [
   // Data: 2019-05-29 (12:18 - 12:44) | IN_BUS | 6149 m
   {
     id: "trip-2019-05-29-3413-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266166, lng: 19.019069 },
       { lat: 50.264434, lng: 19.01463 },
@@ -10339,7 +10341,7 @@ export const busPoints = [
   // Data: 2019-05-29 (12:44 - 13:07) | IN_BUS | 6888 m
   {
     id: "trip-2019-05-29-3414-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248, lng: 19.089501 },
       { lat: 50.259356, lng: 19.054749 },
@@ -10355,7 +10357,7 @@ export const busPoints = [
   // Data: 2019-05-29 (14:09 - 14:32) | IN_BUS | 2729 m
   {
     id: "trip-2019-05-29-3417-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222582, lng: 19.153595 },
       { lat: 50.221313, lng: 19.154458 },
@@ -10368,7 +10370,7 @@ export const busPoints = [
   // Data: 2019-05-30 (09:43 - 10:10) | IN_BUS | 11045 m
   {
     id: "trip-2019-05-30-3428-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223569, lng: 19.153138 },
@@ -10389,7 +10391,7 @@ export const busPoints = [
   // Data: 2019-05-30 (15:09 - 15:56) | IN_BUS | 11607 m
   {
     id: "trip-2019-05-30-3431-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261913, lng: 19.037211 },
@@ -10413,7 +10415,7 @@ export const busPoints = [
   // Data: 2019-05-30 (20:12 - 20:54) | IN_BUS | 10838 m
   {
     id: "trip-2019-05-30-3433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.218015, lng: 19.15641 },
       { lat: 50.219141, lng: 19.15524 },
@@ -10433,7 +10435,7 @@ export const busPoints = [
   // Data: 2019-05-31 (07:22 - 08:01) | IN_BUS | 10871 m
   {
     id: "trip-2019-05-31-3436-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225223, lng: 19.15075 },
       { lat: 50.225256, lng: 19.150704 },
@@ -10453,7 +10455,7 @@ export const busPoints = [
   // Data: 2019-05-31 (12:28 - 13:06) | IN_BUS | 11587 m
   {
     id: "trip-2019-05-31-3439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262437, lng: 19.022167 },
       { lat: 50.261777, lng: 19.022671 },
@@ -10475,7 +10477,7 @@ export const busPoints = [
   // Data: 2019-06-01 (12:18 - 12:43) | IN_BUS | 9136 m
   {
     id: "trip-2019-06-01-3447-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.227401, lng: 19.147592 },
       { lat: 50.229649, lng: 19.144399 },
@@ -10492,7 +10494,7 @@ export const busPoints = [
   // Data: 2019-06-01 (15:16 - 15:44) | IN_BUS | 9554 m
   {
     id: "trip-2019-06-01-3450-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291794, lng: 19.160376 },
       { lat: 50.287089, lng: 19.143222 },
@@ -10509,7 +10511,7 @@ export const busPoints = [
   // Data: 2019-06-03 (08:48 - 09:34) | IN_BUS | 13372 m
   {
     id: "trip-2019-06-03-3461-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223601, lng: 19.153044 },
@@ -10551,7 +10553,7 @@ export const busPoints = [
   // Data: 2019-06-03 (14:26 - 15:01) | IN_BUS | 11368 m
   {
     id: "trip-2019-06-03-3465-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262677, lng: 19.023034 },
@@ -10572,7 +10574,7 @@ export const busPoints = [
   // Data: 2019-06-04 (08:09 - 09:02) | IN_BUS | 62110 m
   {
     id: "trip-2019-06-04-3472-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222493, lng: 19.160454 },
       { lat: 50.222011, lng: 19.157398 },
@@ -10597,7 +10599,7 @@ export const busPoints = [
   // Data: 2019-06-04 (14:00 - 14:27) | IN_TRAM | 4026 m
   {
     id: "trip-2019-06-04-3473-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264805, lng: 19.014914 },
       { lat: 50.264196, lng: 19.014554 },
@@ -10613,7 +10615,7 @@ export const busPoints = [
   // Data: 2019-06-04 (14:34 - 14:56) | IN_BUS | 8171 m
   {
     id: "trip-2019-06-04-3474-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259754, lng: 19.061439 },
       { lat: 50.258568, lng: 19.086582 },
@@ -10627,7 +10629,7 @@ export const busPoints = [
   // Data: 2019-06-05 (07:28 - 08:13) | IN_BUS | 16386 m
   {
     id: "trip-2019-06-05-3479-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223527, lng: 19.153111 },
@@ -10647,7 +10649,7 @@ export const busPoints = [
   // Data: 2019-06-05 (18:07 - 18:29) | IN_BUS | 3023 m
   {
     id: "trip-2019-06-05-3486-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236945, lng: 19.137712 },
       { lat: 50.236163, lng: 19.13434 },
@@ -10661,7 +10663,7 @@ export const busPoints = [
   // Data: 2019-06-05 (20:07 - 20:52) | IN_BUS | 11115 m
   {
     id: "trip-2019-06-05-3487-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222272, lng: 19.16021 },
       { lat: 50.222263, lng: 19.155763 },
@@ -10682,7 +10684,7 @@ export const busPoints = [
   // Data: 2019-06-06 (10:10 - 10:45) | IN_BUS | 10893 m
   {
     id: "trip-2019-06-06-3490-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223602, lng: 19.153071 },
@@ -10701,7 +10703,7 @@ export const busPoints = [
   // Data: 2019-06-06 (15:00 - 15:33) | IN_BUS | 10897 m
   {
     id: "trip-2019-06-06-3493-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264072, lng: 19.025592 },
       { lat: 50.263083, lng: 19.021911 },
@@ -10722,7 +10724,7 @@ export const busPoints = [
   // Data: 2019-06-06 (20:15 - 20:43) | IN_BUS | 10308 m
   {
     id: "trip-2019-06-06-3498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.223236, lng: 19.153413 },
@@ -10741,7 +10743,7 @@ export const busPoints = [
   // Data: 2019-06-07 (09:02 - 09:37) | IN_BUS | 11090 m
   {
     id: "trip-2019-06-07-3502-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223576, lng: 19.153097 },
@@ -10763,7 +10765,7 @@ export const busPoints = [
   // Data: 2019-06-07 (12:33 - 13:06) | IN_BUS | 11511 m
   {
     id: "trip-2019-06-07-3505-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262438, lng: 19.02224 },
       { lat: 50.259566, lng: 19.060979 },
@@ -10780,7 +10782,7 @@ export const busPoints = [
   // Data: 2019-06-09 (08:23 - 08:51) | IN_BUS | 12172 m
   {
     id: "trip-2019-06-09-3519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216461, lng: 19.157203 },
@@ -10800,7 +10802,7 @@ export const busPoints = [
   // Data: 2019-06-09 (10:04 - 10:32) | IN_BUS | 11089 m
   {
     id: "trip-2019-06-09-3522-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261966, lng: 19.02274 },
@@ -10820,7 +10822,7 @@ export const busPoints = [
   // Data: 2019-06-09 (11:49 - 12:49) | IN_BUS | 16866 m
   {
     id: "trip-2019-06-09-3525-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222323, lng: 19.155729 },
       { lat: 50.222271, lng: 19.155797 },
@@ -10848,7 +10850,7 @@ export const busPoints = [
   // Data: 2019-06-09 (15:13 - 15:47) | IN_BUS | 10420 m
   {
     id: "trip-2019-06-09-3527-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.289901, lng: 19.155708 },
@@ -10866,7 +10868,7 @@ export const busPoints = [
   // Data: 2019-06-10 (18:06 - 18:12) | IN_BUS | 2168 m
   {
     id: "trip-2019-06-10-3539-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236742, lng: 19.138338 },
       { lat: 50.22886, lng: 19.145544 },
@@ -10877,7 +10879,7 @@ export const busPoints = [
   // Data: 2019-06-11 (07:55 - 08:40) | IN_BUS | 9848 m
   {
     id: "trip-2019-06-11-3544-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222421, lng: 19.160506 },
       { lat: 50.222082, lng: 19.157448 },
@@ -10900,7 +10902,7 @@ export const busPoints = [
   // Data: 2019-06-11 (12:36 - 13:09) | IN_BUS | 11962 m
   {
     id: "trip-2019-06-11-3547-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259748, lng: 19.017685 },
       { lat: 50.259646, lng: 19.022575 },
@@ -10919,7 +10921,7 @@ export const busPoints = [
   // Data: 2019-06-12 (18:20 - 18:28) | IN_BUS | 2425 m
   {
     id: "trip-2019-06-12-3559-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237118, lng: 19.139983 },
       { lat: 50.221906, lng: 19.154161 },
@@ -10930,7 +10932,7 @@ export const busPoints = [
   // Data: 2019-06-13 (09:02 - 09:45) | IN_BUS | 11954 m
   {
     id: "trip-2019-06-13-3564-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222538, lng: 19.160124 },
       { lat: 50.222056, lng: 19.157655 },
@@ -10953,7 +10955,7 @@ export const busPoints = [
   // Data: 2019-06-13 (13:34 - 13:41) | IN_TRAM | 1829 m
   {
     id: "trip-2019-06-13-3567-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259661, lng: 19.017898 },
       { lat: 50.257566, lng: 19.036278 },
@@ -10964,7 +10966,7 @@ export const busPoints = [
   // Data: 2019-06-13 (13:56 - 14:00) | IN_TRAM | 1266 m
   {
     id: "trip-2019-06-13-3569-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257675, lng: 19.037603 },
       { lat: 50.258473, lng: 19.043615 },
@@ -10975,7 +10977,7 @@ export const busPoints = [
   // Data: 2019-06-13 (14:08 - 14:28) | IN_BUS | 7567 m
   {
     id: "trip-2019-06-13-3570-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259323, lng: 19.055158 },
       { lat: 50.259238, lng: 19.055465 },
@@ -10990,7 +10992,7 @@ export const busPoints = [
   // Data: 2019-06-13 (16:15 - 16:54) | IN_BUS | 10447 m
   {
     id: "trip-2019-06-13-3573-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222374, lng: 19.158892 },
       { lat: 50.222066, lng: 19.156251 },
@@ -11010,7 +11012,7 @@ export const busPoints = [
   // Data: 2019-06-13 (17:45 - 17:55) | IN_BUS | 2880 m
   {
     id: "trip-2019-06-13-3576-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.268185, lng: 19.057207 },
       { lat: 50.266942, lng: 19.054996 },
@@ -11023,7 +11025,7 @@ export const busPoints = [
   // Data: 2019-06-14 (15:18 - 15:53) | IN_BUS | 9880 m
   {
     id: "trip-2019-06-14-3586-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291634, lng: 19.16 },
       { lat: 50.291831, lng: 19.16034 },
@@ -11043,7 +11045,7 @@ export const busPoints = [
   // Data: 2019-06-17 (11:43 - 12:22) | IN_BUS | 12095 m
   {
     id: "trip-2019-06-17-3606-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223604, lng: 19.152951 },
@@ -11065,7 +11067,7 @@ export const busPoints = [
   // Data: 2019-06-17 (16:02 - 16:35) | IN_BUS | 10588 m
   {
     id: "trip-2019-06-17-3609-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262114, lng: 19.022541 },
       { lat: 50.262386, lng: 19.047757 },
@@ -11086,7 +11088,7 @@ export const busPoints = [
   // Data: 2019-06-18 (10:23 - 10:42) | IN_BUS | 7331 m
   {
     id: "trip-2019-06-18-3616-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22941, lng: 19.143998 },
@@ -11102,7 +11104,7 @@ export const busPoints = [
   // Data: 2019-06-18 (10:48 - 11:17) | IN_TRAM | 3345 m
   {
     id: "trip-2019-06-18-3617-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259826, lng: 19.05638 },
       { lat: 50.260951, lng: 19.066428 },
@@ -11119,7 +11121,7 @@ export const busPoints = [
   // Data: 2019-06-18 (11:27 - 11:43) | IN_TRAM | 1858 m
   {
     id: "trip-2019-06-18-3618-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.263844, lng: 19.017355 },
       { lat: 50.26355, lng: 19.020261 },
@@ -11133,7 +11135,7 @@ export const busPoints = [
   // Data: 2019-06-18 (12:08 - 12:14) | IN_TRAM | 1654 m
   {
     id: "trip-2019-06-18-3620-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257791, lng: 19.038019 },
       { lat: 50.258092, lng: 19.040031 },
@@ -11144,7 +11146,7 @@ export const busPoints = [
   // Data: 2019-06-18 (12:20 - 12:42) | IN_BUS | 9038 m
   {
     id: "trip-2019-06-18-3621-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259355, lng: 19.061517 },
       { lat: 50.274152, lng: 19.071558 },
@@ -11163,7 +11165,7 @@ export const busPoints = [
   // Data: 2019-06-19 (07:21 - 07:53) | IN_BUS | 11087 m
   {
     id: "trip-2019-06-19-3633-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22469, lng: 19.150668 },
@@ -11180,7 +11182,7 @@ export const busPoints = [
   // Data: 2019-06-19 (10:26 - 10:41) | IN_TRAM | 1964 m
   {
     id: "trip-2019-06-19-3635-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.263989, lng: 19.016576 },
       { lat: 50.263292, lng: 19.013899 },
@@ -11195,7 +11197,7 @@ export const busPoints = [
   // Data: 2019-06-19 (10:47 - 11:20) | IN_TRAM | 2660 m
   {
     id: "trip-2019-06-19-3636-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256212, lng: 19.036097 },
       { lat: 50.257522, lng: 19.036498 },
@@ -11207,7 +11209,7 @@ export const busPoints = [
   // Data: 2019-06-19 (11:20 - 11:53) | IN_BUS | 9973 m
   {
     id: "trip-2019-06-19-3637-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26093, lng: 19.071132 },
       { lat: 50.257212, lng: 19.090626 },
@@ -11231,7 +11233,7 @@ export const busPoints = [
   // Data: 2019-06-19 (18:25 - 19:29) | IN_BUS | 11153 m
   {
     id: "trip-2019-06-19-3642-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22432, lng: 19.155116 },
       { lat: 50.240893, lng: 19.138184 },
@@ -11248,7 +11250,7 @@ export const busPoints = [
   // Data: 2019-06-19 (22:55 - 23:15) | IN_BUS | 8896 m
   {
     id: "trip-2019-06-19-3645-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259455, lng: 19.05937 },
       { lat: 50.259135, lng: 19.069492 },
@@ -11265,7 +11267,7 @@ export const busPoints = [
   // Data: 2019-06-21 (12:44 - 13:07) | IN_BUS | 6811 m
   {
     id: "trip-2019-06-21-3654-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.239926, lng: 19.148924 },
@@ -11282,7 +11284,7 @@ export const busPoints = [
   // Data: 2019-06-21 (15:45 - 16:56) | IN_BUS | 14082 m
   {
     id: "trip-2019-06-21-3657-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.283767, lng: 19.185321 },
       { lat: 50.279718, lng: 19.175681 },
@@ -11311,7 +11313,7 @@ export const busPoints = [
   // Data: 2019-06-21 (20:01 - 20:44) | IN_BUS | 13975 m
   {
     id: "trip-2019-06-21-3661-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261603, lng: 19.018027 },
       { lat: 50.261653, lng: 19.018139 },
@@ -11336,7 +11338,7 @@ export const busPoints = [
   // Data: 2019-06-22 (16:50 - 17:09) | IN_BUS | 6856 m
   {
     id: "trip-2019-06-22-3667-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279409, lng: 19.1755 },
       { lat: 50.272779, lng: 19.177422 },
@@ -11353,7 +11355,7 @@ export const busPoints = [
   // Data: 2019-06-22 (17:15 - 17:27) | IN_BUS | 2922 m
   {
     id: "trip-2019-06-22-3668-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.242099, lng: 19.138256 },
@@ -11366,7 +11368,7 @@ export const busPoints = [
   // Data: 2019-06-27 (14:36 - 15:08) | IN_BUS | 9376 m
   {
     id: "trip-2019-06-27-3687-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.227817, lng: 19.148908 },
       { lat: 50.235556, lng: 19.141721 },
@@ -11388,7 +11390,7 @@ export const busPoints = [
   // Data: 2019-06-27 (17:15 - 17:54) | IN_BUS | 26024 m
   {
     id: "trip-2019-06-27-3690-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291615, lng: 19.159226 },
       { lat: 50.289304, lng: 19.155286 },
@@ -11407,7 +11409,7 @@ export const busPoints = [
   // Data: 2019-06-28 (10:43 - 11:07) | IN_BUS | 11303 m
   {
     id: "trip-2019-06-28-3698-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223529, lng: 19.153064 },
       { lat: 50.2302, lng: 19.144456 },
@@ -11423,7 +11425,7 @@ export const busPoints = [
   // Data: 2019-06-28 (11:36 - 11:51) | IN_BUS | 2821 m
   {
     id: "trip-2019-06-28-3701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258642, lng: 19.01745 },
       { lat: 50.257602, lng: 19.019475 },
@@ -11439,7 +11441,7 @@ export const busPoints = [
   // Data: 2019-06-28 (12:28 - 12:41) | IN_BUS | 1641 m
   {
     id: "trip-2019-06-28-3702-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243608, lng: 19.036638 },
       { lat: 50.243087, lng: 19.032892 },
@@ -11454,7 +11456,7 @@ export const busPoints = [
   // Data: 2019-06-28 (12:51 - 12:59) | IN_TRAM | 1995 m
   {
     id: "trip-2019-06-28-3703-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25548, lng: 19.036674 },
       { lat: 50.257526, lng: 19.036324 },
@@ -11465,7 +11467,7 @@ export const busPoints = [
   // Data: 2019-06-30 (17:56 - 18:36) | IN_BUS | 12855 m
   {
     id: "trip-2019-06-30-3719-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216783, lng: 19.152793 },
       { lat: 50.217282, lng: 19.156248 },
@@ -11484,7 +11486,7 @@ export const busPoints = [
   // Data: 2019-06-30 (23:20 - 23:40) | IN_BUS | 8895 m
   {
     id: "trip-2019-06-30-3724-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.253111, lng: 19.087239 },
@@ -11499,7 +11501,7 @@ export const busPoints = [
   // Data: 2019-07-01 (08:10 - 08:44) | IN_BUS | 10317 m
   {
     id: "trip-2019-07-01-3727-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223575, lng: 19.152952 },
       { lat: 50.229593, lng: 19.144575 },
@@ -11517,7 +11519,7 @@ export const busPoints = [
   // Data: 2019-07-01 (08:54 - 08:58) | IN_TRAM | 989 m
   {
     id: "trip-2019-07-01-3729-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257696, lng: 19.032365 },
       { lat: 50.257652, lng: 19.032626 },
@@ -11527,7 +11529,7 @@ export const busPoints = [
   // Data: 2019-07-01 (10:16 - 10:32) | IN_TRAM | 3598 m
   {
     id: "trip-2019-07-01-3731-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25932, lng: 19.019897 },
       { lat: 50.257616, lng: 19.036727 },
@@ -11538,7 +11540,7 @@ export const busPoints = [
   // Data: 2019-07-01 (13:35 - 13:54) | IN_BUS | 5389 m
   {
     id: "trip-2019-07-01-3734-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21614, lng: 19.157248 },
       { lat: 50.195439, lng: 19.186463 },
@@ -11555,7 +11557,7 @@ export const busPoints = [
   // Data: 2019-07-01 (19:00 - 19:08) | IN_BUS | 1135 m
   {
     id: "trip-2019-07-01-3739-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183577, lng: 19.144861 },
       { lat: 50.183362, lng: 19.146114 },
@@ -11568,7 +11570,7 @@ export const busPoints = [
   // Data: 2019-07-02 (12:24 - 12:57) | IN_BUS | 11822 m
   {
     id: "trip-2019-07-02-3745-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216407, lng: 19.157406 },
       { lat: 50.223504, lng: 19.153123 },
@@ -11589,7 +11591,7 @@ export const busPoints = [
   // Data: 2019-07-02 (15:43 - 16:24) | IN_BUS | 11594 m
   {
     id: "trip-2019-07-02-3749-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.263778, lng: 19.027188 },
@@ -11609,7 +11611,7 @@ export const busPoints = [
   // Data: 2019-07-02 (19:41 - 19:56) | IN_BUS | 5634 m
   {
     id: "trip-2019-07-02-3755-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222478, lng: 19.153871 },
       { lat: 50.222593, lng: 19.153707 },
@@ -11623,7 +11625,7 @@ export const busPoints = [
   // Data: 2019-07-02 (21:27 - 21:41) | IN_BUS | 5155 m
   {
     id: "trip-2019-07-02-3758-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183896, lng: 19.142933 },
       { lat: 50.181428, lng: 19.157112 },
@@ -11638,7 +11640,7 @@ export const busPoints = [
   // Data: 2019-07-04 (20:22 - 20:31) | IN_BUS | 3689 m
   {
     id: "trip-2019-07-04-3791-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21689, lng: 19.157077 },
       { lat: 50.191314, lng: 19.162503 },
@@ -11649,7 +11651,7 @@ export const busPoints = [
   // Data: 2019-07-05 (10:43 - 11:12) | IN_BUS | 10664 m
   {
     id: "trip-2019-07-05-3796-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223445, lng: 19.153243 },
       { lat: 50.228807, lng: 19.145623 },
@@ -11667,7 +11669,7 @@ export const busPoints = [
   // Data: 2019-07-05 (12:19 - 12:55) | IN_BUS | 11044 m
   {
     id: "trip-2019-07-05-3800-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262127, lng: 19.022056 },
       { lat: 50.261748, lng: 19.022193 },
@@ -11687,7 +11689,7 @@ export const busPoints = [
   // Data: 2019-07-06 (23:17 - 23:20) | IN_BUS | 1625 m
   {
     id: "trip-2019-07-06-3813-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229347, lng: 19.144859 },
       { lat: 50.229414, lng: 19.144773 },
@@ -11698,7 +11700,7 @@ export const busPoints = [
   // Data: 2019-07-08 (14:26 - 14:31) | IN_TRAM | 1723 m
   {
     id: "trip-2019-07-08-3824-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257737, lng: 19.036875 },
       { lat: 50.259402, lng: 19.055111 },
@@ -11709,7 +11711,7 @@ export const busPoints = [
   // Data: 2019-07-08 (16:46 - 17:00) | IN_BUS | 5468 m
   {
     id: "trip-2019-07-08-3828-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222394, lng: 19.153824 },
       { lat: 50.218694, lng: 19.156651 },
@@ -11722,7 +11724,7 @@ export const busPoints = [
   // Data: 2019-07-10 (16:47 - 17:18) | IN_BUS | 11829 m
   {
     id: "trip-2019-07-10-3847-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216843, lng: 19.157131 },
       { lat: 50.220261, lng: 19.155475 },
@@ -11741,7 +11743,7 @@ export const busPoints = [
   // Data: 2019-07-11 (16:34 - 17:35) | IN_BUS | 13422 m
   {
     id: "trip-2019-07-11-3852-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222066, lng: 19.15774 },
@@ -11769,7 +11771,7 @@ export const busPoints = [
   // Data: 2019-07-11 (20:44 - 21:13) | IN_BUS | 11726 m
   {
     id: "trip-2019-07-11-3859-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262116, lng: 19.023139 },
@@ -11788,7 +11790,7 @@ export const busPoints = [
   // Data: 2019-07-13 (16:18 - 16:27) | IN_BUS | 4316 m
   {
     id: "trip-2019-07-13-3874-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.184801, lng: 19.160853 },
       { lat: 50.211356, lng: 19.158809 },
@@ -11800,7 +11802,7 @@ export const busPoints = [
   // Data: 2019-07-14 (17:33 - 17:50) | IN_BUS | 5712 m
   {
     id: "trip-2019-07-14-3881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183901, lng: 19.142827 },
       { lat: 50.181279, lng: 19.155553 },
@@ -11814,7 +11816,7 @@ export const busPoints = [
   // Data: 2019-07-15 (16:58 - 17:06) | IN_BUS | 3248 m
   {
     id: "trip-2019-07-15-3888-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24241, lng: 19.1352 },
       { lat: 50.242251, lng: 19.135133 },
@@ -11827,7 +11829,7 @@ export const busPoints = [
   // Data: 2019-07-16 (16:32 - 16:48) | IN_BUS | 4759 m
   {
     id: "trip-2019-07-16-3893-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185129, lng: 19.160815 },
       { lat: 50.205934, lng: 19.158211 },
@@ -11840,7 +11842,7 @@ export const busPoints = [
   // Data: 2019-07-17 (13:39 - 13:45) | IN_BUS | 2723 m
   {
     id: "trip-2019-07-17-3901-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216488, lng: 19.157247 },
       { lat: 50.216399, lng: 19.157298 },
@@ -11853,7 +11855,7 @@ export const busPoints = [
   // Data: 2019-07-19 (09:41 - 10:46) | IN_BUS | 16094 m
   {
     id: "trip-2019-07-19-3919-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217312, lng: 19.156869 },
       { lat: 50.219824, lng: 19.156622 },
@@ -11877,7 +11879,7 @@ export const busPoints = [
   // Data: 2019-07-19 (11:39 - 11:52) | IN_TRAM | 2975 m
   {
     id: "trip-2019-07-19-3921-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.269084, lng: 18.979889 },
       { lat: 50.269086, lng: 18.980459 },
@@ -11890,7 +11892,7 @@ export const busPoints = [
   // Data: 2019-07-19 (12:33 - 13:06) | IN_BUS | 11181 m
   {
     id: "trip-2019-07-19-3923-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261803, lng: 19.023031 },
@@ -11910,7 +11912,7 @@ export const busPoints = [
   // Data: 2019-07-20 (16:05 - 16:15) | IN_BUS | 4055 m
   {
     id: "trip-2019-07-20-3932-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223582, lng: 19.152981 },
       { lat: 50.228758, lng: 19.146148 },
@@ -11923,7 +11925,7 @@ export const busPoints = [
   // Data: 2019-07-26 (12:43 - 12:58) | IN_BUS | 4230 m
   {
     id: "trip-2019-07-26-3983-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.229694, lng: 19.144509 },
@@ -11936,7 +11938,7 @@ export const busPoints = [
   // Data: 2019-07-26 (13:40 - 13:51) | IN_BUS | 4025 m
   {
     id: "trip-2019-07-26-3985-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2487, lng: 19.118675 },
       { lat: 50.242322, lng: 19.135196 },
@@ -11947,7 +11949,7 @@ export const busPoints = [
   // Data: 2019-07-27 (12:33 - 12:44) | IN_BUS | 4739 m
   {
     id: "trip-2019-07-27-3998-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216926, lng: 19.15718 },
       { lat: 50.193063, lng: 19.162492 },
@@ -11959,7 +11961,7 @@ export const busPoints = [
   // Data: 2019-07-28 (18:44 - 19:02) | IN_BUS | 4839 m
   {
     id: "trip-2019-07-28-4001-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185073, lng: 19.160733 },
       { lat: 50.194693, lng: 19.165449 },
@@ -11974,7 +11976,7 @@ export const busPoints = [
   // Data: 2019-07-29 (21:16 - 21:22) | IN_TRAM | 1893 m
   {
     id: "trip-2019-07-29-4013-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257635, lng: 19.036562 },
       { lat: 50.258027, lng: 19.039905 },
@@ -11987,7 +11989,7 @@ export const busPoints = [
   // Data: 2019-07-29 (21:30 - 21:50) | IN_BUS | 9650 m
   {
     id: "trip-2019-07-29-4014-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259379, lng: 19.061764 },
       { lat: 50.247738, lng: 19.116175 },
@@ -12003,7 +12005,7 @@ export const busPoints = [
   // Data: 2019-07-31 (10:10 - 10:44) | IN_BUS | 11465 m
   {
     id: "trip-2019-07-31-4024-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223378, lng: 19.153261 },
@@ -12023,7 +12025,7 @@ export const busPoints = [
   // Data: 2019-07-31 (12:58 - 13:24) | IN_BUS | 9243 m
   {
     id: "trip-2019-07-31-4026-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261541, lng: 19.022883 },
       { lat: 50.263356, lng: 19.02755 },
@@ -12037,7 +12039,7 @@ export const busPoints = [
   // Data: 2019-07-31 (13:29 - 13:36) | IN_BUS | 2554 m
   {
     id: "trip-2019-07-31-4027-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.141102 },
       { lat: 50.237569, lng: 19.140483 },
@@ -12048,7 +12050,7 @@ export const busPoints = [
   // Data: 2019-08-01 (06:52 - 09:04) | IN_BUS | 58672 m
   {
     id: "trip-2019-08-01-4035-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216572, lng: 19.157302 },
       { lat: 50.224002, lng: 19.152403 },
@@ -12080,7 +12082,7 @@ export const busPoints = [
   // Data: 2019-08-04 (22:24 - 22:32) | IN_BUS | 3660 m
   {
     id: "trip-2019-08-04-4065-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216802, lng: 19.157117 },
       { lat: 50.206199, lng: 19.158231 },
@@ -12093,7 +12095,7 @@ export const busPoints = [
   // Data: 2019-08-06 (22:52 - 22:57) | IN_BUS | 2026 m
   {
     id: "trip-2019-08-06-4078-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237547, lng: 19.14026 },
       { lat: 50.224728, lng: 19.15066 },
@@ -12103,7 +12105,7 @@ export const busPoints = [
   // Data: 2019-08-07 (11:13 - 11:42) | IN_BUS | 9721 m
   {
     id: "trip-2019-08-07-4081-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223465, lng: 19.153147 },
       { lat: 50.240952, lng: 19.137521 },
@@ -12119,7 +12121,7 @@ export const busPoints = [
   // Data: 2019-08-07 (12:13 - 12:25) | IN_TRAM | 1710 m
   {
     id: "trip-2019-08-07-4083-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256475, lng: 19.036633 },
       { lat: 50.259628, lng: 19.017866 },
@@ -12130,7 +12132,7 @@ export const busPoints = [
   // Data: 2019-08-08 (17:17 - 17:33) | IN_BUS | 4574 m
   {
     id: "trip-2019-08-08-4098-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248621, lng: 19.11891 },
       { lat: 50.243845, lng: 19.132769 },
@@ -12144,7 +12146,7 @@ export const busPoints = [
   // Data: 2019-08-24 (21:11 - 22:05) | IN_BUS | 17208 m
   {
     id: "trip-2019-08-24-4197-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.126303, lng: 18.987729 },
       { lat: 50.132462, lng: 18.990124 },
@@ -12167,7 +12169,7 @@ export const busPoints = [
   // Data: 2019-08-26 (15:51 - 16:01) | IN_BUS | 3549 m
   {
     id: "trip-2019-08-26-4214-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248618, lng: 19.118906 },
       { lat: 50.250324, lng: 19.121263 },
@@ -12181,7 +12183,7 @@ export const busPoints = [
   // Data: 2019-08-28 (16:04 - 16:39) | IN_BUS | 12077 m
   {
     id: "trip-2019-08-28-4229-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217378, lng: 19.157237 },
       { lat: 50.2235, lng: 19.153119 },
@@ -12202,7 +12204,7 @@ export const busPoints = [
   // Data: 2019-08-28 (18:44 - 19:29) | IN_BUS | 11392 m
   {
     id: "trip-2019-08-28-4234-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262508, lng: 19.02221 },
       { lat: 50.262532, lng: 19.022128 },
@@ -12225,7 +12227,7 @@ export const busPoints = [
   // Data: 2019-08-31 (18:14 - 18:23) | IN_BUS | 3428 m
   {
     id: "trip-2019-08-31-4264-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216539, lng: 19.157338 },
@@ -12237,7 +12239,7 @@ export const busPoints = [
   // Data: 2019-08-31 (18:32 - 18:47) | IN_BUS | 3070 m
   {
     id: "trip-2019-08-31-4265-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242134, lng: 19.138267 },
       { lat: 50.241989, lng: 19.147893 },
@@ -12250,7 +12252,7 @@ export const busPoints = [
   // Data: 2019-09-01 (17:13 - 17:23) | IN_TRAM | 1848 m
   {
     id: "trip-2019-09-01-4270-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257656, lng: 19.036666 },
       { lat: 50.257841, lng: 19.036799 },
@@ -12261,7 +12263,7 @@ export const busPoints = [
   // Data: 2019-09-02 (08:05 - 08:48) | IN_TRAM | 11917 m
   {
     id: "trip-2019-09-02-4278-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.223643, lng: 19.152973 },
       { lat: 50.223584, lng: 19.15305 },
@@ -12282,7 +12284,7 @@ export const busPoints = [
   // Data: 2019-09-02 (11:15 - 11:31) | IN_TRAM | 3030 m
   {
     id: "trip-2019-09-02-4281-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258813, lng: 19.024985 },
       { lat: 50.257943, lng: 19.030892 },
@@ -12296,7 +12298,7 @@ export const busPoints = [
   // Data: 2019-09-02 (11:37 - 12:05) | IN_BUS | 8406 m
   {
     id: "trip-2019-09-02-4282-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260711, lng: 19.068946 },
       { lat: 50.254695, lng: 19.083183 },
@@ -12311,7 +12313,7 @@ export const busPoints = [
   // Data: 2019-09-03 (07:42 - 08:32) | IN_BUS | 12405 m
   {
     id: "trip-2019-09-03-4290-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222353, lng: 19.160022 },
       { lat: 50.222212, lng: 19.153894 },
@@ -12334,7 +12336,7 @@ export const busPoints = [
   // Data: 2019-09-03 (13:25 - 14:14) | IN_BUS | 10700 m
   {
     id: "trip-2019-09-03-4292-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.264245, lng: 19.023635 },
@@ -12344,7 +12346,7 @@ export const busPoints = [
   // Data: 2019-09-04 (06:11 - 06:52) | IN_BUS | 11803 m
   {
     id: "trip-2019-09-04-4299-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222152, lng: 19.157609 },
@@ -12363,7 +12365,7 @@ export const busPoints = [
   // Data: 2019-09-04 (13:27 - 13:38) | IN_TRAM | 2904 m
   {
     id: "trip-2019-09-04-4302-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25788, lng: 19.031448 },
       { lat: 50.259325, lng: 19.052641 },
@@ -12375,7 +12377,7 @@ export const busPoints = [
   // Data: 2019-09-04 (13:44 - 14:04) | IN_BUS | 7784 m
   {
     id: "trip-2019-09-04-4303-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260781, lng: 19.069263 },
       { lat: 50.255124, lng: 19.072247 },
@@ -12389,7 +12391,7 @@ export const busPoints = [
   // Data: 2019-09-05 (07:05 - 07:48) | IN_BUS | 10626 m
   {
     id: "trip-2019-09-05-4315-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228356, lng: 19.146208 },
       { lat: 50.229653, lng: 19.144364 },
@@ -12409,7 +12411,7 @@ export const busPoints = [
   // Data: 2019-09-05 (15:11 - 15:25) | IN_TRAM | 2951 m
   {
     id: "trip-2019-09-05-4318-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258599, lng: 19.020381 },
       { lat: 50.258859, lng: 19.020893 },
@@ -12422,7 +12424,7 @@ export const busPoints = [
   // Data: 2019-09-05 (15:38 - 16:06) | IN_BUS | 8697 m
   {
     id: "trip-2019-09-05-4319-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259473, lng: 19.061762 },
       { lat: 50.258907, lng: 19.070831 },
@@ -12439,7 +12441,7 @@ export const busPoints = [
   // Data: 2019-09-06 (07:22 - 07:59) | IN_BUS | 11464 m
   {
     id: "trip-2019-09-06-4324-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22348, lng: 19.153175 },
@@ -12460,7 +12462,7 @@ export const busPoints = [
   // Data: 2019-09-06 (14:25 - 15:00) | IN_BUS | 10780 m
   {
     id: "trip-2019-09-06-4327-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.264018, lng: 19.024974 },
@@ -12479,7 +12481,7 @@ export const busPoints = [
   // Data: 2019-09-09 (08:02 - 08:28) | IN_BUS | 23823 m
   {
     id: "trip-2019-09-09-4344-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229666, lng: 19.144638 },
       { lat: 50.238795, lng: 19.1402 },
@@ -12496,7 +12498,7 @@ export const busPoints = [
   // Data: 2019-09-09 (15:17 - 16:07) | IN_TRAM | 11850 m
   {
     id: "trip-2019-09-09-4347-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259684, lng: 19.017785 },
       { lat: 50.257535, lng: 19.036264 },
@@ -12520,7 +12522,7 @@ export const busPoints = [
   // Data: 2019-09-10 (08:05 - 08:19) | IN_BUS | 5614 m
   {
     id: "trip-2019-09-10-4351-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.240758, lng: 19.138411 },
       { lat: 50.243224, lng: 19.133318 },
@@ -12534,7 +12536,7 @@ export const busPoints = [
   // Data: 2019-09-10 (08:24 - 08:52) | IN_TRAM | 13220 m
   {
     id: "trip-2019-09-10-4352-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260757, lng: 19.067379 },
       { lat: 50.259261, lng: 19.062264 },
@@ -12548,7 +12550,7 @@ export const busPoints = [
   // Data: 2019-09-10 (13:39 - 14:19) | IN_BUS | 11282 m
   {
     id: "trip-2019-09-10-4354-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259395, lng: 19.020279 },
       { lat: 50.259463, lng: 19.02097 },
@@ -12565,7 +12567,7 @@ export const busPoints = [
   // Data: 2019-09-10 (17:11 - 17:30) | IN_BUS | 3398 m
   {
     id: "trip-2019-09-10-4358-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217814, lng: 19.158473 },
       { lat: 50.223551, lng: 19.153141 },
@@ -12579,7 +12581,7 @@ export const busPoints = [
   // Data: 2019-09-10 (17:35 - 17:47) | IN_BUS | 2466 m
   {
     id: "trip-2019-09-10-4359-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.23778, lng: 19.140341 },
       { lat: 50.236674, lng: 19.141031 },
@@ -12593,7 +12595,7 @@ export const busPoints = [
   // Data: 2019-09-11 (06:18 - 07:00) | IN_BUS | 11373 m
   {
     id: "trip-2019-09-11-4363-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223555, lng: 19.153037 },
       { lat: 50.229861, lng: 19.143317 },
@@ -12617,7 +12619,7 @@ export const busPoints = [
   // Data: 2019-09-11 (14:26 - 14:34) | IN_TRAM | 2444 m
   {
     id: "trip-2019-09-11-4368-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.262301, lng: 19.021725 },
       { lat: 50.263258, lng: 19.027822 },
@@ -12629,7 +12631,7 @@ export const busPoints = [
   // Data: 2019-09-11 (14:41 - 14:46) | IN_TRAM | 852 m
   {
     id: "trip-2019-09-11-4369-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259323, lng: 19.055158 },
       { lat: 50.259188, lng: 19.05603 },
@@ -12641,7 +12643,7 @@ export const busPoints = [
   // Data: 2019-09-11 (15:00 - 15:25) | IN_BUS | 7812 m
   {
     id: "trip-2019-09-11-4370-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260763, lng: 19.06923 },
       { lat: 50.258983, lng: 19.070385 },
@@ -12659,7 +12661,7 @@ export const busPoints = [
   // Data: 2019-09-12 (06:33 - 07:13) | IN_BUS | 11804 m
   {
     id: "trip-2019-09-12-4378-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222095, lng: 19.157247 },
@@ -12682,7 +12684,7 @@ export const busPoints = [
   // Data: 2019-09-12 (15:16 - 15:49) | IN_BUS | 11436 m
   {
     id: "trip-2019-09-12-4382-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259267, lng: 19.023035 },
       { lat: 50.259468, lng: 19.055102 },
@@ -12700,7 +12702,7 @@ export const busPoints = [
   // Data: 2019-09-13 (07:25 - 08:03) | IN_BUS | 11626 m
   {
     id: "trip-2019-09-13-4389-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223481, lng: 19.153163 },
@@ -12722,7 +12724,7 @@ export const busPoints = [
   // Data: 2019-09-13 (11:50 - 12:19) | IN_BUS | 11186 m
   {
     id: "trip-2019-09-13-4392-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26327, lng: 19.022319 },
       { lat: 50.259778, lng: 19.053136 },
@@ -12738,7 +12740,7 @@ export const busPoints = [
   // Data: 2019-09-15 (02:48 - 03:00) | IN_BUS | 4716 m
   {
     id: "trip-2019-09-15-4401-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.182369, lng: 19.150299 },
       { lat: 50.182795, lng: 19.148707 },
@@ -12752,7 +12754,7 @@ export const busPoints = [
   // Data: 2019-09-16 (07:52 - 08:17) | IN_BUS | 10346 m
   {
     id: "trip-2019-09-16-4414-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228268, lng: 19.148535 },
       { lat: 50.242463, lng: 19.149716 },
@@ -12771,7 +12773,7 @@ export const busPoints = [
   // Data: 2019-09-16 (13:25 - 14:02) | IN_BUS | 17047 m
   {
     id: "trip-2019-09-16-4417-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259279, lng: 19.023039 },
       { lat: 50.259258, lng: 19.023132 },
@@ -12792,7 +12794,7 @@ export const busPoints = [
   // Data: 2019-09-17 (09:34 - 10:15) | IN_BUS | 34934 m
   {
     id: "trip-2019-09-17-4422-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221796, lng: 19.154749 },
       { lat: 50.223323, lng: 19.153254 },
@@ -12812,7 +12814,7 @@ export const busPoints = [
   // Data: 2019-09-17 (13:25 - 13:59) | IN_BUS | 11739 m
   {
     id: "trip-2019-09-17-4425-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262061, lng: 19.023051 },
@@ -12832,7 +12834,7 @@ export const busPoints = [
   // Data: 2019-09-18 (06:12 - 06:46) | IN_BUS | 11350 m
   {
     id: "trip-2019-09-18-4430-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222025, lng: 19.157173 },
@@ -12852,7 +12854,7 @@ export const busPoints = [
   // Data: 2019-09-18 (13:26 - 13:57) | IN_BUS | 11249 m
   {
     id: "trip-2019-09-18-4434-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262061, lng: 19.023051 },
@@ -12873,7 +12875,7 @@ export const busPoints = [
   // Data: 2019-09-19 (06:32 - 07:20) | IN_BUS | 12484 m
   {
     id: "trip-2019-09-19-4439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222227, lng: 19.159684 },
@@ -12896,7 +12898,7 @@ export const busPoints = [
   // Data: 2019-09-19 (15:09 - 15:51) | IN_BUS | 11568 m
   {
     id: "trip-2019-09-19-4441-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263269, lng: 19.02195 },
       { lat: 50.263113, lng: 19.028634 },
@@ -12919,7 +12921,7 @@ export const busPoints = [
   // Data: 2019-09-19 (17:14 - 17:24) | IN_BUS | 2532 m
   {
     id: "trip-2019-09-19-4443-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223561, lng: 19.153071 },
@@ -12931,7 +12933,7 @@ export const busPoints = [
   // Data: 2019-09-19 (17:30 - 17:48) | IN_BUS | 3243 m
   {
     id: "trip-2019-09-19-4444-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236169, lng: 19.134071 },
       { lat: 50.236083, lng: 19.136212 },
@@ -12949,7 +12951,7 @@ export const busPoints = [
   // Data: 2019-09-20 (07:13 - 07:53) | IN_BUS | 11239 m
   {
     id: "trip-2019-09-20-4445-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222075, lng: 19.157164 },
@@ -12969,7 +12971,7 @@ export const busPoints = [
   // Data: 2019-09-20 (13:23 - 14:00) | IN_BUS | 14324 m
   {
     id: "trip-2019-09-20-4448-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262022, lng: 19.023562 },
@@ -12993,7 +12995,7 @@ export const busPoints = [
   // Data: 2019-09-22 (13:05 - 13:14) | IN_TRAM | 2237 m
   {
     id: "trip-2019-09-22-4458-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.223592, lng: 19.152983 },
       { lat: 50.231257, lng: 19.143778 },
@@ -13004,7 +13006,7 @@ export const busPoints = [
   // Data: 2019-09-22 (16:36 - 16:52) | IN_BUS | 5246 m
   {
     id: "trip-2019-09-22-4462-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222582, lng: 19.153595 },
       { lat: 50.216978, lng: 19.157064 },
@@ -13019,7 +13021,7 @@ export const busPoints = [
   // Data: 2019-09-22 (18:38 - 18:47) | IN_BUS | 3684 m
   {
     id: "trip-2019-09-22-4465-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185129, lng: 19.160815 },
       { lat: 50.19107, lng: 19.162591 },
@@ -13033,7 +13035,7 @@ export const busPoints = [
   // Data: 2019-09-23 (07:55 - 08:33) | IN_BUS | 12633 m
   {
     id: "trip-2019-09-23-4472-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216611, lng: 19.157279 },
       { lat: 50.23669, lng: 19.141122 },
@@ -13055,7 +13057,7 @@ export const busPoints = [
   // Data: 2019-09-23 (15:02 - 15:44) | IN_BUS | 11813 m
   {
     id: "trip-2019-09-23-4474-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.261955, lng: 19.02305 },
@@ -13076,7 +13078,7 @@ export const busPoints = [
   // Data: 2019-09-24 (07:54 - 08:47) | IN_BUS | 12507 m
   {
     id: "trip-2019-09-24-4481-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222479, lng: 19.160472 },
       { lat: 50.226855, lng: 19.17069 },
@@ -13096,7 +13098,7 @@ export const busPoints = [
   // Data: 2019-09-24 (13:27 - 13:52) | IN_BUS | 10900 m
   {
     id: "trip-2019-09-24-4483-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263345, lng: 19.027591 },
       { lat: 50.263265, lng: 19.027991 },
@@ -13115,7 +13117,7 @@ export const busPoints = [
   // Data: 2019-09-24 (17:22 - 17:50) | IN_BUS | 8794 m
   {
     id: "trip-2019-09-24-4487-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237422, lng: 19.140557 },
       { lat: 50.237549, lng: 19.140279 },
@@ -13135,7 +13137,7 @@ export const busPoints = [
   // Data: 2019-09-24 (20:01 - 20:08) | IN_BUS | 2888 m
   {
     id: "trip-2019-09-24-4490-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291114, lng: 19.160933 },
       { lat: 50.291217, lng: 19.158356 },
@@ -13148,7 +13150,7 @@ export const busPoints = [
   // Data: 2019-09-24 (20:13 - 20:42) | IN_BUS | 8982 m
   {
     id: "trip-2019-09-24-4491-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278308, lng: 19.127095 },
       { lat: 50.278101, lng: 19.126911 },
@@ -13168,7 +13170,7 @@ export const busPoints = [
   // Data: 2019-09-25 (06:52 - 07:24) | IN_BUS | 13896 m
   {
     id: "trip-2019-09-25-4494-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223519, lng: 19.153104 },
       { lat: 50.207567, lng: 19.158087 },
@@ -13188,7 +13190,7 @@ export const busPoints = [
   // Data: 2019-09-25 (11:53 - 12:35) | IN_BUS | 12105 m
   {
     id: "trip-2019-09-25-4498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259244, lng: 19.022974 },
       { lat: 50.258639, lng: 19.026486 },
@@ -13208,7 +13210,7 @@ export const busPoints = [
   // Data: 2019-09-26 (08:50 - 09:21) | IN_BUS | 10731 m
   {
     id: "trip-2019-09-26-4504-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225497, lng: 19.151348 },
       { lat: 50.229854, lng: 19.145311 },
@@ -13227,7 +13229,7 @@ export const busPoints = [
   // Data: 2019-09-26 (14:58 - 15:37) | IN_BUS | 11628 m
   {
     id: "trip-2019-09-26-4507-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263444, lng: 19.020648 },
       { lat: 50.263542, lng: 19.021771 },
@@ -13249,7 +13251,7 @@ export const busPoints = [
   // Data: 2019-09-26 (21:13 - 21:40) | IN_BUS | 10425 m
   {
     id: "trip-2019-09-26-4512-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291668, lng: 19.159291 },
       { lat: 50.287299, lng: 19.151365 },
@@ -13268,7 +13270,7 @@ export const busPoints = [
   // Data: 2019-09-27 (06:57 - 07:22) | IN_BUS | 7840 m
   {
     id: "trip-2019-09-27-4514-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222487, lng: 19.160331 },
       { lat: 50.222144, lng: 19.156842 },
@@ -13286,7 +13288,7 @@ export const busPoints = [
   // Data: 2019-09-27 (07:27 - 07:52) | IN_BUS | 3737 m
   {
     id: "trip-2019-09-27-4515-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260054, lng: 19.067046 },
       { lat: 50.259387, lng: 19.054182 },
@@ -13299,7 +13301,7 @@ export const busPoints = [
   // Data: 2019-09-27 (17:14 - 17:44) | IN_BUS | 11924 m
   {
     id: "trip-2019-09-27-4520-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223877, lng: 19.153512 },
       { lat: 50.223579, lng: 19.153035 },
@@ -13319,7 +13321,7 @@ export const busPoints = [
   // Data: 2019-09-27 (20:44 - 20:49) | IN_TRAM | 1662 m
   {
     id: "trip-2019-09-27-4526-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257764, lng: 19.037699 },
       { lat: 50.258074, lng: 19.039919 },
@@ -13331,7 +13333,7 @@ export const busPoints = [
   // Data: 2019-09-27 (20:55 - 21:14) | IN_BUS | 8325 m
   {
     id: "trip-2019-09-27-4527-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.258831, lng: 19.071277 },
@@ -13349,7 +13351,7 @@ export const busPoints = [
   // Data: 2019-09-28 (14:04 - 14:22) | IN_BUS | 3278 m
   {
     id: "trip-2019-09-28-4534-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.271151, lng: 19.060622 },
       { lat: 50.271154, lng: 19.060277 },
@@ -13365,7 +13367,7 @@ export const busPoints = [
   // Data: 2019-09-28 (14:33 - 14:42) | IN_TRAM | 2014 m
   {
     id: "trip-2019-09-28-4535-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25631, lng: 19.035743 },
       { lat: 50.25915, lng: 19.05189 },
@@ -13376,7 +13378,7 @@ export const busPoints = [
   // Data: 2019-09-28 (14:53 - 15:15) | IN_BUS | 8673 m
   {
     id: "trip-2019-09-28-4536-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.260527, lng: 19.068524 },
@@ -13393,7 +13395,7 @@ export const busPoints = [
   // Data: 2019-09-30 (07:55 - 08:49) | IN_BUS | 11847 m
   {
     id: "trip-2019-09-30-4547-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222473, lng: 19.160304 },
@@ -13414,7 +13416,7 @@ export const busPoints = [
   // Data: 2019-09-30 (13:03 - 13:24) | IN_TRAM | 3663 m
   {
     id: "trip-2019-09-30-4549-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264774, lng: 19.014999 },
       { lat: 50.264414, lng: 19.014733 },
@@ -13430,7 +13432,7 @@ export const busPoints = [
   // Data: 2019-09-30 (13:34 - 13:55) | IN_BUS | 8206 m
   {
     id: "trip-2019-09-30-4550-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.260527, lng: 19.068524 },
@@ -13446,7 +13448,7 @@ export const busPoints = [
   // Data: 2019-10-01 (08:05 - 08:52) | IN_BUS | 12067 m
   {
     id: "trip-2019-10-01-4556-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223597, lng: 19.153018 },
@@ -13464,7 +13466,7 @@ export const busPoints = [
   // Data: 2019-10-01 (13:08 - 13:30) | IN_TRAM | 3634 m
   {
     id: "trip-2019-10-01-4557-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.263925, lng: 19.016514 },
       { lat: 50.263298, lng: 19.02139 },
@@ -13478,7 +13480,7 @@ export const busPoints = [
   // Data: 2019-10-01 (13:36 - 14:02) | IN_BUS | 8609 m
   {
     id: "trip-2019-10-01-4558-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25971, lng: 19.06184 },
       { lat: 50.261082, lng: 19.067864 },
@@ -13495,7 +13497,7 @@ export const busPoints = [
   // Data: 2019-10-01 (17:12 - 17:49) | IN_BUS | 11364 m
   {
     id: "trip-2019-10-01-4560-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217655, lng: 19.157629 },
       { lat: 50.237037, lng: 19.140864 },
@@ -13516,7 +13518,7 @@ export const busPoints = [
   // Data: 2019-10-01 (20:01 - 20:07) | IN_BUS | 2711 m
   {
     id: "trip-2019-10-01-4563-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291718, lng: 19.158932 },
       { lat: 50.286471, lng: 19.145717 },
@@ -13529,7 +13531,7 @@ export const busPoints = [
   // Data: 2019-10-01 (20:13 - 20:42) | IN_BUS | 10598 m
   {
     id: "trip-2019-10-01-4564-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278308, lng: 19.127095 },
       { lat: 50.276936, lng: 19.124858 },
@@ -13549,7 +13551,7 @@ export const busPoints = [
   // Data: 2019-10-02 (06:33 - 07:18) | IN_BUS | 12790 m
   {
     id: "trip-2019-10-02-4567-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222258, lng: 19.15761 },
@@ -13574,7 +13576,7 @@ export const busPoints = [
   // Data: 2019-10-02 (13:16 - 13:22) | IN_TRAM | 1737 m
   {
     id: "trip-2019-10-02-4571-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257532, lng: 19.036731 },
       { lat: 50.258433, lng: 19.043007 },
@@ -13587,7 +13589,7 @@ export const busPoints = [
   // Data: 2019-10-02 (13:35 - 13:55) | IN_BUS | 8191 m
   {
     id: "trip-2019-10-02-4572-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259408, lng: 19.061784 },
       { lat: 50.258983, lng: 19.070385 },
@@ -13604,7 +13606,7 @@ export const busPoints = [
   // Data: 2019-10-03 (06:33 - 07:09) | IN_BUS | 11350 m
   {
     id: "trip-2019-10-03-4578-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222102, lng: 19.157024 },
@@ -13624,7 +13626,7 @@ export const busPoints = [
   // Data: 2019-10-03 (15:10 - 15:22) | IN_TRAM | 2742 m
   {
     id: "trip-2019-10-03-4581-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259279, lng: 19.023039 },
       { lat: 50.258589, lng: 19.026709 },
@@ -13637,7 +13639,7 @@ export const busPoints = [
   // Data: 2019-10-03 (15:26 - 16:01) | IN_BUS | 9042 m
   {
     id: "trip-2019-10-03-4582-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.259529, lng: 19.061158 },
@@ -13661,7 +13663,7 @@ export const busPoints = [
   // Data: 2019-10-04 (07:16 - 08:04) | IN_BUS | 30455 m
   {
     id: "trip-2019-10-04-4587-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222063, lng: 19.156831 },
       { lat: 50.223534, lng: 19.1531 },
@@ -13685,7 +13687,7 @@ export const busPoints = [
   // Data: 2019-10-04 (13:24 - 13:54) | IN_BUS | 11035 m
   {
     id: "trip-2019-10-04-4590-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262058, lng: 19.023047 },
       { lat: 50.264241, lng: 19.025629 },
@@ -13705,7 +13707,7 @@ export const busPoints = [
   // Data: 2019-10-05 (15:42 - 16:00) | IN_BUS | 5268 m
   {
     id: "trip-2019-10-05-4597-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216863, lng: 19.157135 },
       { lat: 50.216452, lng: 19.157257 },
@@ -13723,7 +13725,7 @@ export const busPoints = [
   // Data: 2019-10-05 (21:24 - 22:34) | IN_BUS | 23726 m
   {
     id: "trip-2019-10-05-4603-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262428, lng: 19.022249 },
       { lat: 50.262722, lng: 19.030134 },
@@ -13757,7 +13759,7 @@ export const busPoints = [
   // Data: 2019-10-06 (13:57 - 14:34) | IN_BUS | 10750 m
   {
     id: "trip-2019-10-06-4604-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222519, lng: 19.160168 },
       { lat: 50.222349, lng: 19.158916 },
@@ -13776,7 +13778,7 @@ export const busPoints = [
   // Data: 2019-10-06 (16:13 - 16:30) | IN_BUS | 7953 m
   {
     id: "trip-2019-10-06-4607-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259638, lng: 19.06179 },
       { lat: 50.260491, lng: 19.068397 },
@@ -13792,7 +13794,7 @@ export const busPoints = [
   // Data: 2019-10-08 (20:00 - 20:09) | IN_TRAM | 2736 m
   {
     id: "trip-2019-10-08-4628-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259279, lng: 19.023039 },
       { lat: 50.25798, lng: 19.030895 },
@@ -13804,7 +13806,7 @@ export const busPoints = [
   // Data: 2019-10-08 (20:22 - 20:40) | IN_BUS | 8206 m
   {
     id: "trip-2019-10-08-4629-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259468, lng: 19.061804 },
       { lat: 50.259206, lng: 19.071041 },
@@ -13818,7 +13820,7 @@ export const busPoints = [
   // Data: 2019-10-09 (09:41 - 10:18) | IN_BUS | 11821 m
   {
     id: "trip-2019-10-09-4635-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223617, lng: 19.152966 },
       { lat: 50.229663, lng: 19.144583 },
@@ -13837,7 +13839,7 @@ export const busPoints = [
   // Data: 2019-10-09 (17:28 - 17:42) | IN_BUS | 4759 m
   {
     id: "trip-2019-10-09-4639-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216863, lng: 19.157135 },
       { lat: 50.218488, lng: 19.157307 },
@@ -13850,7 +13852,7 @@ export const busPoints = [
   // Data: 2019-10-09 (19:33 - 19:50) | IN_BUS | 3828 m
   {
     id: "trip-2019-10-09-4643-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247946, lng: 19.120605 },
       { lat: 50.247824, lng: 19.123697 },
@@ -13862,7 +13864,7 @@ export const busPoints = [
   // Data: 2019-10-10 (07:23 - 08:03) | IN_BUS | 11184 m
   {
     id: "trip-2019-10-10-4646-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223494, lng: 19.153123 },
@@ -13887,7 +13889,7 @@ export const busPoints = [
   // Data: 2019-10-10 (14:54 - 15:17) | IN_TRAM | 3041 m
   {
     id: "trip-2019-10-10-4648-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264774, lng: 19.014999 },
       { lat: 50.263934, lng: 19.016524 },
@@ -13903,7 +13905,7 @@ export const busPoints = [
   // Data: 2019-10-10 (15:24 - 15:45) | IN_BUS | 8659 m
   {
     id: "trip-2019-10-10-4649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259922, lng: 19.053688 },
       { lat: 50.250295, lng: 19.105746 },
@@ -13918,7 +13920,7 @@ export const busPoints = [
   // Data: 2019-10-10 (17:15 - 17:51) | IN_BUS | 10859 m
   {
     id: "trip-2019-10-10-4652-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216557, lng: 19.157302 },
@@ -13941,7 +13943,7 @@ export const busPoints = [
   // Data: 2019-10-11 (07:22 - 07:58) | IN_BUS | 11634 m
   {
     id: "trip-2019-10-11-4659-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.229576, lng: 19.144713 },
@@ -13963,7 +13965,7 @@ export const busPoints = [
   // Data: 2019-10-11 (13:27 - 13:59) | IN_BUS | 11316 m
   {
     id: "trip-2019-10-11-4662-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.262098, lng: 19.022673 },
@@ -13983,7 +13985,7 @@ export const busPoints = [
   // Data: 2019-10-12 (21:38 - 22:01) | IN_BUS | 4811 m
   {
     id: "trip-2019-10-12-4671-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247655, lng: 19.116705 },
       { lat: 50.247824, lng: 19.123697 },
@@ -13998,7 +14000,7 @@ export const busPoints = [
   // Data: 2019-10-13 (12:16 - 12:55) | IN_BUS | 11544 m
   {
     id: "trip-2019-10-13-4674-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223562, lng: 19.152996 },
@@ -14022,7 +14024,7 @@ export const busPoints = [
   // Data: 2019-10-13 (15:13 - 15:43) | IN_BUS | 9537 m
   {
     id: "trip-2019-10-13-4676-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291676, lng: 19.16021 },
       { lat: 50.292114, lng: 19.164284 },
@@ -14044,7 +14046,7 @@ export const busPoints = [
   // Data: 2019-10-14 (16:48 - 17:02) | IN_BUS | 4889 m
   {
     id: "trip-2019-10-14-4685-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216761, lng: 19.157154 },
       { lat: 50.216697, lng: 19.157191 },
@@ -14060,7 +14062,7 @@ export const busPoints = [
   // Data: 2019-10-14 (18:20 - 18:32) | IN_BUS | 4752 m
   {
     id: "trip-2019-10-14-4688-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2487, lng: 19.118675 },
       { lat: 50.248618, lng: 19.11892 },
@@ -14076,7 +14078,7 @@ export const busPoints = [
   // Data: 2019-10-15 (08:53 - 09:28) | IN_BUS | 9722 m
   {
     id: "trip-2019-10-15-4693-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229599, lng: 19.144556 },
       { lat: 50.233489, lng: 19.129883 },
@@ -14097,7 +14099,7 @@ export const busPoints = [
   // Data: 2019-10-15 (12:22 - 13:00) | IN_BUS | 3980 m
   {
     id: "trip-2019-10-15-4697-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25885, lng: 19.016675 },
       { lat: 50.258404, lng: 19.016755 },
@@ -14120,7 +14122,7 @@ export const busPoints = [
   // Data: 2019-10-15 (14:15 - 15:04) | IN_BUS | 11858 m
   {
     id: "trip-2019-10-15-4698-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242825, lng: 19.02578 },
       { lat: 50.248214, lng: 19.029275 },
@@ -14143,7 +14145,7 @@ export const busPoints = [
   // Data: 2019-10-15 (17:09 - 17:18) | IN_BUS | 2955 m
   {
     id: "trip-2019-10-15-4701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217796, lng: 19.160005 },
       { lat: 50.217501, lng: 19.157579 },
@@ -14154,7 +14156,7 @@ export const busPoints = [
   // Data: 2019-10-15 (17:37 - 17:44) | IN_BUS | 2062 m
   {
     id: "trip-2019-10-15-4703-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236729, lng: 19.141125 },
       { lat: 50.222921, lng: 19.153512 },
@@ -14165,7 +14167,7 @@ export const busPoints = [
   // Data: 2019-10-16 (06:50 - 07:20) | IN_BUS | 11057 m
   {
     id: "trip-2019-10-16-4709-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223561, lng: 19.153086 },
       { lat: 50.23561, lng: 19.14178 },
@@ -14182,7 +14184,7 @@ export const busPoints = [
   // Data: 2019-10-16 (12:32 - 12:54) | IN_BUS | 8556 m
   {
     id: "trip-2019-10-16-4712-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.263418, lng: 19.021521 },
@@ -14199,7 +14201,7 @@ export const busPoints = [
   // Data: 2019-10-16 (12:54 - 13:00) | IN_BUS | 1929 m
   {
     id: "trip-2019-10-16-4713-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.141102 },
       { lat: 50.242429, lng: 19.13499 },
@@ -14212,7 +14214,7 @@ export const busPoints = [
   // Data: 2019-10-17 (06:30 - 07:20) | IN_BUS | 12048 m
   {
     id: "trip-2019-10-17-4723-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223489, lng: 19.153102 },
@@ -14236,7 +14238,7 @@ export const busPoints = [
   // Data: 2019-10-17 (14:53 - 15:24) | IN_TRAM | 3813 m
   {
     id: "trip-2019-10-17-4724-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264832, lng: 19.014505 },
       { lat: 50.26169, lng: 19.018731 },
@@ -14250,7 +14252,7 @@ export const busPoints = [
   // Data: 2019-10-17 (15:42 - 16:12) | IN_BUS | 8188 m
   {
     id: "trip-2019-10-17-4725-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259503, lng: 19.061701 },
       { lat: 50.252569, lng: 19.091076 },
@@ -14265,7 +14267,7 @@ export const busPoints = [
   // Data: 2019-10-18 (07:43 - 08:11) | IN_BUS | 10831 m
   {
     id: "trip-2019-10-18-4730-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.223493, lng: 19.153127 },
@@ -14284,7 +14286,7 @@ export const busPoints = [
   // Data: 2019-10-18 (12:19 - 12:27) | IN_TRAM | 2687 m
   {
     id: "trip-2019-10-18-4733-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259252, lng: 19.023273 },
       { lat: 50.258901, lng: 19.046203 },
@@ -14295,7 +14297,7 @@ export const busPoints = [
   // Data: 2019-10-18 (12:35 - 13:02) | IN_BUS | 8795 m
   {
     id: "trip-2019-10-18-4734-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25957, lng: 19.060887 },
       { lat: 50.259744, lng: 19.061521 },
@@ -14315,7 +14317,7 @@ export const busPoints = [
   // Data: 2019-10-21 (08:04 - 08:32) | IN_BUS | 8208 m
   {
     id: "trip-2019-10-21-4754-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.22967, lng: 19.144587 },
@@ -14334,7 +14336,7 @@ export const busPoints = [
   // Data: 2019-10-21 (08:32 - 09:05) | IN_TRAM | 3706 m
   {
     id: "trip-2019-10-21-4755-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259536, lng: 19.06072 },
       { lat: 50.259339, lng: 19.054087 },
@@ -14349,7 +14351,7 @@ export const busPoints = [
   // Data: 2019-10-21 (15:09 - 15:54) | IN_BUS | 15065 m
   {
     id: "trip-2019-10-21-4757-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262802, lng: 19.021114 },
       { lat: 50.263429, lng: 19.026728 },
@@ -14373,7 +14375,7 @@ export const busPoints = [
   // Data: 2019-10-22 (07:50 - 08:21) | IN_BUS | 11240 m
   {
     id: "trip-2019-10-22-4763-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223459, lng: 19.153187 },
       { lat: 50.241182, lng: 19.137563 },
@@ -14390,7 +14392,7 @@ export const busPoints = [
   // Data: 2019-10-22 (13:25 - 14:00) | IN_BUS | 14732 m
   {
     id: "trip-2019-10-22-4766-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2621, lng: 19.023011 },
       { lat: 50.260626, lng: 19.039071 },
@@ -14411,7 +14413,7 @@ export const busPoints = [
   // Data: 2019-10-22 (17:13 - 17:49) | IN_BUS | 18391 m
   {
     id: "trip-2019-10-22-4769-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21648, lng: 19.157387 },
       { lat: 50.240951, lng: 19.13806 },
@@ -14432,7 +14434,7 @@ export const busPoints = [
   // Data: 2019-10-22 (20:06 - 20:12) | IN_BUS | 1987 m
   {
     id: "trip-2019-10-22-4772-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291887, lng: 19.160379 },
       { lat: 50.28656, lng: 19.148559 },
@@ -14444,7 +14446,7 @@ export const busPoints = [
   // Data: 2019-10-22 (20:21 - 20:44) | IN_BUS | 8362 m
   {
     id: "trip-2019-10-22-4773-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278816, lng: 19.145709 },
       { lat: 50.276692, lng: 19.148878 },
@@ -14462,7 +14464,7 @@ export const busPoints = [
   // Data: 2019-10-23 (06:19 - 06:50) | IN_BUS | 11345 m
   {
     id: "trip-2019-10-23-4776-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223492, lng: 19.153226 },
       { lat: 50.229334, lng: 19.144444 },
@@ -14482,7 +14484,7 @@ export const busPoints = [
   // Data: 2019-10-23 (12:20 - 13:12) | IN_BUS | 12099 m
   {
     id: "trip-2019-10-23-4779-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264774, lng: 19.014999 },
       { lat: 50.263754, lng: 19.015139 },
@@ -14506,7 +14508,7 @@ export const busPoints = [
   // Data: 2019-10-24 (09:44 - 10:14) | IN_BUS | 11072 m
   {
     id: "trip-2019-10-24-4785-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223561, lng: 19.153056 },
       { lat: 50.229704, lng: 19.144472 },
@@ -14523,7 +14525,7 @@ export const busPoints = [
   // Data: 2019-10-24 (14:56 - 15:24) | IN_TRAM | 4328 m
   {
     id: "trip-2019-10-24-4787-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264017, lng: 19.014327 },
       { lat: 50.263406, lng: 19.020365 },
@@ -14538,7 +14540,7 @@ export const busPoints = [
   // Data: 2019-10-24 (15:30 - 16:07) | IN_BUS | 8323 m
   {
     id: "trip-2019-10-24-4788-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260776, lng: 19.069305 },
       { lat: 50.254223, lng: 19.09052 },
@@ -14553,7 +14555,7 @@ export const busPoints = [
   // Data: 2019-10-24 (18:17 - 18:48) | IN_BUS | 10674 m
   {
     id: "trip-2019-10-24-4790-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223899, lng: 19.152921 },
       { lat: 50.232754, lng: 19.14216 },
@@ -14571,7 +14573,7 @@ export const busPoints = [
   // Data: 2019-10-24 (20:44 - 21:18) | IN_BUS | 9856 m
   {
     id: "trip-2019-10-24-4793-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291523, lng: 19.159876 },
       { lat: 50.283052, lng: 19.146863 },
@@ -14591,7 +14593,7 @@ export const busPoints = [
   // Data: 2019-10-25 (07:05 - 07:51) | IN_TRAM | 12014 m
   {
     id: "trip-2019-10-25-4795-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.223548, lng: 19.153079 },
       { lat: 50.207636, lng: 19.158183 },
@@ -14611,7 +14613,7 @@ export const busPoints = [
   // Data: 2019-10-25 (13:20 - 13:58) | IN_BUS | 11087 m
   {
     id: "trip-2019-10-25-4797-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259288, lng: 19.023231 },
       { lat: 50.257429, lng: 19.033816 },
@@ -14630,7 +14632,7 @@ export const busPoints = [
   // Data: 2019-10-28 (08:08 - 08:50) | IN_BUS | 12068 m
   {
     id: "trip-2019-10-28-4816-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22347, lng: 19.153036 },
       { lat: 50.229534, lng: 19.144644 },
@@ -14653,7 +14655,7 @@ export const busPoints = [
   // Data: 2019-10-28 (15:14 - 16:10) | IN_BUS | 11866 m
   {
     id: "trip-2019-10-28-4818-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259588, lng: 19.018546 },
       { lat: 50.258104, lng: 19.030475 },
@@ -14676,7 +14678,7 @@ export const busPoints = [
   // Data: 2019-10-29 (08:13 - 08:31) | IN_BUS | 7644 m
   {
     id: "trip-2019-10-29-4826-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223484, lng: 19.15314 },
       { lat: 50.224918, lng: 19.150465 },
@@ -14691,7 +14693,7 @@ export const busPoints = [
   // Data: 2019-10-29 (08:38 - 09:00) | IN_BUS | 4557 m
   {
     id: "trip-2019-10-29-4827-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26049, lng: 19.068584 },
       { lat: 50.25952, lng: 19.055036 },
@@ -14708,7 +14710,7 @@ export const busPoints = [
   // Data: 2019-10-29 (13:29 - 14:02) | IN_BUS | 11600 m
   {
     id: "trip-2019-10-29-4829-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26307, lng: 19.0215 },
       { lat: 50.260283, lng: 19.053338 },
@@ -14725,7 +14727,7 @@ export const busPoints = [
   // Data: 2019-10-29 (17:10 - 17:51) | IN_BUS | 10787 m
   {
     id: "trip-2019-10-29-4831-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.218107, lng: 19.159632 },
       { lat: 50.216453, lng: 19.157396 },
@@ -14747,7 +14749,7 @@ export const busPoints = [
   // Data: 2019-10-29 (20:04 - 20:10) | IN_BUS | 1781 m
   {
     id: "trip-2019-10-29-4834-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.29166, lng: 19.16038 },
       { lat: 50.287375, lng: 19.150918 },
@@ -14758,7 +14760,7 @@ export const busPoints = [
   // Data: 2019-10-29 (20:26 - 20:56) | IN_BUS | 9040 m
   {
     id: "trip-2019-10-29-4835-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278257, lng: 19.147127 },
       { lat: 50.258555, lng: 19.149488 },
@@ -14775,7 +14777,7 @@ export const busPoints = [
   // Data: 2019-10-30 (06:20 - 06:58) | IN_BUS | 11854 m
   {
     id: "trip-2019-10-30-4838-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223309, lng: 19.153224 },
       { lat: 50.229334, lng: 19.144444 },
@@ -14796,7 +14798,7 @@ export const busPoints = [
   // Data: 2019-10-30 (13:09 - 13:28) | IN_TRAM | 3703 m
   {
     id: "trip-2019-10-30-4839-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26516, lng: 19.014291 },
       { lat: 50.261209, lng: 19.018866 },
@@ -14808,7 +14810,7 @@ export const busPoints = [
   // Data: 2019-10-30 (13:35 - 14:00) | IN_BUS | 8476 m
   {
     id: "trip-2019-10-30-4840-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259126, lng: 19.062477 },
       { lat: 50.252788, lng: 19.090869 },
@@ -14822,7 +14824,7 @@ export const busPoints = [
   // Data: 2019-10-31 (06:38 - 07:16) | IN_BUS | 11377 m
   {
     id: "trip-2019-10-31-4843-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223582, lng: 19.153027 },
       { lat: 50.229334, lng: 19.144444 },
@@ -14842,7 +14844,7 @@ export const busPoints = [
   // Data: 2019-10-31 (12:57 - 13:32) | IN_BUS | 11563 m
   {
     id: "trip-2019-10-31-4846-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262647, lng: 19.022335 },
       { lat: 50.261257, lng: 19.035332 },
@@ -14861,7 +14863,7 @@ export const busPoints = [
   // Data: 2019-11-01 (14:18 - 14:29) | IN_BUS | 2539 m
   {
     id: "trip-2019-11-01-4850-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222479, lng: 19.160491 },
       { lat: 50.222017, lng: 19.156763 },
@@ -14873,7 +14875,7 @@ export const busPoints = [
   // Data: 2019-11-01 (14:47 - 15:10) | IN_BUS | 5492 m
   {
     id: "trip-2019-11-01-4852-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242104, lng: 19.138316 },
       { lat: 50.242482, lng: 19.142265 },
@@ -14887,7 +14889,7 @@ export const busPoints = [
   // Data: 2019-11-01 (15:26 - 15:39) | IN_BUS | 2909 m
   {
     id: "trip-2019-11-01-4853-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.269226, lng: 19.170258 },
       { lat: 50.266982, lng: 19.168545 },
@@ -14899,7 +14901,7 @@ export const busPoints = [
   // Data: 2019-11-03 (17:56 - 18:09) | IN_BUS | 2379 m
   {
     id: "trip-2019-11-03-4863-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222488, lng: 19.160218 },
       { lat: 50.223621, lng: 19.152932 },
@@ -14910,7 +14912,7 @@ export const busPoints = [
   // Data: 2019-11-03 (18:17 - 18:27) | IN_BUS | 2407 m
   {
     id: "trip-2019-11-03-4864-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237741, lng: 19.14036 },
       { lat: 50.222303, lng: 19.15379 },
@@ -14920,7 +14922,7 @@ export const busPoints = [
   // Data: 2019-11-04 (08:04 - 09:01) | IN_BUS | 12375 m
   {
     id: "trip-2019-11-04-4872-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223569, lng: 19.15307 },
       { lat: 50.229304, lng: 19.144938 },
@@ -14943,7 +14945,7 @@ export const busPoints = [
   // Data: 2019-11-04 (14:50 - 15:15) | IN_BUS | 3729 m
   {
     id: "trip-2019-11-04-4874-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264387, lng: 19.014691 },
       { lat: 50.263218, lng: 19.017209 },
@@ -14958,7 +14960,7 @@ export const busPoints = [
   // Data: 2019-11-04 (15:19 - 16:03) | IN_BUS | 8356 m
   {
     id: "trip-2019-11-04-4875-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259484, lng: 19.061656 },
       { lat: 50.253187, lng: 19.086793 },
@@ -14979,7 +14981,7 @@ export const busPoints = [
   // Data: 2019-11-05 (07:56 - 08:47) | IN_BUS | 12053 m
   {
     id: "trip-2019-11-05-4881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22357, lng: 19.153067 },
       { lat: 50.18069, lng: 19.198511 },
@@ -15003,7 +15005,7 @@ export const busPoints = [
   // Data: 2019-11-05 (13:29 - 14:02) | IN_BUS | 11295 m
   {
     id: "trip-2019-11-05-4883-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262114, lng: 19.022214 },
       { lat: 50.263427, lng: 19.027242 },
@@ -15019,7 +15021,7 @@ export const busPoints = [
   // Data: 2019-11-05 (17:02 - 17:14) | IN_BUS | 2732 m
   {
     id: "trip-2019-11-05-4886-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216597, lng: 19.158881 },
       { lat: 50.237108, lng: 19.140948 },
@@ -15028,7 +15030,7 @@ export const busPoints = [
   // Data: 2019-11-05 (17:22 - 17:51) | IN_BUS | 9192 m
   {
     id: "trip-2019-11-05-4887-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237589, lng: 19.14034 },
       { lat: 50.241222, lng: 19.136751 },
@@ -15048,7 +15050,7 @@ export const busPoints = [
   // Data: 2019-11-05 (19:57 - 20:06) | IN_BUS | 3623 m
   {
     id: "trip-2019-11-05-4890-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291834, lng: 19.159918 },
       { lat: 50.290192, lng: 19.157917 },
@@ -15063,7 +15065,7 @@ export const busPoints = [
   // Data: 2019-11-05 (20:14 - 20:44) | IN_BUS | 10798 m
   {
     id: "trip-2019-11-05-4891-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278084, lng: 19.127284 },
       { lat: 50.276146, lng: 19.123388 },
@@ -15083,7 +15085,7 @@ export const busPoints = [
   // Data: 2019-11-06 (06:52 - 07:28) | IN_BUS | 11116 m
   {
     id: "trip-2019-11-06-4894-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223491, lng: 19.153121 },
       { lat: 50.227956, lng: 19.145079 },
@@ -15101,7 +15103,7 @@ export const busPoints = [
   // Data: 2019-11-06 (13:24 - 13:59) | IN_BUS | 11536 m
   {
     id: "trip-2019-11-06-4900-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262411, lng: 19.022296 },
       { lat: 50.260049, lng: 19.053067 },
@@ -15117,7 +15119,7 @@ export const busPoints = [
   // Data: 2019-11-07 (06:50 - 07:35) | IN_BUS | 11482 m
   {
     id: "trip-2019-11-07-4906-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223571, lng: 19.153066 },
       { lat: 50.229708, lng: 19.144209 },
@@ -15139,7 +15141,7 @@ export const busPoints = [
   // Data: 2019-11-07 (15:16 - 15:35) | IN_TRAM | 3502 m
   {
     id: "trip-2019-11-07-4909-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259256, lng: 19.023209 },
       { lat: 50.258748, lng: 19.025005 },
@@ -15153,7 +15155,7 @@ export const busPoints = [
   // Data: 2019-11-07 (15:45 - 16:23) | IN_BUS | 7971 m
   {
     id: "trip-2019-11-07-4910-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260687, lng: 19.069168 },
       { lat: 50.254453, lng: 19.091047 },
@@ -15174,7 +15176,7 @@ export const busPoints = [
   // Data: 2019-11-08 (07:21 - 08:11) | IN_BUS | 11646 m
   {
     id: "trip-2019-11-08-4916-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223581, lng: 19.153067 },
       { lat: 50.229258, lng: 19.144891 },
@@ -15196,7 +15198,7 @@ export const busPoints = [
   // Data: 2019-11-08 (13:25 - 14:01) | IN_BUS | 11534 m
   {
     id: "trip-2019-11-08-4918-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26205, lng: 19.023061 },
       { lat: 50.264614, lng: 19.026214 },
@@ -15213,7 +15215,7 @@ export const busPoints = [
   // Data: 2019-11-08 (17:29 - 17:45) | IN_BUS | 4786 m
   {
     id: "trip-2019-11-08-4920-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216799, lng: 19.157174 },
       { lat: 50.241022, lng: 19.150934 },
@@ -15227,7 +15229,7 @@ export const busPoints = [
   // Data: 2019-11-08 (18:03 - 18:28) | IN_BUS | 4278 m
   {
     id: "trip-2019-11-08-4921-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.250314, lng: 19.118468 },
       { lat: 50.247698, lng: 19.116723 },
@@ -15238,7 +15240,7 @@ export const busPoints = [
   // Data: 2019-11-10 (14:39 - 15:06) | IN_BUS | 8165 m
   {
     id: "trip-2019-11-10-4930-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222101, lng: 19.159029 },
       { lat: 50.222245, lng: 19.15597 },
@@ -15254,7 +15256,7 @@ export const busPoints = [
   // Data: 2019-11-10 (15:16 - 15:29) | IN_TRAM | 2494 m
   {
     id: "trip-2019-11-10-4931-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260477, lng: 19.068405 },
       { lat: 50.259306, lng: 19.06062 },
@@ -15266,7 +15268,7 @@ export const busPoints = [
   // Data: 2019-11-10 (17:37 - 18:20) | IN_BUS | 10821 m
   {
     id: "trip-2019-11-10-4932-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256312, lng: 19.035862 },
       { lat: 50.259469, lng: 19.055049 },
@@ -15281,7 +15283,7 @@ export const busPoints = [
   // Data: 2019-11-12 (08:52 - 09:33) | IN_BUS | 11919 m
   {
     id: "trip-2019-11-12-4939-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223576, lng: 19.153036 },
       { lat: 50.240376, lng: 19.139304 },
@@ -15299,7 +15301,7 @@ export const busPoints = [
   // Data: 2019-11-12 (13:25 - 14:01) | IN_BUS | 11947 m
   {
     id: "trip-2019-11-12-4942-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26189, lng: 19.022681 },
       { lat: 50.26523, lng: 19.024094 },
@@ -15321,7 +15323,7 @@ export const busPoints = [
   // Data: 2019-11-12 (17:16 - 17:49) | IN_BUS | 11025 m
   {
     id: "trip-2019-11-12-4944-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216391, lng: 19.157348 },
       { lat: 50.223657, lng: 19.152928 },
@@ -15339,7 +15341,7 @@ export const busPoints = [
   // Data: 2019-11-12 (19:55 - 20:10) | IN_BUS | 3190 m
   {
     id: "trip-2019-11-12-4947-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.292059, lng: 19.160291 },
       { lat: 50.288524, lng: 19.148304 },
@@ -15351,7 +15353,7 @@ export const busPoints = [
   // Data: 2019-11-12 (20:42 - 20:56) | IN_BUS | 4274 m
   {
     id: "trip-2019-11-12-4949-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278015, lng: 19.127505 },
       { lat: 50.273912, lng: 19.121237 },
@@ -15365,7 +15367,7 @@ export const busPoints = [
   // Data: 2019-11-12 (21:04 - 21:12) | IN_BUS | 3193 m
   {
     id: "trip-2019-11-12-4950-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245552, lng: 19.129741 },
       { lat: 50.241057, lng: 19.137821 },
@@ -15375,7 +15377,7 @@ export const busPoints = [
   // Data: 2019-11-13 (13:24 - 13:56) | IN_BUS | 11288 m
   {
     id: "trip-2019-11-13-4956-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262219, lng: 19.022722 },
       { lat: 50.264825, lng: 19.023438 },
@@ -15393,7 +15395,7 @@ export const busPoints = [
   // Data: 2019-11-14 (08:00 - 08:20) | IN_BUS | 7693 m
   {
     id: "trip-2019-11-14-4962-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223573, lng: 19.153063 },
       { lat: 50.229698, lng: 19.144523 },
@@ -15407,7 +15409,7 @@ export const busPoints = [
   // Data: 2019-11-14 (08:20 - 08:50) | IN_TRAM | 4445 m
   {
     id: "trip-2019-11-14-4963-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259661, lng: 19.068363 },
       { lat: 50.259364, lng: 19.054136 },
@@ -15420,7 +15422,7 @@ export const busPoints = [
   // Data: 2019-11-14 (15:08 - 15:56) | IN_BUS | 11708 m
   {
     id: "trip-2019-11-14-4965-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262051, lng: 19.023073 },
       { lat: 50.264062, lng: 19.021797 },
@@ -15441,7 +15443,7 @@ export const busPoints = [
   // Data: 2019-11-15 (07:02 - 07:38) | IN_BUS | 11207 m
   {
     id: "trip-2019-11-15-4971-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223583, lng: 19.153057 },
       { lat: 50.229694, lng: 19.144444 },
@@ -15457,7 +15459,7 @@ export const busPoints = [
   // Data: 2019-11-15 (13:21 - 13:57) | IN_BUS | 11541 m
   {
     id: "trip-2019-11-15-4974-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262073, lng: 19.023339 },
       { lat: 50.263815, lng: 19.022556 },
@@ -15478,7 +15480,7 @@ export const busPoints = [
   // Data: 2019-11-18 (08:05 - 08:46) | IN_BUS | 11612 m
   {
     id: "trip-2019-11-18-4990-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222351, lng: 19.159826 },
       { lat: 50.222034, lng: 19.157148 },
@@ -15498,7 +15500,7 @@ export const busPoints = [
   // Data: 2019-11-18 (14:39 - 15:23) | IN_BUS | 11120 m
   {
     id: "trip-2019-11-18-4993-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261912, lng: 19.022507 },
       { lat: 50.262755, lng: 19.026267 },
@@ -15521,7 +15523,7 @@ export const busPoints = [
   // Data: 2019-11-19 (10:25 - 10:44) | IN_BUS | 7732 m
   {
     id: "trip-2019-11-19-4997-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223544, lng: 19.153077 },
       { lat: 50.229309, lng: 19.144933 },
@@ -15535,7 +15537,7 @@ export const busPoints = [
   // Data: 2019-11-19 (10:47 - 11:02) | IN_BUS | 2817 m
   {
     id: "trip-2019-11-19-4998-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260597, lng: 19.068905 },
       { lat: 50.258983, lng: 19.070385 },
@@ -15549,7 +15551,7 @@ export const busPoints = [
   // Data: 2019-11-19 (12:14 - 13:07) | IN_BUS | 10220 m
   {
     id: "trip-2019-11-19-5001-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243424, lng: 19.025735 },
       { lat: 50.243333, lng: 19.025895 },
@@ -15572,7 +15574,7 @@ export const busPoints = [
   // Data: 2019-11-19 (17:08 - 17:19) | IN_BUS | 2824 m
   {
     id: "trip-2019-11-19-5004-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216589, lng: 19.157552 },
       { lat: 50.218589, lng: 19.157477 },
@@ -15584,7 +15586,7 @@ export const busPoints = [
   // Data: 2019-11-19 (17:25 - 17:39) | IN_BUS | 2474 m
   {
     id: "trip-2019-11-19-5005-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236456, lng: 19.136248 },
       { lat: 50.237921, lng: 19.140376 },
@@ -15595,7 +15597,7 @@ export const busPoints = [
   // Data: 2019-11-20 (09:43 - 10:13) | IN_BUS | 10897 m
   {
     id: "trip-2019-11-20-5010-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223525, lng: 19.153163 },
       { lat: 50.230346, lng: 19.143842 },
@@ -15612,7 +15614,7 @@ export const busPoints = [
   // Data: 2019-11-20 (14:26 - 14:36) | IN_TRAM | 2347 m
   {
     id: "trip-2019-11-20-5014-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25927, lng: 19.02313 },
       { lat: 50.257613, lng: 19.036743 },
@@ -15624,7 +15626,7 @@ export const busPoints = [
   // Data: 2019-11-20 (14:46 - 15:17) | IN_BUS | 8878 m
   {
     id: "trip-2019-11-20-5015-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258957, lng: 19.055583 },
       { lat: 50.258329, lng: 19.091912 },
@@ -15647,7 +15649,7 @@ export const busPoints = [
   // Data: 2019-11-21 (07:32 - 08:16) | IN_BUS | 11942 m
   {
     id: "trip-2019-11-21-5022-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223577, lng: 19.153065 },
       { lat: 50.231358, lng: 19.142374 },
@@ -15670,7 +15672,7 @@ export const busPoints = [
   // Data: 2019-11-21 (15:07 - 15:55) | IN_BUS | 11769 m
   {
     id: "trip-2019-11-21-5024-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262586, lng: 19.022842 },
       { lat: 50.265276, lng: 19.025832 },
@@ -15691,7 +15693,7 @@ export const busPoints = [
   // Data: 2019-11-22 (08:19 - 09:01) | IN_BUS | 11772 m
   {
     id: "trip-2019-11-22-5026-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223557, lng: 19.152966 },
       { lat: 50.230092, lng: 19.145355 },
@@ -15712,7 +15714,7 @@ export const busPoints = [
   // Data: 2019-11-22 (13:22 - 13:59) | IN_BUS | 12147 m
   {
     id: "trip-2019-11-22-5028-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261804, lng: 19.023151 },
       { lat: 50.263288, lng: 19.021126 },
@@ -15731,7 +15733,7 @@ export const busPoints = [
   // Data: 2019-11-23 (16:59 - 17:16) | IN_BUS | 4138 m
   {
     id: "trip-2019-11-23-5036-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222391, lng: 19.159546 },
       { lat: 50.220739, lng: 19.157898 },
@@ -15743,7 +15745,7 @@ export const busPoints = [
   // Data: 2019-11-23 (17:30 - 19:15) | IN_BUS | 2897 m
   {
     id: "trip-2019-11-23-5037-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241986, lng: 19.138386 },
       { lat: 50.228458, lng: 19.17321 },
@@ -15752,7 +15754,7 @@ export const busPoints = [
   // Data: 2019-11-23 (19:33 - 19:50) | IN_BUS | 4631 m
   {
     id: "trip-2019-11-23-5038-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228411, lng: 19.174247 },
       { lat: 50.22917, lng: 19.170827 },
@@ -15767,7 +15769,7 @@ export const busPoints = [
   // Data: 2019-11-23 (20:03 - 20:19) | IN_BUS | 4384 m
   {
     id: "trip-2019-11-23-5039-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248626, lng: 19.119168 },
       { lat: 50.245638, lng: 19.123948 },
@@ -15782,7 +15784,7 @@ export const busPoints = [
   // Data: 2019-11-25 (08:02 - 09:01) | IN_BUS | 12748 m
   {
     id: "trip-2019-11-25-5043-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222479, lng: 19.160437 },
       { lat: 50.222072, lng: 19.156989 },
@@ -15804,7 +15806,7 @@ export const busPoints = [
   // Data: 2019-11-25 (13:25 - 13:58) | IN_BUS | 12031 m
   {
     id: "trip-2019-11-25-5046-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262426, lng: 19.022212 },
       { lat: 50.2649, lng: 19.024829 },
@@ -15822,7 +15824,7 @@ export const busPoints = [
   // Data: 2019-11-25 (17:17 - 17:46) | IN_BUS | 4894 m
   {
     id: "trip-2019-11-25-5049-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216398, lng: 19.157362 },
       { lat: 50.238335, lng: 19.140317 },
@@ -15834,7 +15836,7 @@ export const busPoints = [
   // Data: 2019-11-25 (19:48 - 20:22) | IN_BUS | 5980 m
   {
     id: "trip-2019-11-25-5052-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248629, lng: 19.118933 },
       { lat: 50.246264, lng: 19.129398 },
@@ -15849,7 +15851,7 @@ export const busPoints = [
   // Data: 2019-11-26 (08:50 - 09:37) | IN_BUS | 11691 m
   {
     id: "trip-2019-11-26-5055-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223516, lng: 19.153098 },
       { lat: 50.220511, lng: 19.155288 },
@@ -15871,7 +15873,7 @@ export const busPoints = [
   // Data: 2019-11-26 (13:25 - 14:00) | IN_BUS | 11295 m
   {
     id: "trip-2019-11-26-5057-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262168, lng: 19.022218 },
       { lat: 50.263867, lng: 19.025866 },
@@ -15891,7 +15893,7 @@ export const busPoints = [
   // Data: 2019-11-26 (20:45 - 21:18) | IN_BUS | 10323 m
   {
     id: "trip-2019-11-26-5065-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291659, lng: 19.159494 },
       { lat: 50.286998, lng: 19.14383 },
@@ -15909,7 +15911,7 @@ export const busPoints = [
   // Data: 2019-11-27 (06:46 - 07:35) | IN_BUS | 12418 m
   {
     id: "trip-2019-11-27-5067-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223594, lng: 19.153062 },
       { lat: 50.225074, lng: 19.151198 },
@@ -15933,7 +15935,7 @@ export const busPoints = [
   // Data: 2019-11-27 (14:03 - 14:28) | IN_TRAM | 3738 m
   {
     id: "trip-2019-11-27-5068-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264938, lng: 19.014508 },
       { lat: 50.2624, lng: 19.021892 },
@@ -15948,7 +15950,7 @@ export const busPoints = [
   // Data: 2019-11-27 (14:36 - 15:00) | IN_BUS | 8590 m
   {
     id: "trip-2019-11-27-5069-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259469, lng: 19.061914 },
       { lat: 50.252427, lng: 19.091248 },
@@ -15963,7 +15965,7 @@ export const busPoints = [
   // Data: 2019-11-28 (06:51 - 07:36) | IN_BUS | 11862 m
   {
     id: "trip-2019-11-28-5075-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223845, lng: 19.152541 },
       { lat: 50.226212, lng: 19.149226 },
@@ -15986,7 +15988,7 @@ export const busPoints = [
   // Data: 2019-11-28 (15:04 - 16:04) | IN_BUS | 12373 m
   {
     id: "trip-2019-11-28-5077-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263646, lng: 19.018702 },
       { lat: 50.262056, lng: 19.023201 },
@@ -16008,7 +16010,7 @@ export const busPoints = [
   // Data: 2019-11-29 (07:16 - 07:56) | IN_BUS | 16572 m
   {
     id: "trip-2019-11-29-5080-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222604, lng: 19.159976 },
       { lat: 50.222591, lng: 19.156901 },
@@ -16029,7 +16031,7 @@ export const busPoints = [
   // Data: 2019-11-29 (13:20 - 13:34) | IN_TRAM | 2921 m
   {
     id: "trip-2019-11-29-5083-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258779, lng: 19.021066 },
       { lat: 50.259442, lng: 19.055134 },
@@ -16039,7 +16041,7 @@ export const busPoints = [
   // Data: 2019-11-29 (13:43 - 14:16) | IN_BUS | 8771 m
   {
     id: "trip-2019-11-29-5084-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259469, lng: 19.061914 },
       { lat: 50.26071, lng: 19.069125 },
@@ -16056,7 +16058,7 @@ export const busPoints = [
   // Data: 2019-11-30 (16:53 - 16:57) | IN_BUS | 908 m
   {
     id: "trip-2019-11-30-5096-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217112, lng: 19.149032 },
       { lat: 50.217132, lng: 19.14876 },
@@ -16067,7 +16069,7 @@ export const busPoints = [
   // Data: 2019-11-30 (17:03 - 17:21) | IN_BUS | 6542 m
   {
     id: "trip-2019-11-30-5097-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216866, lng: 19.157112 },
       { lat: 50.223493, lng: 19.153127 },
@@ -16082,7 +16084,7 @@ export const busPoints = [
   // Data: 2019-11-30 (17:29 - 18:38) | IN_BUS | 3619 m
   {
     id: "trip-2019-11-30-5098-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.254675, lng: 19.093671 },
       { lat: 50.25259, lng: 19.090982 },
@@ -16092,7 +16094,7 @@ export const busPoints = [
   // Data: 2019-12-01 (02:17 - 02:29) | IN_BUS | 5227 m
   {
     id: "trip-2019-12-01-5100-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.27625, lng: 19.073125 },
       { lat: 50.267887, lng: 19.065724 },
@@ -16106,7 +16108,7 @@ export const busPoints = [
   // Data: 2019-12-01 (02:43 - 03:22) | IN_BUS | 12593 m
   {
     id: "trip-2019-12-01-5101-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258614, lng: 19.01744 },
       { lat: 50.260047, lng: 19.013998 },
@@ -16126,7 +16128,7 @@ export const busPoints = [
   // Data: 2019-12-02 (07:53 - 08:07) | IN_BUS | 2998 m
   {
     id: "trip-2019-12-02-5105-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2223, lng: 19.159913 },
       { lat: 50.222044, lng: 19.156751 },
@@ -16138,7 +16140,7 @@ export const busPoints = [
   // Data: 2019-12-02 (08:13 - 08:44) | IN_BUS | 9178 m
   {
     id: "trip-2019-12-02-5106-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242066, lng: 19.135596 },
       { lat: 50.254721, lng: 19.093992 },
@@ -16154,7 +16156,7 @@ export const busPoints = [
   // Data: 2019-12-02 (15:23 - 16:15) | IN_BUS | 11637 m
   {
     id: "trip-2019-12-02-5109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26208, lng: 19.023053 },
       { lat: 50.264758, lng: 19.025215 },
@@ -16180,7 +16182,7 @@ export const busPoints = [
   // Data: 2019-12-03 (09:44 - 10:19) | IN_BUS | 11006 m
   {
     id: "trip-2019-12-03-5115-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223512, lng: 19.153119 },
       { lat: 50.229258, lng: 19.144891 },
@@ -16202,7 +16204,7 @@ export const busPoints = [
   // Data: 2019-12-03 (13:23 - 14:00) | IN_BUS | 11857 m
   {
     id: "trip-2019-12-03-5118-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26222, lng: 19.022082 },
       { lat: 50.265167, lng: 19.024241 },
@@ -16221,7 +16223,7 @@ export const busPoints = [
   // Data: 2019-12-03 (17:12 - 17:41) | IN_BUS | 5417 m
   {
     id: "trip-2019-12-03-5120-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216622, lng: 19.157289 },
       { lat: 50.221822, lng: 19.154664 },
@@ -16235,7 +16237,7 @@ export const busPoints = [
   // Data: 2019-12-05 (11:10 - 11:43) | IN_BUS | 11078 m
   {
     id: "trip-2019-12-05-5131-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223616, lng: 19.153065 },
       { lat: 50.229258, lng: 19.144891 },
@@ -16254,7 +16256,7 @@ export const busPoints = [
   // Data: 2019-12-05 (15:07 - 15:54) | IN_BUS | 11797 m
   {
     id: "trip-2019-12-05-5134-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26205, lng: 19.023083 },
       { lat: 50.264886, lng: 19.024814 },
@@ -16278,7 +16280,7 @@ export const busPoints = [
   // Data: 2019-12-05 (18:19 - 18:47) | IN_BUS | 9628 m
   {
     id: "trip-2019-12-05-5136-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224619, lng: 19.150478 },
       { lat: 50.232766, lng: 19.142166 },
@@ -16295,7 +16297,7 @@ export const busPoints = [
   // Data: 2019-12-05 (20:44 - 21:16) | IN_BUS | 10135 m
   {
     id: "trip-2019-12-05-5139-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.292011, lng: 19.159652 },
       { lat: 50.278418, lng: 19.12813 },
@@ -16314,7 +16316,7 @@ export const busPoints = [
   // Data: 2019-12-06 (07:14 - 08:13) | IN_BUS | 18648 m
   {
     id: "trip-2019-12-06-5140-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222299, lng: 19.159839 },
       { lat: 50.222063, lng: 19.156929 },
@@ -16342,7 +16344,7 @@ export const busPoints = [
   // Data: 2019-12-06 (13:24 - 14:01) | IN_BUS | 11652 m
   {
     id: "trip-2019-12-06-5142-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262211, lng: 19.022016 },
       { lat: 50.264018, lng: 19.024974 },
@@ -16362,7 +16364,7 @@ export const busPoints = [
   // Data: 2019-12-09 (08:06 - 08:50) | IN_BUS | 11559 m
   {
     id: "trip-2019-12-09-5156-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223594, lng: 19.153065 },
       { lat: 50.234383, lng: 19.142133 },
@@ -16386,7 +16388,7 @@ export const busPoints = [
   // Data: 2019-12-09 (15:27 - 16:34) | IN_BUS | 11972 m
   {
     id: "trip-2019-12-09-5158-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259006, lng: 19.017409 },
       { lat: 50.258849, lng: 19.021847 },
@@ -16406,7 +16408,7 @@ export const busPoints = [
   // Data: 2019-12-10 (09:04 - 09:45) | IN_BUS | 11539 m
   {
     id: "trip-2019-12-10-5161-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225181, lng: 19.150057 },
       { lat: 50.230379, lng: 19.143944 },
@@ -16429,7 +16431,7 @@ export const busPoints = [
   // Data: 2019-12-10 (13:24 - 13:52) | IN_BUS | 11011 m
   {
     id: "trip-2019-12-10-5163-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261926, lng: 19.022604 },
       { lat: 50.262463, lng: 19.025908 },
@@ -16446,7 +16448,7 @@ export const busPoints = [
   // Data: 2019-12-12 (06:19 - 06:54) | IN_BUS | 11355 m
   {
     id: "trip-2019-12-12-5175-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223547, lng: 19.153423 },
       { lat: 50.242112, lng: 19.135535 },
@@ -16465,7 +16467,7 @@ export const busPoints = [
   // Data: 2019-12-12 (15:04 - 15:52) | IN_BUS | 12007 m
   {
     id: "trip-2019-12-12-5180-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263594, lng: 19.018502 },
       { lat: 50.263202, lng: 19.021503 },
@@ -16487,7 +16489,7 @@ export const busPoints = [
   // Data: 2019-12-13 (07:27 - 08:18) | IN_BUS | 11641 m
   {
     id: "trip-2019-12-13-5184-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223539, lng: 19.153108 },
       { lat: 50.228693, lng: 19.145874 },
@@ -16507,7 +16509,7 @@ export const busPoints = [
   // Data: 2019-12-13 (13:18 - 14:03) | IN_BUS | 12172 m
   {
     id: "trip-2019-12-13-5186-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263535, lng: 19.021481 },
       { lat: 50.265388, lng: 19.02439 },
@@ -16527,7 +16529,7 @@ export const busPoints = [
   // Data: 2019-12-14 (17:43 - 18:40) | IN_BUS | 12660 m
   {
     id: "trip-2019-12-14-5192-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216569, lng: 19.157224 },
       { lat: 50.221415, lng: 19.156318 },
@@ -16550,7 +16552,7 @@ export const busPoints = [
   // Data: 2019-12-14 (20:44 - 21:08) | IN_TRAM | 3733 m
   {
     id: "trip-2019-12-14-5193-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25961, lng: 19.017787 },
       { lat: 50.258093, lng: 19.040358 },
@@ -16564,7 +16566,7 @@ export const busPoints = [
   // Data: 2019-12-14 (21:08 - 22:06) | IN_BUS | 7737 m
   {
     id: "trip-2019-12-14-5194-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260705, lng: 19.069462 },
       { lat: 50.222507, lng: 19.160414 },
@@ -16573,7 +16575,7 @@ export const busPoints = [
   // Data: 2019-12-16 (07:17 - 07:58) | IN_BUS | 12444 m
   {
     id: "trip-2019-12-16-5197-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22328, lng: 19.159599 },
       { lat: 50.224088, lng: 19.154061 },
@@ -16592,7 +16594,7 @@ export const busPoints = [
   // Data: 2019-12-16 (14:51 - 15:11) | IN_TRAM | 3773 m
   {
     id: "trip-2019-12-16-5199-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264823, lng: 19.014513 },
       { lat: 50.262529, lng: 19.01742 },
@@ -16604,7 +16606,7 @@ export const busPoints = [
   // Data: 2019-12-16 (15:21 - 16:05) | IN_BUS | 8690 m
   {
     id: "trip-2019-12-16-5200-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259401, lng: 19.061546 },
       { lat: 50.258907, lng: 19.070831 },
@@ -16625,7 +16627,7 @@ export const busPoints = [
   // Data: 2019-12-17 (09:34 - 10:24) | IN_BUS | 12057 m
   {
     id: "trip-2019-12-17-5204-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222483, lng: 19.160419 },
       { lat: 50.181064, lng: 19.198277 },
@@ -16650,7 +16652,7 @@ export const busPoints = [
   // Data: 2019-12-17 (13:21 - 13:33) | IN_TRAM | 1489 m
   {
     id: "trip-2019-12-17-5207-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26136, lng: 19.018658 },
       { lat: 50.258761, lng: 19.024948 },
@@ -16661,7 +16663,7 @@ export const busPoints = [
   // Data: 2019-12-17 (13:43 - 13:58) | IN_TRAM | 2706 m
   {
     id: "trip-2019-12-17-5208-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255543, lng: 19.03522 },
       { lat: 50.257341, lng: 19.035902 },
@@ -16674,7 +16676,7 @@ export const busPoints = [
   // Data: 2019-12-17 (13:58 - 14:23) | IN_BUS | 8173 m
   {
     id: "trip-2019-12-17-5209-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260007, lng: 19.068828 },
       { lat: 50.260659, lng: 19.069392 },
@@ -16690,7 +16692,7 @@ export const busPoints = [
   // Data: 2019-12-17 (17:20 - 17:59) | IN_BUS | 11580 m
   {
     id: "trip-2019-12-17-5211-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223559, lng: 19.153129 },
       { lat: 50.229462, lng: 19.144639 },
@@ -16718,7 +16720,7 @@ export const busPoints = [
   // Data: 2019-12-17 (20:39 - 21:17) | IN_BUS | 10930 m
   {
     id: "trip-2019-12-17-5213-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.295399, lng: 19.156064 },
       { lat: 50.292107, lng: 19.166283 },
@@ -16744,7 +16746,7 @@ export const busPoints = [
   // Data: 2019-12-18 (06:42 - 07:35) | IN_BUS | 12756 m
   {
     id: "trip-2019-12-18-5215-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22249, lng: 19.160406 },
       { lat: 50.222032, lng: 19.157456 },
@@ -16768,7 +16770,7 @@ export const busPoints = [
   // Data: 2019-12-18 (12:33 - 13:22) | IN_BUS | 11900 m
   {
     id: "trip-2019-12-18-5217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25951, lng: 19.018328 },
       { lat: 50.259275, lng: 19.023123 },
@@ -16789,7 +16791,7 @@ export const busPoints = [
   // Data: 2019-12-18 (16:23 - 16:46) | IN_BUS | 4711 m
   {
     id: "trip-2019-12-18-5218-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222136, lng: 19.159188 },
       { lat: 50.222025, lng: 19.157296 },
@@ -16805,7 +16807,7 @@ export const busPoints = [
   // Data: 2019-12-19 (12:35 - 13:13) | IN_BUS | 11297 m
   {
     id: "trip-2019-12-19-5221-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223571, lng: 19.153064 },
       { lat: 50.229708, lng: 19.144209 },
@@ -16820,7 +16822,7 @@ export const busPoints = [
   // Data: 2019-12-19 (14:15 - 14:25) | IN_TRAM | 1623 m
   {
     id: "trip-2019-12-19-5223-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259639, lng: 19.017729 },
       { lat: 50.257967, lng: 19.030915 },
@@ -16830,7 +16832,7 @@ export const busPoints = [
   // Data: 2019-12-19 (14:31 - 14:42) | IN_TRAM | 2112 m
   {
     id: "trip-2019-12-19-5224-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257822, lng: 19.040165 },
       { lat: 50.25954, lng: 19.060836 },
@@ -16841,7 +16843,7 @@ export const busPoints = [
   // Data: 2019-12-19 (14:49 - 15:03) | IN_BUS | 3743 m
   {
     id: "trip-2019-12-19-5225-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261097, lng: 19.070712 },
       { lat: 50.25271, lng: 19.097451 },
@@ -16854,7 +16856,7 @@ export const busPoints = [
   // Data: 2019-12-19 (15:12 - 15:34) | IN_BUS | 4182 m
   {
     id: "trip-2019-12-19-5226-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.249756, lng: 19.117598 },
       { lat: 50.247523, lng: 19.116427 },
@@ -16870,7 +16872,7 @@ export const busPoints = [
   // Data: 2019-12-19 (20:15 - 20:46) | IN_BUS | 11076 m
   {
     id: "trip-2019-12-19-5229-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223571, lng: 19.153092 },
       { lat: 50.241035, lng: 19.137899 },
@@ -16888,7 +16890,7 @@ export const busPoints = [
   // Data: 2019-12-20 (07:24 - 08:10) | IN_BUS | 12464 m
   {
     id: "trip-2019-12-20-5235-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223567, lng: 19.153056 },
       { lat: 50.228719, lng: 19.14575 },
@@ -16909,7 +16911,7 @@ export const busPoints = [
   // Data: 2019-12-22 (22:49 - 23:02) | IN_BUS | 704 m
   {
     id: "trip-2019-12-22-5246-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216878, lng: 19.157263 },
       { lat: 50.204589, lng: 19.158293 },
@@ -16923,7 +16925,7 @@ export const busPoints = [
   // Data: 2019-12-23 (14:30 - 14:44) | IN_BUS | 4177 m
   {
     id: "trip-2019-12-23-5248-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223616, lng: 19.153013 },
       { lat: 50.229258, lng: 19.144891 },
@@ -16937,7 +16939,7 @@ export const busPoints = [
   // Data: 2019-12-23 (15:05 - 15:24) | IN_BUS | 6970 m
   {
     id: "trip-2019-12-23-5250-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248676, lng: 19.119432 },
       { lat: 50.248535, lng: 19.119313 },
@@ -16952,7 +16954,7 @@ export const busPoints = [
   // Data: 2019-12-23 (15:36 - 15:51) | IN_TRAM | 1533 m
   {
     id: "trip-2019-12-23-5251-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256173, lng: 19.035498 },
       { lat: 50.259959, lng: 19.022434 },
@@ -16962,7 +16964,7 @@ export const busPoints = [
   // Data: 2019-12-23 (16:47 - 17:17) | IN_BUS | 7332 m
   {
     id: "trip-2019-12-23-5253-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262046, lng: 19.023102 },
       { lat: 50.263092, lng: 19.028661 },
@@ -16981,7 +16983,7 @@ export const busPoints = [
   // Data: 2019-12-23 (17:33 - 17:52) | IN_BUS | 4241 m
   {
     id: "trip-2019-12-23-5255-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24858, lng: 19.118969 },
       { lat: 50.246236, lng: 19.125464 },
@@ -16995,7 +16997,7 @@ export const busPoints = [
   // Data: 2020-01-02 (11:57 - 12:08) | IN_BUS | 3829 m
   {
     id: "trip-2020-01-02-5294-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223614, lng: 19.153048 },
       { lat: 50.229341, lng: 19.14245 },
@@ -17007,7 +17009,7 @@ export const busPoints = [
   // Data: 2020-01-02 (13:22 - 13:34) | IN_BUS | 3956 m
   {
     id: "trip-2020-01-02-5297-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248626, lng: 19.118932 },
       { lat: 50.240903, lng: 19.138102 },
@@ -17017,7 +17019,7 @@ export const busPoints = [
   // Data: 2020-01-03 (13:48 - 14:21) | IN_BUS | 9597 m
   {
     id: "trip-2020-01-03-5302-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223277, lng: 19.153106 },
       { lat: 50.229258, lng: 19.144891 },
@@ -17030,7 +17032,7 @@ export const busPoints = [
   // Data: 2020-01-03 (15:23 - 15:29) | IN_TRAM | 550 m
   {
     id: "trip-2020-01-03-5303-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258082, lng: 19.040115 },
       { lat: 50.257585, lng: 19.036183 },
@@ -17040,7 +17042,7 @@ export const busPoints = [
   // Data: 2020-01-03 (15:39 - 15:47) | IN_TRAM | 1198 m
   {
     id: "trip-2020-01-03-5304-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256467, lng: 19.037315 },
       { lat: 50.258172, lng: 19.029081 },
@@ -17050,7 +17052,7 @@ export const busPoints = [
   // Data: 2020-01-03 (16:22 - 17:01) | IN_BUS | 12925 m
   {
     id: "trip-2020-01-03-5306-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262243, lng: 19.022584 },
       { lat: 50.26424, lng: 19.026978 },
@@ -17070,7 +17072,7 @@ export const busPoints = [
   // Data: 2020-01-09 (06:14 - 07:00) | IN_BUS | 12625 m
   {
     id: "trip-2020-01-09-5314-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222398, lng: 19.159459 },
       { lat: 50.223446, lng: 19.153185 },
@@ -17094,7 +17096,7 @@ export const busPoints = [
   // Data: 2020-01-09 (12:28 - 12:39) | IN_TRAM | 2754 m
   {
     id: "trip-2020-01-09-5317-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25918, lng: 19.023155 },
       { lat: 50.257803, lng: 19.037527 },
@@ -17107,7 +17109,7 @@ export const busPoints = [
   // Data: 2020-01-09 (12:44 - 13:12) | IN_BUS | 8432 m
   {
     id: "trip-2020-01-09-5318-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259383, lng: 19.061657 },
       { lat: 50.258452, lng: 19.073509 },
@@ -17126,7 +17128,7 @@ export const busPoints = [
   // Data: 2020-01-09 (20:19 - 20:47) | IN_BUS | 10039 m
   {
     id: "trip-2020-01-09-5322-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223505, lng: 19.153105 },
       { lat: 50.236604, lng: 19.141233 },
@@ -17144,7 +17146,7 @@ export const busPoints = [
   // Data: 2020-01-10 (06:55 - 07:49) | IN_BUS | 12637 m
   {
     id: "trip-2020-01-10-5325-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222164, lng: 19.159193 },
       { lat: 50.222147, lng: 19.155996 },
@@ -17170,7 +17172,7 @@ export const busPoints = [
   // Data: 2020-01-10 (13:26 - 14:01) | IN_BUS | 11416 m
   {
     id: "trip-2020-01-10-5327-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262039, lng: 19.023083 },
       { lat: 50.261526, lng: 19.039448 },
@@ -17190,7 +17192,7 @@ export const busPoints = [
   // Data: 2020-01-13 (11:25 - 12:26) | IN_BUS | 15472 m
   {
     id: "trip-2020-01-13-5337-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216251, lng: 19.157292 },
       { lat: 50.240894, lng: 19.138168 },
@@ -17213,7 +17215,7 @@ export const busPoints = [
   // Data: 2020-01-13 (13:01 - 13:15) | IN_BUS | 2798 m
   {
     id: "trip-2020-01-13-5338-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243529, lng: 19.024962 },
       { lat: 50.245022, lng: 19.032613 },
@@ -17226,7 +17228,7 @@ export const busPoints = [
   // Data: 2020-01-13 (14:01 - 14:34) | IN_BUS | 11092 m
   {
     id: "trip-2020-01-13-5340-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263188, lng: 19.027654 },
       { lat: 50.261878, lng: 19.047442 },
@@ -17244,7 +17246,7 @@ export const busPoints = [
   // Data: 2020-01-14 (18:00 - 18:04) | IN_BUS | 1269 m
   {
     id: "trip-2020-01-14-5347-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216694, lng: 19.157277 },
       { lat: 50.213665, lng: 19.140379 },
@@ -17254,7 +17256,7 @@ export const busPoints = [
   // Data: 2020-01-15 (16:41 - 16:52) | IN_BUS | 3278 m
   {
     id: "trip-2020-01-15-5357-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223588, lng: 19.15307 },
       { lat: 50.229235, lng: 19.144867 },
@@ -17266,7 +17268,7 @@ export const busPoints = [
   // Data: 2020-01-15 (17:13 - 17:33) | IN_BUS | 3832 m
   {
     id: "trip-2020-01-15-5359-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236022, lng: 19.127556 },
       { lat: 50.240686, lng: 19.138657 },
@@ -17278,7 +17280,7 @@ export const busPoints = [
   // Data: 2020-01-16 (10:58 - 11:36) | IN_BUS | 10295 m
   {
     id: "trip-2020-01-16-5364-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22358, lng: 19.153206 },
       { lat: 50.231129, lng: 19.143712 },
@@ -17295,7 +17297,7 @@ export const busPoints = [
   // Data: 2020-01-16 (12:03 - 12:11) | IN_TRAM | 1437 m
   {
     id: "trip-2020-01-16-5365-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256485, lng: 19.036534 },
       { lat: 50.259341, lng: 19.017985 },
@@ -17304,7 +17306,7 @@ export const busPoints = [
   // Data: 2020-01-16 (12:32 - 13:12) | IN_BUS | 11969 m
   {
     id: "trip-2020-01-16-5367-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261126, lng: 19.022542 },
       { lat: 50.263258, lng: 19.021479 },
@@ -17323,7 +17325,7 @@ export const busPoints = [
   // Data: 2020-01-16 (17:07 - 17:17) | IN_BUS | 2189 m
   {
     id: "trip-2020-01-16-5369-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216489, lng: 19.157419 },
       { lat: 50.218318, lng: 19.157223 },
@@ -17334,7 +17336,7 @@ export const busPoints = [
   // Data: 2020-01-17 (10:57 - 11:29) | IN_BUS | 10084 m
   {
     id: "trip-2020-01-17-5374-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223527, lng: 19.152971 },
       { lat: 50.24099, lng: 19.137993 },
@@ -17355,7 +17357,7 @@ export const busPoints = [
   // Data: 2020-01-17 (12:29 - 12:44) | IN_BUS | 4931 m
   {
     id: "trip-2020-01-17-5375-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.205701, lng: 19.20103 },
       { lat: 50.208434, lng: 19.184003 },
@@ -17368,7 +17370,7 @@ export const busPoints = [
   // Data: 2020-01-20 (08:41 - 09:14) | IN_BUS | 10226 m
   {
     id: "trip-2020-01-20-5385-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223602, lng: 19.153053 },
       { lat: 50.229693, lng: 19.144493 },
@@ -17390,7 +17392,7 @@ export const busPoints = [
   // Data: 2020-01-20 (09:48 - 10:37) | IN_BUS | 12866 m
   {
     id: "trip-2020-01-20-5387-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257645, lng: 19.038037 },
       { lat: 50.259435, lng: 19.057107 },
@@ -17411,7 +17413,7 @@ export const busPoints = [
   // Data: 2020-01-21 (18:41 - 18:49) | IN_BUS | 1492 m
   {
     id: "trip-2020-01-21-5394-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229473, lng: 19.144761 },
       { lat: 50.221256, lng: 19.15504 },
@@ -17421,7 +17423,7 @@ export const busPoints = [
   // Data: 2020-01-21 (20:16 - 20:42) | IN_BUS | 11167 m
   {
     id: "trip-2020-01-21-5396-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216577, lng: 19.157355 },
       { lat: 50.242125, lng: 19.138197 },
@@ -17437,7 +17439,7 @@ export const busPoints = [
   // Data: 2020-01-22 (15:38 - 16:14) | IN_BUS | 12166 m
   {
     id: "trip-2020-01-22-5400-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216474, lng: 19.157494 },
       { lat: 50.223614, lng: 19.153048 },
@@ -17456,7 +17458,7 @@ export const busPoints = [
   // Data: 2020-01-22 (19:47 - 20:26) | IN_BUS | 11804 m
   {
     id: "trip-2020-01-22-5403-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263261, lng: 19.028261 },
       { lat: 50.25957, lng: 19.058737 },
@@ -17471,7 +17473,7 @@ export const busPoints = [
   // Data: 2020-01-23 (14:10 - 14:57) | IN_BUS | 10821 m
   {
     id: "trip-2020-01-23-5405-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222367, lng: 19.159055 },
       { lat: 50.22347, lng: 19.15457 },
@@ -17490,7 +17492,7 @@ export const busPoints = [
   // Data: 2020-01-23 (17:15 - 17:45) | IN_BUS | 10139 m
   {
     id: "trip-2020-01-23-5408-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291738, lng: 19.159665 },
       { lat: 50.280315, lng: 19.131691 },
@@ -17512,7 +17514,7 @@ export const busPoints = [
   // Data: 2020-01-27 (08:42 - 09:41) | IN_BUS | 12711 m
   {
     id: "trip-2020-01-27-5424-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222321, lng: 19.159121 },
       { lat: 50.223761, lng: 19.154592 },
@@ -17541,7 +17543,7 @@ export const busPoints = [
   // Data: 2020-01-27 (14:29 - 15:16) | IN_BUS | 11617 m
   {
     id: "trip-2020-01-27-5426-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259277, lng: 19.022976 },
       { lat: 50.25755, lng: 19.03684 },
@@ -17563,7 +17565,7 @@ export const busPoints = [
   // Data: 2020-01-28 (08:53 - 09:42) | IN_BUS | 12337 m
   {
     id: "trip-2020-01-28-5431-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223707, lng: 19.152886 },
       { lat: 50.23277, lng: 19.142183 },
@@ -17588,7 +17590,7 @@ export const busPoints = [
   // Data: 2020-01-28 (13:24 - 13:57) | IN_BUS | 11179 m
   {
     id: "trip-2020-01-28-5433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262039, lng: 19.023083 },
       { lat: 50.263296, lng: 19.027173 },
@@ -17605,7 +17607,7 @@ export const busPoints = [
   // Data: 2020-01-29 (06:52 - 07:34) | IN_BUS | 12000 m
   {
     id: "trip-2020-01-29-5438-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223542, lng: 19.153184 },
       { lat: 50.228761, lng: 19.146115 },
@@ -17628,7 +17630,7 @@ export const busPoints = [
   // Data: 2020-01-29 (13:25 - 13:39) | IN_TRAM | 3295 m
   {
     id: "trip-2020-01-29-5440-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259324, lng: 19.023249 },
       { lat: 50.257946, lng: 19.040122 },
@@ -17640,7 +17642,7 @@ export const busPoints = [
   // Data: 2020-01-29 (13:45 - 14:07) | IN_BUS | 7880 m
   {
     id: "trip-2020-01-29-5441-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260711, lng: 19.068787 },
       { lat: 50.258983, lng: 19.070385 },
@@ -17655,7 +17657,7 @@ export const busPoints = [
   // Data: 2020-01-29 (19:34 - 19:46) | IN_BUS | 4418 m
   {
     id: "trip-2020-01-29-5446-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216925, lng: 19.157338 },
       { lat: 50.188644, lng: 19.161633 },
@@ -17668,7 +17670,7 @@ export const busPoints = [
   // Data: 2020-01-30 (06:45 - 07:22) | IN_BUS | 11985 m
   {
     id: "trip-2020-01-30-5449-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223276, lng: 19.153217 },
       { lat: 50.229841, lng: 19.144561 },
@@ -17691,7 +17693,7 @@ export const busPoints = [
   // Data: 2020-01-30 (12:38 - 13:17) | IN_BUS | 11663 m
   {
     id: "trip-2020-01-30-5452-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262552, lng: 19.022445 },
       { lat: 50.262895, lng: 19.028105 },
@@ -17711,7 +17713,7 @@ export const busPoints = [
   // Data: 2020-01-30 (17:04 - 17:34) | IN_BUS | 5640 m
   {
     id: "trip-2020-01-30-5454-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216577, lng: 19.157274 },
       { lat: 50.223522, lng: 19.153171 },
@@ -17727,7 +17729,7 @@ export const busPoints = [
   // Data: 2020-01-31 (07:41 - 08:17) | IN_BUS | 11212 m
   {
     id: "trip-2020-01-31-5457-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223607, lng: 19.153036 },
       { lat: 50.229258, lng: 19.144891 },
@@ -17746,7 +17748,7 @@ export const busPoints = [
   // Data: 2020-01-31 (13:26 - 14:02) | IN_BUS | 11683 m
   {
     id: "trip-2020-01-31-5460-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26281, lng: 19.021798 },
       { lat: 50.25998, lng: 19.053437 },
@@ -17766,7 +17768,7 @@ export const busPoints = [
   // Data: 2020-02-01 (09:25 - 09:57) | IN_BUS | 9729 m
   {
     id: "trip-2020-02-01-5465-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223594, lng: 19.153047 },
       { lat: 50.228718, lng: 19.145711 },
@@ -17785,7 +17787,7 @@ export const busPoints = [
   // Data: 2020-02-01 (10:41 - 11:09) | IN_BUS | 6198 m
   {
     id: "trip-2020-02-01-5466-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258204, lng: 19.040832 },
       { lat: 50.259202, lng: 19.055307 },
@@ -17798,7 +17800,7 @@ export const busPoints = [
   // Data: 2020-02-01 (12:23 - 12:36) | IN_BUS | 4066 m
   {
     id: "trip-2020-02-01-5467-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248626, lng: 19.118932 },
       { lat: 50.245249, lng: 19.130716 },
@@ -17809,7 +17811,7 @@ export const busPoints = [
   // Data: 2020-02-03 (08:52 - 09:22) | IN_BUS | 11011 m
   {
     id: "trip-2020-02-03-5477-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223824, lng: 19.152721 },
       { lat: 50.23277, lng: 19.142183 },
@@ -17830,7 +17832,7 @@ export const busPoints = [
   // Data: 2020-02-03 (13:24 - 14:13) | IN_BUS | 12183 m
   {
     id: "trip-2020-02-03-5480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260469, lng: 19.017752 },
       { lat: 50.259144, lng: 19.019716 },
@@ -17852,7 +17854,7 @@ export const busPoints = [
   // Data: 2020-02-04 (12:45 - 13:04) | IN_BUS | 3108 m
   {
     id: "trip-2020-02-04-5486-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263361, lng: 19.052479 },
       { lat: 50.259821, lng: 19.053314 },
@@ -17863,7 +17865,7 @@ export const busPoints = [
   // Data: 2020-02-04 (13:28 - 14:18) | IN_BUS | 4854 m
   {
     id: "trip-2020-02-04-5487-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.244264, lng: 19.024963 },
       { lat: 50.244795, lng: 19.033952 },
@@ -17888,7 +17890,7 @@ export const busPoints = [
   // Data: 2020-02-04 (14:32 - 14:38) | IN_BUS | 1044 m
   {
     id: "trip-2020-02-04-5488-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258091, lng: 19.040281 },
       { lat: 50.258947, lng: 19.046693 },
@@ -17899,7 +17901,7 @@ export const busPoints = [
   // Data: 2020-02-04 (14:47 - 15:09) | IN_BUS | 8761 m
   {
     id: "trip-2020-02-04-5489-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259428, lng: 19.05508 },
       { lat: 50.252682, lng: 19.090964 },
@@ -17911,7 +17913,7 @@ export const busPoints = [
   // Data: 2020-02-04 (16:59 - 17:10) | IN_BUS | 2888 m
   {
     id: "trip-2020-02-04-5492-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216418, lng: 19.15745 },
       { lat: 50.223457, lng: 19.153138 },
@@ -17924,7 +17926,7 @@ export const busPoints = [
   // Data: 2020-02-04 (17:24 - 17:32) | IN_BUS | 2002 m
   {
     id: "trip-2020-02-04-5493-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.234339, lng: 19.142256 },
       { lat: 50.231354, lng: 19.142792 },
@@ -17938,7 +17940,7 @@ export const busPoints = [
   // Data: 2020-02-05 (07:08 - 07:54) | IN_BUS | 11966 m
   {
     id: "trip-2020-02-05-5498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22347, lng: 19.153076 },
       { lat: 50.227643, lng: 19.145877 },
@@ -17960,7 +17962,7 @@ export const busPoints = [
   // Data: 2020-02-05 (13:41 - 14:20) | IN_BUS | 9341 m
   {
     id: "trip-2020-02-05-5501-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257037, lng: 19.02086 },
       { lat: 50.259225, lng: 19.022071 },
@@ -17977,7 +17979,7 @@ export const busPoints = [
   // Data: 2020-02-05 (14:39 - 14:53) | IN_BUS | 2818 m
   {
     id: "trip-2020-02-05-5502-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.240377, lng: 19.141421 },
       { lat: 50.238173, lng: 19.140454 },
@@ -17990,7 +17992,7 @@ export const busPoints = [
   // Data: 2020-02-06 (08:43 - 09:26) | IN_BUS | 12233 m
   {
     id: "trip-2020-02-06-5506-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222367, lng: 19.16012 },
       { lat: 50.222616, lng: 19.155069 },
@@ -18010,7 +18012,7 @@ export const busPoints = [
   // Data: 2020-02-06 (15:04 - 15:44) | IN_BUS | 11396 m
   {
     id: "trip-2020-02-06-5508-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263583, lng: 19.019535 },
       { lat: 50.263393, lng: 19.020077 },
@@ -18035,7 +18037,7 @@ export const busPoints = [
   // Data: 2020-02-07 (09:42 - 10:22) | IN_BUS | 11743 m
   {
     id: "trip-2020-02-07-5513-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22359, lng: 19.152993 },
       { lat: 50.229258, lng: 19.144891 },
@@ -18058,7 +18060,7 @@ export const busPoints = [
   // Data: 2020-02-07 (13:25 - 14:02) | IN_BUS | 11675 m
   {
     id: "trip-2020-02-07-5515-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262337, lng: 19.022209 },
       { lat: 50.26353, lng: 19.026813 },
@@ -18075,7 +18077,7 @@ export const busPoints = [
   // Data: 2020-02-08 (14:25 - 15:11) | IN_BUS | 11421 m
   {
     id: "trip-2020-02-08-5525-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21666, lng: 19.157211 },
       { lat: 50.219421, lng: 19.156036 },
@@ -18097,7 +18099,7 @@ export const busPoints = [
   // Data: 2020-02-09 (17:48 - 18:06) | IN_BUS | 6667 m
   {
     id: "trip-2020-02-09-5532-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279636, lng: 19.17589 },
       { lat: 50.275854, lng: 19.17481 },
@@ -18112,7 +18114,7 @@ export const busPoints = [
   // Data: 2020-02-09 (18:19 - 18:31) | IN_BUS | 3081 m
   {
     id: "trip-2020-02-09-5533-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243605, lng: 19.136839 },
       { lat: 50.240735, lng: 19.139734 },
@@ -18124,7 +18126,7 @@ export const busPoints = [
   // Data: 2020-02-10 (08:41 - 09:22) | IN_BUS | 11630 m
   {
     id: "trip-2020-02-10-5538-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222501, lng: 19.16026 },
       { lat: 50.222251, lng: 19.155758 },
@@ -18144,7 +18146,7 @@ export const busPoints = [
   // Data: 2020-02-10 (15:09 - 15:56) | IN_BUS | 14737 m
   {
     id: "trip-2020-02-10-5541-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263224, lng: 19.02171 },
       { lat: 50.259961, lng: 19.05346 },
@@ -18166,7 +18168,7 @@ export const busPoints = [
   // Data: 2020-02-11 (09:42 - 10:19) | IN_BUS | 11528 m
   {
     id: "trip-2020-02-11-5544-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224361, lng: 19.152129 },
       { lat: 50.229602, lng: 19.144483 },
@@ -18189,7 +18191,7 @@ export const busPoints = [
   // Data: 2020-02-11 (12:01 - 12:37) | IN_BUS | 9945 m
   {
     id: "trip-2020-02-11-5546-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260638, lng: 19.01844 },
       { lat: 50.261086, lng: 19.023108 },
@@ -18209,7 +18211,7 @@ export const busPoints = [
   // Data: 2020-02-11 (17:09 - 17:27) | IN_BUS | 3337 m
   {
     id: "trip-2020-02-11-5549-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216496, lng: 19.157432 },
       { lat: 50.223452, lng: 19.153242 },
@@ -18222,7 +18224,7 @@ export const busPoints = [
   // Data: 2020-02-11 (17:33 - 17:44) | IN_BUS | 2404 m
   {
     id: "trip-2020-02-11-5550-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237508, lng: 19.140795 },
       { lat: 50.228603, lng: 19.145491 },
@@ -18233,7 +18235,7 @@ export const busPoints = [
   // Data: 2020-02-12 (09:33 - 10:23) | IN_BUS | 12594 m
   {
     id: "trip-2020-02-12-5551-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222254, lng: 19.159456 },
       { lat: 50.222472, lng: 19.155763 },
@@ -18258,7 +18260,7 @@ export const busPoints = [
   // Data: 2020-02-12 (13:24 - 14:14) | IN_BUS | 11943 m
   {
     id: "trip-2020-02-12-5553-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262459, lng: 19.02215 },
       { lat: 50.263294, lng: 19.048936 },
@@ -18279,7 +18281,7 @@ export const busPoints = [
   // Data: 2020-02-13 (06:39 - 07:13) | IN_BUS | 11828 m
   {
     id: "trip-2020-02-13-5559-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22322, lng: 19.153355 },
       { lat: 50.240925, lng: 19.138634 },
@@ -18300,7 +18302,7 @@ export const busPoints = [
   // Data: 2020-02-13 (12:09 - 12:25) | IN_TRAM | 3526 m
   {
     id: "trip-2020-02-13-5563-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259286, lng: 19.023008 },
       { lat: 50.257483, lng: 19.036155 },
@@ -18311,7 +18313,7 @@ export const busPoints = [
   // Data: 2020-02-13 (12:32 - 13:20) | IN_BUS | 13278 m
   {
     id: "trip-2020-02-13-5564-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260757, lng: 19.069348 },
       { lat: 50.258907, lng: 19.070831 },
@@ -18337,7 +18339,7 @@ export const busPoints = [
   // Data: 2020-02-13 (17:11 - 17:38) | IN_BUS | 5783 m
   {
     id: "trip-2020-02-13-5569-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21801, lng: 19.157122 },
       { lat: 50.237415, lng: 19.141087 },
@@ -18351,7 +18353,7 @@ export const busPoints = [
   // Data: 2020-02-13 (20:15 - 20:56) | IN_BUS | 10130 m
   {
     id: "trip-2020-02-13-5571-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223551, lng: 19.153012 },
       { lat: 50.232328, lng: 19.142559 },
@@ -18373,7 +18375,7 @@ export const busPoints = [
   // Data: 2020-02-14 (07:33 - 08:09) | IN_BUS | 11753 m
   {
     id: "trip-2020-02-14-5573-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222503, lng: 19.160428 },
       { lat: 50.222015, lng: 19.156342 },
@@ -18396,7 +18398,7 @@ export const busPoints = [
   // Data: 2020-02-14 (13:19 - 14:04) | IN_BUS | 12996 m
   {
     id: "trip-2020-02-14-5576-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263623, lng: 19.019938 },
       { lat: 50.26181, lng: 19.022457 },
@@ -18418,7 +18420,7 @@ export const busPoints = [
   // Data: 2020-02-14 (18:14 - 18:54) | IN_BUS | 12193 m
   {
     id: "trip-2020-02-14-5580-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216613, lng: 19.157328 },
       { lat: 50.220938, lng: 19.155901 },
@@ -18442,7 +18444,7 @@ export const busPoints = [
   // Data: 2020-02-15 (00:33 - 01:00) | IN_TRAM | 9750 m
   {
     id: "trip-2020-02-15-5581-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.294413, lng: 19.178825 },
       { lat: 50.296462, lng: 19.181889 },
@@ -18460,7 +18462,7 @@ export const busPoints = [
   // Data: 2020-02-17 (07:44 - 08:34) | IN_BUS | 12554 m
   {
     id: "trip-2020-02-17-5594-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222182, lng: 19.158965 },
       { lat: 50.223641, lng: 19.15436 },
@@ -18486,7 +18488,7 @@ export const busPoints = [
   // Data: 2020-02-17 (12:39 - 13:12) | IN_BUS | 11482 m
   {
     id: "trip-2020-02-17-5598-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262533, lng: 19.0223 },
       { lat: 50.259522, lng: 19.055455 },
@@ -18503,7 +18505,7 @@ export const busPoints = [
   // Data: 2020-02-18 (08:53 - 09:39) | IN_BUS | 12096 m
   {
     id: "trip-2020-02-18-5603-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223598, lng: 19.153054 },
       { lat: 50.229258, lng: 19.144891 },
@@ -18523,7 +18525,7 @@ export const busPoints = [
   // Data: 2020-02-18 (11:49 - 12:27) | IN_BUS | 15458 m
   {
     id: "trip-2020-02-18-5605-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262275, lng: 19.02281 },
       { lat: 50.262789, lng: 19.026496 },
@@ -18542,7 +18544,7 @@ export const busPoints = [
   // Data: 2020-02-18 (17:04 - 17:35) | IN_BUS | 5812 m
   {
     id: "trip-2020-02-18-5607-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216358, lng: 19.157345 },
       { lat: 50.22378, lng: 19.152867 },
@@ -18559,7 +18561,7 @@ export const busPoints = [
   // Data: 2020-02-20 (06:50 - 07:36) | IN_BUS | 11566 m
   {
     id: "trip-2020-02-20-5619-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223541, lng: 19.152983 },
       { lat: 50.240879, lng: 19.138333 },
@@ -18577,7 +18579,7 @@ export const busPoints = [
   // Data: 2020-02-20 (15:07 - 15:53) | IN_BUS | 11934 m
   {
     id: "trip-2020-02-20-5621-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261774, lng: 19.022343 },
       { lat: 50.264646, lng: 19.025659 },
@@ -18601,7 +18603,7 @@ export const busPoints = [
   // Data: 2020-02-21 (14:25 - 15:02) | IN_BUS | 11375 m
   {
     id: "trip-2020-02-21-5631-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26252, lng: 19.022471 },
       { lat: 50.25984, lng: 19.053298 },
@@ -18616,7 +18618,7 @@ export const busPoints = [
   // Data: 2020-02-24 (07:44 - 08:30) | IN_BUS | 12287 m
   {
     id: "trip-2020-02-24-5644-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222265, lng: 19.159943 },
       { lat: 50.222575, lng: 19.155033 },
@@ -18637,7 +18639,7 @@ export const busPoints = [
   // Data: 2020-02-24 (13:25 - 14:01) | IN_BUS | 11768 m
   {
     id: "trip-2020-02-24-5647-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261862, lng: 19.023034 },
       { lat: 50.263939, lng: 19.022726 },
@@ -18654,7 +18656,7 @@ export const busPoints = [
   // Data: 2020-02-25 (08:55 - 09:36) | IN_BUS | 11519 m
   {
     id: "trip-2020-02-25-5657-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223633, lng: 19.152993 },
       { lat: 50.229518, lng: 19.144664 },
@@ -18674,7 +18676,7 @@ export const busPoints = [
   // Data: 2020-02-25 (12:12 - 12:28) | IN_TRAM | 3384 m
   {
     id: "trip-2020-02-25-5660-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258567, lng: 19.016019 },
       { lat: 50.257986, lng: 19.039614 },
@@ -18685,7 +18687,7 @@ export const busPoints = [
   // Data: 2020-02-25 (12:38 - 13:03) | IN_BUS | 8625 m
   {
     id: "trip-2020-02-25-5661-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25994, lng: 19.061453 },
       { lat: 50.252482, lng: 19.09879 },
@@ -18699,7 +18701,7 @@ export const busPoints = [
   // Data: 2020-02-25 (17:11 - 17:42) | IN_BUS | 5561 m
   {
     id: "trip-2020-02-25-5667-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216524, lng: 19.157365 },
       { lat: 50.22051, lng: 19.155959 },
@@ -18713,7 +18715,7 @@ export const busPoints = [
   // Data: 2020-02-26 (07:54 - 08:38) | IN_BUS | 11756 m
   {
     id: "trip-2020-02-26-5671-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223524, lng: 19.153087 },
       { lat: 50.229657, lng: 19.14453 },
@@ -18733,7 +18735,7 @@ export const busPoints = [
   // Data: 2020-02-26 (13:36 - 13:54) | IN_BUS | 8323 m
   {
     id: "trip-2020-02-26-5673-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259634, lng: 19.061635 },
       { lat: 50.248631, lng: 19.118929 },
@@ -18741,11 +18743,11 @@ export const busPoints = [
       { lat: 50.221578, lng: 19.154873 },
     ],
   },
- 
+
   // Data: 2020-02-28 (14:25 - 15:07) | IN_BUS | 12474 m
   {
     id: "trip-2020-02-28-5695-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262366, lng: 19.022642 },
       { lat: 50.265069, lng: 19.025171 },
@@ -18769,7 +18771,7 @@ export const busPoints = [
   // Data: 2020-02-28 (18:41 - 19:27) | IN_BUS | 11792 m
   {
     id: "trip-2020-02-28-5699-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223391, lng: 19.153101 },
       { lat: 50.23744, lng: 19.140487 },
@@ -18793,7 +18795,7 @@ export const busPoints = [
   // Data: 2020-02-28 (23:13 - 23:42) | IN_BUS | 11636 m
   {
     id: "trip-2020-02-28-5701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262735, lng: 19.022381 },
       { lat: 50.262782, lng: 19.044081 },
@@ -18810,7 +18812,7 @@ export const busPoints = [
   // Data: 2020-02-29 (22:37 - 22:57) | IN_BUS | 4525 m
   {
     id: "trip-2020-02-29-5705-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217142, lng: 19.148679 },
       { lat: 50.217099, lng: 19.155676 },
@@ -18825,7 +18827,7 @@ export const busPoints = [
   // Data: 2020-02-29 (23:35 - 23:46) | IN_BUS | 1381 m
   {
     id: "trip-2020-02-29-5706-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228099, lng: 19.142072 },
       { lat: 50.22618, lng: 19.142067 },
@@ -18837,7 +18839,7 @@ export const busPoints = [
   // Data: 2020-03-02 (08:56 - 09:40) | IN_BUS | 12039 m
   {
     id: "trip-2020-03-02-5713-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223601, lng: 19.15298 },
       { lat: 50.228779, lng: 19.145782 },
@@ -18859,7 +18861,7 @@ export const busPoints = [
   // Data: 2020-03-02 (15:09 - 15:55) | IN_BUS | 11547 m
   {
     id: "trip-2020-03-02-5715-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26267, lng: 19.021194 },
       { lat: 50.263498, lng: 19.027048 },
@@ -18881,7 +18883,7 @@ export const busPoints = [
   // Data: 2020-03-04 (09:43 - 10:29) | IN_BUS | 11982 m
   {
     id: "trip-2020-03-04-5726-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223576, lng: 19.153066 },
       { lat: 50.241236, lng: 19.137672 },
@@ -18901,7 +18903,7 @@ export const busPoints = [
   // Data: 2020-03-04 (13:26 - 13:54) | IN_BUS | 10974 m
   {
     id: "trip-2020-03-04-5728-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262031, lng: 19.023089 },
       { lat: 50.25962, lng: 19.053314 },
@@ -18916,7 +18918,7 @@ export const busPoints = [
   // Data: 2020-03-05 (06:48 - 07:31) | IN_BUS | 12154 m
   {
     id: "trip-2020-03-05-5731-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216817, lng: 19.157223 },
       { lat: 50.218736, lng: 19.156707 },
@@ -18936,7 +18938,7 @@ export const busPoints = [
   // Data: 2020-03-05 (15:09 - 15:58) | IN_BUS | 11634 m
   {
     id: "trip-2020-03-05-5732-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263272, lng: 19.021447 },
       { lat: 50.261399, lng: 19.026631 },
@@ -18961,7 +18963,7 @@ export const busPoints = [
   // Data: 2020-03-06 (07:09 - 07:41) | IN_BUS | 11298 m
   {
     id: "trip-2020-03-06-5735-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222191, lng: 19.158919 },
       { lat: 50.229301, lng: 19.144969 },
@@ -18978,7 +18980,7 @@ export const busPoints = [
   // Data: 2020-03-06 (14:23 - 15:02) | IN_BUS | 11696 m
   {
     id: "trip-2020-03-06-5737-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262421, lng: 19.022295 },
       { lat: 50.262992, lng: 19.026611 },
@@ -18999,7 +19001,7 @@ export const busPoints = [
   // Data: 2020-03-09 (08:05 - 08:53) | IN_BUS | 23729 m
   {
     id: "trip-2020-03-09-5748-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222991, lng: 19.153559 },
       { lat: 50.229672, lng: 19.144724 },
@@ -19021,7 +19023,7 @@ export const busPoints = [
   // Data: 2020-03-09 (14:52 - 15:35) | IN_BUS | 12423 m
   {
     id: "trip-2020-03-09-5751-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263978, lng: 19.014084 },
       { lat: 50.262327, lng: 19.022859 },
@@ -19042,7 +19044,7 @@ export const busPoints = [
   // Data: 2020-03-10 (11:23 - 11:31) | IN_BUS | 2576 m
   {
     id: "trip-2020-03-10-5756-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242238, lng: 19.138292 },
       { lat: 50.221725, lng: 19.154287 },
@@ -19051,7 +19053,7 @@ export const busPoints = [
   // Data: 2020-03-10 (16:16 - 16:23) | IN_BUS | 2297 m
   {
     id: "trip-2020-03-10-5759-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2236, lng: 19.153 },
       { lat: 50.23023, lng: 19.143644 },
@@ -19063,7 +19065,7 @@ export const busPoints = [
   // Data: 2020-03-10 (17:30 - 17:41) | IN_BUS | 2465 m
   {
     id: "trip-2020-03-10-5763-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.23787, lng: 19.14047 },
       { lat: 50.224263, lng: 19.149444 },
@@ -19074,7 +19076,7 @@ export const busPoints = [
   // Data: 2020-03-11 (06:33 - 07:11) | IN_BUS | 11926 m
   {
     id: "trip-2020-03-11-5766-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222491, lng: 19.160443 },
       { lat: 50.222141, lng: 19.157095 },
@@ -19094,7 +19096,7 @@ export const busPoints = [
   // Data: 2020-03-11 (13:25 - 13:55) | IN_BUS | 11214 m
   {
     id: "trip-2020-03-11-5769-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26204, lng: 19.022588 },
       { lat: 50.263801, lng: 19.03516 },
@@ -19112,7 +19114,7 @@ export const busPoints = [
   // Data: 2020-03-17 (22:38 - 22:52) | IN_BUS | 1375 m
   {
     id: "trip-2020-03-17-5806-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.226196, lng: 19.142079 },
       { lat: 50.229334, lng: 19.144444 },
@@ -19124,7 +19126,7 @@ export const busPoints = [
   // Data: 2020-03-22 (16:22 - 16:52) | IN_BUS | 6039 m
   {
     id: "trip-2020-03-22-5830-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222456, lng: 19.160611 },
       { lat: 50.222359, lng: 19.153869 },
@@ -19139,7 +19141,7 @@ export const busPoints = [
   // Data: 2020-03-22 (16:56 - 17:11) | IN_BUS | 5331 m
   {
     id: "trip-2020-03-22-5831-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.187344, lng: 19.144536 },
       { lat: 50.19967, lng: 19.12788 },
@@ -19154,7 +19156,7 @@ export const busPoints = [
   // Data: 2020-03-24 (20:31 - 20:45) | IN_BUS | 2996 m
   {
     id: "trip-2020-03-24-5842-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216595, lng: 19.157375 },
       { lat: 50.205554, lng: 19.154638 },
@@ -19168,7 +19170,7 @@ export const busPoints = [
   // Data: 2020-05-09 (16:41 - 17:08) | IN_BUS | 16300 m
   {
     id: "trip-2020-05-09-6025-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216704, lng: 19.358421 },
       { lat: 50.228418, lng: 19.325239 },
@@ -19184,7 +19186,7 @@ export const busPoints = [
   // Data: 2020-05-23 (22:04 - 22:09) | IN_BUS | 1833 m
   {
     id: "trip-2020-05-23-6085-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223545, lng: 19.152908 },
       { lat: 50.2376, lng: 19.13944 },
@@ -19193,7 +19195,7 @@ export const busPoints = [
   // Data: 2020-05-23 (22:16 - 22:27) | IN_BUS | 2384 m
   {
     id: "trip-2020-05-23-6086-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237389, lng: 19.140323 },
       { lat: 50.224433, lng: 19.149621 },
@@ -19204,7 +19206,7 @@ export const busPoints = [
   // Data: 2020-05-26 (17:27 - 18:12) | IN_BUS | 13263 m
   {
     id: "trip-2020-05-26-6092-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222455, lng: 19.160369 },
       { lat: 50.219524, lng: 19.16056 },
@@ -19226,7 +19228,7 @@ export const busPoints = [
   // Data: 2020-05-26 (19:35 - 19:49) | IN_TRAM | 1611 m
   {
     id: "trip-2020-05-26-6094-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258569, lng: 19.017827 },
       { lat: 50.259553, lng: 19.022545 },
@@ -19237,7 +19239,7 @@ export const busPoints = [
   // Data: 2020-05-26 (20:05 - 20:15) | IN_TRAM | 1564 m
   {
     id: "trip-2020-05-26-6095-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255653, lng: 19.035729 },
       { lat: 50.257778, lng: 19.0368 },
@@ -19247,7 +19249,7 @@ export const busPoints = [
   // Data: 2020-05-26 (20:21 - 20:34) | IN_BUS | 4809 m
   {
     id: "trip-2020-05-26-6096-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259382, lng: 19.055425 },
       { lat: 50.252593, lng: 19.090833 },
@@ -19259,7 +19261,7 @@ export const busPoints = [
   // Data: 2020-05-26 (21:02 - 21:18) | IN_BUS | 4462 m
   {
     id: "trip-2020-05-26-6097-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248651, lng: 19.11892 },
       { lat: 50.24277, lng: 19.13439 },
@@ -19272,7 +19274,7 @@ export const busPoints = [
   // Data: 2020-06-10 (07:43 - 08:11) | IN_BUS | 10053 m
   {
     id: "trip-2020-06-10-6189-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222181, lng: 19.159099 },
       { lat: 50.222211, lng: 19.156074 },
@@ -19287,7 +19289,7 @@ export const busPoints = [
   // Data: 2020-06-10 (16:22 - 17:49) | IN_BUS | 13664 m
   {
     id: "trip-2020-06-10-6197-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258277, lng: 19.042033 },
       { lat: 50.257702, lng: 19.036422 },
@@ -19319,7 +19321,7 @@ export const busPoints = [
   // Data: 2020-06-23 (08:15 - 09:07) | IN_BUS | 13611 m
   {
     id: "trip-2020-06-23-6274-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222479, lng: 19.16032 },
       { lat: 50.222189, lng: 19.155987 },
@@ -19343,7 +19345,7 @@ export const busPoints = [
   // Data: 2020-06-23 (11:17 - 11:58) | IN_BUS | 24822 m
   {
     id: "trip-2020-06-23-6277-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26208, lng: 19.022885 },
       { lat: 50.263106, lng: 19.030234 },
@@ -19364,7 +19366,7 @@ export const busPoints = [
   // Data: 2020-06-26 (11:04 - 11:52) | IN_BUS | 12213 m
   {
     id: "trip-2020-06-26-6292-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222445, lng: 19.160371 },
       { lat: 50.223087, lng: 19.154902 },
@@ -19388,7 +19390,7 @@ export const busPoints = [
   // Data: 2020-06-26 (12:00 - 12:56) | IN_BUS | 12584 m
   {
     id: "trip-2020-06-26-6293-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264609, lng: 19.015442 },
       { lat: 50.262522, lng: 19.016182 },
@@ -19410,7 +19412,7 @@ export const busPoints = [
   // Data: 2020-06-26 (13:43 - 13:55) | IN_BUS | 3240 m
   {
     id: "trip-2020-06-26-6294-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223362, lng: 19.159502 },
       { lat: 50.187932, lng: 19.156177 },
@@ -19420,7 +19422,7 @@ export const busPoints = [
   // Data: 2020-06-30 (16:38 - 17:09) | IN_BUS | 10170 m
   {
     id: "trip-2020-06-30-6324-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223686, lng: 19.152817 },
       { lat: 50.240772, lng: 19.138359 },
@@ -19435,7 +19437,7 @@ export const busPoints = [
   // Data: 2020-07-01 (07:46 - 07:58) | IN_BUS | 3130 m
   {
     id: "trip-2020-07-01-6331-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221421, lng: 19.154574 },
       { lat: 50.216688, lng: 19.157248 },
@@ -19447,7 +19449,7 @@ export const busPoints = [
   // Data: 2020-07-01 (13:53 - 14:17) | IN_BUS | 4044 m
   {
     id: "trip-2020-07-01-6332-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19795, lng: 19.149317 },
       { lat: 50.19992, lng: 19.149095 },
@@ -19463,7 +19465,7 @@ export const busPoints = [
   // Data: 2020-07-02 (07:43 - 08:00) | IN_BUS | 3132 m
   {
     id: "trip-2020-07-02-6340-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222491, lng: 19.153862 },
       { lat: 50.219229, lng: 19.156112 },
@@ -19477,7 +19479,7 @@ export const busPoints = [
   // Data: 2020-07-02 (14:01 - 14:20) | IN_BUS | 3370 m
   {
     id: "trip-2020-07-02-6341-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198295, lng: 19.150116 },
       { lat: 50.198315, lng: 19.150762 },
@@ -19493,7 +19495,7 @@ export const busPoints = [
   // Data: 2020-07-03 (07:43 - 07:57) | IN_BUS | 3098 m
   {
     id: "trip-2020-07-03-6346-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222453, lng: 19.153832 },
       { lat: 50.216649, lng: 19.157234 },
@@ -19507,7 +19509,7 @@ export const busPoints = [
   // Data: 2020-07-03 (14:04 - 14:20) | IN_BUS | 2713 m
   {
     id: "trip-2020-07-03-6347-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198479, lng: 19.150244 },
       { lat: 50.202668, lng: 19.147852 },
@@ -19518,7 +19520,7 @@ export const busPoints = [
   // Data: 2020-07-06 (07:38 - 07:57) | IN_BUS | 3713 m
   {
     id: "trip-2020-07-06-6358-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222469, lng: 19.160359 },
       { lat: 50.222513, lng: 19.153822 },
@@ -19532,7 +19534,7 @@ export const busPoints = [
   // Data: 2020-07-06 (13:59 - 14:14) | IN_BUS | 2505 m
   {
     id: "trip-2020-07-06-6359-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198475, lng: 19.150278 },
       { lat: 50.204997, lng: 19.152378 },
@@ -19543,7 +19545,7 @@ export const busPoints = [
   // Data: 2020-07-07 (07:44 - 07:56) | IN_BUS | 3295 m
   {
     id: "trip-2020-07-07-6368-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222265, lng: 19.153889 },
       { lat: 50.219323, lng: 19.155961 },
@@ -19555,7 +19557,7 @@ export const busPoints = [
   // Data: 2020-07-07 (14:05 - 14:24) | IN_BUS | 3666 m
   {
     id: "trip-2020-07-07-6369-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198248, lng: 19.148255 },
       { lat: 50.20308, lng: 19.14878 },
@@ -19569,7 +19571,7 @@ export const busPoints = [
   // Data: 2020-07-08 (07:36 - 07:53) | IN_BUS | 3243 m
   {
     id: "trip-2020-07-08-6371-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222312, lng: 19.159274 },
       { lat: 50.222031, lng: 19.153942 },
@@ -19584,7 +19586,7 @@ export const busPoints = [
   // Data: 2020-07-08 (14:03 - 14:21) | IN_BUS | 2844 m
   {
     id: "trip-2020-07-08-6372-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.197844, lng: 19.148052 },
       { lat: 50.199794, lng: 19.149183 },
@@ -19598,7 +19600,7 @@ export const busPoints = [
   // Data: 2020-07-09 (07:37 - 07:55) | IN_BUS | 3698 m
   {
     id: "trip-2020-07-09-6376-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222451, lng: 19.160299 },
       { lat: 50.222208, lng: 19.15619 },
@@ -19612,7 +19614,7 @@ export const busPoints = [
   // Data: 2020-07-10 (07:49 - 07:59) | IN_BUS | 2974 m
   {
     id: "trip-2020-07-10-6386-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222486, lng: 19.153909 },
       { lat: 50.206245, lng: 19.158104 },
@@ -19622,7 +19624,7 @@ export const busPoints = [
   // Data: 2020-07-10 (14:10 - 14:30) | IN_BUS | 3662 m
   {
     id: "trip-2020-07-10-6387-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.200057, lng: 19.149049 },
       { lat: 50.203768, lng: 19.149042 },
@@ -19638,7 +19640,7 @@ export const busPoints = [
   // Data: 2020-07-13 (07:44 - 08:04) | IN_BUS | 3357 m
   {
     id: "trip-2020-07-13-6407-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222199, lng: 19.153879 },
       { lat: 50.206601, lng: 19.158182 },
@@ -19654,7 +19656,7 @@ export const busPoints = [
   // Data: 2020-07-13 (14:10 - 14:29) | IN_BUS | 3482 m
   {
     id: "trip-2020-07-13-6408-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.199995, lng: 19.148948 },
       { lat: 50.201986, lng: 19.150119 },
@@ -19667,7 +19669,7 @@ export const busPoints = [
   // Data: 2020-07-14 (07:46 - 07:59) | IN_BUS | 2928 m
   {
     id: "trip-2020-07-14-6414-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222513, lng: 19.153834 },
       { lat: 50.215765, lng: 19.157368 },
@@ -19679,7 +19681,7 @@ export const busPoints = [
   // Data: 2020-07-14 -> 2020-07-15 (23:36 - 00:13) | IN_BUS | 12255 m
   {
     id: "trip-2020-07-14-6420-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.12081, lng: 19.10182 },
       { lat: 50.140884, lng: 19.097566 },
@@ -19697,7 +19699,7 @@ export const busPoints = [
   // Data: 2020-07-15 (07:44 - 07:55) | IN_BUS | 3358 m
   {
     id: "trip-2020-07-15-6423-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222475, lng: 19.153778 },
       { lat: 50.206218, lng: 19.158206 },
@@ -19709,7 +19711,7 @@ export const busPoints = [
   // Data: 2020-07-15 (14:10 - 14:21) | IN_BUS | 3076 m
   {
     id: "trip-2020-07-15-6425-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.200967, lng: 19.149876 },
       { lat: 50.202332, lng: 19.147822 },
@@ -19721,7 +19723,7 @@ export const busPoints = [
   // Data: 2020-07-16 (07:40 - 08:00) | IN_BUS | 3633 m
   {
     id: "trip-2020-07-16-6434-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222302, lng: 19.159181 },
       { lat: 50.222093, lng: 19.156013 },
@@ -19735,7 +19737,7 @@ export const busPoints = [
   // Data: 2020-07-16 (14:04 - 14:18) | IN_BUS | 2737 m
   {
     id: "trip-2020-07-16-6435-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19842, lng: 19.150174 },
       { lat: 50.202632, lng: 19.147835 },
@@ -19747,7 +19749,7 @@ export const busPoints = [
   // Data: 2020-07-17 (07:40 - 07:52) | IN_BUS | 3543 m
   {
     id: "trip-2020-07-17-6443-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222225, lng: 19.158955 },
       { lat: 50.222243, lng: 19.155893 },
@@ -19759,7 +19761,7 @@ export const busPoints = [
   // Data: 2020-07-17 (14:05 - 14:11) | IN_BUS | 2603 m
   {
     id: "trip-2020-07-17-6445-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.203324, lng: 19.149729 },
       { lat: 50.206696, lng: 19.14795 },
@@ -19771,7 +19773,7 @@ export const busPoints = [
   // Data: 2020-07-18 (22:30 - 22:48) | IN_BUS | 4244 m
   {
     id: "trip-2020-07-18-6452-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222441, lng: 19.160311 },
       { lat: 50.221943, lng: 19.154066 },
@@ -19784,7 +19786,7 @@ export const busPoints = [
   // Data: 2020-07-20 (07:49 - 08:00) | IN_BUS | 3227 m
   {
     id: "trip-2020-07-20-6461-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222539, lng: 19.153809 },
       { lat: 50.206262, lng: 19.158239 },
@@ -19797,7 +19799,7 @@ export const busPoints = [
   // Data: 2020-07-20 (14:03 - 14:24) | IN_BUS | 3479 m
   {
     id: "trip-2020-07-20-6462-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.19825, lng: 19.14951 },
       { lat: 50.203662, lng: 19.150807 },
@@ -19810,7 +19812,7 @@ export const busPoints = [
   // Data: 2020-07-21 (07:43 - 07:58) | IN_BUS | 3069 m
   {
     id: "trip-2020-07-21-6472-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222359, lng: 19.153898 },
       { lat: 50.218917, lng: 19.156418 },
@@ -19824,7 +19826,7 @@ export const busPoints = [
   // Data: 2020-07-21 (14:19 - 14:29) | IN_BUS | 2927 m
   {
     id: "trip-2020-07-21-6474-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.203646, lng: 19.15082 },
       { lat: 50.204277, lng: 19.157955 },
@@ -19835,7 +19837,7 @@ export const busPoints = [
   // Data: 2020-07-22 (07:40 - 07:55) | IN_BUS | 3746 m
   {
     id: "trip-2020-07-22-6478-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222246, lng: 19.159168 },
       { lat: 50.222463, lng: 19.153879 },
@@ -19848,7 +19850,7 @@ export const busPoints = [
   // Data: 2020-07-22 (14:11 - 14:23) | IN_BUS | 3290 m
   {
     id: "trip-2020-07-22-6480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.201032, lng: 19.149846 },
       { lat: 50.203747, lng: 19.14891 },
@@ -19860,7 +19862,7 @@ export const busPoints = [
   // Data: 2020-07-23 (07:45 - 07:58) | IN_BUS | 3538 m
   {
     id: "trip-2020-07-23-6485-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222582, lng: 19.153595 },
       { lat: 50.222482, lng: 19.153887 },
@@ -19877,7 +19879,7 @@ export const busPoints = [
   // Data: 2020-07-23 (14:02 - 14:23) | IN_BUS | 3595 m
   {
     id: "trip-2020-07-23-6486-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198484, lng: 19.150231 },
       { lat: 50.202634, lng: 19.147811 },
@@ -19891,7 +19893,7 @@ export const busPoints = [
   // Data: 2020-07-24 (07:38 - 07:57) | IN_BUS | 3293 m
   {
     id: "trip-2020-07-24-6495-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222506, lng: 19.160445 },
       { lat: 50.222378, lng: 19.153882 },
@@ -19907,7 +19909,7 @@ export const busPoints = [
   // Data: 2020-07-24 (14:10 - 14:21) | IN_BUS | 3261 m
   {
     id: "trip-2020-07-24-6497-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.199929, lng: 19.149121 },
       { lat: 50.202843, lng: 19.147942 },
@@ -19921,7 +19923,7 @@ export const busPoints = [
   // Data: 2020-07-25 (18:03 - 18:17) | IN_BUS | 4663 m
   {
     id: "trip-2020-07-25-6504-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22225, lng: 19.158654 },
       { lat: 50.222521, lng: 19.153819 },
@@ -19934,7 +19936,7 @@ export const busPoints = [
   // Data: 2020-07-25 (20:14 - 20:26) | IN_BUS | 4845 m
   {
     id: "trip-2020-07-25-6507-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183932, lng: 19.142545 },
       { lat: 50.182667, lng: 19.149455 },
@@ -19951,7 +19953,7 @@ export const busPoints = [
   // Data: 2020-07-28 (16:07 - 16:23) | IN_BUS | 4809 m
   {
     id: "trip-2020-07-28-6531-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.440819, lng: 20.428835 },
       { lat: 49.438627, lng: 20.428983 },
@@ -19965,7 +19967,7 @@ export const busPoints = [
   // Data: 2020-08-01 (11:47 - 12:17) | IN_BUS | 6531 m
   {
     id: "trip-2020-08-01-6560-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223098, lng: 19.153462 },
       { lat: 50.227646, lng: 19.146122 },
@@ -19988,7 +19990,7 @@ export const busPoints = [
   // Data: 2020-08-01 (17:36 - 17:56) | IN_BUS | 4865 m
   {
     id: "trip-2020-08-01-6563-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216798, lng: 19.157161 },
       { lat: 50.190376, lng: 19.162445 },
@@ -20002,7 +20004,7 @@ export const busPoints = [
   // Data: 2020-08-01 (18:35 - 18:56) | IN_BUS | 4290 m
   {
     id: "trip-2020-08-01-6565-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185037, lng: 19.160799 },
       { lat: 50.191471, lng: 19.162483 },
@@ -20015,7 +20017,7 @@ export const busPoints = [
   // Data: 2020-08-02 (15:33 - 15:41) | IN_BUS | 4134 m
   {
     id: "trip-2020-08-02-6569-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221977, lng: 19.153971 },
       { lat: 50.199242, lng: 19.159188 },
@@ -20025,7 +20027,7 @@ export const busPoints = [
   // Data: 2020-08-03 (13:46 - 14:10) | IN_BUS | 6614 m
   {
     id: "trip-2020-08-03-6574-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.197901, lng: 19.149485 },
       { lat: 50.201606, lng: 19.173833 },
@@ -20039,7 +20041,7 @@ export const busPoints = [
   // Data: 2020-08-03 (14:55 - 15:09) | IN_BUS | 4093 m
   {
     id: "trip-2020-08-03-6575-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248671, lng: 19.118886 },
       { lat: 50.240824, lng: 19.138215 },
@@ -20051,7 +20053,7 @@ export const busPoints = [
   // Data: 2020-08-04 (07:30 - 07:45) | IN_BUS | 3322 m
   {
     id: "trip-2020-08-04-6582-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222459, lng: 19.16038 },
       { lat: 50.222045, lng: 19.157512 },
@@ -20063,7 +20065,7 @@ export const busPoints = [
   // Data: 2020-08-04 (13:52 - 14:05) | IN_BUS | 3385 m
   {
     id: "trip-2020-08-04-6583-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.198578, lng: 19.148249 },
       { lat: 50.201606, lng: 19.173833 },
@@ -20075,7 +20077,7 @@ export const busPoints = [
   // Data: 2020-08-06 (15:32 - 16:00) | IN_BUS | 6668 m
   {
     id: "trip-2020-08-06-6591-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.186952, lng: 19.145098 },
       { lat: 50.1836, lng: 19.144818 },
@@ -20089,7 +20091,7 @@ export const busPoints = [
   // Data: 2020-08-07 (21:10 - 21:48) | IN_BUS | 11183 m
   {
     id: "trip-2020-08-07-6611-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222352, lng: 19.15814 },
       { lat: 50.222474, lng: 19.155008 },
@@ -20115,7 +20117,7 @@ export const busPoints = [
   // Data: 2020-08-08 (16:44 - 17:04) | IN_BUS | 6696 m
   {
     id: "trip-2020-08-08-6614-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279809, lng: 19.174888 },
       { lat: 50.270578, lng: 19.186611 },
@@ -20131,7 +20133,7 @@ export const busPoints = [
   // Data: 2020-08-08 (17:22 - 17:42) | IN_BUS | 3960 m
   {
     id: "trip-2020-08-08-6615-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243291, lng: 19.136953 },
       { lat: 50.229315, lng: 19.145014 },
@@ -20144,7 +20146,7 @@ export const busPoints = [
   // Data: 2020-08-20 (15:45 - 16:26) | IN_BUS | 10699 m
   {
     id: "trip-2020-08-20-6693-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223614, lng: 19.152666 },
       { lat: 50.230215, lng: 19.144461 },
@@ -20164,7 +20166,7 @@ export const busPoints = [
   // Data: 2020-08-21 (17:37 - 18:15) | IN_BUS | 11293 m
   {
     id: "trip-2020-08-21-6701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222339, lng: 19.158847 },
       { lat: 50.222152, lng: 19.157091 },
@@ -20184,7 +20186,7 @@ export const busPoints = [
   // Data: 2020-08-21 (23:05 - 23:15) | IN_TRAM | 1619 m
   {
     id: "trip-2020-08-21-6704-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255406, lng: 19.035764 },
       { lat: 50.256978, lng: 19.035711 },
@@ -20195,7 +20197,7 @@ export const busPoints = [
   // Data: 2020-08-21 -> 2020-08-22 (23:21 - 00:03) | IN_BUS | 10903 m
   {
     id: "trip-2020-08-21-6705-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259697, lng: 19.055228 },
       { lat: 50.259496, lng: 19.06213 },
@@ -20214,7 +20216,7 @@ export const busPoints = [
   // Data: 2020-08-24 (20:38 - 20:55) | IN_BUS | 6564 m
   {
     id: "trip-2020-08-24-6728-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.226309, lng: 19.231567 },
       { lat: 50.224096, lng: 19.22777 },
@@ -20226,7 +20228,7 @@ export const busPoints = [
   // Data: 2020-08-25 (22:13 - 22:29) | IN_BUS | 5858 m
   {
     id: "trip-2020-08-25-6738-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216676, lng: 19.157191 },
       { lat: 50.209129, lng: 19.157163 },
@@ -20240,7 +20242,7 @@ export const busPoints = [
   // Data: 2020-08-26 (10:02 - 10:48) | IN_BUS | 10522 m
   {
     id: "trip-2020-08-26-6741-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222436, lng: 19.160527 },
       { lat: 50.221983, lng: 19.156276 },
@@ -20261,7 +20263,7 @@ export const busPoints = [
   // Data: 2020-08-26 (11:31 - 11:38) | IN_BUS | 1199 m
   {
     id: "trip-2020-08-26-6743-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263678, lng: 19.017848 },
       { lat: 50.263513, lng: 19.016132 },
@@ -20274,7 +20276,7 @@ export const busPoints = [
   // Data: 2020-08-26 (11:47 - 12:19) | IN_BUS | 11134 m
   {
     id: "trip-2020-08-26-6744-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262983, lng: 19.02917 },
       { lat: 50.261462, lng: 19.052886 },
@@ -20291,7 +20293,7 @@ export const busPoints = [
   // Data: 2020-08-26 (13:41 - 14:35) | IN_BUS | 7551 m
   {
     id: "trip-2020-08-26-6745-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222805, lng: 19.159458 },
       { lat: 50.224038, lng: 19.151758 },
@@ -20313,7 +20315,7 @@ export const busPoints = [
   // Data: 2020-08-26 (14:40 - 15:04) | IN_BUS | 6497 m
   {
     id: "trip-2020-08-26-6746-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222792, lng: 19.153384 },
       { lat: 50.218285, lng: 19.156726 },
@@ -20329,7 +20331,7 @@ export const busPoints = [
   // Data: 2020-08-26 (21:21 - 21:40) | IN_BUS | 5063 m
   {
     id: "trip-2020-08-26-6747-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.187131, lng: 19.143708 },
       { lat: 50.183894, lng: 19.142823 },
@@ -20343,7 +20345,7 @@ export const busPoints = [
   // Data: 2020-08-28 (10:03 - 10:40) | IN_BUS | 11269 m
   {
     id: "trip-2020-08-28-6760-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.688061, lng: 19.201598 },
       { lat: 49.687033, lng: 19.207175 },
@@ -20362,7 +20364,7 @@ export const busPoints = [
   // Data: 2020-08-29 (16:56 - 17:09) | IN_TRAM | 3828 m
   {
     id: "trip-2020-08-29-6775-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258135, lng: 19.017949 },
       { lat: 50.257838, lng: 19.038023 },
@@ -20373,7 +20375,7 @@ export const busPoints = [
   // Data: 2020-08-29 (17:09 - 17:38) | IN_BUS | 8502 m
   {
     id: "trip-2020-08-29-6776-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260702, lng: 19.068659 },
       { lat: 50.258831, lng: 19.071277 },
@@ -20388,7 +20390,7 @@ export const busPoints = [
   // Data: 2020-09-01 (09:39 - 09:58) | IN_BUS | 4609 m
   {
     id: "trip-2020-09-01-6789-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222376, lng: 19.159619 },
       { lat: 50.222593, lng: 19.154987 },
@@ -20403,7 +20405,7 @@ export const busPoints = [
   // Data: 2020-09-01 (10:28 - 10:50) | IN_BUS | 7103 m
   {
     id: "trip-2020-09-01-6790-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248574, lng: 19.119489 },
       { lat: 50.249237, lng: 19.109998 },
@@ -20420,7 +20422,7 @@ export const busPoints = [
   // Data: 2020-09-02 (06:20 - 07:05) | IN_BUS | 11584 m
   {
     id: "trip-2020-09-02-6799-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223428, lng: 19.153156 },
       { lat: 50.228662, lng: 19.14447 },
@@ -20440,7 +20442,7 @@ export const busPoints = [
   // Data: 2020-09-02 (14:40 - 15:15) | IN_BUS | 11974 m
   {
     id: "trip-2020-09-02-6801-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262118, lng: 19.01855 },
       { lat: 50.263603, lng: 19.027187 },
@@ -20457,7 +20459,7 @@ export const busPoints = [
   // Data: 2020-09-02 (16:17 - 16:56) | IN_BUS | 10564 m
   {
     id: "trip-2020-09-02-6803-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291004, lng: 19.160995 },
       { lat: 50.280561, lng: 19.13349 },
@@ -20477,7 +20479,7 @@ export const busPoints = [
   // Data: 2020-09-03 (08:42 - 09:37) | IN_BUS | 11954 m
   {
     id: "trip-2020-09-03-6806-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222462, lng: 19.160498 },
       { lat: 50.223105, lng: 19.153542 },
@@ -20499,7 +20501,7 @@ export const busPoints = [
   // Data: 2020-09-04 (06:23 - 07:13) | IN_BUS | 12446 m
   {
     id: "trip-2020-09-04-6813-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222441, lng: 19.160541 },
       { lat: 50.223853, lng: 19.153071 },
@@ -20523,7 +20525,7 @@ export const busPoints = [
   // Data: 2020-09-04 (12:39 - 13:13) | IN_BUS | 11453 m
   {
     id: "trip-2020-09-04-6815-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26214, lng: 19.022959 },
       { lat: 50.26274, lng: 19.026828 },
@@ -20540,7 +20542,7 @@ export const busPoints = [
   // Data: 2020-09-07 (09:33 - 10:22) | IN_BUS | 11946 m
   {
     id: "trip-2020-09-07-6826-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222437, lng: 19.160368 },
       { lat: 50.222136, lng: 19.156709 },
@@ -20560,7 +20562,7 @@ export const busPoints = [
   // Data: 2020-09-07 (16:01 - 16:37) | IN_BUS | 10631 m
   {
     id: "trip-2020-09-07-6828-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263635, lng: 19.027478 },
       { lat: 50.261378, lng: 19.034912 },
@@ -20580,7 +20582,7 @@ export const busPoints = [
   // Data: 2020-09-08 (07:23 - 07:59) | IN_BUS | 11120 m
   {
     id: "trip-2020-09-08-6833-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223587, lng: 19.152924 },
       { lat: 50.22867, lng: 19.145573 },
@@ -20601,7 +20603,7 @@ export const busPoints = [
   // Data: 2020-09-09 (14:24 - 15:05) | IN_BUS | 11360 m
   {
     id: "trip-2020-09-09-6845-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262149, lng: 19.02321 },
       { lat: 50.263297, lng: 19.028142 },
@@ -20620,7 +20622,7 @@ export const busPoints = [
   // Data: 2020-09-10 (09:12 - 10:27) | IN_BUS | 11771 m
   {
     id: "trip-2020-09-10-6849-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223611, lng: 19.152886 },
       { lat: 50.229696, lng: 19.144415 },
@@ -20643,7 +20645,7 @@ export const busPoints = [
   // Data: 2020-09-10 (13:22 - 14:08) | IN_BUS | 11727 m
   {
     id: "trip-2020-09-10-6851-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262141, lng: 19.022017 },
       { lat: 50.263278, lng: 19.028287 },
@@ -20667,7 +20669,7 @@ export const busPoints = [
   // Data: 2020-09-11 (13:25 - 14:02) | IN_BUS | 11058 m
   {
     id: "trip-2020-09-11-6859-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262441, lng: 19.022447 },
       { lat: 50.259701, lng: 19.058715 },
@@ -20686,7 +20688,7 @@ export const busPoints = [
   // Data: 2020-09-14 (09:43 - 10:24) | IN_BUS | 11851 m
   {
     id: "trip-2020-09-14-6882-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223875, lng: 19.152544 },
       { lat: 50.229703, lng: 19.144471 },
@@ -20705,7 +20707,7 @@ export const busPoints = [
   // Data: 2020-09-14 (16:00 - 16:39) | IN_BUS | 11248 m
   {
     id: "trip-2020-09-14-6884-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263576, lng: 19.021668 },
       { lat: 50.261475, lng: 19.026185 },
@@ -20726,7 +20728,7 @@ export const busPoints = [
   // Data: 2020-09-15 (07:31 - 08:15) | IN_BUS | 11687 m
   {
     id: "trip-2020-09-15-6891-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222414, lng: 19.160508 },
       { lat: 50.222062, lng: 19.157096 },
@@ -20749,7 +20751,7 @@ export const busPoints = [
   // Data: 2020-09-15 (12:55 - 13:31) | IN_BUS | 11422 m
   {
     id: "trip-2020-09-15-6893-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262054, lng: 19.023075 },
       { lat: 50.260454, lng: 19.053636 },
@@ -20766,7 +20768,7 @@ export const busPoints = [
   // Data: 2020-09-15 (18:17 - 18:39) | IN_BUS | 7271 m
   {
     id: "trip-2020-09-15-6897-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223549, lng: 19.152889 },
       { lat: 50.229102, lng: 19.145137 },
@@ -20783,7 +20785,7 @@ export const busPoints = [
   // Data: 2020-09-15 (19:24 - 19:45) | IN_BUS | 4760 m
   {
     id: "trip-2020-09-15-6900-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.277715, lng: 19.127405 },
       { lat: 50.27089, lng: 19.121292 },
@@ -20797,7 +20799,7 @@ export const busPoints = [
   // Data: 2020-09-15 (19:53 - 20:06) | IN_BUS | 3029 m
   {
     id: "trip-2020-09-15-6901-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242662, lng: 19.134532 },
       { lat: 50.238484, lng: 19.140499 },
@@ -20808,7 +20810,7 @@ export const busPoints = [
   // Data: 2020-09-16 (07:03 - 07:09) | IN_BUS | 471 m
   {
     id: "trip-2020-09-16-6903-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262068, lng: 19.018937 },
       { lat: 50.264112, lng: 19.017954 },
@@ -20818,7 +20820,7 @@ export const busPoints = [
   // Data: 2020-09-16 (14:25 - 15:03) | IN_BUS | 11696 m
   {
     id: "trip-2020-09-16-6905-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262062, lng: 19.023174 },
       { lat: 50.259278, lng: 19.055935 },
@@ -20833,7 +20835,7 @@ export const busPoints = [
   // Data: 2020-09-17 (09:05 - 09:47) | IN_BUS | 11756 m
   {
     id: "trip-2020-09-17-6907-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222426, lng: 19.160504 },
       { lat: 50.223227, lng: 19.154813 },
@@ -20855,7 +20857,7 @@ export const busPoints = [
   // Data: 2020-09-17 (13:39 - 14:19) | IN_BUS | 11619 m
   {
     id: "trip-2020-09-17-6910-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262026, lng: 19.023 },
       { lat: 50.264392, lng: 19.024737 },
@@ -20874,7 +20876,7 @@ export const busPoints = [
   // Data: 2020-09-17 (19:43 - 19:51) | IN_BUS | 1158 m
   {
     id: "trip-2020-09-17-6912-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222268, lng: 19.15387 },
       { lat: 50.217364, lng: 19.156929 },
@@ -20886,7 +20888,7 @@ export const busPoints = [
   // Data: 2020-09-18 (06:41 - 07:10) | IN_BUS | 10972 m
   {
     id: "trip-2020-09-18-6915-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223687, lng: 19.152764 },
       { lat: 50.229188, lng: 19.143342 },
@@ -20906,7 +20908,7 @@ export const busPoints = [
   // Data: 2020-09-18 (13:24 - 14:02) | IN_BUS | 11411 m
   {
     id: "trip-2020-09-18-6918-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263025, lng: 19.022178 },
       { lat: 50.263867, lng: 19.025866 },
@@ -20928,7 +20930,7 @@ export const busPoints = [
   // Data: 2020-09-19 (20:19 - 20:41) | IN_BUS | 3232 m
   {
     id: "trip-2020-09-19-6923-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.210844, lng: 19.120213 },
       { lat: 50.2109, lng: 19.124718 },
@@ -20945,7 +20947,7 @@ export const busPoints = [
   // Data: 2020-09-21 (09:42 - 10:10) | IN_BUS | 10914 m
   {
     id: "trip-2020-09-21-6933-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223495, lng: 19.152944 },
       { lat: 50.229667, lng: 19.144287 },
@@ -20962,7 +20964,7 @@ export const busPoints = [
   // Data: 2020-09-21 (15:57 - 16:32) | IN_BUS | 11226 m
   {
     id: "trip-2020-09-21-6936-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261975, lng: 19.022844 },
       { lat: 50.26132, lng: 19.03714 },
@@ -20978,7 +20980,7 @@ export const busPoints = [
   // Data: 2020-09-22 (07:25 - 08:18) | IN_BUS | 11595 m
   {
     id: "trip-2020-09-22-6943-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222509, lng: 19.160329 },
       { lat: 50.222123, lng: 19.156942 },
@@ -20996,7 +20998,7 @@ export const busPoints = [
   // Data: 2020-09-22 (13:50 - 14:35) | IN_BUS | 12493 m
   {
     id: "trip-2020-09-22-6944-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264653, lng: 19.015464 },
       { lat: 50.263251, lng: 19.041118 },
@@ -21020,7 +21022,7 @@ export const busPoints = [
   // Data: 2020-09-23 (09:01 - 09:47) | IN_BUS | 12467 m
   {
     id: "trip-2020-09-23-6947-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222499, lng: 19.16035 },
       { lat: 50.222086, lng: 19.157067 },
@@ -21044,7 +21046,7 @@ export const busPoints = [
   // Data: 2020-09-23 (14:24 - 15:02) | IN_BUS | 11216 m
   {
     id: "trip-2020-09-23-6949-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259236, lng: 19.023456 },
       { lat: 50.258557, lng: 19.027633 },
@@ -21065,7 +21067,7 @@ export const busPoints = [
   // Data: 2020-09-24 (08:50 - 09:22) | IN_BUS | 11324 m
   {
     id: "trip-2020-09-24-6956-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223585, lng: 19.152923 },
       { lat: 50.223599, lng: 19.152893 },
@@ -21087,7 +21089,7 @@ export const busPoints = [
   // Data: 2020-09-24 (13:21 - 13:59) | IN_BUS | 11770 m
   {
     id: "trip-2020-09-24-6959-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26316, lng: 19.021515 },
       { lat: 50.261614, lng: 19.053717 },
@@ -21105,7 +21107,7 @@ export const busPoints = [
   // Data: 2020-09-25 (13:25 - 13:59) | IN_BUS | 11580 m
   {
     id: "trip-2020-09-25-6967-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261857, lng: 19.022959 },
       { lat: 50.263562, lng: 19.027368 },
@@ -21123,7 +21125,7 @@ export const busPoints = [
   // Data: 2020-09-25 (18:44 - 19:16) | IN_BUS | 11208 m
   {
     id: "trip-2020-09-25-6969-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22325, lng: 19.153169 },
       { lat: 50.229556, lng: 19.145101 },
@@ -21143,7 +21145,7 @@ export const busPoints = [
   // Data: 2020-09-25 (23:13 - 23:42) | IN_BUS | 10928 m
   {
     id: "trip-2020-09-25-6974-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255304, lng: 19.035855 },
       { lat: 50.259364, lng: 19.0549 },
@@ -21158,7 +21160,7 @@ export const busPoints = [
   // Data: 2020-09-28 (10:45 - 11:13) | IN_TRAM | 11109 m
   {
     id: "trip-2020-09-28-6990-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.222478, lng: 19.160465 },
       { lat: 50.223742, lng: 19.149577 },
@@ -21172,7 +21174,7 @@ export const busPoints = [
   // Data: 2020-09-28 (16:01 - 16:43) | IN_BUS | 11314 m
   {
     id: "trip-2020-09-28-6993-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263867, lng: 19.025866 },
       { lat: 50.261137, lng: 19.033839 },
@@ -21190,7 +21192,7 @@ export const busPoints = [
   // Data: 2020-09-29 (07:31 - 08:04) | IN_BUS | 10884 m
   {
     id: "trip-2020-09-29-6999-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225092, lng: 19.150558 },
       { lat: 50.261162, lng: 19.07023 },
@@ -21206,7 +21208,7 @@ export const busPoints = [
   // Data: 2020-09-29 (14:09 - 14:48) | IN_BUS | 11568 m
   {
     id: "trip-2020-09-29-7002-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262583, lng: 19.022199 },
       { lat: 50.261882, lng: 19.035415 },
@@ -21224,7 +21226,7 @@ export const busPoints = [
   // Data: 2020-09-30 (06:31 - 07:45) | IN_BUS | 12145 m
   {
     id: "trip-2020-09-30-7006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222499, lng: 19.160457 },
       { lat: 50.2219, lng: 19.156689 },
@@ -21248,7 +21250,7 @@ export const busPoints = [
   // Data: 2020-09-30 (14:25 - 15:00) | IN_BUS | 11487 m
   {
     id: "trip-2020-09-30-7008-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262752, lng: 19.022588 },
       { lat: 50.263285, lng: 19.028234 },
@@ -21266,7 +21268,7 @@ export const busPoints = [
   // Data: 2020-10-01 (09:00 - 09:43) | IN_BUS | 11893 m
   {
     id: "trip-2020-10-01-7014-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223521, lng: 19.15291 },
       { lat: 50.229155, lng: 19.145123 },
@@ -21287,7 +21289,7 @@ export const busPoints = [
   // Data: 2020-10-01 (13:25 - 13:59) | IN_BUS | 11480 m
   {
     id: "trip-2020-10-01-7016-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263002, lng: 19.021625 },
       { lat: 50.261726, lng: 19.048334 },
@@ -21303,7 +21305,7 @@ export const busPoints = [
   // Data: 2020-10-02 (08:51 - 09:30) | IN_BUS | 11875 m
   {
     id: "trip-2020-10-02-7018-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223536, lng: 19.152895 },
       { lat: 50.228789, lng: 19.145587 },
@@ -21321,7 +21323,7 @@ export const busPoints = [
   // Data: 2020-10-02 (12:30 - 13:01) | IN_BUS | 10744 m
   {
     id: "trip-2020-10-02-7020-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262092, lng: 19.023066 },
       { lat: 50.26321, lng: 19.028298 },
@@ -21337,7 +21339,7 @@ export const busPoints = [
   // Data: 2020-10-05 (09:42 - 10:13) | IN_BUS | 11116 m
   {
     id: "trip-2020-10-05-7033-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22352, lng: 19.152949 },
       { lat: 50.229132, lng: 19.145139 },
@@ -21355,7 +21357,7 @@ export const busPoints = [
   // Data: 2020-10-05 (14:25 - 15:03) | IN_BUS | 11745 m
   {
     id: "trip-2020-10-05-7036-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262088, lng: 19.02307 },
       { lat: 50.263317, lng: 19.028152 },
@@ -21377,7 +21379,7 @@ export const busPoints = [
   // Data: 2020-10-06 (07:47 - 08:24) | IN_BUS | 23097 m
   {
     id: "trip-2020-10-06-7041-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223471, lng: 19.15301 },
       { lat: 50.229264, lng: 19.142896 },
@@ -21396,7 +21398,7 @@ export const busPoints = [
   // Data: 2020-10-06 (14:58 - 15:30) | IN_BUS | 11109 m
   {
     id: "trip-2020-10-06-7043-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26211, lng: 19.022845 },
       { lat: 50.261465, lng: 19.04415 },
@@ -21417,7 +21419,7 @@ export const busPoints = [
   // Data: 2020-10-07 (06:35 - 07:02) | IN_BUS | 11335 m
   {
     id: "trip-2020-10-07-7048-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223264, lng: 19.159542 },
       { lat: 50.229924, lng: 19.14686 },
@@ -21433,7 +21435,7 @@ export const busPoints = [
   // Data: 2020-10-07 (14:10 - 14:50) | IN_BUS | 11904 m
   {
     id: "trip-2020-10-07-7051-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262365, lng: 19.021753 },
       { lat: 50.260926, lng: 19.053156 },
@@ -21452,7 +21454,7 @@ export const busPoints = [
   // Data: 2020-10-08 (08:59 - 09:21) | IN_BUS | 10264 m
   {
     id: "trip-2020-10-08-7056-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223918, lng: 19.151757 },
       { lat: 50.246277, lng: 19.125407 },
@@ -21469,7 +21471,7 @@ export const busPoints = [
   // Data: 2020-10-08 (13:25 - 14:02) | IN_BUS | 11269 m
   {
     id: "trip-2020-10-08-7059-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262032, lng: 19.023064 },
       { lat: 50.261503, lng: 19.047678 },
@@ -21488,7 +21490,7 @@ export const busPoints = [
   // Data: 2020-10-12 (08:44 - 09:18) | IN_BUS | 11492 m
   {
     id: "trip-2020-10-12-7080-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222344, lng: 19.160058 },
       { lat: 50.222116, lng: 19.156846 },
@@ -21509,7 +21511,7 @@ export const busPoints = [
   // Data: 2020-10-12 (14:25 - 15:00) | IN_BUS | 11572 m
   {
     id: "trip-2020-10-12-7083-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263137, lng: 19.021462 },
       { lat: 50.262091, lng: 19.052087 },
@@ -21529,7 +21531,7 @@ export const busPoints = [
   // Data: 2020-10-13 (10:03 - 10:40) | IN_BUS | 11877 m
   {
     id: "trip-2020-10-13-7088-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222495, lng: 19.160462 },
       { lat: 50.222144, lng: 19.156348 },
@@ -21548,7 +21550,7 @@ export const busPoints = [
   // Data: 2020-10-13 (15:09 - 15:54) | IN_BUS | 15893 m
   {
     id: "trip-2020-10-13-7091-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262516, lng: 19.022163 },
       { lat: 50.265496, lng: 19.024168 },
@@ -21570,7 +21572,7 @@ export const busPoints = [
   // Data: 2020-10-15 (08:42 - 09:17) | IN_BUS | 11397 m
   {
     id: "trip-2020-10-15-7094-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222458, lng: 19.160167 },
       { lat: 50.22197, lng: 19.157315 },
@@ -21587,7 +21589,7 @@ export const busPoints = [
   // Data: 2020-10-15 (13:24 - 14:03) | IN_BUS | 11471 m
   {
     id: "trip-2020-10-15-7097-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262194, lng: 19.023007 },
       { lat: 50.26594, lng: 19.023566 },
@@ -21608,7 +21610,7 @@ export const busPoints = [
   // Data: 2020-10-16 (06:43 - 07:20) | IN_BUS | 11945 m
   {
     id: "trip-2020-10-16-7103-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2237, lng: 19.151686 },
       { lat: 50.233054, lng: 19.142402 },
@@ -21629,7 +21631,7 @@ export const busPoints = [
   // Data: 2020-10-19 (08:42 - 09:21) | IN_BUS | 11768 m
   {
     id: "trip-2020-10-19-7113-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222393, lng: 19.160115 },
       { lat: 50.222064, lng: 19.157247 },
@@ -21650,7 +21652,7 @@ export const busPoints = [
   // Data: 2020-10-19 (14:25 - 14:54) | IN_BUS | 11039 m
   {
     id: "trip-2020-10-19-7116-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262033, lng: 19.023063 },
       { lat: 50.262509, lng: 19.031904 },
@@ -21671,7 +21673,7 @@ export const busPoints = [
   // Data: 2020-10-20 (07:44 - 08:25) | IN_BUS | 12129 m
   {
     id: "trip-2020-10-20-7120-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222497, lng: 19.1605 },
       { lat: 50.222096, lng: 19.157096 },
@@ -21690,7 +21692,7 @@ export const busPoints = [
   // Data: 2020-10-20 (15:00 - 15:36) | IN_BUS | 11390 m
   {
     id: "trip-2020-10-20-7123-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262062, lng: 19.023072 },
       { lat: 50.258688, lng: 19.036712 },
@@ -21707,7 +21709,7 @@ export const busPoints = [
   // Data: 2020-10-28 (15:19 - 15:39) | IN_BUS | 4809 m
   {
     id: "trip-2020-10-28-7165-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223422, lng: 19.153277 },
       { lat: 50.224983, lng: 19.150369 },
@@ -21720,7 +21722,7 @@ export const busPoints = [
   // Data: 2020-11-04 (14:23 - 14:54) | IN_BUS | 11064 m
   {
     id: "trip-2020-11-04-7184-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223685, lng: 19.152945 },
       { lat: 50.229556, lng: 19.145101 },
@@ -21737,7 +21739,7 @@ export const busPoints = [
   // Data: 2020-11-04 (18:55 - 19:09) | IN_TRAM | 2057 m
   {
     id: "trip-2020-11-04-7189-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25564, lng: 19.035821 },
       { lat: 50.2577, lng: 19.036763 },
@@ -21749,7 +21751,7 @@ export const busPoints = [
   // Data: 2020-11-04 (19:25 - 19:45) | IN_BUS | 8180 m
   {
     id: "trip-2020-11-04-7190-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259546, lng: 19.062222 },
       { lat: 50.252305, lng: 19.084066 },
@@ -21762,7 +21764,7 @@ export const busPoints = [
   // Data: 2020-12-01 (18:43 - 18:59) | IN_BUS | 3557 m
   {
     id: "trip-2020-12-01-7274-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22349, lng: 19.152991 },
       { lat: 50.229799, lng: 19.144543 },
@@ -21775,7 +21777,7 @@ export const busPoints = [
   // Data: 2020-12-01 (19:19 - 19:29) | IN_BUS | 3954 m
   {
     id: "trip-2020-12-01-7276-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.246606, lng: 19.128881 },
       { lat: 50.240585, lng: 19.138454 },
@@ -21787,7 +21789,7 @@ export const busPoints = [
   // Data: 2020-12-10 (15:06 - 15:17) | IN_BUS | 3180 m
   {
     id: "trip-2020-12-10-7301-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223519, lng: 19.153014 },
       { lat: 50.229302, lng: 19.144968 },
@@ -21800,7 +21802,7 @@ export const busPoints = [
   // Data: 2020-12-10 (15:58 - 16:10) | IN_BUS | 2896 m
   {
     id: "trip-2020-12-10-7303-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242077, lng: 19.135588 },
       { lat: 50.237667, lng: 19.1409 },
@@ -21812,7 +21814,7 @@ export const busPoints = [
   // Data: 2020-12-11 (12:51 - 13:08) | IN_BUS | 3652 m
   {
     id: "trip-2020-12-11-7306-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222189, lng: 19.159498 },
       { lat: 50.222133, lng: 19.156223 },
@@ -21826,7 +21828,7 @@ export const busPoints = [
   // Data: 2020-12-11 (13:28 - 13:44) | IN_BUS | 3704 m
   {
     id: "trip-2020-12-11-7309-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.246688, lng: 19.129408 },
       { lat: 50.229305, lng: 19.144973 },
@@ -21837,7 +21839,7 @@ export const busPoints = [
   // Data: 2021-01-30 (13:45 - 14:26) | IN_BUS | 11130 m
   {
     id: "trip-2021-01-30-7482-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223473, lng: 19.152985 },
       { lat: 50.229749, lng: 19.144524 },
@@ -21858,7 +21860,7 @@ export const busPoints = [
   // Data: 2021-01-30 (15:40 - 15:53) | IN_TRAM | 2173 m
   {
     id: "trip-2021-01-30-7483-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256098, lng: 19.035797 },
       { lat: 50.259388, lng: 19.055022 },
@@ -21868,7 +21870,7 @@ export const busPoints = [
   // Data: 2021-01-30 (16:13 - 16:38) | IN_BUS | 8614 m
   {
     id: "trip-2021-01-30-7484-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259757, lng: 19.064236 },
       { lat: 50.261572, lng: 19.080701 },
@@ -21883,7 +21885,7 @@ export const busPoints = [
   // Data: 2021-02-10 (13:56 - 14:28) | IN_BUS | 11033 m
   {
     id: "trip-2021-02-10-7526-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223589, lng: 19.153045 },
       { lat: 50.222731, lng: 19.153777 },
@@ -21902,7 +21904,7 @@ export const busPoints = [
   // Data: 2021-02-10 (17:51 - 18:33) | IN_BUS | 11603 m
   {
     id: "trip-2021-02-10-7529-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262494, lng: 19.02232 },
       { lat: 50.262983, lng: 19.022524 },
@@ -21930,7 +21932,7 @@ export const busPoints = [
   // Data: 2021-04-01 (00:09 - 00:21) | IN_BUS | 6827 m
   {
     id: "trip-2021-04-01-7730-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.158002, lng: 19.177367 },
       { lat: 50.187585, lng: 19.161257 },
@@ -21941,7 +21943,7 @@ export const busPoints = [
   // Data: 2021-04-02 (14:56 - 15:07) | IN_BUS | 2483 m
   {
     id: "trip-2021-04-02-7735-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222242, lng: 19.160188 },
       { lat: 50.222131, lng: 19.158361 },
@@ -21953,7 +21955,7 @@ export const busPoints = [
   // Data: 2021-04-10 (17:12 - 17:19) | IN_BUS | 2939 m
   {
     id: "trip-2021-04-10-7771-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.206201, lng: 19.15827 },
       { lat: 50.195132, lng: 19.161351 },
@@ -21963,7 +21965,7 @@ export const busPoints = [
   // Data: 2021-04-29 (17:38 - 17:50) | IN_BUS | 3674 m
   {
     id: "trip-2021-04-29-7839-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216511, lng: 19.157523 },
       { lat: 50.229455, lng: 19.144689 },
@@ -21975,7 +21977,7 @@ export const busPoints = [
   // Data: 2021-05-01 (02:53 - 03:05) | IN_BUS | 4755 m
   {
     id: "trip-2021-05-01-7846-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183921, lng: 19.143185 },
       { lat: 50.183871, lng: 19.160406 },
@@ -21989,7 +21991,7 @@ export const busPoints = [
   // Data: 2021-05-02 (12:08 - 12:34) | IN_BUS | 9904 m
   {
     id: "trip-2021-05-02-7853-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225647, lng: 19.150897 },
       { lat: 50.225655, lng: 19.150344 },
@@ -22008,7 +22010,7 @@ export const busPoints = [
   // Data: 2021-05-02 (13:05 - 13:13) | IN_TRAM | 1591 m
   {
     id: "trip-2021-05-02-7854-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2562, lng: 19.035706 },
       { lat: 50.259165, lng: 19.051631 },
@@ -22018,7 +22020,7 @@ export const busPoints = [
   // Data: 2021-05-02 (13:29 - 13:56) | IN_BUS | 9039 m
   {
     id: "trip-2021-05-02-7855-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259241, lng: 19.055916 },
       { lat: 50.25824, lng: 19.068863 },
@@ -22037,7 +22039,7 @@ export const busPoints = [
   // Data: 2021-05-06 (07:47 - 08:20) | IN_BUS | 11034 m
   {
     id: "trip-2021-05-06-7873-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225071, lng: 19.150148 },
       { lat: 50.2309, lng: 19.143802 },
@@ -22057,7 +22059,7 @@ export const busPoints = [
   // Data: 2021-05-20 (15:51 - 16:27) | IN_BUS | 10175 m
   {
     id: "trip-2021-05-20-7931-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223548, lng: 19.152889 },
       { lat: 50.224664, lng: 19.150402 },
@@ -22075,7 +22077,7 @@ export const busPoints = [
   // Data: 2021-05-21 (17:32 - 17:40) | IN_BUS | 3622 m
   {
     id: "trip-2021-05-21-7938-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216789, lng: 19.157271 },
       { lat: 50.206015, lng: 19.158246 },
@@ -22088,7 +22090,7 @@ export const busPoints = [
   // Data: 2021-05-21 (17:46 - 17:51) | IN_BUS | 3084 m
   {
     id: "trip-2021-05-21-7939-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18409, lng: 19.161775 },
       { lat: 50.158255, lng: 19.177317 },
@@ -22097,7 +22099,7 @@ export const busPoints = [
   // Data: 2021-05-21 (17:56 - 17:58) | IN_BUS | 288 m
   {
     id: "trip-2021-05-21-7940-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.157431, lng: 19.177059 },
       { lat: 50.155038, lng: 19.17445 },
@@ -22107,7 +22109,7 @@ export const busPoints = [
   // Data: 2021-05-21 (22:54 - 23:08) | IN_BUS | 6823 m
   {
     id: "trip-2021-05-21-7942-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.158019, lng: 19.177371 },
       { lat: 50.177489, lng: 19.170247 },
@@ -22121,7 +22123,7 @@ export const busPoints = [
   // Data: 2021-05-26 (20:24 - 20:56) | IN_BUS | 11707 m
   {
     id: "trip-2021-05-26-7963-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.246077, lng: 19.296603 },
       { lat: 50.251606, lng: 19.273858 },
@@ -22138,7 +22140,7 @@ export const busPoints = [
   // Data: 2021-05-27 (16:09 - 16:50) | IN_BUS | 10689 m
   {
     id: "trip-2021-05-27-7967-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223449, lng: 19.152978 },
       { lat: 50.223612, lng: 19.152744 },
@@ -22157,7 +22159,7 @@ export const busPoints = [
   // Data: 2021-05-27 (17:11 - 17:20) | IN_TRAM | 2074 m
   {
     id: "trip-2021-05-27-7968-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256305, lng: 19.035738 },
       { lat: 50.257735, lng: 19.03774 },
@@ -22167,7 +22169,7 @@ export const busPoints = [
   // Data: 2021-05-27 (17:26 - 17:48) | IN_BUS | 8063 m
   {
     id: "trip-2021-05-27-7969-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259734, lng: 19.064027 },
       { lat: 50.266281, lng: 19.080516 },
@@ -22182,7 +22184,7 @@ export const busPoints = [
   // Data: 2021-05-31 (15:43 - 15:53) | IN_BUS | 3385 m
   {
     id: "trip-2021-05-31-7987-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216437, lng: 19.157415 },
       { lat: 50.220907, lng: 19.154945 },
@@ -22195,7 +22197,7 @@ export const busPoints = [
   // Data: 2021-05-31 (16:38 - 16:49) | IN_BUS | 4924 m
   {
     id: "trip-2021-05-31-7990-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242088, lng: 19.138292 },
       { lat: 50.243891, lng: 19.147224 },
@@ -22209,7 +22211,7 @@ export const busPoints = [
   // Data: 2021-06-03 (16:44 - 16:58) | IN_BUS | 5018 m
   {
     id: "trip-2021-06-03-8004-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21677, lng: 19.157182 },
       { lat: 50.206884, lng: 19.158255 },
@@ -22221,7 +22223,7 @@ export const busPoints = [
   // Data: 2021-06-03 (22:39 - 23:06) | IN_BUS | 6106 m
   {
     id: "trip-2021-06-03-8005-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.175413, lng: 19.138356 },
       { lat: 50.177564, lng: 19.141575 },
@@ -22238,7 +22240,7 @@ export const busPoints = [
   // Data: 2021-06-10 (08:23 - 08:58) | IN_BUS | 8677 m
   {
     id: "trip-2021-06-10-8047-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261952, lng: 19.022831 },
       { lat: 50.265212, lng: 19.026696 },
@@ -22259,7 +22261,7 @@ export const busPoints = [
   // Data: 2021-06-11 (18:51 - 19:36) | IN_BUS | 12194 m
   {
     id: "trip-2021-06-11-8056-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216887, lng: 19.157043 },
       { lat: 50.223549, lng: 19.152861 },
@@ -22279,7 +22281,7 @@ export const busPoints = [
   // Data: 2021-06-11 (23:14 - 23:43) | IN_BUS | 11647 m
   {
     id: "trip-2021-06-11-8058-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262951, lng: 19.022113 },
       { lat: 50.263062, lng: 19.05227 },
@@ -22296,7 +22298,7 @@ export const busPoints = [
   // Data: 2021-06-14 (18:37 - 19:08) | IN_BUS | 8060 m
   {
     id: "trip-2021-06-14-8067-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21656, lng: 19.157551 },
       { lat: 50.216565, lng: 19.157547 },
@@ -22318,7 +22320,7 @@ export const busPoints = [
   // Data: 2021-06-14 (19:15 - 19:32) | IN_BUS | 4222 m
   {
     id: "trip-2021-06-14-8068-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.277962, lng: 19.127025 },
       { lat: 50.277963, lng: 19.127025 },
@@ -22332,7 +22334,7 @@ export const busPoints = [
   // Data: 2021-06-18 (17:41 - 18:04) | IN_BUS | 6376 m
   {
     id: "trip-2021-06-18-8086-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242077, lng: 19.138285 },
       { lat: 50.240669, lng: 19.151981 },
@@ -22348,7 +22350,7 @@ export const busPoints = [
   // Data: 2021-06-19 (04:58 - 05:51) | IN_BUS | 9947 m
   {
     id: "trip-2021-06-19-8088-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261528, lng: 19.201324 },
       { lat: 50.258155, lng: 19.196442 },
@@ -22375,7 +22377,7 @@ export const busPoints = [
   // Data: 2021-06-19 (17:26 - 18:12) | IN_BUS | 8717 m
   {
     id: "trip-2021-06-19-8091-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216471, lng: 19.157442 },
       { lat: 50.218554, lng: 19.156873 },
@@ -22396,7 +22398,7 @@ export const busPoints = [
   // Data: 2021-06-20 (04:58 - 05:33) | IN_BUS | 4930 m
   {
     id: "trip-2021-06-20-8092-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26154, lng: 19.2011 },
       { lat: 50.2434, lng: 19.159881 },
@@ -22416,7 +22418,7 @@ export const busPoints = [
   // Data: 2021-06-20 (05:40 - 05:54) | IN_BUS | 2922 m
   {
     id: "trip-2021-06-20-8093-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242109, lng: 19.138051 },
       { lat: 50.2434, lng: 19.159881 },
@@ -22428,7 +22430,7 @@ export const busPoints = [
   // Data: 2021-06-20 (17:16 - 17:30) | IN_BUS | 2796 m
   {
     id: "trip-2021-06-20-8094-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222188, lng: 19.159102 },
       { lat: 50.222058, lng: 19.157625 },
@@ -22439,7 +22441,7 @@ export const busPoints = [
   // Data: 2021-06-20 (17:46 - 18:21) | IN_BUS | 5753 m
   {
     id: "trip-2021-06-20-8095-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242087, lng: 19.138218 },
       { lat: 50.241457, lng: 19.148937 },
@@ -22460,7 +22462,7 @@ export const busPoints = [
   // Data: 2021-06-21 (04:58 - 05:48) | IN_BUS | 11231 m
   {
     id: "trip-2021-06-21-8096-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261494, lng: 19.2012 },
       { lat: 50.26238, lng: 19.197461 },
@@ -22478,7 +22480,7 @@ export const busPoints = [
   // Data: 2021-06-21 (17:21 - 17:28) | IN_BUS | 3196 m
   {
     id: "trip-2021-06-21-8099-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216393, lng: 19.157451 },
       { lat: 50.220558, lng: 19.155408 },
@@ -22489,7 +22491,7 @@ export const busPoints = [
   // Data: 2021-06-22 (05:12 - 05:43) | IN_BUS | 6981 m
   {
     id: "trip-2021-06-22-8102-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.254871, lng: 19.190512 },
       { lat: 50.259495, lng: 19.192785 },
@@ -22506,7 +22508,7 @@ export const busPoints = [
   // Data: 2021-06-25 (17:21 - 17:33) | IN_BUS | 3433 m
   {
     id: "trip-2021-06-25-8121-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216431, lng: 19.157358 },
       { lat: 50.2236, lng: 19.152985 },
@@ -22519,7 +22521,7 @@ export const busPoints = [
   // Data: 2021-06-25 (17:47 - 18:21) | IN_BUS | 5383 m
   {
     id: "trip-2021-06-25-8122-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242071, lng: 19.138328 },
       { lat: 50.237654, lng: 19.15832 },
@@ -22538,7 +22540,7 @@ export const busPoints = [
   // Data: 2021-06-26 (17:24 - 17:34) | IN_BUS | 2665 m
   {
     id: "trip-2021-06-26-8125-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22327, lng: 19.153798 },
       { lat: 50.229568, lng: 19.144824 },
@@ -22548,7 +22550,7 @@ export const busPoints = [
   // Data: 2021-06-26 (17:53 - 18:23) | IN_BUS | 5638 m
   {
     id: "trip-2021-06-26-8126-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242058, lng: 19.138416 },
       { lat: 50.232109, lng: 19.163403 },
@@ -22562,7 +22564,7 @@ export const busPoints = [
   // Data: 2021-06-27 (04:56 - 05:24) | IN_BUS | 5476 m
   {
     id: "trip-2021-06-27-8127-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261499, lng: 19.201201 },
       { lat: 50.259865, lng: 19.202097 },
@@ -22579,7 +22581,7 @@ export const busPoints = [
   // Data: 2021-06-28 (17:23 - 17:31) | IN_BUS | 2655 m
   {
     id: "trip-2021-06-28-8133-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223132, lng: 19.15337 },
       { lat: 50.242156, lng: 19.135452 },
@@ -22589,7 +22591,7 @@ export const busPoints = [
   // Data: 2021-06-28 (17:53 - 18:11) | IN_BUS | 6102 m
   {
     id: "trip-2021-06-28-8134-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242035, lng: 19.138464 },
       { lat: 50.238885, lng: 19.154612 },
@@ -22604,7 +22606,7 @@ export const busPoints = [
   // Data: 2021-06-29 (04:55 - 05:43) | IN_BUS | 8168 m
   {
     id: "trip-2021-06-29-8135-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261667, lng: 19.201185 },
       { lat: 50.260924, lng: 19.190292 },
@@ -22624,7 +22626,7 @@ export const busPoints = [
   // Data: 2021-07-02 (17:23 - 17:33) | IN_BUS | 3366 m
   {
     id: "trip-2021-07-02-8155-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216426, lng: 19.157386 },
       { lat: 50.223782, lng: 19.152577 },
@@ -22636,7 +22638,7 @@ export const busPoints = [
   // Data: 2021-07-02 (17:46 - 18:24) | IN_BUS | 5366 m
   {
     id: "trip-2021-07-02-8156-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242061, lng: 19.138281 },
       { lat: 50.242468, lng: 19.141474 },
@@ -22659,7 +22661,7 @@ export const busPoints = [
   // Data: 2021-07-03 (04:57 - 05:40) | IN_BUS | 8484 m
   {
     id: "trip-2021-07-03-8157-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261446, lng: 19.201338 },
       { lat: 50.255337, lng: 19.193969 },
@@ -22681,7 +22683,7 @@ export const busPoints = [
   // Data: 2021-07-03 (17:22 - 17:30) | IN_BUS | 2618 m
   {
     id: "trip-2021-07-03-8159-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223592, lng: 19.152994 },
       { lat: 50.229238, lng: 19.145056 },
@@ -22694,7 +22696,7 @@ export const busPoints = [
   // Data: 2021-07-03 (17:46 - 18:15) | IN_BUS | 5626 m
   {
     id: "trip-2021-07-03-8160-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242071, lng: 19.138416 },
       { lat: 50.239251, lng: 19.154091 },
@@ -22714,7 +22716,7 @@ export const busPoints = [
   // Data: 2021-07-04 (04:56 - 05:28) | IN_BUS | 7194 m
   {
     id: "trip-2021-07-04-8161-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261602, lng: 19.201168 },
       { lat: 50.257813, lng: 19.20261 },
@@ -22729,7 +22731,7 @@ export const busPoints = [
   // Data: 2021-07-04 (05:36 - 05:50) | IN_BUS | 3246 m
   {
     id: "trip-2021-07-04-8162-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242643, lng: 19.134531 },
       { lat: 50.240812, lng: 19.138279 },
@@ -22742,7 +22744,7 @@ export const busPoints = [
   // Data: 2021-07-05 (17:12 - 17:24) | IN_BUS | 2798 m
   {
     id: "trip-2021-07-05-8172-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222247, lng: 19.160117 },
       { lat: 50.225235, lng: 19.149977 },
@@ -22755,7 +22757,7 @@ export const busPoints = [
   // Data: 2021-07-06 (04:57 - 05:26) | IN_BUS | 5184 m
   {
     id: "trip-2021-07-06-8174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261691, lng: 19.201268 },
       { lat: 50.253496, lng: 19.18527 },
@@ -22775,7 +22777,7 @@ export const busPoints = [
   // Data: 2021-07-06 (05:36 - 05:48) | IN_BUS | 3131 m
   {
     id: "trip-2021-07-06-8175-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243509, lng: 19.136941 },
       { lat: 50.241242, lng: 19.136988 },
@@ -22788,7 +22790,7 @@ export const busPoints = [
   // Data: 2021-07-06 (14:06 - 14:20) | IN_BUS | 5498 m
   {
     id: "trip-2021-07-06-8182-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222374, lng: 19.153963 },
       { lat: 50.215247, lng: 19.158487 },
@@ -22801,7 +22803,7 @@ export const busPoints = [
   // Data: 2021-07-06 (18:26 - 18:47) | IN_BUS | 6277 m
   {
     id: "trip-2021-07-06-8185-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183653, lng: 19.144266 },
       { lat: 50.182434, lng: 19.150962 },
@@ -22814,7 +22816,7 @@ export const busPoints = [
   // Data: 2021-07-07 (14:45 - 15:10) | IN_BUS | 6277 m
   {
     id: "trip-2021-07-07-8191-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.220811, lng: 19.155977 },
       { lat: 50.222505, lng: 19.153823 },
@@ -22830,7 +22832,7 @@ export const busPoints = [
   // Data: 2021-07-09 (04:58 - 05:05) | IN_BUS | 2264 m
   {
     id: "trip-2021-07-09-8201-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223394, lng: 19.15304 },
       { lat: 50.233365, lng: 19.142488 },
@@ -22840,7 +22842,7 @@ export const busPoints = [
   // Data: 2021-07-09 (05:23 - 05:51) | IN_BUS | 7157 m
   {
     id: "trip-2021-07-09-8202-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242139, lng: 19.138124 },
       { lat: 50.239894, lng: 19.153896 },
@@ -22857,7 +22859,7 @@ export const busPoints = [
   // Data: 2021-07-10 (05:04 - 05:12) | IN_BUS | 2653 m
   {
     id: "trip-2021-07-10-8206-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223339, lng: 19.153179 },
       { lat: 50.228779, lng: 19.14562 },
@@ -22868,7 +22870,7 @@ export const busPoints = [
   // Data: 2021-07-10 (05:18 - 05:53) | IN_BUS | 5221 m
   {
     id: "trip-2021-07-10-8207-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242009, lng: 19.138564 },
       { lat: 50.237895, lng: 19.156502 },
@@ -22884,7 +22886,7 @@ export const busPoints = [
   // Data: 2021-07-10 (16:26 - 16:56) | IN_BUS | 6459 m
   {
     id: "trip-2021-07-10-8208-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261539, lng: 19.201238 },
       { lat: 50.26067, lng: 19.190733 },
@@ -22905,7 +22907,7 @@ export const busPoints = [
   // Data: 2021-07-10 (17:04 - 17:16) | IN_BUS | 2997 m
   {
     id: "trip-2021-07-10-8209-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242435, lng: 19.139139 },
       { lat: 50.24058, lng: 19.138472 },
@@ -22917,7 +22919,7 @@ export const busPoints = [
   // Data: 2021-07-10 (22:12 - 22:24) | IN_BUS | 3988 m
   {
     id: "trip-2021-07-10-8214-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261607, lng: 19.173141 },
       { lat: 50.250969, lng: 19.164665 },
@@ -22931,7 +22933,7 @@ export const busPoints = [
   // Data: 2021-07-11 (05:03 - 05:12) | IN_BUS | 2588 m
   {
     id: "trip-2021-07-11-8217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223384, lng: 19.153265 },
       { lat: 50.229308, lng: 19.14499 },
@@ -22943,7 +22945,7 @@ export const busPoints = [
   // Data: 2021-07-11 (05:18 - 05:56) | IN_BUS | 5007 m
   {
     id: "trip-2021-07-11-8218-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242092, lng: 19.138135 },
       { lat: 50.238381, lng: 19.156232 },
@@ -22962,7 +22964,7 @@ export const busPoints = [
   // Data: 2021-07-11 (16:27 - 17:19) | IN_BUS | 8741 m
   {
     id: "trip-2021-07-11-8219-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261565, lng: 19.20158 },
       { lat: 50.262395, lng: 19.19742 },
@@ -22981,7 +22983,7 @@ export const busPoints = [
   // Data: 2021-07-12 (04:52 - 05:08) | IN_BUS | 3114 m
   {
     id: "trip-2021-07-12-8222-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222378, lng: 19.159562 },
       { lat: 50.22202, lng: 19.157393 },
@@ -22994,7 +22996,7 @@ export const busPoints = [
   // Data: 2021-07-12 (05:18 - 05:46) | IN_BUS | 5844 m
   {
     id: "trip-2021-07-12-8223-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242062, lng: 19.138329 },
       { lat: 50.242379, lng: 19.148135 },
@@ -23015,7 +23017,7 @@ export const busPoints = [
   // Data: 2021-07-12 (16:25 - 17:03) | IN_BUS | 5860 m
   {
     id: "trip-2021-07-12-8224-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261594, lng: 19.20124 },
       { lat: 50.259212, lng: 19.188579 },
@@ -23033,7 +23035,7 @@ export const busPoints = [
   // Data: 2021-07-12 (17:08 - 17:18) | IN_BUS | 2816 m
   {
     id: "trip-2021-07-12-8225-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241209, lng: 19.137206 },
       { lat: 50.229661, lng: 19.144388 },
@@ -23044,7 +23046,7 @@ export const busPoints = [
   // Data: 2021-07-13 (04:54 - 05:10) | IN_BUS | 3126 m
   {
     id: "trip-2021-07-13-8226-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222214, lng: 19.160052 },
       { lat: 50.236629, lng: 19.141137 },
@@ -23056,7 +23058,7 @@ export const busPoints = [
   // Data: 2021-07-13 (05:18 - 05:48) | IN_BUS | 6754 m
   {
     id: "trip-2021-07-13-8227-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242091, lng: 19.138374 },
       { lat: 50.239845, lng: 19.1541 },
@@ -23072,7 +23074,7 @@ export const busPoints = [
   // Data: 2021-07-13 (16:26 - 17:10) | IN_BUS | 7925 m
   {
     id: "trip-2021-07-13-8228-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261581, lng: 19.201127 },
       { lat: 50.253535, lng: 19.185393 },
@@ -23094,7 +23096,7 @@ export const busPoints = [
   // Data: 2021-07-13 -> 2021-07-14 (23:13 - 00:46) | IN_BUS | 9258 m
   {
     id: "trip-2021-07-13-8237-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225852, lng: 19.229989 },
       { lat: 50.222745, lng: 19.224279 },
@@ -23115,7 +23117,7 @@ export const busPoints = [
   // Data: 2021-07-14 (17:20 - 17:27) | IN_BUS | 1055 m
   {
     id: "trip-2021-07-14-8240-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216937, lng: 19.157255 },
       { lat: 50.223011, lng: 19.154799 },
@@ -23125,7 +23127,7 @@ export const busPoints = [
   // Data: 2021-07-15 (17:10 - 17:30) | IN_BUS | 809 m
   {
     id: "trip-2021-07-15-8249-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21697, lng: 19.148275 },
       { lat: 50.213861, lng: 19.149012 },
@@ -23135,7 +23137,7 @@ export const busPoints = [
   // Data: 2021-07-16 (05:09 - 05:17) | IN_BUS | 2547 m
   {
     id: "trip-2021-07-16-8252-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223523, lng: 19.153091 },
       { lat: 50.228739, lng: 19.145841 },
@@ -23146,7 +23148,7 @@ export const busPoints = [
   // Data: 2021-07-16 (05:21 - 05:50) | IN_BUS | 5947 m
   {
     id: "trip-2021-07-16-8253-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242103, lng: 19.138319 },
       { lat: 50.241852, lng: 19.147467 },
@@ -23167,7 +23169,7 @@ export const busPoints = [
   // Data: 2021-07-16 (16:29 - 17:25) | IN_BUS | 13966 m
   {
     id: "trip-2021-07-16-8254-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261362, lng: 19.20148 },
       { lat: 50.253395, lng: 19.185463 },
@@ -23196,7 +23198,7 @@ export const busPoints = [
   // Data: 2021-07-17 (19:20 - 19:30) | IN_BUS | 2139 m
   {
     id: "trip-2021-07-17-8262-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223616, lng: 19.153006 },
       { lat: 50.229624, lng: 19.144451 },
@@ -23208,7 +23210,7 @@ export const busPoints = [
   // Data: 2021-07-17 (21:37 - 21:49) | IN_BUS | 2939 m
   {
     id: "trip-2021-07-17-8263-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.235155, lng: 19.13982 },
       { lat: 50.237436, lng: 19.140636 },
@@ -23221,7 +23223,7 @@ export const busPoints = [
   // Data: 2021-07-21 (01:23 - 03:49) | IN_BUS | 56166 m
   {
     id: "trip-2021-07-21-8279-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.787348, lng: 19.224865 },
       { lat: 49.776753, lng: 19.224532 },
@@ -23258,7 +23260,7 @@ export const busPoints = [
   // Data: 2021-07-22 (08:49 - 08:59) | IN_BUS | 2791 m
   {
     id: "trip-2021-07-22-8288-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216448, lng: 19.157435 },
       { lat: 50.23337, lng: 19.142547 },
@@ -23268,7 +23270,7 @@ export const busPoints = [
   // Data: 2021-07-24 (16:48 - 17:08) | IN_BUS | 7225 m
   {
     id: "trip-2021-07-24-8314-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279944, lng: 19.175304 },
       { lat: 50.274915, lng: 19.175282 },
@@ -23287,7 +23289,7 @@ export const busPoints = [
   // Data: 2021-07-24 (17:14 - 17:32) | IN_BUS | 8141 m
   {
     id: "trip-2021-07-24-8315-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242604, lng: 19.134533 },
       { lat: 50.223654, lng: 19.152404 },
@@ -23302,7 +23304,7 @@ export const busPoints = [
   // Data: 2021-07-27 (05:10 - 05:54) | IN_BUS | 8723 m
   {
     id: "trip-2021-07-27-8329-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223576, lng: 19.152956 },
       { lat: 50.241151, lng: 19.137483 },
@@ -23325,7 +23327,7 @@ export const busPoints = [
   // Data: 2021-07-28 (17:37 - 18:13) | IN_BUS | 11945 m
   {
     id: "trip-2021-07-28-8337-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222369, lng: 19.159496 },
       { lat: 50.222163, lng: 19.155953 },
@@ -23347,7 +23349,7 @@ export const busPoints = [
   // Data: 2021-07-29 (17:28 - 17:38) | IN_BUS | 1429 m
   {
     id: "trip-2021-07-29-8347-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216457, lng: 19.157449 },
       { lat: 50.224056, lng: 19.154052 },
@@ -23358,7 +23360,7 @@ export const busPoints = [
   // Data: 2021-08-03 (04:56 - 05:29) | IN_BUS | 6788 m
   {
     id: "trip-2021-08-03-8374-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261537, lng: 19.201222 },
       { lat: 50.263599, lng: 19.194189 },
@@ -23380,7 +23382,7 @@ export const busPoints = [
   // Data: 2021-08-04 (05:12 - 05:38) | IN_BUS | 8040 m
   {
     id: "trip-2021-08-04-8378-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262363, lng: 19.197354 },
       { lat: 50.264019, lng: 19.187412 },
@@ -23396,7 +23398,7 @@ export const busPoints = [
   // Data: 2021-08-06 (04:58 - 05:35) | IN_BUS | 7440 m
   {
     id: "trip-2021-08-06-8386-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261474, lng: 19.201325 },
       { lat: 50.255085, lng: 19.193167 },
@@ -23418,7 +23420,7 @@ export const busPoints = [
   // Data: 2021-08-08 (17:16 - 17:31) | IN_BUS | 3691 m
   {
     id: "trip-2021-08-08-8400-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217117, lng: 19.149677 },
       { lat: 50.216845, lng: 19.150206 },
@@ -23431,7 +23433,7 @@ export const busPoints = [
   // Data: 2021-08-08 (17:48 - 18:25) | IN_BUS | 7514 m
   {
     id: "trip-2021-08-08-8401-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242097, lng: 19.138102 },
       { lat: 50.242098, lng: 19.138102 },
@@ -23454,7 +23456,7 @@ export const busPoints = [
   // Data: 2021-08-09 (04:59 - 05:29) | IN_BUS | 6031 m
   {
     id: "trip-2021-08-09-8402-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261327, lng: 19.201662 },
       { lat: 50.259111, lng: 19.197684 },
@@ -23471,7 +23473,7 @@ export const busPoints = [
   // Data: 2021-08-09 (05:36 - 05:48) | IN_BUS | 3123 m
   {
     id: "trip-2021-08-09-8403-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243417, lng: 19.137203 },
       { lat: 50.224707, lng: 19.150472 },
@@ -23484,7 +23486,7 @@ export const busPoints = [
   // Data: 2021-08-09 (16:56 - 17:02) | IN_BUS | 1104 m
   {
     id: "trip-2021-08-09-8405-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21668, lng: 19.157471 },
       { lat: 50.221886, lng: 19.154216 },
@@ -23494,7 +23496,7 @@ export const busPoints = [
   // Data: 2021-08-10 (05:05 - 05:31) | IN_BUS | 8584 m
   {
     id: "trip-2021-08-10-8409-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258081, lng: 19.191283 },
       { lat: 50.259005, lng: 19.203454 },
@@ -23512,7 +23514,7 @@ export const busPoints = [
   // Data: 2021-08-15 (17:31 - 17:38) | IN_BUS | 2645 m
   {
     id: "trip-2021-08-15-8433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223623, lng: 19.152891 },
       { lat: 50.223623, lng: 19.15289 },
@@ -23524,7 +23526,7 @@ export const busPoints = [
   // Data: 2021-08-16 (05:12 - 05:50) | IN_BUS | 9332 m
   {
     id: "trip-2021-08-16-8435-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259931, lng: 19.20213 },
       { lat: 50.258004, lng: 19.19173 },
@@ -23547,7 +23549,7 @@ export const busPoints = [
   // Data: 2021-08-17 (05:08 - 05:32) | IN_BUS | 12333 m
   {
     id: "trip-2021-08-17-8438-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262303, lng: 19.197288 },
       { lat: 50.262718, lng: 19.176506 },
@@ -23563,7 +23565,7 @@ export const busPoints = [
   // Data: 2021-08-18 (05:04 - 05:34) | IN_BUS | 7869 m
   {
     id: "trip-2021-08-18-8443-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262296, lng: 19.199715 },
       { lat: 50.256491, lng: 19.196666 },
@@ -23581,7 +23583,7 @@ export const busPoints = [
   // Data: 2021-08-18 (18:02 - 18:26) | IN_BUS | 9509 m
   {
     id: "trip-2021-08-18-8445-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224224, lng: 19.154214 },
       { lat: 50.217951, lng: 19.148567 },
@@ -23599,7 +23601,7 @@ export const busPoints = [
   // Data: 2021-08-19 (05:05 - 05:33) | IN_BUS | 7017 m
   {
     id: "trip-2021-08-19-8447-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264017, lng: 19.186957 },
       { lat: 50.262254, lng: 19.194238 },
@@ -23616,61 +23618,11 @@ export const busPoints = [
       { lat: 50.222582, lng: 19.153595 },
     ],
   },
-  // Data: 2021-08-20 (08:49 - 08:57) | IN_BUS | 2550 m
-  {
-    id: "trip-2021-08-20-8456-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.216393, lng: 19.157374 },
-      { lat: 50.236723, lng: 19.141056 },
-      { lat: 50.236804, lng: 19.141084 },
-    ],
-  },
-  // Data: 2021-08-20 (11:20 - 14:24) | IN_BUS | 90315 m
-  {
-    id: "trip-2021-08-20-8459-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.069617, lng: 19.949838 },
-      { lat: 50.072185, lng: 19.944434 },
-      { lat: 50.073156, lng: 19.932359 },
-      { lat: 50.069597, lng: 19.926573 },
-      { lat: 50.064275, lng: 19.923689 },
-      { lat: 50.038463, lng: 19.938601 },
-      { lat: 50.040807, lng: 19.937177 },
-      { lat: 50.037216, lng: 19.940221 },
-      { lat: 50.024319, lng: 19.933802 },
-      { lat: 50.01795, lng: 19.931212 },
-      { lat: 49.979527, lng: 19.910197 },
-      { lat: 49.905659, lng: 19.864489 },
-      { lat: 49.91392, lng: 19.873117 },
-      { lat: 49.891681, lng: 19.875198 },
-      { lat: 49.852328, lng: 19.917933 },
-      { lat: 49.833283, lng: 19.949756 },
-      { lat: 49.765352, lng: 19.964342 },
-      { lat: 49.748142, lng: 19.973187 },
-      { lat: 49.666125, lng: 19.891408 },
-      { lat: 49.67514, lng: 19.887912 },
-      { lat: 49.659584, lng: 19.89459 },
-      { lat: 49.645061, lng: 19.913998 },
-      { lat: 49.538162, lng: 19.974738 },
-      { lat: 49.518406, lng: 19.985826 },
-      { lat: 49.475827, lng: 20.021327 },
-      { lat: 49.477932, lng: 20.023402 },
-      { lat: 49.479648, lng: 20.022158 },
-      { lat: 49.441822, lng: 20.019105 },
-      { lat: 49.38062, lng: 20.010216 },
-      { lat: 49.34423, lng: 20.00323 },
-      { lat: 49.339929, lng: 20.003075 },
-      { lat: 49.313808, lng: 19.977871 },
-      { lat: 49.306115, lng: 19.958983 },
-      { lat: 49.301145, lng: 19.96077 },
-    ],
-  },
+
   // Data: 2021-08-21 (06:50 - 07:13) | IN_BUS | 9817 m
   {
     id: "trip-2021-08-21-8469-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.30124, lng: 19.962743 },
       { lat: 49.300607, lng: 19.961735 },
@@ -23686,7 +23638,7 @@ export const busPoints = [
   // Data: 2021-08-21 (15:37 - 16:16) | IN_BUS | 12032 m
   {
     id: "trip-2021-08-21-8474-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.256073, lng: 20.103882 },
       { lat: 49.290478, lng: 20.101754 },
@@ -23705,7 +23657,7 @@ export const busPoints = [
   // Data: 2021-08-22 (07:42 - 07:54) | IN_BUS | 3826 m
   {
     id: "trip-2021-08-22-8480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.295133, lng: 19.9543 },
       { lat: 49.283476, lng: 19.975221 },
@@ -23714,87 +23666,11 @@ export const busPoints = [
       { lat: 49.268529, lng: 19.980015 },
     ],
   },
-  // Data: 2021-08-23 (15:22 - 18:17) | IN_BUS | 97151 m
-  {
-    id: "trip-2021-08-23-8496-in_bus",
-    typ: "n",
-    path: [
-      { lat: 49.30366, lng: 19.959897 },
-      { lat: 49.30612, lng: 19.958965 },
-      { lat: 49.307552, lng: 19.960799 },
-      { lat: 49.308873, lng: 19.966463 },
-      { lat: 49.324191, lng: 19.994401 },
-      { lat: 49.329561, lng: 19.994695 },
-      { lat: 49.358054, lng: 20.006852 },
-      { lat: 49.360891, lng: 20.005837 },
-      { lat: 49.434592, lng: 20.022792 },
-      { lat: 49.475463, lng: 20.023546 },
-      { lat: 49.478741, lng: 20.018007 },
-      { lat: 49.477942, lng: 20.023141 },
-      { lat: 49.493406, lng: 20.01025 },
-      { lat: 49.495896, lng: 20.004307 },
-      { lat: 49.517513, lng: 19.987348 },
-      { lat: 49.576808, lng: 19.938577 },
-      { lat: 49.607703, lng: 19.927382 },
-      { lat: 49.607859, lng: 19.94602 },
-      { lat: 49.613899, lng: 19.951854 },
-      { lat: 49.616382, lng: 19.95244 },
-      { lat: 49.621358, lng: 19.957779 },
-      { lat: 49.635466, lng: 19.924937 },
-      { lat: 49.644253, lng: 19.916051 },
-      { lat: 49.645222, lng: 19.913555 },
-      { lat: 49.653705, lng: 19.905892 },
-      { lat: 49.654311, lng: 19.902396 },
-      { lat: 49.656854, lng: 19.902018 },
-      { lat: 49.658201, lng: 19.898334 },
-      { lat: 49.660547, lng: 19.891954 },
-      { lat: 49.663943, lng: 19.889167 },
-      { lat: 49.667309, lng: 19.891966 },
-      { lat: 49.671446, lng: 19.891329 },
-      { lat: 49.673263, lng: 19.888272 },
-      { lat: 49.687955, lng: 19.896912 },
-      { lat: 49.701885, lng: 19.955906 },
-      { lat: 49.701059, lng: 19.960705 },
-      { lat: 49.702261, lng: 19.964978 },
-      { lat: 49.716376, lng: 19.981702 },
-      { lat: 49.786388, lng: 19.945283 },
-      { lat: 49.833532, lng: 19.950807 },
-      { lat: 49.843876, lng: 19.928954 },
-      { lat: 49.88975, lng: 19.880354 },
-      { lat: 49.91392, lng: 19.873114 },
-      { lat: 49.93408, lng: 19.890991 },
-      { lat: 49.957036, lng: 19.894166 },
-      { lat: 49.985708, lng: 19.91302 },
-      { lat: 50.005576, lng: 19.921309 },
-      { lat: 50.012044, lng: 19.928085 },
-      { lat: 50.016506, lng: 19.929747 },
-      { lat: 50.024324, lng: 19.934106 },
-      { lat: 50.032994, lng: 19.939137 },
-      { lat: 50.038695, lng: 19.939654 },
-      { lat: 50.03645, lng: 19.937853 },
-      { lat: 50.064141, lng: 19.923799 },
-      { lat: 50.070948, lng: 19.928721 },
-      { lat: 50.073158, lng: 19.945307 },
-      { lat: 50.071269, lng: 19.9482 },
-      { lat: 50.068327, lng: 19.946929 },
-    ],
-  },
-  // Data: 2021-08-23 (20:09 - 20:21) | IN_BUS | 3373 m
-  {
-    id: "trip-2021-08-23-8498-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.238861, lng: 19.142149 },
-      { lat: 50.242811, lng: 19.141117 },
-      { lat: 50.238472, lng: 19.140508 },
-      { lat: 50.215635, lng: 19.154263 },
-      { lat: 50.217152, lng: 19.148831 },
-    ],
-  },
+ 
   // Data: 2021-08-24 (17:59 - 18:22) | IN_BUS | 7818 m
   {
     id: "trip-2021-08-24-8502-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223484, lng: 19.15639 },
       { lat: 50.224683, lng: 19.155058 },
@@ -23814,7 +23690,7 @@ export const busPoints = [
   // Data: 2021-08-25 (05:02 - 05:28) | IN_BUS | 7646 m
   {
     id: "trip-2021-08-25-8503-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262064, lng: 19.1999 },
       { lat: 50.259349, lng: 19.191681 },
@@ -23831,7 +23707,7 @@ export const busPoints = [
   // Data: 2021-08-26 (04:57 - 05:34) | IN_BUS | 6960 m
   {
     id: "trip-2021-08-26-8507-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261561, lng: 19.201119 },
       { lat: 50.261556, lng: 19.201126 },
@@ -23855,7 +23731,7 @@ export const busPoints = [
   // Data: 2021-08-27 (05:02 - 05:29) | IN_BUS | 9697 m
   {
     id: "trip-2021-08-27-8509-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262075, lng: 19.199938 },
       { lat: 50.261512, lng: 19.201212 },
@@ -23873,7 +23749,7 @@ export const busPoints = [
   // Data: 2021-08-29 (05:00 - 05:12) | IN_BUS | 3136 m
   {
     id: "trip-2021-08-29-8519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222316, lng: 19.158991 },
       { lat: 50.221999, lng: 19.157528 },
@@ -23886,7 +23762,7 @@ export const busPoints = [
   // Data: 2021-08-29 (05:19 - 05:43) | IN_BUS | 6588 m
   {
     id: "trip-2021-08-29-8520-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242126, lng: 19.138183 },
       { lat: 50.240455, lng: 19.152432 },
@@ -23905,7 +23781,7 @@ export const busPoints = [
   // Data: 2021-08-31 (04:54 - 05:10) | IN_BUS | 3379 m
   {
     id: "trip-2021-08-31-8527-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222501, lng: 19.160552 },
       { lat: 50.222041, lng: 19.156831 },
@@ -23920,7 +23796,7 @@ export const busPoints = [
   // Data: 2021-08-31 (05:17 - 05:48) | IN_BUS | 6067 m
   {
     id: "trip-2021-08-31-8528-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242085, lng: 19.138115 },
       { lat: 50.240814, lng: 19.151552 },
@@ -23939,7 +23815,7 @@ export const busPoints = [
   // Data: 2021-09-02 (09:11 - 09:21) | IN_BUS | 2714 m
   {
     id: "trip-2021-09-02-8540-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223514, lng: 19.153064 },
       { lat: 50.227432, lng: 19.147596 },
@@ -23952,7 +23828,7 @@ export const busPoints = [
   // Data: 2021-09-02 (09:48 - 10:44) | IN_BUS | 14213 m
   {
     id: "trip-2021-09-02-8542-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237127, lng: 19.126449 },
       { lat: 50.233584, lng: 19.128098 },
@@ -23977,7 +23853,7 @@ export const busPoints = [
   // Data: 2021-09-02 (11:16 - 11:38) | IN_BUS | 5112 m
   {
     id: "trip-2021-09-02-8544-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265768, lng: 18.976471 },
       { lat: 50.265675, lng: 18.976552 },
@@ -23992,7 +23868,7 @@ export const busPoints = [
   // Data: 2021-09-02 (13:08 - 13:55) | IN_BUS | 11812 m
   {
     id: "trip-2021-09-02-8545-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25971, lng: 19.02134 },
       { lat: 50.257437, lng: 19.035087 },
@@ -24011,7 +23887,7 @@ export const busPoints = [
   // Data: 2021-09-04 (16:50 - 17:26) | IN_BUS | 12633 m
   {
     id: "trip-2021-09-04-8551-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216397, lng: 19.157398 },
       { lat: 50.242102, lng: 19.135358 },
@@ -24031,7 +23907,7 @@ export const busPoints = [
   // Data: 2021-09-04 (20:35 - 21:10) | IN_BUS | 12181 m
   {
     id: "trip-2021-09-04-8552-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262077, lng: 19.023046 },
       { lat: 50.263237, lng: 19.028009 },
@@ -24051,7 +23927,7 @@ export const busPoints = [
   // Data: 2021-09-07 (09:41 - 09:47) | IN_BUS | 1789 m
   {
     id: "trip-2021-09-07-8568-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223579, lng: 19.152924 },
       { lat: 50.23505, lng: 19.141758 },
@@ -24061,7 +23937,7 @@ export const busPoints = [
   // Data: 2021-09-07 (17:47 - 18:10) | IN_BUS | 10605 m
   {
     id: "trip-2021-09-07-8572-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245935, lng: 19.296371 },
       { lat: 50.251299, lng: 19.275645 },
@@ -24077,7 +23953,7 @@ export const busPoints = [
   // Data: 2021-09-12 (19:30 - 20:15) | IN_BUS | 21548 m
   {
     id: "trip-2021-09-12-8604-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 35.33653, lng: 25.173433 },
       { lat: 35.335902, lng: 25.170574 },
@@ -24097,7 +23973,7 @@ export const busPoints = [
   // Data: 2021-09-15 (20:00 - 21:56) | IN_BUS | 74040 m
   {
     id: "trip-2021-09-15-8613-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 35.40473, lng: 24.635584 },
       { lat: 35.397521, lng: 25.019161 },
@@ -24118,7 +23994,7 @@ export const busPoints = [
   // Data: 2021-09-22 (12:26 - 12:53) | IN_BUS | 21213 m
   {
     id: "trip-2021-09-22-8637-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 35.307288, lng: 25.404537 },
       { lat: 35.31465, lng: 25.394462 },
@@ -24131,7 +24007,7 @@ export const busPoints = [
   // Data: 2021-09-24 (15:00 - 15:09) | IN_BUS | 2711 m
   {
     id: "trip-2021-09-24-8649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223631, lng: 19.152952 },
       { lat: 50.225357, lng: 19.150134 },
@@ -24144,7 +24020,7 @@ export const busPoints = [
   // Data: 2021-09-24 (15:42 - 16:13) | IN_BUS | 7418 m
   {
     id: "trip-2021-09-24-8650-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242119, lng: 19.138236 },
       { lat: 50.243256, lng: 19.141541 },
@@ -24162,7 +24038,7 @@ export const busPoints = [
   // Data: 2021-09-24 (17:04 - 17:08) | IN_BUS | 1358 m
   {
     id: "trip-2021-09-24-8652-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279687, lng: 19.17565 },
       { lat: 50.291335, lng: 19.181243 },
@@ -24171,7 +24047,7 @@ export const busPoints = [
   // Data: 2021-09-24 (17:15 - 17:47) | IN_BUS | 12237 m
   {
     id: "trip-2021-09-24-8653-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.290474, lng: 19.179276 },
       { lat: 50.28318, lng: 19.137713 },
@@ -24193,7 +24069,7 @@ export const busPoints = [
   // Data: 2021-09-24 (22:56 - 23:07) | IN_BUS | 3456 m
   {
     id: "trip-2021-09-24-8656-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21642, lng: 19.157388 },
       { lat: 50.218328, lng: 19.15687 },
@@ -24204,7 +24080,7 @@ export const busPoints = [
   // Data: 2021-09-24 (23:23 - 23:48) | IN_BUS | 7728 m
   {
     id: "trip-2021-09-24-8657-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242078, lng: 19.138379 },
       { lat: 50.242516, lng: 19.147373 },
@@ -24222,7 +24098,7 @@ export const busPoints = [
   // Data: 2021-09-25 (13:42 - 13:59) | IN_BUS | 6931 m
   {
     id: "trip-2021-09-25-8661-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.280152, lng: 19.176723 },
       { lat: 50.272055, lng: 19.17719 },
@@ -24239,7 +24115,7 @@ export const busPoints = [
   // Data: 2021-09-25 (14:05 - 14:14) | IN_BUS | 2609 m
   {
     id: "trip-2021-09-25-8662-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.240827, lng: 19.138162 },
       { lat: 50.240707, lng: 19.138476 },
@@ -24250,7 +24126,7 @@ export const busPoints = [
   // Data: 2021-09-26 (15:47 - 16:17) | IN_BUS | 9681 m
   {
     id: "trip-2021-09-26-8674-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279874, lng: 19.174865 },
       { lat: 50.271884, lng: 19.177019 },
@@ -24271,7 +24147,7 @@ export const busPoints = [
   // Data: 2021-10-01 (18:34 - 19:17) | IN_BUS | 11210 m
   {
     id: "trip-2021-10-01-8697-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223831, lng: 19.152442 },
       { lat: 50.231433, lng: 19.143368 },
@@ -24288,7 +24164,7 @@ export const busPoints = [
   // Data: 2021-10-02 (00:50 - 01:19) | IN_BUS | 11641 m
   {
     id: "trip-2021-10-02-8700-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26213, lng: 19.022744 },
       { lat: 50.264087, lng: 19.021886 },
@@ -24302,7 +24178,7 @@ export const busPoints = [
   // Data: 2021-10-05 (10:11 - 10:37) | IN_BUS | 8859 m
   {
     id: "trip-2021-10-05-8718-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.224234, lng: 19.15084 },
@@ -24319,7 +24195,7 @@ export const busPoints = [
   // Data: 2021-10-06 (11:35 - 12:20) | IN_BUS | 12274 m
   {
     id: "trip-2021-10-06-8729-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222257, lng: 19.159925 },
       { lat: 50.223457, lng: 19.15304 },
@@ -24344,7 +24220,7 @@ export const busPoints = [
   // Data: 2021-10-08 (10:16 - 10:39) | IN_BUS | 6833 m
   {
     id: "trip-2021-10-08-8748-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22237, lng: 19.160254 },
       { lat: 50.222258, lng: 19.15612 },
@@ -24360,7 +24236,7 @@ export const busPoints = [
   // Data: 2021-10-08 (18:17 - 18:29) | IN_TRAM | 2092 m
   {
     id: "trip-2021-10-08-8755-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255601, lng: 19.035733 },
       { lat: 50.257532, lng: 19.036676 },
@@ -24371,7 +24247,7 @@ export const busPoints = [
   // Data: 2021-10-08 (18:40 - 19:12) | IN_BUS | 8607 m
   {
     id: "trip-2021-10-08-8756-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259793, lng: 19.063468 },
       { lat: 50.266054, lng: 19.081855 },
@@ -24389,7 +24265,7 @@ export const busPoints = [
   // Data: 2021-10-11 (07:01 - 08:20) | IN_BUS | 45951 m
   {
     id: "trip-2021-10-11-8769-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22268, lng: 19.159123 },
       { lat: 50.208284, lng: 19.158215 },
@@ -24423,7 +24299,7 @@ export const busPoints = [
   // Data: 2021-10-12 (16:03 - 16:15) | IN_TRAM | 2715 m
   {
     id: "trip-2021-10-12-8783-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259378, lng: 19.018278 },
       { lat: 50.259518, lng: 19.021456 },
@@ -24437,7 +24313,7 @@ export const busPoints = [
   // Data: 2021-10-12 (16:35 - 17:09) | IN_BUS | 8617 m
   {
     id: "trip-2021-10-12-8784-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259528, lng: 19.057049 },
       { lat: 50.259135, lng: 19.069492 },
@@ -24455,7 +24331,7 @@ export const busPoints = [
   // Data: 2021-10-13 (12:09 - 12:43) | IN_BUS | 16477 m
   {
     id: "trip-2021-10-13-8788-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222521, lng: 19.153738 },
       { lat: 50.222462, lng: 19.153868 },
@@ -24476,7 +24352,7 @@ export const busPoints = [
   // Data: 2021-10-14 (07:05 - 08:06) | IN_BUS | 43503 m
   {
     id: "trip-2021-10-14-8795-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222606, lng: 19.158922 },
       { lat: 50.216681, lng: 19.154002 },
@@ -24505,7 +24381,7 @@ export const busPoints = [
   // Data: 2021-10-15 (10:10 - 10:35) | IN_BUS | 8262 m
   {
     id: "trip-2021-10-15-8808-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223542, lng: 19.152794 },
       { lat: 50.223703, lng: 19.151712 },
@@ -24522,7 +24398,7 @@ export const busPoints = [
   // Data: 2021-10-20 (11:49 - 12:24) | IN_BUS | 12285 m
   {
     id: "trip-2021-10-20-8840-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216439, lng: 19.157418 },
       { lat: 50.216439, lng: 19.157419 },
@@ -24540,7 +24416,7 @@ export const busPoints = [
   // Data: 2021-10-21 (06:39 - 07:04) | IN_BUS | 8012 m
   {
     id: "trip-2021-10-21-8849-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2236, lng: 19.153005 },
       { lat: 50.223551, lng: 19.152841 },
@@ -24557,7 +24433,7 @@ export const busPoints = [
   // Data: 2021-10-21 (16:04 - 16:40) | IN_BUS | 8223 m
   {
     id: "trip-2021-10-21-8857-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259648, lng: 19.01773 },
       { lat: 50.259064, lng: 19.024857 },
@@ -24579,7 +24455,7 @@ export const busPoints = [
   // Data: 2021-10-21 (16:54 - 17:07) | IN_BUS | 3519 m
   {
     id: "trip-2021-10-21-8858-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.246663, lng: 19.129406 },
       { lat: 50.240845, lng: 19.138259 },
@@ -24590,7 +24466,7 @@ export const busPoints = [
   // Data: 2021-10-25 (07:03 - 08:05) | IN_BUS | 39554 m
   {
     id: "trip-2021-10-25-8869-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222245, lng: 19.160056 },
       { lat: 50.222343, lng: 19.159721 },
@@ -24614,7 +24490,7 @@ export const busPoints = [
   // Data: 2021-10-27 (12:01 - 12:45) | IN_BUS | 11861 m
   {
     id: "trip-2021-10-27-8881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223753, lng: 19.152776 },
       { lat: 50.227108, lng: 19.139874 },
@@ -24635,7 +24511,7 @@ export const busPoints = [
   // Data: 2021-10-27 (17:54 - 18:31) | IN_BUS | 8801 m
   {
     id: "trip-2021-10-27-8887-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259738, lng: 19.064196 },
       { lat: 50.252813, lng: 19.087029 },
@@ -24653,7 +24529,7 @@ export const busPoints = [
   // Data: 2021-10-28 (16:31 - 17:13) | IN_BUS | 8556 m
   {
     id: "trip-2021-10-28-8894-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25975, lng: 19.064052 },
       { lat: 50.260728, lng: 19.069241 },
@@ -24671,7 +24547,7 @@ export const busPoints = [
   // Data: 2021-10-29 (10:41 - 11:18) | IN_BUS | 11283 m
   {
     id: "trip-2021-10-29-8896-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223602, lng: 19.152926 },
       { lat: 50.229127, lng: 19.145154 },
@@ -24690,7 +24566,7 @@ export const busPoints = [
   // Data: 2021-11-03 (12:27 - 13:23) | IN_BUS | 35145 m
   {
     id: "trip-2021-11-03-8925-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223795, lng: 19.152679 },
       { lat: 50.250822, lng: 19.109946 },
@@ -24709,7 +24585,7 @@ export const busPoints = [
   // Data: 2021-11-04 (07:11 - 08:22) | IN_BUS | 42909 m
   {
     id: "trip-2021-11-04-8934-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222769, lng: 19.159355 },
       { lat: 50.206273, lng: 19.158017 },
@@ -24737,7 +24613,7 @@ export const busPoints = [
   // Data: 2021-11-05 (10:13 - 10:46) | IN_BUS | 11237 m
   {
     id: "trip-2021-11-05-8943-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223696, lng: 19.152871 },
       { lat: 50.22294, lng: 19.153574 },
@@ -24763,7 +24639,7 @@ export const busPoints = [
   // Data: 2021-11-05 -> 2021-11-06 (23:29 - 00:01) | IN_BUS | 11656 m
   {
     id: "trip-2021-11-05-8950-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262298, lng: 19.022763 },
       { lat: 50.262352, lng: 19.022674 },
@@ -24783,7 +24659,7 @@ export const busPoints = [
   // Data: 2021-11-09 (10:09 - 10:16) | IN_BUS | 3598 m
   {
     id: "trip-2021-11-09-8965-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222415, lng: 19.153865 },
       { lat: 50.216836, lng: 19.157179 },
@@ -24795,7 +24671,7 @@ export const busPoints = [
   // Data: 2021-11-13 (04:33 - 04:56) | IN_BUS | 8646 m
   {
     id: "trip-2021-11-13-8983-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260087, lng: 19.063585 },
       { lat: 50.2547, lng: 19.082683 },
@@ -24812,7 +24688,7 @@ export const busPoints = [
   // Data: 2021-11-15 (07:15 - 08:38) | IN_BUS | 41590 m
   {
     id: "trip-2021-11-15-8989-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222794, lng: 19.159323 },
       { lat: 50.207982, lng: 19.158165 },
@@ -24843,7 +24719,7 @@ export const busPoints = [
   // Data: 2021-11-15 (16:05 - 16:21) | IN_TRAM | 3425 m
   {
     id: "trip-2021-11-15-8992-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258203, lng: 19.017688 },
       { lat: 50.25999, lng: 19.02115 },
@@ -24855,7 +24731,7 @@ export const busPoints = [
   // Data: 2021-11-15 (16:30 - 17:13) | IN_BUS | 8570 m
   {
     id: "trip-2021-11-15-8993-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259807, lng: 19.063546 },
       { lat: 50.252496, lng: 19.090982 },
@@ -24874,7 +24750,7 @@ export const busPoints = [
   // Data: 2021-11-17 (12:02 - 12:27) | IN_BUS | 7985 m
   {
     id: "trip-2021-11-17-9001-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223691, lng: 19.152907 },
       { lat: 50.222456, lng: 19.161225 },
@@ -24896,7 +24772,7 @@ export const busPoints = [
   // Data: 2021-11-17 (12:32 - 12:50) | IN_BUS | 3521 m
   {
     id: "trip-2021-11-17-9002-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259757, lng: 19.064114 },
       { lat: 50.262688, lng: 19.052506 },
@@ -24911,7 +24787,7 @@ export const busPoints = [
   // Data: 2021-11-17 (15:25 - 16:51) | IN_BUS | 47869 m
   {
     id: "trip-2021-11-17-9006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.28601, lng: 18.688059 },
       { lat: 50.288642, lng: 18.70141 },
@@ -24947,7 +24823,7 @@ export const busPoints = [
   // Data: 2021-11-18 (15:05 - 15:13) | IN_BUS | 2318 m
   {
     id: "trip-2021-11-18-9017-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.236476, lng: 19.141245 },
       { lat: 50.221704, lng: 19.154514 },
@@ -24957,7 +24833,7 @@ export const busPoints = [
   // Data: 2021-11-19 (10:12 - 10:49) | IN_BUS | 11295 m
   {
     id: "trip-2021-11-19-9021-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223321, lng: 19.153396 },
       { lat: 50.242194, lng: 19.135452 },
@@ -24975,7 +24851,7 @@ export const busPoints = [
   // Data: 2021-11-19 (16:23 - 16:41) | IN_BUS | 5640 m
   {
     id: "trip-2021-11-19-9026-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259644, lng: 19.017889 },
       { lat: 50.258224, lng: 19.032877 },
@@ -24990,7 +24866,7 @@ export const busPoints = [
   // Data: 2021-11-19 (17:08 - 17:19) | IN_BUS | 2451 m
   {
     id: "trip-2021-11-19-9029-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.237523, lng: 19.140413 },
       { lat: 50.221798, lng: 19.154495 },
@@ -25001,7 +24877,7 @@ export const busPoints = [
   // Data: 2021-11-21 (00:01 - 00:13) | IN_BUS | 4842 m
   {
     id: "trip-2021-11-21-9038-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.181159, lng: 19.153856 },
       { lat: 50.178162, lng: 19.15223 },
@@ -25015,7 +24891,7 @@ export const busPoints = [
   // Data: 2021-11-23 (15:42 - 16:05) | IN_TRAM | 4284 m
   {
     id: "trip-2021-11-23-9054-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258228, lng: 19.016664 },
       { lat: 50.257689, lng: 19.013048 },
@@ -25032,7 +24908,7 @@ export const busPoints = [
   // Data: 2021-11-23 (16:09 - 16:43) | IN_BUS | 8610 m
   {
     id: "trip-2021-11-23-9055-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260064, lng: 19.064036 },
       { lat: 50.252449, lng: 19.083275 },
@@ -25051,7 +24927,7 @@ export const busPoints = [
   // Data: 2021-11-24 (12:04 - 12:18) | IN_BUS | 4103 m
   {
     id: "trip-2021-11-24-9061-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222389, lng: 19.159509 },
       { lat: 50.221643, lng: 19.154379 },
@@ -25064,7 +24940,7 @@ export const busPoints = [
   // Data: 2021-11-24 (12:24 - 12:46) | IN_BUS | 12991 m
   {
     id: "trip-2021-11-24-9062-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191452, lng: 19.162378 },
       { lat: 50.204765, lng: 19.167071 },
@@ -25079,7 +24955,7 @@ export const busPoints = [
   // Data: 2021-11-24 (16:10 - 17:04) | IN_BUS | 12005 m
   {
     id: "trip-2021-11-24-9067-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259022, lng: 19.017913 },
       { lat: 50.259574, lng: 19.021308 },
@@ -25102,7 +24978,7 @@ export const busPoints = [
   // Data: 2021-11-25 (12:01 - 12:42) | IN_BUS | 35037 m
   {
     id: "trip-2021-11-25-9073-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.288094, lng: 18.684639 },
       { lat: 50.284244, lng: 18.711795 },
@@ -25123,7 +24999,7 @@ export const busPoints = [
   // Data: 2021-11-26 (10:09 - 10:18) | IN_BUS | 3518 m
   {
     id: "trip-2021-11-26-9076-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221853, lng: 19.154228 },
       { lat: 50.198079, lng: 19.160063 },
@@ -25133,7 +25009,7 @@ export const busPoints = [
   // Data: 2021-11-26 (10:22 - 10:41) | IN_BUS | 12987 m
   {
     id: "trip-2021-11-26-9077-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.191236, lng: 19.162329 },
       { lat: 50.204765, lng: 19.167071 },
@@ -25152,7 +25028,7 @@ export const busPoints = [
   // Data: 2021-11-26 (16:05 - 16:33) | IN_BUS | 2516 m
   {
     id: "trip-2021-11-26-9083-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.251755, lng: 18.989714 },
       { lat: 50.250326, lng: 18.993419 },
@@ -25167,7 +25043,7 @@ export const busPoints = [
   // Data: 2021-11-27 (23:30 - 23:59) | IN_BUS | 11861 m
   {
     id: "trip-2021-11-27-9092-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261842, lng: 19.022435 },
       { lat: 50.259304, lng: 19.05432 },
@@ -25185,7 +25061,7 @@ export const busPoints = [
   // Data: 2021-11-29 (13:37 - 15:20) | IN_BUS | 37226 m
   {
     id: "trip-2021-11-29-9100-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285938, lng: 18.688312 },
       { lat: 50.28362, lng: 18.693481 },
@@ -25220,7 +25096,7 @@ export const busPoints = [
   // Data: 2021-11-30 (10:40 - 11:19) | IN_BUS | 11623 m
   {
     id: "trip-2021-11-30-9102-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223541, lng: 19.153096 },
       { lat: 50.223542, lng: 19.153095 },
@@ -25244,7 +25120,7 @@ export const busPoints = [
   // Data: 2021-11-30 (16:04 - 16:41) | IN_BUS | 8919 m
   {
     id: "trip-2021-11-30-9109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259789, lng: 19.063765 },
       { lat: 50.252674, lng: 19.09175 },
@@ -25261,7 +25137,7 @@ export const busPoints = [
   // Data: 2021-12-01 (12:09 - 12:45) | IN_BUS | 11286 m
   {
     id: "trip-2021-12-01-9113-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223623, lng: 19.152969 },
       { lat: 50.223532, lng: 19.153131 },
@@ -25282,7 +25158,7 @@ export const busPoints = [
   // Data: 2021-12-01 (16:05 - 16:20) | IN_TRAM | 3351 m
   {
     id: "trip-2021-12-01-9118-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259644, lng: 19.017526 },
       { lat: 50.259643, lng: 19.017529 },
@@ -25297,7 +25173,7 @@ export const busPoints = [
   // Data: 2021-12-01 (16:30 - 16:36) | IN_BUS | 2608 m
   {
     id: "trip-2021-12-01-9119-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259225, lng: 19.063061 },
       { lat: 50.252608, lng: 19.090984 },
@@ -25310,7 +25186,7 @@ export const busPoints = [
   // Data: 2021-12-01 (16:43 - 17:03) | IN_BUS | 5561 m
   {
     id: "trip-2021-12-01-9120-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.253062, lng: 19.098997 },
       { lat: 50.24819, lng: 19.11026 },
@@ -25325,7 +25201,7 @@ export const busPoints = [
   // Data: 2021-12-03 (10:19 - 11:21) | IN_BUS | 17623 m
   {
     id: "trip-2021-12-03-9123-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223609, lng: 19.153038 },
       { lat: 50.224639, lng: 19.150624 },
@@ -25353,7 +25229,7 @@ export const busPoints = [
   // Data: 2021-12-03 (15:31 - 16:05) | IN_BUS | 21151 m
   {
     id: "trip-2021-12-03-9126-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286102, lng: 18.688674 },
       { lat: 50.286035, lng: 18.688134 },
@@ -25381,7 +25257,7 @@ export const busPoints = [
   // Data: 2021-12-03 (16:21 - 17:45) | IN_BUS | 23850 m
   {
     id: "trip-2021-12-03-9127-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.227276, lng: 18.960304 },
       { lat: 50.225126, lng: 18.965517 },
@@ -25430,7 +25306,7 @@ export const busPoints = [
   // Data: 2021-12-08 (12:13 - 12:51) | IN_BUS | 11500 m
   {
     id: "trip-2021-12-08-9145-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22374, lng: 19.152872 },
       { lat: 50.232767, lng: 19.142166 },
@@ -25447,7 +25323,7 @@ export const busPoints = [
   // Data: 2021-12-08 (15:23 - 17:06) | IN_BUS | 43231 m
   {
     id: "trip-2021-12-08-9149-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286395, lng: 18.688091 },
       { lat: 50.282079, lng: 18.714775 },
@@ -25480,7 +25356,7 @@ export const busPoints = [
   // Data: 2021-12-09 (16:16 - 17:04) | IN_BUS | 11552 m
   {
     id: "trip-2021-12-09-9159-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259641, lng: 19.017637 },
       { lat: 50.259007, lng: 19.02695 },
@@ -25502,7 +25378,7 @@ export const busPoints = [
   // Data: 2021-12-13 (08:43 - 09:19) | IN_BUS | 11533 m
   {
     id: "trip-2021-12-13-9183-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223576, lng: 19.15301 },
       { lat: 50.228712, lng: 19.146746 },
@@ -25521,7 +25397,7 @@ export const busPoints = [
   // Data: 2021-12-13 (12:49 - 13:35) | IN_BUS | 11950 m
   {
     id: "trip-2021-12-13-9188-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259647, lng: 19.017518 },
       { lat: 50.257995, lng: 19.03998 },
@@ -25539,7 +25415,7 @@ export const busPoints = [
   // Data: 2021-12-14 (09:22 - 09:59) | IN_BUS | 12152 m
   {
     id: "trip-2021-12-14-9190-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223596, lng: 19.152945 },
       { lat: 50.223601, lng: 19.152937 },
@@ -25559,7 +25435,7 @@ export const busPoints = [
   // Data: 2021-12-14 (15:53 - 16:12) | IN_TRAM | 3395 m
   {
     id: "trip-2021-12-14-9197-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259637, lng: 19.017583 },
       { lat: 50.259366, lng: 19.021509 },
@@ -25570,7 +25446,7 @@ export const busPoints = [
   // Data: 2021-12-14 (16:28 - 16:54) | IN_BUS | 8611 m
   {
     id: "trip-2021-12-14-9198-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260291, lng: 19.063777 },
       { lat: 50.261052, lng: 19.079835 },
@@ -25587,7 +25463,7 @@ export const busPoints = [
   // Data: 2021-12-15 (16:13 - 16:28) | IN_TRAM | 1597 m
   {
     id: "trip-2021-12-15-9200-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255746, lng: 19.036598 },
       { lat: 50.257689, lng: 19.036044 },
@@ -25599,7 +25475,7 @@ export const busPoints = [
   // Data: 2021-12-16 (11:55 - 12:44) | IN_BUS | 37535 m
   {
     id: "trip-2021-12-16-9212-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.287492, lng: 18.687597 },
       { lat: 50.270132, lng: 18.728399 },
@@ -25621,7 +25497,7 @@ export const busPoints = [
   // Data: 2021-12-17 (10:15 - 11:47) | IN_BUS | 39257 m
   {
     id: "trip-2021-12-17-9217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22249, lng: 19.159414 },
       { lat: 50.222339, lng: 19.155193 },
@@ -25660,7 +25536,7 @@ export const busPoints = [
   // Data: 2021-12-18 (22:49 - 23:16) | IN_BUS | 10194 m
   {
     id: "trip-2021-12-18-9229-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223583, lng: 19.152955 },
       { lat: 50.229279, lng: 19.145027 },
@@ -25677,7 +25553,7 @@ export const busPoints = [
   // Data: 2021-12-19 (17:43 - 17:49) | IN_TRAM | 1983 m
   {
     id: "trip-2021-12-19-9230-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257542, lng: 19.036177 },
       { lat: 50.259814, lng: 19.063776 },
@@ -25686,7 +25562,7 @@ export const busPoints = [
   // Data: 2021-12-19 (17:59 - 18:15) | IN_BUS | 8095 m
   {
     id: "trip-2021-12-19-9231-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259719, lng: 19.064079 },
       { lat: 50.251126, lng: 19.113213 },
@@ -25699,7 +25575,7 @@ export const busPoints = [
   // Data: 2021-12-20 (00:15 - 00:31) | IN_BUS | 8105 m
   {
     id: "trip-2021-12-20-9235-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223732, lng: 19.152787 },
       { lat: 50.228724, lng: 19.146078 },
@@ -25715,7 +25591,7 @@ export const busPoints = [
   // Data: 2021-12-20 (00:38 - 00:47) | IN_TRAM | 2177 m
   {
     id: "trip-2021-12-20-9236-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260266, lng: 19.063276 },
       { lat: 50.259231, lng: 19.06027 },
@@ -25726,7 +25602,7 @@ export const busPoints = [
   // Data: 2021-12-20 (17:17 - 17:30) | IN_TRAM | 1639 m
   {
     id: "trip-2021-12-20-9237-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255893, lng: 19.036831 },
       { lat: 50.257747, lng: 19.036301 },
@@ -25739,7 +25615,7 @@ export const busPoints = [
   // Data: 2021-12-20 (17:39 - 17:47) | IN_TRAM | 1345 m
   {
     id: "trip-2021-12-20-9238-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259643, lng: 19.017768 },
       { lat: 50.258185, lng: 19.030316 },
@@ -25749,7 +25625,7 @@ export const busPoints = [
   // Data: 2021-12-20 (21:25 - 21:37) | IN_TRAM | 1535 m
   {
     id: "trip-2021-12-20-9240-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25585, lng: 19.036446 },
       { lat: 50.258672, lng: 19.054762 },
@@ -25758,7 +25634,7 @@ export const busPoints = [
   // Data: 2021-12-20 (22:03 - 22:14) | IN_TRAM | 2829 m
   {
     id: "trip-2021-12-20-9241-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259184, lng: 19.055259 },
       { lat: 50.257315, lng: 19.034415 },
@@ -25769,7 +25645,7 @@ export const busPoints = [
   // Data: 2021-12-20 (22:43 - 22:54) | IN_TRAM | 1714 m
   {
     id: "trip-2021-12-20-9242-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258211, lng: 19.018099 },
       { lat: 50.258214, lng: 19.0181 },
@@ -25781,7 +25657,7 @@ export const busPoints = [
   // Data: 2021-12-21 (14:50 - 15:00) | IN_BUS | 1718 m
   {
     id: "trip-2021-12-21-9246-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243572, lng: 19.036136 },
       { lat: 50.24802, lng: 19.037675 },
@@ -25795,7 +25671,7 @@ export const busPoints = [
   // Data: 2021-12-22 (17:21 - 17:34) | IN_TRAM | 1746 m
   {
     id: "trip-2021-12-22-9250-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255819, lng: 19.036723 },
       { lat: 50.256346, lng: 19.035394 },
@@ -25808,7 +25684,7 @@ export const busPoints = [
   // Data: 2021-12-23 (00:15 - 00:32) | IN_BUS | 8019 m
   {
     id: "trip-2021-12-23-9257-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22364, lng: 19.152855 },
       { lat: 50.221837, lng: 19.153146 },
@@ -25824,7 +25700,7 @@ export const busPoints = [
   // Data: 2021-12-23 (00:40 - 00:55) | IN_TRAM | 2103 m
   {
     id: "trip-2021-12-23-9258-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259873, lng: 19.061769 },
       { lat: 50.259477, lng: 19.060991 },
@@ -25835,7 +25711,7 @@ export const busPoints = [
   // Data: 2021-12-23 (17:18 - 17:26) | IN_TRAM | 1477 m
   {
     id: "trip-2021-12-23-9259-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256251, lng: 19.036383 },
       { lat: 50.262412, lng: 19.042323 },
@@ -25848,7 +25724,7 @@ export const busPoints = [
   // Data: 2021-12-23 (17:31 - 17:39) | IN_TRAM | 1524 m
   {
     id: "trip-2021-12-23-9260-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259375, lng: 19.055123 },
       { lat: 50.2581, lng: 19.039978 },
@@ -25859,7 +25735,7 @@ export const busPoints = [
   // Data: 2021-12-23 (21:37 - 21:47) | IN_TRAM | 1704 m
   {
     id: "trip-2021-12-23-9261-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25566, lng: 19.03641 },
       { lat: 50.25751, lng: 19.036854 },
@@ -25870,7 +25746,7 @@ export const busPoints = [
   // Data: 2021-12-23 (22:17 - 22:24) | IN_TRAM | 1640 m
   {
     id: "trip-2021-12-23-9262-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258746, lng: 19.056366 },
       { lat: 50.259374, lng: 19.055138 },
@@ -25881,7 +25757,7 @@ export const busPoints = [
   // Data: 2021-12-24 (12:42 - 12:55) | IN_BUS | 2338 m
   {
     id: "trip-2021-12-24-9264-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243636, lng: 19.036779 },
       { lat: 50.243233, lng: 19.036396 },
@@ -25896,7 +25772,7 @@ export const busPoints = [
   // Data: 2021-12-24 (15:12 - 15:23) | IN_TRAM | 2186 m
   {
     id: "trip-2021-12-24-9265-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256149, lng: 19.036049 },
       { lat: 50.257116, lng: 19.035764 },
@@ -25907,7 +25783,7 @@ export const busPoints = [
   // Data: 2021-12-24 (15:31 - 16:08) | IN_BUS | 14791 m
   {
     id: "trip-2021-12-24-9266-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25976, lng: 19.064006 },
       { lat: 50.255644, lng: 19.090022 },
@@ -25926,7 +25802,7 @@ export const busPoints = [
   // Data: 2021-12-25 (23:20 - 23:35) | IN_BUS | 7946 m
   {
     id: "trip-2021-12-25-9275-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223614, lng: 19.152878 },
       { lat: 50.229106, lng: 19.145783 },
@@ -25938,7 +25814,7 @@ export const busPoints = [
   // Data: 2021-12-25 (23:44 - 23:53) | IN_TRAM | 2124 m
   {
     id: "trip-2021-12-25-9276-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260019, lng: 19.063373 },
       { lat: 50.259447, lng: 19.061011 },
@@ -25949,7 +25825,7 @@ export const busPoints = [
   // Data: 2021-12-26 (18:23 - 18:34) | IN_TRAM | 2036 m
   {
     id: "trip-2021-12-26-9278-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25756, lng: 19.03668 },
       { lat: 50.258812, lng: 19.046069 },
@@ -25960,7 +25836,7 @@ export const busPoints = [
   // Data: 2021-12-26 (18:34 - 18:57) | IN_BUS | 8685 m
   {
     id: "trip-2021-12-26-9279-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259944, lng: 19.06343 },
       { lat: 50.261525, lng: 19.068631 },
@@ -25975,7 +25851,7 @@ export const busPoints = [
   // Data: 2021-12-27 (15:05 - 15:16) | IN_TRAM | 1632 m
   {
     id: "trip-2021-12-27-9285-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26068, lng: 19.018296 },
       { lat: 50.259588, lng: 19.018528 },
@@ -25988,7 +25864,7 @@ export const busPoints = [
   // Data: 2021-12-27 (17:19 - 17:47) | IN_TRAM | 5129 m
   {
     id: "trip-2021-12-27-9286-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255832, lng: 19.036432 },
       { lat: 50.256987, lng: 19.035695 },
@@ -26004,7 +25880,7 @@ export const busPoints = [
   // Data: 2021-12-27 (19:51 - 20:09) | IN_BUS | 2838 m
   {
     id: "trip-2021-12-27-9289-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.270779, lng: 19.0602 },
       { lat: 50.270586, lng: 19.063053 },
@@ -26018,7 +25894,7 @@ export const busPoints = [
   // Data: 2021-12-27 (21:39 - 21:56) | IN_TRAM | 1811 m
   {
     id: "trip-2021-12-27-9290-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255582, lng: 19.036357 },
       { lat: 50.256749, lng: 19.035667 },
@@ -26030,7 +25906,7 @@ export const busPoints = [
   // Data: 2021-12-27 (22:03 - 22:09) | IN_TRAM | 1547 m
   {
     id: "trip-2021-12-27-9291-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259375, lng: 19.055035 },
       { lat: 50.258812, lng: 19.050756 },
@@ -26041,7 +25917,7 @@ export const busPoints = [
   // Data: 2021-12-29 (16:33 - 16:43) | IN_TRAM | 1678 m
   {
     id: "trip-2021-12-29-9294-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255973, lng: 19.036268 },
       { lat: 50.256996, lng: 19.035763 },
@@ -26052,7 +25928,7 @@ export const busPoints = [
   // Data: 2021-12-29 (21:40 - 21:46) | IN_TRAM | 1516 m
   {
     id: "trip-2021-12-29-9301-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259273, lng: 19.055009 },
       { lat: 50.257639, lng: 19.036058 },
@@ -26062,7 +25938,7 @@ export const busPoints = [
   // Data: 2021-12-30 (16:10 - 16:22) | IN_TRAM | 1745 m
   {
     id: "trip-2021-12-30-9302-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256237, lng: 19.035818 },
       { lat: 50.257519, lng: 19.035965 },
@@ -26073,7 +25949,7 @@ export const busPoints = [
   // Data: 2021-12-30 (16:44 - 16:55) | IN_TRAM | 1695 m
   {
     id: "trip-2021-12-30-9303-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258467, lng: 19.056504 },
       { lat: 50.257179, lng: 19.035822 },
@@ -26083,7 +25959,7 @@ export const busPoints = [
   // Data: 2021-12-30 (19:17 - 19:27) | IN_TRAM | 1646 m
   {
     id: "trip-2021-12-30-9304-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25609, lng: 19.036192 },
       { lat: 50.259425, lng: 19.053352 },
@@ -26093,7 +25969,7 @@ export const busPoints = [
   // Data: 2021-12-31 (17:28 - 17:36) | IN_TRAM | 1623 m
   {
     id: "trip-2021-12-31-9307-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255792, lng: 19.03647 },
       { lat: 50.256224, lng: 19.035483 },
@@ -26105,7 +25981,7 @@ export const busPoints = [
   // Data: 2022-01-01 (05:58 - 06:15) | IN_BUS | 4875 m
   {
     id: "trip-2022-01-01-9311-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.178273, lng: 19.156108 },
       { lat: 50.186153, lng: 19.161342 },
@@ -26117,7 +25993,7 @@ export const busPoints = [
   // Data: 2022-01-01 (06:28 - 07:06) | IN_BUS | 11944 m
   {
     id: "trip-2022-01-01-9313-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216364, lng: 19.157458 },
       { lat: 50.219854, lng: 19.151442 },
@@ -26138,7 +26014,7 @@ export const busPoints = [
   // Data: 2022-01-02 (17:32 - 17:36) | IN_TRAM | 1405 m
   {
     id: "trip-2022-01-02-9314-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257691, lng: 19.036096 },
       { lat: 50.259681, lng: 19.051191 },
@@ -26148,7 +26024,7 @@ export const busPoints = [
   // Data: 2022-01-05 (11:13 - 11:25) | IN_TRAM | 1696 m
   {
     id: "trip-2022-01-05-9324-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256195, lng: 19.035758 },
       { lat: 50.259839, lng: 19.015691 },
@@ -26157,7 +26033,7 @@ export const busPoints = [
   // Data: 2022-01-06 (17:25 - 17:38) | IN_TRAM | 1844 m
   {
     id: "trip-2022-01-06-9326-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255624, lng: 19.036464 },
       { lat: 50.257054, lng: 19.035677 },
@@ -26169,7 +26045,7 @@ export const busPoints = [
   // Data: 2022-01-06 (22:05 - 22:32) | IN_BUS | 8958 m
   {
     id: "trip-2022-01-06-9330-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22265, lng: 19.159378 },
       { lat: 50.221433, lng: 19.15622 },
@@ -26189,7 +26065,7 @@ export const busPoints = [
   // Data: 2022-01-06 (22:36 - 22:44) | IN_TRAM | 2161 m
   {
     id: "trip-2022-01-06-9331-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259974, lng: 19.063426 },
       { lat: 50.257498, lng: 19.035989 },
@@ -26200,7 +26076,7 @@ export const busPoints = [
   // Data: 2022-01-07 (14:50 - 15:02) | IN_BUS | 2454 m
   {
     id: "trip-2022-01-07-9335-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.268823, lng: 19.059592 },
       { lat: 50.268227, lng: 19.05507 },
@@ -26211,7 +26087,7 @@ export const busPoints = [
   // Data: 2022-01-09 (17:27 - 17:36) | IN_TRAM | 1700 m
   {
     id: "trip-2022-01-09-9337-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256221, lng: 19.035825 },
       { lat: 50.257517, lng: 19.036185 },
@@ -26222,7 +26098,7 @@ export const busPoints = [
   // Data: 2022-01-09 (22:50 - 23:16) | IN_BUS | 10213 m
   {
     id: "trip-2022-01-09-9340-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223788, lng: 19.152749 },
       { lat: 50.228714, lng: 19.146091 },
@@ -26241,7 +26117,7 @@ export const busPoints = [
   // Data: 2022-01-10 (09:19 - 09:26) | IN_TRAM | 1481 m
   {
     id: "trip-2022-01-10-9341-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256096, lng: 19.035476 },
       { lat: 50.257686, lng: 19.036213 },
@@ -26251,7 +26127,7 @@ export const busPoints = [
   // Data: 2022-01-10 (13:30 - 13:43) | IN_TRAM | 1685 m
   {
     id: "trip-2022-01-10-9348-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258178, lng: 19.017714 },
       { lat: 50.256858, lng: 19.017955 },
@@ -26264,7 +26140,7 @@ export const busPoints = [
   // Data: 2022-01-11 (10:23 - 10:32) | IN_TRAM | 2145 m
   {
     id: "trip-2022-01-11-9349-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255618, lng: 19.036444 },
       { lat: 50.258447, lng: 19.037652 },
@@ -26274,7 +26150,7 @@ export const busPoints = [
   // Data: 2022-01-11 (10:39 - 10:51) | IN_BUS | 5810 m
   {
     id: "trip-2022-01-11-9350-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260303, lng: 19.063887 },
       { lat: 50.252634, lng: 19.090762 },
@@ -26287,7 +26163,7 @@ export const busPoints = [
   // Data: 2022-01-11 (12:05 - 12:34) | IN_BUS | 8035 m
   {
     id: "trip-2022-01-11-9351-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.241851, lng: 19.136982 },
       { lat: 50.246998, lng: 19.128304 },
@@ -26305,7 +26181,7 @@ export const busPoints = [
   // Data: 2022-01-12 (17:16 - 17:26) | IN_TRAM | 1752 m
   {
     id: "trip-2022-01-12-9352-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256056, lng: 19.03634 },
       { lat: 50.257114, lng: 19.035797 },
@@ -26315,7 +26191,7 @@ export const busPoints = [
   // Data: 2022-01-12 (21:46 - 21:58) | IN_TRAM | 1888 m
   {
     id: "trip-2022-01-12-9357-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258458, lng: 19.056508 },
       { lat: 50.257831, lng: 19.036142 },
@@ -26326,7 +26202,7 @@ export const busPoints = [
   // Data: 2022-01-13 (07:32 - 07:42) | IN_TRAM | 1712 m
   {
     id: "trip-2022-01-13-9358-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256147, lng: 19.035773 },
       { lat: 50.258166, lng: 19.035847 },
@@ -26338,7 +26214,7 @@ export const busPoints = [
   // Data: 2022-01-14 (11:13 - 11:26) | IN_TRAM | 2020 m
   {
     id: "trip-2022-01-14-9366-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256199, lng: 19.035791 },
       { lat: 50.257124, lng: 19.035776 },
@@ -26349,7 +26225,7 @@ export const busPoints = [
   // Data: 2022-01-14 (18:07 - 18:41) | IN_BUS | 11071 m
   {
     id: "trip-2022-01-14-9371-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257653, lng: 19.037782 },
       { lat: 50.258465, lng: 19.043306 },
@@ -26369,7 +26245,7 @@ export const busPoints = [
   // Data: 2022-01-14 -> 2022-01-15 (23:58 - 00:33) | IN_BUS | 10860 m
   {
     id: "trip-2022-01-14-9375-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223562, lng: 19.152919 },
       { lat: 50.242586, lng: 19.134492 },
@@ -26389,7 +26265,7 @@ export const busPoints = [
   // Data: 2022-01-15 (15:57 - 16:07) | IN_TRAM | 2238 m
   {
     id: "trip-2022-01-15-9376-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255603, lng: 19.036475 },
       { lat: 50.257066, lng: 19.035876 },
@@ -26400,7 +26276,7 @@ export const busPoints = [
   // Data: 2022-01-15 (16:18 - 16:41) | IN_BUS | 8507 m
   {
     id: "trip-2022-01-15-9377-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259735, lng: 19.064046 },
       { lat: 50.260607, lng: 19.078522 },
@@ -26415,7 +26291,7 @@ export const busPoints = [
   // Data: 2022-01-15 (21:43 - 21:55) | IN_TRAM | 1638 m
   {
     id: "trip-2022-01-15-9380-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256248, lng: 19.035754 },
       { lat: 50.257178, lng: 19.03579 },
@@ -26429,7 +26305,7 @@ export const busPoints = [
   // Data: 2022-01-15 (22:22 - 22:33) | IN_TRAM | 1676 m
   {
     id: "trip-2022-01-15-9381-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258744, lng: 19.056141 },
       { lat: 50.257868, lng: 19.035637 },
@@ -26439,7 +26315,7 @@ export const busPoints = [
   // Data: 2022-01-16 (17:25 - 17:38) | IN_TRAM | 1728 m
   {
     id: "trip-2022-01-16-9382-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255586, lng: 19.036388 },
       { lat: 50.25742, lng: 19.035818 },
@@ -26450,7 +26326,7 @@ export const busPoints = [
   // Data: 2022-01-16 (21:28 - 21:58) | IN_BUS | 11615 m
   {
     id: "trip-2022-01-16-9386-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216472, lng: 19.157385 },
       { lat: 50.240762, lng: 19.138328 },
@@ -26467,7 +26343,7 @@ export const busPoints = [
   // Data: 2022-01-17 (09:15 - 09:27) | IN_TRAM | 1655 m
   {
     id: "trip-2022-01-17-9389-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255583, lng: 19.036382 },
       { lat: 50.256979, lng: 19.035737 },
@@ -26477,7 +26353,7 @@ export const busPoints = [
   // Data: 2022-01-18 (07:53 - 08:06) | IN_TRAM | 2293 m
   {
     id: "trip-2022-01-18-9394-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255591, lng: 19.036379 },
       { lat: 50.257303, lng: 19.035813 },
@@ -26490,7 +26366,7 @@ export const busPoints = [
   // Data: 2022-01-18 (08:11 - 08:28) | IN_BUS | 8074 m
   {
     id: "trip-2022-01-18-9395-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259766, lng: 19.063942 },
       { lat: 50.255032, lng: 19.08248 },
@@ -26508,7 +26384,7 @@ export const busPoints = [
   // Data: 2022-01-18 (08:57 - 09:31) | IN_BUS | 10406 m
   {
     id: "trip-2022-01-18-9396-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223543, lng: 19.15454 },
       { lat: 50.245404, lng: 19.130353 },
@@ -26527,7 +26403,7 @@ export const busPoints = [
   // Data: 2022-01-18 (11:14 - 11:25) | IN_TRAM | 1684 m
   {
     id: "trip-2022-01-18-9397-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256083, lng: 19.036372 },
       { lat: 50.258091, lng: 19.036293 },
@@ -26539,7 +26415,7 @@ export const busPoints = [
   // Data: 2022-01-18 (16:06 - 16:30) | IN_BUS | 3457 m
   {
     id: "trip-2022-01-18-9403-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258181, lng: 19.018646 },
       { lat: 50.254812, lng: 19.017816 },
@@ -26559,7 +26435,7 @@ export const busPoints = [
   // Data: 2022-01-18 (16:37 - 16:52) | IN_BUS | 2210 m
   {
     id: "trip-2022-01-18-9404-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243201, lng: 19.032799 },
       { lat: 50.245826, lng: 19.037244 },
@@ -26573,7 +26449,7 @@ export const busPoints = [
   // Data: 2022-01-18 (18:20 - 18:46) | IN_TRAM | 3937 m
   {
     id: "trip-2022-01-18-9406-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.270267, lng: 19.003798 },
       { lat: 50.26913, lng: 19.007572 },
@@ -26590,7 +26466,7 @@ export const busPoints = [
   // Data: 2022-01-19 (12:50 - 13:02) | IN_TRAM | 1775 m
   {
     id: "trip-2022-01-19-9407-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256104, lng: 19.036825 },
       { lat: 50.257027, lng: 19.035953 },
@@ -26601,7 +26477,7 @@ export const busPoints = [
   // Data: 2022-01-19 (16:10 - 16:20) | IN_TRAM | 1484 m
   {
     id: "trip-2022-01-19-9412-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259658, lng: 19.017722 },
       { lat: 50.257556, lng: 19.036242 },
@@ -26611,7 +26487,7 @@ export const busPoints = [
   // Data: 2022-01-20 (14:19 - 14:29) | IN_TRAM | 2364 m
   {
     id: "trip-2022-01-20-9413-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256043, lng: 19.036037 },
       { lat: 50.258049, lng: 19.039896 },
@@ -26626,7 +26502,7 @@ export const busPoints = [
   // Data: 2022-01-20 (14:38 - 14:48) | IN_BUS | 5461 m
   {
     id: "trip-2022-01-20-9414-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259842, lng: 19.063932 },
       { lat: 50.252563, lng: 19.091049 },
@@ -26641,7 +26517,7 @@ export const busPoints = [
   // Data: 2022-01-20 (15:06 - 15:20) | IN_BUS | 3631 m
   {
     id: "trip-2022-01-20-9415-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242519, lng: 19.134596 },
       { lat: 50.24173, lng: 19.135941 },
@@ -26654,7 +26530,7 @@ export const busPoints = [
   // Data: 2022-01-20 (16:52 - 17:36) | IN_BUS | 11312 m
   {
     id: "trip-2022-01-20-9417-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222268, lng: 19.159951 },
       { lat: 50.219798, lng: 19.159159 },
@@ -26675,7 +26551,7 @@ export const busPoints = [
   // Data: 2022-01-21 (10:41 - 10:49) | IN_BUS | 1368 m
   {
     id: "trip-2022-01-21-9419-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257387, lng: 19.034929 },
       { lat: 50.259535, lng: 19.018572 },
@@ -26685,7 +26561,7 @@ export const busPoints = [
   // Data: 2022-01-21 (18:37 - 18:48) | IN_TRAM | 2231 m
   {
     id: "trip-2022-01-21-9425-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255617, lng: 19.036404 },
       { lat: 50.257222, lng: 19.035883 },
@@ -26696,7 +26572,7 @@ export const busPoints = [
   // Data: 2022-01-21 (18:55 - 19:24) | IN_BUS | 9139 m
   {
     id: "trip-2022-01-21-9426-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259781, lng: 19.063967 },
       { lat: 50.273338, lng: 19.068486 },
@@ -26713,7 +26589,7 @@ export const busPoints = [
   // Data: 2022-01-22 (00:52 - 01:16) | IN_BUS | 8636 m
   {
     id: "trip-2022-01-22-9428-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222291, lng: 19.159586 },
       { lat: 50.222318, lng: 19.156836 },
@@ -26729,7 +26605,7 @@ export const busPoints = [
   // Data: 2022-01-22 (17:11 - 17:24) | IN_BUS | 1635 m
   {
     id: "trip-2022-01-22-9432-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255631, lng: 19.036421 },
       { lat: 50.256923, lng: 19.035795 },
@@ -26741,7 +26617,7 @@ export const busPoints = [
   // Data: 2022-01-22 (18:10 - 18:18) | IN_TRAM | 1494 m
   {
     id: "trip-2022-01-22-9433-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25971, lng: 19.017896 },
       { lat: 50.260093, lng: 19.02182 },
@@ -26753,7 +26629,7 @@ export const busPoints = [
   // Data: 2022-01-22 (21:41 - 21:55) | IN_TRAM | 1884 m
   {
     id: "trip-2022-01-22-9434-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255801, lng: 19.036427 },
       { lat: 50.257359, lng: 19.035861 },
@@ -26765,7 +26641,7 @@ export const busPoints = [
   // Data: 2022-01-23 (02:50 - 03:33) | IN_BUS | 10693 m
   {
     id: "trip-2022-01-23-9437-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222612, lng: 19.159383 },
       { lat: 50.219795, lng: 19.159151 },
@@ -26782,7 +26658,7 @@ export const busPoints = [
   // Data: 2022-01-24 (17:34 - 17:41) | IN_TRAM | 1546 m
   {
     id: "trip-2022-01-24-9438-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255593, lng: 19.036401 },
       { lat: 50.257723, lng: 19.037363 },
@@ -26794,7 +26670,7 @@ export const busPoints = [
   // Data: 2022-01-24 (21:33 - 22:11) | IN_BUS | 11241 m
   {
     id: "trip-2022-01-24-9443-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216461, lng: 19.157456 },
       { lat: 50.2225, lng: 19.153845 },
@@ -26812,7 +26688,7 @@ export const busPoints = [
   // Data: 2022-01-25 (19:05 - 19:24) | IN_TRAM | 3196 m
   {
     id: "trip-2022-01-25-9447-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.269728, lng: 19.006761 },
       { lat: 50.267594, lng: 19.008347 },
@@ -26826,7 +26702,7 @@ export const busPoints = [
   // Data: 2022-01-28 (17:20 - 17:32) | IN_TRAM | 1651 m
   {
     id: "trip-2022-01-28-9450-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256269, lng: 19.035849 },
       { lat: 50.259543, lng: 19.020828 },
@@ -26837,7 +26713,7 @@ export const busPoints = [
   // Data: 2022-01-28 (17:40 - 17:51) | IN_TRAM | 1475 m
   {
     id: "trip-2022-01-28-9451-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259653, lng: 19.017652 },
       { lat: 50.259653, lng: 19.017648 },
@@ -26850,7 +26726,7 @@ export const busPoints = [
   // Data: 2022-01-28 (21:38 - 21:49) | IN_TRAM | 1559 m
   {
     id: "trip-2022-01-28-9453-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2564, lng: 19.036075 },
       { lat: 50.25916, lng: 19.053007 },
@@ -26860,7 +26736,7 @@ export const busPoints = [
   // Data: 2022-01-28 (22:48 - 23:16) | IN_BUS | 11028 m
   {
     id: "trip-2022-01-28-9456-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216526, lng: 19.157359 },
       { lat: 50.223642, lng: 19.152781 },
@@ -26877,7 +26753,7 @@ export const busPoints = [
   // Data: 2022-01-29 (17:27 - 17:35) | IN_TRAM | 1581 m
   {
     id: "trip-2022-01-29-9457-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255843, lng: 19.036621 },
       { lat: 50.259161, lng: 19.055372 },
@@ -26886,7 +26762,7 @@ export const busPoints = [
   // Data: 2022-01-29 (21:49 - 22:08) | IN_BUS | 8575 m
   {
     id: "trip-2022-01-29-9460-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21642, lng: 19.157428 },
       { lat: 50.247242, lng: 19.121841 },
@@ -26900,7 +26776,7 @@ export const busPoints = [
   // Data: 2022-01-29 (22:18 - 22:28) | IN_TRAM | 2189 m
   {
     id: "trip-2022-01-29-9461-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259921, lng: 19.063493 },
       { lat: 50.259365, lng: 19.062053 },
@@ -26913,7 +26789,7 @@ export const busPoints = [
   // Data: 2022-01-30 (09:23 - 09:34) | IN_BUS | 1695 m
   {
     id: "trip-2022-01-30-9463-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257599, lng: 19.035996 },
       { lat: 50.259417, lng: 19.053726 },
@@ -26925,7 +26801,7 @@ export const busPoints = [
   // Data: 2022-01-30 (09:40 - 10:08) | IN_BUS | 6779 m
   {
     id: "trip-2022-01-30-9464-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257737, lng: 19.055524 },
       { lat: 50.255376, lng: 19.05732 },
@@ -26940,7 +26816,7 @@ export const busPoints = [
   // Data: 2022-01-30 (11:22 - 11:42) | IN_TRAM | 7882 m
   {
     id: "trip-2022-01-30-9466-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.240865, lng: 19.139227 },
       { lat: 50.241722, lng: 19.136038 },
@@ -26957,7 +26833,7 @@ export const busPoints = [
   // Data: 2022-02-02 (18:04 - 18:42) | IN_BUS | 10731 m
   {
     id: "trip-2022-02-02-9469-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255648, lng: 19.036406 },
       { lat: 50.259316, lng: 19.055045 },
@@ -26976,7 +26852,7 @@ export const busPoints = [
   // Data: 2022-02-02 (21:59 - 22:18) | IN_BUS | 8831 m
   {
     id: "trip-2022-02-02-9472-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216731, lng: 19.157096 },
       { lat: 50.221536, lng: 19.154579 },
@@ -26990,7 +26866,7 @@ export const busPoints = [
   // Data: 2022-02-02 (22:23 - 22:32) | IN_TRAM | 2142 m
   {
     id: "trip-2022-02-02-9473-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26024, lng: 19.063342 },
       { lat: 50.259408, lng: 19.060613 },
@@ -27001,7 +26877,7 @@ export const busPoints = [
   // Data: 2022-02-03 (12:06 - 12:26) | IN_TRAM | 4968 m
   {
     id: "trip-2022-02-03-9475-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257754, lng: 19.036009 },
       { lat: 50.257486, lng: 19.046423 },
@@ -27013,7 +26889,7 @@ export const busPoints = [
   // Data: 2022-02-03 (13:43 - 13:49) | IN_BUS | 2248 m
   {
     id: "trip-2022-02-03-9478-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.270555, lng: 19.058015 },
       { lat: 50.267896, lng: 19.055161 },
@@ -27024,7 +26900,7 @@ export const busPoints = [
   // Data: 2022-02-05 (22:36 - 22:55) | IN_BUS | 7995 m
   {
     id: "trip-2022-02-05-9488-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223816, lng: 19.15271 },
       { lat: 50.228731, lng: 19.145415 },
@@ -27039,7 +26915,7 @@ export const busPoints = [
   // Data: 2022-02-09 (17:29 - 17:37) | IN_TRAM | 1655 m
   {
     id: "trip-2022-02-09-9493-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255794, lng: 19.036622 },
       { lat: 50.257868, lng: 19.035637 },
@@ -27050,7 +26926,7 @@ export const busPoints = [
   // Data: 2022-02-09 (22:08 - 22:41) | IN_BUS | 11273 m
   {
     id: "trip-2022-02-09-9498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216394, lng: 19.157548 },
       { lat: 50.223564, lng: 19.152868 },
@@ -27068,7 +26944,7 @@ export const busPoints = [
   // Data: 2022-02-11 (17:19 - 17:38) | IN_TRAM | 3443 m
   {
     id: "trip-2022-02-11-9503-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256106, lng: 19.036267 },
       { lat: 50.257408, lng: 19.046261 },
@@ -27082,7 +26958,7 @@ export const busPoints = [
   // Data: 2022-02-11 (21:40 - 21:48) | IN_TRAM | 1494 m
   {
     id: "trip-2022-02-11-9504-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256296, lng: 19.036078 },
       { lat: 50.259322, lng: 19.054869 },
@@ -27091,7 +26967,7 @@ export const busPoints = [
   // Data: 2022-02-11 (22:03 - 22:14) | IN_TRAM | 1541 m
   {
     id: "trip-2022-02-11-9505-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25945, lng: 19.055107 },
       { lat: 50.257809, lng: 19.038634 },
@@ -27102,7 +26978,7 @@ export const busPoints = [
   // Data: 2022-02-12 (15:41 - 15:53) | IN_TRAM | 2229 m
   {
     id: "trip-2022-02-12-9506-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255648, lng: 19.03633 },
       { lat: 50.25725, lng: 19.035879 },
@@ -27113,7 +26989,7 @@ export const busPoints = [
   // Data: 2022-02-12 (16:02 - 16:26) | IN_BUS | 9099 m
   {
     id: "trip-2022-02-12-9507-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259761, lng: 19.063845 },
       { lat: 50.254643, lng: 19.083238 },
@@ -27128,7 +27004,7 @@ export const busPoints = [
   // Data: 2022-02-13 (02:16 - 02:51) | IN_BUS | 13615 m
   {
     id: "trip-2022-02-13-9511-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216455, lng: 19.157388 },
       { lat: 50.216454, lng: 19.157384 },
@@ -27149,7 +27025,7 @@ export const busPoints = [
   // Data: 2022-02-14 (17:28 - 17:37) | IN_BUS | 1572 m
   {
     id: "trip-2022-02-14-9517-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255656, lng: 19.036363 },
       { lat: 50.25751, lng: 19.036079 },
@@ -27161,7 +27037,7 @@ export const busPoints = [
   // Data: 2022-02-15 (11:41 - 12:11) | IN_BUS | 9090 m
   {
     id: "trip-2022-02-15-9525-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.727603, lng: 18.803183 },
       { lat: 49.727292, lng: 18.799922 },
@@ -27180,7 +27056,7 @@ export const busPoints = [
   // Data: 2022-02-17 (10:39 - 11:24) | IN_BUS | 19095 m
   {
     id: "trip-2022-02-17-9540-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.638561, lng: 18.875515 },
       { lat: 49.636893, lng: 18.879442 },
@@ -27198,7 +27074,7 @@ export const busPoints = [
   // Data: 2022-02-17 (13:36 - 13:49) | IN_BUS | 1623 m
   {
     id: "trip-2022-02-17-9543-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259739, lng: 19.016163 },
       { lat: 50.259739, lng: 19.016162 },
@@ -27210,7 +27086,7 @@ export const busPoints = [
   // Data: 2022-02-19 (18:00 - 18:06) | IN_TRAM | 1941 m
   {
     id: "trip-2022-02-19-9550-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25753, lng: 19.03677 },
       { lat: 50.258536, lng: 19.044414 },
@@ -27222,7 +27098,7 @@ export const busPoints = [
   // Data: 2022-02-19 (18:17 - 18:43) | IN_BUS | 9375 m
   {
     id: "trip-2022-02-19-9551-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259757, lng: 19.063944 },
       { lat: 50.259756, lng: 19.063945 },
@@ -27240,7 +27116,7 @@ export const busPoints = [
   // Data: 2022-02-19 (22:34 - 22:54) | IN_BUS | 8983 m
   {
     id: "trip-2022-02-19-9553-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216565, lng: 19.157347 },
       { lat: 50.221668, lng: 19.154331 },
@@ -27257,7 +27133,7 @@ export const busPoints = [
   // Data: 2022-02-19 (23:00 - 23:06) | IN_BUS | 2392 m
   {
     id: "trip-2022-02-19-9554-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259632, lng: 19.059227 },
       { lat: 50.257202, lng: 19.03129 },
@@ -27267,7 +27143,7 @@ export const busPoints = [
   // Data: 2022-02-21 (17:25 - 17:37) | IN_TRAM | 2466 m
   {
     id: "trip-2022-02-21-9555-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256204, lng: 19.035814 },
       { lat: 50.257856, lng: 19.038918 },
@@ -27279,7 +27155,7 @@ export const busPoints = [
   // Data: 2022-02-21 (22:49 - 23:12) | IN_BUS | 9836 m
   {
     id: "trip-2022-02-21-9560-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223586, lng: 19.152839 },
       { lat: 50.242271, lng: 19.135089 },
@@ -27297,7 +27173,7 @@ export const busPoints = [
   // Data: 2022-02-22 (18:40 - 18:45) | IN_BUS | 2318 m
   {
     id: "trip-2022-02-22-9567-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.230817, lng: 19.123857 },
       { lat: 50.230827, lng: 19.123866 },
@@ -27308,7 +27184,7 @@ export const busPoints = [
   // Data: 2022-02-23 (12:51 - 14:02) | IN_BUS | 71805 m
   {
     id: "trip-2022-02-23-9574-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259284, lng: 19.010303 },
       { lat: 50.262808, lng: 19.007812 },
@@ -27335,7 +27211,7 @@ export const busPoints = [
   // Data: 2022-02-23 (14:37 - 16:03) | IN_BUS | 30697 m
   {
     id: "trip-2022-02-23-9575-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.068109, lng: 19.949902 },
       { lat: 50.069992, lng: 19.94961 },
@@ -27368,7 +27244,7 @@ export const busPoints = [
   // Data: 2022-02-24 (13:35 - 14:36) | IN_BUS | 29656 m
   {
     id: "trip-2022-02-24-9578-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.834171, lng: 19.948625 },
       { lat: 49.833545, lng: 19.946451 },
@@ -27397,7 +27273,7 @@ export const busPoints = [
   // Data: 2022-02-24 (14:51 - 16:05) | IN_BUS | 73570 m
   {
     id: "trip-2022-02-24-9579-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.068119, lng: 19.950222 },
       { lat: 50.077377, lng: 19.947839 },
@@ -27421,7 +27297,7 @@ export const busPoints = [
   // Data: 2022-02-24 (17:21 - 17:39) | IN_TRAM | 4300 m
   {
     id: "trip-2022-02-24-9581-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256407, lng: 19.036189 },
       { lat: 50.257637, lng: 19.035932 },
@@ -27435,7 +27311,7 @@ export const busPoints = [
   // Data: 2022-02-24 (21:38 - 21:46) | IN_TRAM | 1475 m
   {
     id: "trip-2022-02-24-9584-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256298, lng: 19.035883 },
       { lat: 50.259265, lng: 19.055052 },
@@ -27444,7 +27320,7 @@ export const busPoints = [
   // Data: 2022-02-26 (05:11 - 05:17) | IN_TRAM | 1452 m
   {
     id: "trip-2022-02-26-9590-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257529, lng: 19.036514 },
       { lat: 50.259273, lng: 19.054781 },
@@ -27454,7 +27330,7 @@ export const busPoints = [
   // Data: 2022-02-26 (05:39 - 05:47) | IN_TRAM | 1569 m
   {
     id: "trip-2022-02-26-9591-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259084, lng: 19.055342 },
       { lat: 50.257426, lng: 19.035879 },
@@ -27464,7 +27340,7 @@ export const busPoints = [
   // Data: 2022-02-27 (21:25 - 21:32) | IN_TRAM | 1893 m
   {
     id: "trip-2022-02-27-9593-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257616, lng: 19.037343 },
       { lat: 50.258359, lng: 19.043338 },
@@ -27477,7 +27353,7 @@ export const busPoints = [
   // Data: 2022-02-27 (21:41 - 22:08) | IN_BUS | 8683 m
   {
     id: "trip-2022-02-27-9594-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259645, lng: 19.063781 },
       { lat: 50.260819, lng: 19.069498 },
@@ -27496,7 +27372,7 @@ export const busPoints = [
   // Data: 2022-02-28 (18:10 - 18:21) | IN_TRAM | 2191 m
   {
     id: "trip-2022-02-28-9598-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256059, lng: 19.036053 },
       { lat: 50.257058, lng: 19.035805 },
@@ -27508,7 +27384,7 @@ export const busPoints = [
   // Data: 2022-02-28 (18:27 - 18:53) | IN_BUS | 9651 m
   {
     id: "trip-2022-02-28-9599-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259948, lng: 19.063382 },
       { lat: 50.250886, lng: 19.110042 },
@@ -27525,7 +27401,7 @@ export const busPoints = [
   // Data: 2022-02-28 (22:12 - 22:47) | IN_BUS | 11664 m
   {
     id: "trip-2022-02-28-9600-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216907, lng: 19.150335 },
       { lat: 50.216692, lng: 19.151642 },
@@ -27543,7 +27419,7 @@ export const busPoints = [
   // Data: 2022-03-03 (18:29 - 18:35) | IN_TRAM | 1551 m
   {
     id: "trip-2022-03-03-9612-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256435, lng: 19.035729 },
       { lat: 50.257911, lng: 19.039867 },
@@ -27556,7 +27432,7 @@ export const busPoints = [
   // Data: 2022-03-03 (18:42 - 18:48) | IN_TRAM | 1528 m
   {
     id: "trip-2022-03-03-9613-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259276, lng: 19.054952 },
       { lat: 50.259256, lng: 19.051185 },
@@ -27570,7 +27446,7 @@ export const busPoints = [
   // Data: 2022-03-03 (21:40 - 21:49) | IN_TRAM | 1556 m
   {
     id: "trip-2022-03-03-9614-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255769, lng: 19.036367 },
       { lat: 50.257577, lng: 19.036136 },
@@ -27581,7 +27457,7 @@ export const busPoints = [
   // Data: 2022-03-03 (22:02 - 22:10) | IN_TRAM | 1542 m
   {
     id: "trip-2022-03-03-9615-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259305, lng: 19.055088 },
       { lat: 50.258955, lng: 19.046291 },
@@ -27592,7 +27468,7 @@ export const busPoints = [
   // Data: 2022-03-04 (17:26 - 17:43) | IN_TRAM | 1771 m
   {
     id: "trip-2022-03-04-9616-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255798, lng: 19.036607 },
       { lat: 50.256958, lng: 19.035747 },
@@ -27605,7 +27481,7 @@ export const busPoints = [
   // Data: 2022-03-05 (18:31 - 18:51) | IN_TRAM | 4152 m
   {
     id: "trip-2022-03-05-9622-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257643, lng: 19.037402 },
       { lat: 50.258022, lng: 19.039866 },
@@ -27620,7 +27496,7 @@ export const busPoints = [
   // Data: 2022-03-05 (21:39 - 21:50) | IN_TRAM | 1667 m
   {
     id: "trip-2022-03-05-9623-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255655, lng: 19.03634 },
       { lat: 50.257559, lng: 19.036056 },
@@ -27632,7 +27508,7 @@ export const busPoints = [
   // Data: 2022-03-08 (15:28 - 16:15) | IN_BUS | 25700 m
   {
     id: "trip-2022-03-08-9643-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.298385, lng: 18.677189 },
       { lat: 50.296753, lng: 18.674701 },
@@ -27653,7 +27529,7 @@ export const busPoints = [
   // Data: 2022-03-08 (16:53 - 17:04) | IN_TRAM | 1463 m
   {
     id: "trip-2022-03-08-9644-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259333, lng: 19.017916 },
       { lat: 50.258111, lng: 19.029784 },
@@ -27664,7 +27540,7 @@ export const busPoints = [
   // Data: 2022-03-08 (18:44 - 19:19) | IN_BUS | 10687 m
   {
     id: "trip-2022-03-08-9645-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255791, lng: 19.036555 },
       { lat: 50.258081, lng: 19.03998 },
@@ -27684,7 +27560,7 @@ export const busPoints = [
   // Data: 2022-03-08 (22:37 - 23:02) | IN_BUS | 10289 m
   {
     id: "trip-2022-03-08-9648-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223254, lng: 19.159695 },
       { lat: 50.225098, lng: 19.15095 },
@@ -27701,7 +27577,7 @@ export const busPoints = [
   // Data: 2022-03-10 (17:49 - 18:18) | IN_BUS | 10690 m
   {
     id: "trip-2022-03-10-9649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257464, lng: 19.036471 },
       { lat: 50.259754, lng: 19.063957 },
@@ -27715,7 +27591,7 @@ export const busPoints = [
   // Data: 2022-03-10 (21:15 - 21:24) | IN_BUS | 1958 m
   {
     id: "trip-2022-03-10-9654-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221382, lng: 19.147223 },
       { lat: 50.229005, lng: 19.147567 },
@@ -27725,7 +27601,7 @@ export const busPoints = [
   // Data: 2022-03-10 (21:40 - 21:48) | IN_TRAM | 1500 m
   {
     id: "trip-2022-03-10-9656-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259341, lng: 19.054012 },
       { lat: 50.259582, lng: 19.050525 },
@@ -27736,7 +27612,7 @@ export const busPoints = [
   // Data: 2022-03-11 (09:11 - 09:22) | IN_TRAM | 1634 m
   {
     id: "trip-2022-03-11-9657-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25628, lng: 19.036059 },
       { lat: 50.256304, lng: 19.03606 },
@@ -27747,7 +27623,7 @@ export const busPoints = [
   // Data: 2022-03-11 (21:46 - 21:51) | IN_TRAM | 1330 m
   {
     id: "trip-2022-03-11-9666-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257541, lng: 19.036335 },
       { lat: 50.258817, lng: 19.054816 },
@@ -27756,7 +27632,7 @@ export const busPoints = [
   // Data: 2022-03-11 (21:57 - 22:06) | IN_TRAM | 1651 m
   {
     id: "trip-2022-03-11-9667-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258276, lng: 19.055867 },
       { lat: 50.25936, lng: 19.054816 },
@@ -27767,7 +27643,7 @@ export const busPoints = [
   // Data: 2022-03-13 (01:00 - 01:24) | IN_BUS | 10461 m
   {
     id: "trip-2022-03-13-9672-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222905, lng: 19.159346 },
       { lat: 50.240257, lng: 19.139158 },
@@ -27783,7 +27659,7 @@ export const busPoints = [
   // Data: 2022-03-13 (15:14 - 15:25) | IN_TRAM | 2142 m
   {
     id: "trip-2022-03-13-9674-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256378, lng: 19.036222 },
       { lat: 50.259845, lng: 19.06365 },
@@ -27792,7 +27668,7 @@ export const busPoints = [
   // Data: 2022-03-13 (15:37 - 16:07) | IN_BUS | 7762 m
   {
     id: "trip-2022-03-13-9675-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259828, lng: 19.063675 },
       { lat: 50.259211, lng: 19.069046 },
@@ -27810,7 +27686,7 @@ export const busPoints = [
   // Data: 2022-03-13 (20:38 - 21:29) | IN_BUS | 24399 m
   {
     id: "trip-2022-03-13-9680-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258098, lng: 19.018911 },
       { lat: 50.254297, lng: 19.023822 },
@@ -27839,7 +27715,7 @@ export const busPoints = [
   // Data: 2022-03-13 (21:37 - 21:47) | IN_TRAM | 2221 m
   {
     id: "trip-2022-03-13-9681-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260086, lng: 19.063641 },
       { lat: 50.257523, lng: 19.036174 },
@@ -27849,7 +27725,7 @@ export const busPoints = [
   // Data: 2022-03-14 (07:36 - 07:41) | IN_BUS | 1319 m
   {
     id: "trip-2022-03-14-9683-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257795, lng: 19.036017 },
       { lat: 50.257791, lng: 19.036228 },
@@ -27861,7 +27737,7 @@ export const busPoints = [
   // Data: 2022-03-14 (17:45 - 17:57) | IN_TRAM | 1591 m
   {
     id: "trip-2022-03-14-9690-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258158, lng: 19.017282 },
       { lat: 50.259791, lng: 19.02193 },
@@ -27872,7 +27748,7 @@ export const busPoints = [
   // Data: 2022-03-15 (11:18 - 11:30) | IN_BUS | 1506 m
   {
     id: "trip-2022-03-15-9691-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25604, lng: 19.035819 },
       { lat: 50.256301, lng: 19.036151 },
@@ -27883,7 +27759,7 @@ export const busPoints = [
   // Data: 2022-03-15 (16:56 - 17:06) | IN_TRAM | 1576 m
   {
     id: "trip-2022-03-15-9697-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259609, lng: 19.017695 },
       { lat: 50.258861, lng: 19.025309 },
@@ -27895,7 +27771,7 @@ export const busPoints = [
   // Data: 2022-03-15 (19:58 - 20:26) | IN_BUS | 5736 m
   {
     id: "trip-2022-03-15-9700-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262828, lng: 19.094971 },
       { lat: 50.265906, lng: 19.087336 },
@@ -27912,7 +27788,7 @@ export const busPoints = [
   // Data: 2022-03-16 (07:39 - 07:45) | IN_BUS | 1333 m
   {
     id: "trip-2022-03-16-9702-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257503, lng: 19.034971 },
       { lat: 50.259596, lng: 19.019013 },
@@ -27922,7 +27798,7 @@ export const busPoints = [
   // Data: 2022-03-16 (16:06 - 16:15) | IN_TRAM | 1559 m
   {
     id: "trip-2022-03-16-9708-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258211, lng: 19.017117 },
       { lat: 50.259153, lng: 19.021753 },
@@ -27933,7 +27809,7 @@ export const busPoints = [
   // Data: 2022-03-17 (13:37 - 13:57) | IN_BUS | 6453 m
   {
     id: "trip-2022-03-17-9711-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.182511, lng: 19.29031 },
       { lat: 50.185518, lng: 19.287334 },
@@ -27953,7 +27829,7 @@ export const busPoints = [
   // Data: 2022-03-17 (14:27 - 14:57) | IN_BUS | 10527 m
   {
     id: "trip-2022-03-17-9713-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225541, lng: 19.230774 },
       { lat: 50.223364, lng: 19.224248 },
@@ -27978,7 +27854,7 @@ export const busPoints = [
   // Data: 2022-03-17 (19:17 - 19:45) | IN_TRAM | 10135 m
   {
     id: "trip-2022-03-17-9719-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.213556, lng: 19.150796 },
       { lat: 50.216681, lng: 19.154002 },
@@ -27998,7 +27874,7 @@ export const busPoints = [
   // Data: 2022-03-18 (09:21 - 09:31) | IN_TRAM | 1681 m
   {
     id: "trip-2022-03-18-9720-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255645, lng: 19.036401 },
       { lat: 50.258102, lng: 19.030739 },
@@ -28009,7 +27885,7 @@ export const busPoints = [
   // Data: 2022-03-18 (17:04 - 17:28) | IN_TRAM | 3267 m
   {
     id: "trip-2022-03-18-9727-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256104, lng: 19.036387 },
       { lat: 50.256916, lng: 19.035698 },
@@ -28023,7 +27899,7 @@ export const busPoints = [
   // Data: 2022-03-18 (21:25 - 21:33) | IN_TRAM | 1601 m
   {
     id: "trip-2022-03-18-9728-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255665, lng: 19.036515 },
       { lat: 50.257006, lng: 19.035824 },
@@ -28034,7 +27910,7 @@ export const busPoints = [
   // Data: 2022-03-18 (21:47 - 21:57) | IN_TRAM | 1755 m
   {
     id: "trip-2022-03-18-9729-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257858, lng: 19.055626 },
       { lat: 50.259612, lng: 19.048752 },
@@ -28045,7 +27921,7 @@ export const busPoints = [
   // Data: 2022-03-19 (10:58 - 11:34) | IN_BUS | 10592 m
   {
     id: "trip-2022-03-19-9730-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255625, lng: 19.036528 },
       { lat: 50.257796, lng: 19.035739 },
@@ -28061,7 +27937,7 @@ export const busPoints = [
   // Data: 2022-03-19 (12:09 - 12:37) | IN_BUS | 10282 m
   {
     id: "trip-2022-03-19-9731-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22369, lng: 19.152902 },
       { lat: 50.223692, lng: 19.1529 },
@@ -28078,7 +27954,7 @@ export const busPoints = [
   // Data: 2022-03-19 (15:21 - 15:30) | IN_TRAM | 1570 m
   {
     id: "trip-2022-03-19-9732-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256241, lng: 19.03587 },
       { lat: 50.256997, lng: 19.035743 },
@@ -28089,7 +27965,7 @@ export const busPoints = [
   // Data: 2022-03-19 (18:18 - 18:52) | IN_BUS | 12195 m
   {
     id: "trip-2022-03-19-9736-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216333, lng: 19.157506 },
       { lat: 50.238718, lng: 19.140296 },
@@ -28109,7 +27985,7 @@ export const busPoints = [
   // Data: 2022-03-20 (22:09 - 22:29) | IN_BUS | 8820 m
   {
     id: "trip-2022-03-20-9743-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216916, lng: 19.15705 },
       { lat: 50.219961, lng: 19.155976 },
@@ -28124,7 +28000,7 @@ export const busPoints = [
   // Data: 2022-03-20 (22:34 - 22:42) | IN_BUS | 2120 m
   {
     id: "trip-2022-03-20-9744-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260261, lng: 19.063516 },
       { lat: 50.259591, lng: 19.055034 },
@@ -28135,7 +28011,7 @@ export const busPoints = [
   // Data: 2022-03-21 (12:48 - 13:00) | IN_TRAM | 1523 m
   {
     id: "trip-2022-03-21-9745-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255682, lng: 19.036513 },
       { lat: 50.25756, lng: 19.036216 },
@@ -28145,7 +28021,7 @@ export const busPoints = [
   // Data: 2022-03-22 (11:17 - 11:28) | IN_BUS | 1517 m
   {
     id: "trip-2022-03-22-9752-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256368, lng: 19.03612 },
       { lat: 50.259582, lng: 19.019461 },
@@ -28155,7 +28031,7 @@ export const busPoints = [
   // Data: 2022-03-22 (21:49 - 21:57) | IN_TRAM | 1670 m
   {
     id: "trip-2022-03-22-9761-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258383, lng: 19.055526 },
       { lat: 50.259146, lng: 19.05125 },
@@ -28166,7 +28042,7 @@ export const busPoints = [
   // Data: 2022-03-23 (11:19 - 11:29) | IN_BUS | 1632 m
   {
     id: "trip-2022-03-23-9762-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255681, lng: 19.036318 },
       { lat: 50.259628, lng: 19.018818 },
@@ -28176,7 +28052,7 @@ export const busPoints = [
   // Data: 2022-03-24 (12:42 - 12:52) | IN_TRAM | 1668 m
   {
     id: "trip-2022-03-24-9768-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255756, lng: 19.036491 },
       { lat: 50.259206, lng: 19.055104 },
@@ -28185,7 +28061,7 @@ export const busPoints = [
   // Data: 2022-03-24 (18:27 - 19:02) | IN_BUS | 11140 m
   {
     id: "trip-2022-03-24-9772-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216479, lng: 19.157522 },
       { lat: 50.218435, lng: 19.157106 },
@@ -28204,7 +28080,7 @@ export const busPoints = [
   // Data: 2022-03-25 (09:21 - 09:30) | IN_TRAM | 1746 m
   {
     id: "trip-2022-03-25-9773-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256421, lng: 19.036337 },
       { lat: 50.257441, lng: 19.035856 },
@@ -28216,7 +28092,7 @@ export const busPoints = [
   // Data: 2022-03-25 (17:06 - 17:16) | IN_TRAM | 1609 m
   {
     id: "trip-2022-03-25-9779-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255634, lng: 19.036468 },
       { lat: 50.257054, lng: 19.035772 },
@@ -28230,7 +28106,7 @@ export const busPoints = [
   // Data: 2022-03-25 (17:21 - 17:29) | IN_TRAM | 1632 m
   {
     id: "trip-2022-03-25-9780-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259146, lng: 19.055302 },
       { lat: 50.257233, lng: 19.046228 },
@@ -28241,7 +28117,7 @@ export const busPoints = [
   // Data: 2022-03-25 (21:17 - 21:29) | IN_TRAM | 1695 m
   {
     id: "trip-2022-03-25-9781-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255555, lng: 19.036423 },
       { lat: 50.257711, lng: 19.036081 },
@@ -28252,7 +28128,7 @@ export const busPoints = [
   // Data: 2022-03-25 (21:49 - 21:54) | IN_TRAM | 1407 m
   {
     id: "trip-2022-03-25-9782-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259379, lng: 19.054992 },
       { lat: 50.256122, lng: 19.035856 },
@@ -28261,7 +28137,7 @@ export const busPoints = [
   // Data: 2022-03-26 (12:03 - 12:12) | IN_BUS | 2025 m
   {
     id: "trip-2022-03-26-9783-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255965, lng: 19.036366 },
       { lat: 50.259252, lng: 19.053159 },
@@ -28271,7 +28147,7 @@ export const busPoints = [
   // Data: 2022-03-26 (12:17 - 12:32) | IN_BUS | 5255 m
   {
     id: "trip-2022-03-26-9784-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259759, lng: 19.063974 },
       { lat: 50.250874, lng: 19.112152 },
@@ -28283,7 +28159,7 @@ export const busPoints = [
   // Data: 2022-03-26 (12:53 - 13:05) | IN_BUS | 5620 m
   {
     id: "trip-2022-03-26-9785-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245342, lng: 19.113251 },
       { lat: 50.248566, lng: 19.118892 },
@@ -28295,7 +28171,7 @@ export const busPoints = [
   // Data: 2022-03-26 (13:16 - 13:35) | IN_BUS | 13135 m
   {
     id: "trip-2022-03-26-9786-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223688, lng: 19.152821 },
       { lat: 50.203033, lng: 19.171344 },
@@ -28318,7 +28194,7 @@ export const busPoints = [
   // Data: 2022-03-26 (15:00 - 15:36) | IN_BUS | 16583 m
   {
     id: "trip-2022-03-26-9787-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.171783, lng: 19.247926 },
       { lat: 50.192002, lng: 19.258861 },
@@ -28344,7 +28220,7 @@ export const busPoints = [
   // Data: 2022-03-26 (15:44 - 16:06) | IN_BUS | 6421 m
   {
     id: "trip-2022-03-26-9788-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248384, lng: 19.119659 },
       { lat: 50.253915, lng: 19.095615 },
@@ -28359,7 +28235,7 @@ export const busPoints = [
   // Data: 2022-03-27 (15:31 - 15:41) | IN_TRAM | 1451 m
   {
     id: "trip-2022-03-27-9789-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25565, lng: 19.036362 },
       { lat: 50.257391, lng: 19.034357 },
@@ -28369,7 +28245,7 @@ export const busPoints = [
   // Data: 2022-03-27 (16:19 - 16:29) | IN_BUS | 2945 m
   {
     id: "trip-2022-03-27-9791-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261797, lng: 19.022861 },
       { lat: 50.261352, lng: 19.048571 },
@@ -28380,7 +28256,7 @@ export const busPoints = [
   // Data: 2022-03-27 (16:35 - 17:02) | IN_BUS | 9527 m
   {
     id: "trip-2022-03-27-9792-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260117, lng: 19.065862 },
       { lat: 50.261135, lng: 19.063656 },
@@ -28399,7 +28275,7 @@ export const busPoints = [
   // Data: 2022-03-28 (07:34 - 07:46) | IN_BUS | 1546 m
   {
     id: "trip-2022-03-28-9798-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257616, lng: 19.03601 },
       { lat: 50.257713, lng: 19.032559 },
@@ -28410,7 +28286,7 @@ export const busPoints = [
   // Data: 2022-03-29 (23:06 - 23:13) | IN_TRAM | 1138 m
   {
     id: "trip-2022-03-29-9809-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259267, lng: 19.023146 },
       { lat: 50.257846, lng: 19.035945 },
@@ -28420,7 +28296,7 @@ export const busPoints = [
   // Data: 2022-03-31 (17:49 - 17:58) | IN_TRAM | 1669 m
   {
     id: "trip-2022-03-31-9820-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257777, lng: 19.055636 },
       { lat: 50.258198, lng: 19.040696 },
@@ -28430,7 +28306,7 @@ export const busPoints = [
   // Data: 2022-04-01 (17:12 - 17:51) | IN_BUS | 5433 m
   {
     id: "trip-2022-04-01-9823-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255248, lng: 19.036167 },
       { lat: 50.253712, lng: 19.034977 },
@@ -28448,7 +28324,7 @@ export const busPoints = [
   // Data: 2022-04-01 (21:59 - 22:07) | IN_TRAM | 1493 m
   {
     id: "trip-2022-04-01-9826-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259442, lng: 19.054977 },
       { lat: 50.259125, lng: 19.051378 },
@@ -28458,7 +28334,7 @@ export const busPoints = [
   // Data: 2022-04-02 (15:56 - 16:24) | IN_BUS | 8715 m
   {
     id: "trip-2022-04-02-9828-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259716, lng: 19.064093 },
       { lat: 50.259766, lng: 19.064199 },
@@ -28476,7 +28352,7 @@ export const busPoints = [
   // Data: 2022-04-02 (21:12 - 21:36) | IN_BUS | 10146 m
   {
     id: "trip-2022-04-02-9830-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.213031, lng: 19.148394 },
       { lat: 50.228689, lng: 19.145744 },
@@ -28487,7 +28363,7 @@ export const busPoints = [
   // Data: 2022-04-03 (15:40 - 15:51) | IN_TRAM | 2119 m
   {
     id: "trip-2022-04-03-9832-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255577, lng: 19.036477 },
       { lat: 50.259154, lng: 19.061513 },
@@ -28497,7 +28373,7 @@ export const busPoints = [
   // Data: 2022-04-03 (15:55 - 16:17) | IN_BUS | 8499 m
   {
     id: "trip-2022-04-03-9833-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259684, lng: 19.063849 },
       { lat: 50.251481, lng: 19.105945 },
@@ -28512,7 +28388,7 @@ export const busPoints = [
   // Data: 2022-04-03 (17:17 - 17:27) | IN_TRAM | 1662 m
   {
     id: "trip-2022-04-03-9835-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257762, lng: 19.055577 },
       { lat: 50.259398, lng: 19.055092 },
@@ -28523,7 +28399,7 @@ export const busPoints = [
   // Data: 2022-04-04 (07:35 - 07:47) | IN_BUS | 1664 m
   {
     id: "trip-2022-04-04-9836-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255738, lng: 19.036284 },
       { lat: 50.257366, lng: 19.031428 },
@@ -28534,7 +28410,7 @@ export const busPoints = [
   // Data: 2022-04-04 (16:12 - 16:23) | IN_TRAM | 1724 m
   {
     id: "trip-2022-04-04-9844-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2598, lng: 19.015682 },
       { lat: 50.259851, lng: 19.022642 },
@@ -28545,7 +28421,7 @@ export const busPoints = [
   // Data: 2022-04-07 (17:02 - 17:26) | IN_TRAM | 9774 m
   {
     id: "trip-2022-04-07-9851-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.215105, lng: 19.147476 },
       { lat: 50.215128, lng: 19.147886 },
@@ -28561,7 +28437,7 @@ export const busPoints = [
   // Data: 2022-04-08 (18:22 - 18:44) | IN_TRAM | 3186 m
   {
     id: "trip-2022-04-08-9853-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255559, lng: 19.036375 },
       { lat: 50.257127, lng: 19.035685 },
@@ -28573,7 +28449,7 @@ export const busPoints = [
   // Data: 2022-04-08 (21:23 - 21:35) | IN_TRAM | 1611 m
   {
     id: "trip-2022-04-08-9854-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255574, lng: 19.036534 },
       { lat: 50.257834, lng: 19.036001 },
@@ -28584,7 +28460,7 @@ export const busPoints = [
   // Data: 2022-04-08 (21:59 - 22:06) | IN_TRAM | 1535 m
   {
     id: "trip-2022-04-08-9855-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259256, lng: 19.054941 },
       { lat: 50.258058, lng: 19.039877 },
@@ -28596,7 +28472,7 @@ export const busPoints = [
   // Data: 2022-04-10 (19:39 - 19:47) | IN_TRAM | 1570 m
   {
     id: "trip-2022-04-10-9864-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259299, lng: 19.054954 },
       { lat: 50.257513, lng: 19.035888 },
@@ -28606,7 +28482,7 @@ export const busPoints = [
   // Data: 2022-04-11 (09:15 - 09:22) | IN_BUS | 1373 m
   {
     id: "trip-2022-04-11-9865-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255638, lng: 19.036662 },
       { lat: 50.258699, lng: 19.026218 },
@@ -28616,7 +28492,7 @@ export const busPoints = [
   // Data: 2022-04-12 (11:15 - 11:26) | IN_TRAM | 1591 m
   {
     id: "trip-2022-04-12-9873-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255994, lng: 19.035838 },
       { lat: 50.257594, lng: 19.036097 },
@@ -28627,7 +28503,7 @@ export const busPoints = [
   // Data: 2022-04-13 (21:24 - 21:35) | IN_TRAM | 1706 m
   {
     id: "trip-2022-04-13-9882-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256308, lng: 19.035937 },
       { lat: 50.259054, lng: 19.05512 },
@@ -28637,7 +28513,7 @@ export const busPoints = [
   // Data: 2022-04-14 (10:02 - 10:36) | IN_BUS | 10410 m
   {
     id: "trip-2022-04-14-9884-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255786, lng: 19.036796 },
       { lat: 50.256001, lng: 19.034827 },
@@ -28656,7 +28532,7 @@ export const busPoints = [
   // Data: 2022-04-15 (11:28 - 11:39) | IN_TRAM | 2315 m
   {
     id: "trip-2022-04-15-9894-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255684, lng: 19.036569 },
       { lat: 50.257502, lng: 19.036026 },
@@ -28667,7 +28543,7 @@ export const busPoints = [
   // Data: 2022-04-15 (11:44 - 12:04) | IN_BUS | 5870 m
   {
     id: "trip-2022-04-15-9895-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259769, lng: 19.064081 },
       { lat: 50.253111, lng: 19.087239 },
@@ -28680,7 +28556,7 @@ export const busPoints = [
   // Data: 2022-04-15 (13:08 - 13:31) | IN_BUS | 7540 m
   {
     id: "trip-2022-04-15-9897-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242004, lng: 19.135656 },
       { lat: 50.24648, lng: 19.12965 },
@@ -28695,7 +28571,7 @@ export const busPoints = [
   // Data: 2022-04-16 (13:41 - 13:54) | IN_TRAM | 1806 m
   {
     id: "trip-2022-04-16-9899-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255691, lng: 19.036561 },
       { lat: 50.257623, lng: 19.035928 },
@@ -28706,7 +28582,7 @@ export const busPoints = [
   // Data: 2022-04-18 (18:09 - 18:37) | IN_BUS | 10193 m
   {
     id: "trip-2022-04-18-9912-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223619, lng: 19.152959 },
       { lat: 50.229767, lng: 19.144785 },
@@ -28726,7 +28602,7 @@ export const busPoints = [
   // Data: 2022-04-20 (10:56 - 11:07) | IN_BUS | 1571 m
   {
     id: "trip-2022-04-20-9919-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255781, lng: 19.036741 },
       { lat: 50.25755, lng: 19.036103 },
@@ -28737,7 +28613,7 @@ export const busPoints = [
   // Data: 2022-04-20 (16:25 - 16:33) | IN_BUS | 1782 m
   {
     id: "trip-2022-04-20-9924-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258164, lng: 19.018008 },
       { lat: 50.257373, lng: 19.036907 },
@@ -28747,7 +28623,7 @@ export const busPoints = [
   // Data: 2022-04-20 (20:24 - 20:34) | IN_TRAM | 2181 m
   {
     id: "trip-2022-04-20-9925-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255605, lng: 19.036438 },
       { lat: 50.259344, lng: 19.055058 },
@@ -28758,7 +28634,7 @@ export const busPoints = [
   // Data: 2022-04-20 (20:41 - 21:14) | IN_BUS | 7702 m
   {
     id: "trip-2022-04-20-9926-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259789, lng: 19.06392 },
       { lat: 50.259788, lng: 19.063919 },
@@ -28776,7 +28652,7 @@ export const busPoints = [
   // Data: 2022-04-22 (09:15 - 09:28) | IN_TRAM | 1836 m
   {
     id: "trip-2022-04-22-9931-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256241, lng: 19.035845 },
       { lat: 50.259466, lng: 19.022339 },
@@ -28787,7 +28663,7 @@ export const busPoints = [
   // Data: 2022-04-22 (17:10 - 17:17) | IN_TRAM | 1493 m
   {
     id: "trip-2022-04-22-9938-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25631, lng: 19.03601 },
       { lat: 50.257263, lng: 19.035852 },
@@ -28797,7 +28673,7 @@ export const busPoints = [
   // Data: 2022-04-22 (17:25 - 17:33) | IN_TRAM | 1519 m
   {
     id: "trip-2022-04-22-9939-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259361, lng: 19.053932 },
       { lat: 50.258748, lng: 19.046034 },
@@ -28808,7 +28684,7 @@ export const busPoints = [
   // Data: 2022-04-22 (18:34 - 18:41) | IN_TRAM | 1668 m
   {
     id: "trip-2022-04-22-9941-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257564, lng: 19.036921 },
       { lat: 50.259703, lng: 19.016227 },
@@ -28818,7 +28694,7 @@ export const busPoints = [
   // Data: 2022-04-22 (21:10 - 21:18) | IN_TRAM | 1124 m
   {
     id: "trip-2022-04-22-9942-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259675, lng: 19.015734 },
       { lat: 50.259694, lng: 19.015738 },
@@ -28830,7 +28706,7 @@ export const busPoints = [
   // Data: 2022-04-23 (03:00 - 03:24) | IN_BUS | 10842 m
   {
     id: "trip-2022-04-23-9947-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223548, lng: 19.152857 },
       { lat: 50.22346, lng: 19.152977 },
@@ -28847,7 +28723,7 @@ export const busPoints = [
   // Data: 2022-04-23 (17:38 - 17:46) | IN_TRAM | 1535 m
   {
     id: "trip-2022-04-23-9950-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257956, lng: 19.036007 },
       { lat: 50.259202, lng: 19.055107 },
@@ -28857,7 +28733,7 @@ export const busPoints = [
   // Data: 2022-04-23 (22:37 - 22:54) | IN_BUS | 7997 m
   {
     id: "trip-2022-04-23-9955-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223525, lng: 19.152855 },
       { lat: 50.229312, lng: 19.14491 },
@@ -28872,7 +28748,7 @@ export const busPoints = [
   // Data: 2022-04-24 (11:56 - 12:05) | IN_TRAM | 2254 m
   {
     id: "trip-2022-04-24-9957-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25596, lng: 19.03549 },
       { lat: 50.257523, lng: 19.036093 },
@@ -28883,7 +28759,7 @@ export const busPoints = [
   // Data: 2022-04-24 (12:15 - 12:42) | IN_BUS | 9602 m
   {
     id: "trip-2022-04-24-9958-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259787, lng: 19.063982 },
       { lat: 50.250905, lng: 19.111826 },
@@ -28900,7 +28776,7 @@ export const busPoints = [
   // Data: 2022-04-24 (13:37 - 13:47) | IN_BUS | 4939 m
   {
     id: "trip-2022-04-24-9959-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2173, lng: 19.148483 },
       { lat: 50.225059, lng: 19.149923 },
@@ -28911,7 +28787,7 @@ export const busPoints = [
   // Data: 2022-04-24 (13:59 - 14:16) | IN_BUS | 5459 m
   {
     id: "trip-2022-04-24-9960-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25066, lng: 19.110445 },
       { lat: 50.255452, lng: 19.093993 },
@@ -28924,7 +28800,7 @@ export const busPoints = [
   // Data: 2022-04-25 (07:54 - 08:04) | IN_BUS | 1647 m
   {
     id: "trip-2022-04-25-9962-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255586, lng: 19.036504 },
       { lat: 50.255587, lng: 19.036505 },
@@ -28936,7 +28812,7 @@ export const busPoints = [
   // Data: 2022-04-26 (10:53 - 10:56) | IN_BUS | 161 m
   {
     id: "trip-2022-04-26-9969-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258987, lng: 19.018265 },
       { lat: 50.259519, lng: 19.020129 },
@@ -28947,7 +28823,7 @@ export const busPoints = [
   // Data: 2022-04-26 (16:02 - 16:10) | IN_TRAM | 1413 m
   {
     id: "trip-2022-04-26-9976-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259548, lng: 19.019307 },
       { lat: 50.257381, lng: 19.034509 },
@@ -28958,7 +28834,7 @@ export const busPoints = [
   // Data: 2022-04-27 (09:19 - 09:29) | IN_BUS | 1593 m
   {
     id: "trip-2022-04-27-9977-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255729, lng: 19.036597 },
       { lat: 50.255726, lng: 19.0366 },
@@ -28968,7 +28844,7 @@ export const busPoints = [
   // Data: 2022-04-27 (19:57 - 20:07) | IN_TRAM | 2197 m
   {
     id: "trip-2022-04-27-9983-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256559, lng: 19.035756 },
       { lat: 50.259799, lng: 19.063868 },
@@ -28977,7 +28853,7 @@ export const busPoints = [
   // Data: 2022-04-27 (20:16 - 20:37) | IN_BUS | 7403 m
   {
     id: "trip-2022-04-27-9984-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260151, lng: 19.065622 },
       { lat: 50.259116, lng: 19.069149 },
@@ -28995,7 +28871,7 @@ export const busPoints = [
   // Data: 2022-04-29 (08:58 - 09:08) | IN_BUS | 1823 m
   {
     id: "trip-2022-04-29-9986-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255439, lng: 19.036578 },
       { lat: 50.257669, lng: 19.035936 },
@@ -29006,7 +28882,7 @@ export const busPoints = [
   // Data: 2022-04-29 (21:06 - 21:25) | IN_TRAM | 2871 m
   {
     id: "trip-2022-04-29-9994-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258974, lng: 19.017461 },
       { lat: 50.259548, lng: 19.018372 },
@@ -29019,7 +28895,7 @@ export const busPoints = [
   // Data: 2022-04-29 (21:50 - 21:58) | IN_TRAM | 1606 m
   {
     id: "trip-2022-04-29-9995-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259374, lng: 19.055041 },
       { lat: 50.258167, lng: 19.047251 },
@@ -29030,7 +28906,7 @@ export const busPoints = [
   // Data: 2022-04-30 (18:25 - 18:51) | IN_BUS | 10708 m
   {
     id: "trip-2022-04-30-10001-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257607, lng: 19.037015 },
       { lat: 50.259507, lng: 19.062442 },
@@ -29043,7 +28919,7 @@ export const busPoints = [
   // Data: 2022-05-01 (01:12 - 03:38) | IN_BUS | 11434 m
   {
     id: "trip-2022-05-01-10004-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.175721, lng: 19.137445 },
       { lat: 50.255656, lng: 19.036359 },
@@ -29052,7 +28928,7 @@ export const busPoints = [
   // Data: 2022-05-03 (18:38 - 18:50) | IN_TRAM | 2260 m
   {
     id: "trip-2022-05-03-10008-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255335, lng: 19.037281 },
       { lat: 50.255636, lng: 19.029143 },
@@ -29065,7 +28941,7 @@ export const busPoints = [
   // Data: 2022-05-04 (17:29 - 17:42) | IN_TRAM | 1765 m
   {
     id: "trip-2022-05-04-10022-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255683, lng: 19.036614 },
       { lat: 50.255586, lng: 19.036581 },
@@ -29075,122 +28951,11 @@ export const busPoints = [
       { lat: 50.257865, lng: 19.055394 },
     ],
   },
-  // Data: 2022-05-05 (11:37 - 11:46) | IN_TRAM | 2073 m
-  {
-    id: "trip-2022-05-05-10028-in_tram",
-    typ: "n",
-    path: [
-      { lat: 50.256119, lng: 19.035866 },
-      { lat: 50.258455, lng: 19.042999 },
-      { lat: 50.259871, lng: 19.063393 },
-    ],
-  },
-  // Data: 2022-05-05 (11:56 - 12:29) | IN_BUS | 8824 m
-  {
-    id: "trip-2022-05-05-10029-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.259744, lng: 19.063854 },
-      { lat: 50.252586, lng: 19.090868 },
-      { lat: 50.24858, lng: 19.118894 },
-      { lat: 50.246295, lng: 19.115199 },
-      { lat: 50.243195, lng: 19.113866 },
-      { lat: 50.245871, lng: 19.124117 },
-      { lat: 50.227771, lng: 19.148035 },
-      { lat: 50.220765, lng: 19.155999 },
-    ],
-  },
-  // Data: 2022-05-05 (12:47 - 13:43) | IN_BUS | 24142 m
-  {
-    id: "trip-2022-05-05-10030-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.221201, lng: 19.156006 },
-      { lat: 50.217157, lng: 19.121862 },
-      { lat: 50.245556, lng: 19.027498 },
-      { lat: 50.258873, lng: 18.936518 },
-      { lat: 50.25772, lng: 18.933458 },
-      { lat: 50.25235, lng: 18.934005 },
-      { lat: 50.22778, lng: 18.922716 },
-      { lat: 50.191562, lng: 18.92447 },
-      { lat: 50.171945, lng: 18.908315 },
-      { lat: 50.165071, lng: 18.919432 },
-      { lat: 50.153345, lng: 18.900443 },
-      { lat: 50.112362, lng: 18.882252 },
-      { lat: 50.097846, lng: 18.883961 },
-      { lat: 50.061854, lng: 18.922582 },
-      { lat: 50.064351, lng: 18.921745 },
-    ],
-  },
-  // Data: 2022-05-05 (17:31 - 18:21) | IN_BUS | 20226 m
-  {
-    id: "trip-2022-05-05-10032-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.132164, lng: 18.899982 },
-      { lat: 50.132782, lng: 18.894119 },
-      { lat: 50.112374, lng: 18.881098 },
-      { lat: 50.103721, lng: 18.882654 },
-      { lat: 50.110244, lng: 18.840095 },
-      { lat: 50.110794, lng: 18.835906 },
-      { lat: 50.113458, lng: 18.83191 },
-      { lat: 50.11368, lng: 18.824449 },
-      { lat: 50.120577, lng: 18.814076 },
-      { lat: 50.131206, lng: 18.842226 },
-      { lat: 50.131166, lng: 18.82894 },
-      { lat: 50.137961, lng: 18.832928 },
-      { lat: 50.13981, lng: 18.83564 },
-      { lat: 50.16484, lng: 18.849587 },
-      { lat: 50.174654, lng: 18.860515 },
-      { lat: 50.172042, lng: 18.866474 },
-      { lat: 50.171792, lng: 18.870022 },
-      { lat: 50.168264, lng: 18.896565 },
-      { lat: 50.171174, lng: 18.900485 },
-    ],
-  },
-  // Data: 2022-05-05 (18:37 - 19:31) | IN_BUS | 17253 m
-  {
-    id: "trip-2022-05-05-10033-in_bus",
-    typ: "n",
-    path: [
-      { lat: 50.171136, lng: 18.900542 },
-      { lat: 50.171088, lng: 18.900455 },
-      { lat: 50.171652, lng: 18.904348 },
-      { lat: 50.177856, lng: 18.931217 },
-      { lat: 50.179807, lng: 18.932507 },
-      { lat: 50.18258, lng: 18.944455 },
-      { lat: 50.181128, lng: 18.974408 },
-      { lat: 50.195425, lng: 18.980206 },
-      { lat: 50.19957, lng: 18.976545 },
-      { lat: 50.212891, lng: 18.973048 },
-      { lat: 50.218395, lng: 18.968553 },
-      { lat: 50.230047, lng: 18.971488 },
-      { lat: 50.234645, lng: 18.977601 },
-      { lat: 50.237632, lng: 18.985403 },
-      { lat: 50.250014, lng: 19.001183 },
-      { lat: 50.253351, lng: 19.009363 },
-      { lat: 50.257148, lng: 19.014085 },
-      { lat: 50.239837, lng: 18.989324 },
-      { lat: 50.259109, lng: 19.017742 },
-    ],
-  },
-  // Data: 2022-05-05 (19:34 - 19:50) | IN_TRAM | 1422 m
-  {
-    id: "trip-2022-05-05-10034-in_tram",
-    typ: "n",
-    path: [
-      { lat: 50.258975, lng: 19.017285 },
-      { lat: 50.239837, lng: 18.989324 },
-      { lat: 50.259375, lng: 19.022852 },
-      { lat: 50.257979, lng: 19.030816 },
-      { lat: 50.257385, lng: 19.035433 },
-      { lat: 50.256698, lng: 19.035764 },
-    ],
-  },
+ 
   // Data: 2022-05-06 (09:22 - 09:34) | IN_BUS | 1855 m
   {
     id: "trip-2022-05-06-10035-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255597, lng: 19.036515 },
       { lat: 50.257535, lng: 19.036233 },
@@ -29202,7 +28967,7 @@ export const busPoints = [
   // Data: 2022-05-06 (12:42 - 12:52) | IN_TRAM | 1425 m
   {
     id: "trip-2022-05-06-10040-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25967, lng: 19.017792 },
       { lat: 50.259671, lng: 19.017791 },
@@ -29214,7 +28979,7 @@ export const busPoints = [
   // Data: 2022-05-06 (17:09 - 17:32) | IN_TRAM | 3596 m
   {
     id: "trip-2022-05-06-10041-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256325, lng: 19.035964 },
       { lat: 50.257624, lng: 19.037261 },
@@ -29229,7 +28994,7 @@ export const busPoints = [
   // Data: 2022-05-06 (21:22 - 21:36) | IN_TRAM | 1707 m
   {
     id: "trip-2022-05-06-10042-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255565, lng: 19.036597 },
       { lat: 50.257647, lng: 19.035999 },
@@ -29241,7 +29006,7 @@ export const busPoints = [
   // Data: 2022-05-06 (21:56 - 22:07) | IN_TRAM | 1627 m
   {
     id: "trip-2022-05-06-10043-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257714, lng: 19.055522 },
       { lat: 50.258787, lng: 19.056076 },
@@ -29254,7 +29019,7 @@ export const busPoints = [
   // Data: 2022-05-07 (18:17 - 18:26) | IN_TRAM | 2011 m
   {
     id: "trip-2022-05-07-10046-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256056, lng: 19.036224 },
       { lat: 50.257738, lng: 19.036313 },
@@ -29269,7 +29034,7 @@ export const busPoints = [
   // Data: 2022-05-07 (18:34 - 18:42) | IN_TRAM | 1983 m
   {
     id: "trip-2022-05-07-10047-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259588, lng: 19.060814 },
       { lat: 50.259079, lng: 19.050412 },
@@ -29282,7 +29047,7 @@ export const busPoints = [
   // Data: 2022-05-08 (11:23 - 11:35) | IN_TRAM | 1667 m
   {
     id: "trip-2022-05-08-10048-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255655, lng: 19.036327 },
       { lat: 50.2577, lng: 19.036002 },
@@ -29293,7 +29058,7 @@ export const busPoints = [
   // Data: 2022-05-08 (11:41 - 12:00) | IN_BUS | 13755 m
   {
     id: "trip-2022-05-08-10049-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256694, lng: 19.019531 },
       { lat: 50.25721, lng: 19.021246 },
@@ -29311,7 +29076,7 @@ export const busPoints = [
   // Data: 2022-05-08 (14:42 - 15:11) | IN_BUS | 12298 m
   {
     id: "trip-2022-05-08-10052-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185932, lng: 19.160996 },
       { lat: 50.200354, lng: 19.158317 },
@@ -29329,7 +29094,7 @@ export const busPoints = [
   // Data: 2022-05-08 (15:16 - 15:30) | IN_TRAM | 2305 m
   {
     id: "trip-2022-05-08-10053-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260231, lng: 19.063234 },
       { lat: 50.259481, lng: 19.061041 },
@@ -29340,7 +29105,7 @@ export const busPoints = [
   // Data: 2022-05-08 (19:24 - 19:35) | IN_BUS | 1748 m
   {
     id: "trip-2022-05-08-10054-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255639, lng: 19.036517 },
       { lat: 50.257434, lng: 19.036136 },
@@ -29350,7 +29115,7 @@ export const busPoints = [
   // Data: 2022-05-08 (22:31 - 22:55) | IN_BUS | 9387 m
   {
     id: "trip-2022-05-08-10058-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228705, lng: 19.145977 },
       { lat: 50.2423, lng: 19.135259 },
@@ -29363,7 +29128,7 @@ export const busPoints = [
   // Data: 2022-05-09 (13:17 - 13:26) | IN_BUS | 1655 m
   {
     id: "trip-2022-05-09-10065-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258255, lng: 19.017985 },
       { lat: 50.25863, lng: 19.01808 },
@@ -29373,7 +29138,7 @@ export const busPoints = [
   // Data: 2022-05-10 (12:48 - 12:57) | IN_TRAM | 1688 m
   {
     id: "trip-2022-05-10-10070-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255632, lng: 19.036456 },
       { lat: 50.259261, lng: 19.022777 },
@@ -29383,7 +29148,7 @@ export const busPoints = [
   // Data: 2022-05-10 (16:25 - 16:37) | IN_TRAM | 1699 m
   {
     id: "trip-2022-05-10-10075-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258184, lng: 19.01771 },
       { lat: 50.259491, lng: 19.021107 },
@@ -29394,7 +29159,7 @@ export const busPoints = [
   // Data: 2022-05-11 (18:52 - 19:28) | IN_BUS | 10919 m
   {
     id: "trip-2022-05-11-10079-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255662, lng: 19.03646 },
       { lat: 50.255642, lng: 19.036506 },
@@ -29414,7 +29179,7 @@ export const busPoints = [
   // Data: 2022-05-12 (16:03 - 16:21) | IN_BUS | 2309 m
   {
     id: "trip-2022-05-12-10088-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243692, lng: 19.036678 },
       { lat: 50.245316, lng: 19.027082 },
@@ -29432,7 +29197,7 @@ export const busPoints = [
   // Data: 2022-05-13 (18:16 - 18:27) | IN_TRAM | 1568 m
   {
     id: "trip-2022-05-13-10089-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256053, lng: 19.036079 },
       { lat: 50.257635, lng: 19.036059 },
@@ -29442,7 +29207,7 @@ export const busPoints = [
   // Data: 2022-05-13 (20:27 - 20:36) | IN_TRAM | 1966 m
   {
     id: "trip-2022-05-13-10092-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259539, lng: 19.062387 },
       { lat: 50.257471, lng: 19.034963 },
@@ -29451,7 +29216,7 @@ export const busPoints = [
   // Data: 2022-05-16 (09:14 - 09:22) | IN_TRAM | 1384 m
   {
     id: "trip-2022-05-16-10099-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255658, lng: 19.036332 },
       { lat: 50.257785, lng: 19.03242 },
@@ -29462,7 +29227,7 @@ export const busPoints = [
   // Data: 2022-05-17 (17:42 - 17:51) | IN_TRAM | 2210 m
   {
     id: "trip-2022-05-17-10108-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256036, lng: 19.036388 },
       { lat: 50.259705, lng: 19.063856 },
@@ -29472,7 +29237,7 @@ export const busPoints = [
   // Data: 2022-05-17 (17:54 - 18:15) | IN_BUS | 8105 m
   {
     id: "trip-2022-05-17-10109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259735, lng: 19.064071 },
       { lat: 50.259422, lng: 19.077773 },
@@ -29486,7 +29251,7 @@ export const busPoints = [
   // Data: 2022-05-18 (01:00 - 01:32) | IN_BUS | 12084 m
   {
     id: "trip-2022-05-18-10114-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223427, lng: 19.153345 },
       { lat: 50.24487, lng: 19.13143 },
@@ -29502,7 +29267,7 @@ export const busPoints = [
   // Data: 2022-05-18 (18:10 - 18:22) | IN_TRAM | 2199 m
   {
     id: "trip-2022-05-18-10117-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255829, lng: 19.036638 },
       { lat: 50.257572, lng: 19.036317 },
@@ -29514,7 +29279,7 @@ export const busPoints = [
   // Data: 2022-05-18 (18:28 - 18:46) | IN_BUS | 8778 m
   {
     id: "trip-2022-05-18-10118-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259774, lng: 19.063659 },
       { lat: 50.250578, lng: 19.110458 },
@@ -29528,7 +29293,7 @@ export const busPoints = [
   // Data: 2022-05-19 (01:02 - 01:23) | IN_BUS | 9407 m
   {
     id: "trip-2022-05-19-10125-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223633, lng: 19.152795 },
       { lat: 50.238384, lng: 19.140367 },
@@ -29541,7 +29306,7 @@ export const busPoints = [
   // Data: 2022-05-19 (17:28 - 17:39) | IN_TRAM | 1669 m
   {
     id: "trip-2022-05-19-10129-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25547, lng: 19.036549 },
       { lat: 50.257456, lng: 19.036115 },
@@ -29555,7 +29320,7 @@ export const busPoints = [
   // Data: 2022-05-20 (00:53 - 01:00) | IN_BUS | 3461 m
   {
     id: "trip-2022-05-20-10134-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185886, lng: 19.161013 },
       { lat: 50.20757, lng: 19.154563 },
@@ -29565,7 +29330,7 @@ export const busPoints = [
   // Data: 2022-05-20 (01:56 - 02:31) | IN_BUS | 10510 m
   {
     id: "trip-2022-05-20-10136-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223663, lng: 19.152901 },
       { lat: 50.235511, lng: 19.127768 },
@@ -29578,7 +29343,7 @@ export const busPoints = [
   // Data: 2022-05-20 (18:20 - 18:26) | IN_TRAM | 1531 m
   {
     id: "trip-2022-05-20-10139-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257645, lng: 19.036203 },
       { lat: 50.2576, lng: 19.055433 },
@@ -29588,7 +29353,7 @@ export const busPoints = [
   // Data: 2022-05-20 (18:32 - 18:47) | IN_TRAM | 2148 m
   {
     id: "trip-2022-05-20-10140-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256792, lng: 19.054286 },
       { lat: 50.258854, lng: 19.046175 },
@@ -29599,7 +29364,7 @@ export const busPoints = [
   // Data: 2022-05-20 (21:24 - 21:35) | IN_TRAM | 1644 m
   {
     id: "trip-2022-05-20-10142-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255623, lng: 19.036466 },
       { lat: 50.258135, lng: 19.040206 },
@@ -29609,7 +29374,7 @@ export const busPoints = [
   // Data: 2022-05-21 (15:52 - 16:15) | IN_BUS | 6038 m
   {
     id: "trip-2022-05-21-10144-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257689, lng: 19.036094 },
       { lat: 50.259394, lng: 19.054972 },
@@ -29624,7 +29389,7 @@ export const busPoints = [
   // Data: 2022-05-21 (17:08 - 17:22) | IN_BUS | 3185 m
   {
     id: "trip-2022-05-21-10146-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24664, lng: 19.129388 },
       { lat: 50.244311, lng: 19.133019 },
@@ -29636,7 +29401,7 @@ export const busPoints = [
   // Data: 2022-05-21 (17:49 - 18:08) | IN_BUS | 8938 m
   {
     id: "trip-2022-05-21-10148-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216319, lng: 19.157328 },
       { lat: 50.229155, lng: 19.145072 },
@@ -29651,7 +29416,7 @@ export const busPoints = [
   // Data: 2022-05-21 (18:13 - 18:22) | IN_TRAM | 2096 m
   {
     id: "trip-2022-05-21-10149-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260174, lng: 19.062766 },
       { lat: 50.257619, lng: 19.03604 },
@@ -29661,7 +29426,7 @@ export const busPoints = [
   // Data: 2022-05-22 (16:39 - 16:57) | IN_BUS | 8815 m
   {
     id: "trip-2022-05-22-10151-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260001, lng: 19.063652 },
       { lat: 50.24858, lng: 19.118862 },
@@ -29676,7 +29441,7 @@ export const busPoints = [
   // Data: 2022-05-22 (21:39 - 21:46) | IN_TRAM | 1453 m
   {
     id: "trip-2022-05-22-10155-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259403, lng: 19.053962 },
       { lat: 50.259218, lng: 19.054033 },
@@ -29688,7 +29453,7 @@ export const busPoints = [
   // Data: 2022-05-23 (07:11 - 07:25) | IN_TRAM | 1705 m
   {
     id: "trip-2022-05-23-10157-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257505, lng: 19.037029 },
       { lat: 50.259333, lng: 19.021264 },
@@ -29701,7 +29466,7 @@ export const busPoints = [
   // Data: 2022-05-25 (08:01 - 08:06) | IN_TRAM | 1334 m
   {
     id: "trip-2022-05-25-10175-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257467, lng: 19.035679 },
       { lat: 50.257875, lng: 19.031133 },
@@ -29711,7 +29476,7 @@ export const busPoints = [
   // Data: 2022-05-25 (15:02 - 15:59) | IN_BUS | 27368 m
   {
     id: "trip-2022-05-25-10179-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.287197, lng: 18.682921 },
       { lat: 50.285505, lng: 18.681662 },
@@ -29737,7 +29502,7 @@ export const busPoints = [
   // Data: 2022-05-25 (19:58 - 20:07) | IN_TRAM | 2267 m
   {
     id: "trip-2022-05-25-10181-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256186, lng: 19.035831 },
       { lat: 50.257689, lng: 19.036052 },
@@ -29749,7 +29514,7 @@ export const busPoints = [
   // Data: 2022-05-25 (20:15 - 20:28) | IN_BUS | 6144 m
   {
     id: "trip-2022-05-25-10182-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259813, lng: 19.063567 },
       { lat: 50.254316, lng: 19.08296 },
@@ -29760,7 +29525,7 @@ export const busPoints = [
   // Data: 2022-05-26 (00:22 - 00:57) | IN_BUS | 11456 m
   {
     id: "trip-2022-05-26-10186-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222574, lng: 19.159379 },
       { lat: 50.203081, lng: 19.148802 },
@@ -29779,7 +29544,7 @@ export const busPoints = [
   // Data: 2022-05-26 (01:02 - 01:28) | IN_BUS | 1085 m
   {
     id: "trip-2022-05-26-10187-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245866, lng: 19.03736 },
       { lat: 50.244253, lng: 19.043055 },
@@ -29790,7 +29555,7 @@ export const busPoints = [
   // Data: 2022-05-26 (16:56 - 17:06) | IN_TRAM | 1806 m
   {
     id: "trip-2022-05-26-10191-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259307, lng: 19.043734 },
       { lat: 50.257559, lng: 19.033247 },
@@ -29800,7 +29565,7 @@ export const busPoints = [
   // Data: 2022-05-26 (17:44 - 17:58) | IN_BUS | 2454 m
   {
     id: "trip-2022-05-26-10193-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258127, lng: 19.018995 },
       { lat: 50.258633, lng: 19.015536 },
@@ -29813,7 +29578,7 @@ export const busPoints = [
   // Data: 2022-05-26 (18:07 - 18:18) | IN_BUS | 1986 m
   {
     id: "trip-2022-05-26-10194-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261885, lng: 19.036753 },
       { lat: 50.259449, lng: 19.030256 },
@@ -29825,7 +29590,7 @@ export const busPoints = [
   // Data: 2022-05-27 (09:16 - 09:28) | IN_TRAM | 1449 m
   {
     id: "trip-2022-05-27-10197-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256305, lng: 19.03597 },
       { lat: 50.257849, lng: 19.032051 },
@@ -29836,7 +29601,7 @@ export const busPoints = [
   // Data: 2022-05-27 (17:48 - 17:55) | IN_TRAM | 1540 m
   {
     id: "trip-2022-05-27-10203-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259646, lng: 19.017657 },
       { lat: 50.259437, lng: 19.02145 },
@@ -29847,7 +29612,7 @@ export const busPoints = [
   // Data: 2022-05-27 (23:20 - 23:30) | IN_TRAM | 2102 m
   {
     id: "trip-2022-05-27-10207-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255442, lng: 19.03673 },
       { lat: 50.258118, lng: 19.039988 },
@@ -29858,7 +29623,7 @@ export const busPoints = [
   // Data: 2022-05-27 (23:42 - 23:56) | IN_TRAM | 2291 m
   {
     id: "trip-2022-05-27-10208-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259828, lng: 19.063415 },
       { lat: 50.259379, lng: 19.060416 },
@@ -29871,7 +29636,7 @@ export const busPoints = [
   // Data: 2022-05-28 (13:34 - 14:02) | IN_BUS | 9006 m
   {
     id: "trip-2022-05-28-10210-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257638, lng: 19.036309 },
       { lat: 50.258456, lng: 19.043611 },
@@ -29885,7 +29650,7 @@ export const busPoints = [
   // Data: 2022-05-28 (18:10 - 18:32) | IN_BUS | 4841 m
   {
     id: "trip-2022-05-28-10215-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223515, lng: 19.153339 },
       { lat: 50.214228, lng: 19.157423 },
@@ -29899,7 +29664,7 @@ export const busPoints = [
   // Data: 2022-05-28 (18:47 - 18:55) | IN_BUS | 742 m
   {
     id: "trip-2022-05-28-10216-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223643, lng: 19.152922 },
       { lat: 50.224691, lng: 19.148164 },
@@ -29909,7 +29674,7 @@ export const busPoints = [
   // Data: 2022-05-28 (21:37 - 21:45) | IN_TRAM | 1673 m
   {
     id: "trip-2022-05-28-10219-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259361, lng: 19.054996 },
       { lat: 50.258141, lng: 19.040023 },
@@ -29919,7 +29684,7 @@ export const busPoints = [
   // Data: 2022-05-29 (15:34 - 15:46) | IN_TRAM | 2298 m
   {
     id: "trip-2022-05-29-10220-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256064, lng: 19.036186 },
       { lat: 50.257687, lng: 19.036234 },
@@ -29932,7 +29697,7 @@ export const busPoints = [
   // Data: 2022-05-29 (15:57 - 16:20) | IN_BUS | 8250 m
   {
     id: "trip-2022-05-29-10221-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26015, lng: 19.063988 },
       { lat: 50.254234, lng: 19.08653 },
@@ -29948,7 +29713,7 @@ export const busPoints = [
   // Data: 2022-05-29 (18:29 - 18:59) | IN_BUS | 10826 m
   {
     id: "trip-2022-05-29-10223-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216492, lng: 19.157265 },
       { lat: 50.226148, lng: 19.149864 },
@@ -29968,7 +29733,7 @@ export const busPoints = [
   // Data: 2022-05-30 (07:36 - 07:48) | IN_TRAM | 1528 m
   {
     id: "trip-2022-05-30-10225-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255758, lng: 19.036575 },
       { lat: 50.257574, lng: 19.036498 },
@@ -29980,7 +29745,7 @@ export const busPoints = [
   // Data: 2022-05-31 (11:20 - 11:29) | IN_BUS | 1556 m
   {
     id: "trip-2022-05-31-10236-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255646, lng: 19.036386 },
       { lat: 50.257807, lng: 19.036354 },
@@ -29992,7 +29757,7 @@ export const busPoints = [
   // Data: 2022-06-03 (09:23 - 09:29) | IN_TRAM | 1357 m
   {
     id: "trip-2022-06-03-10256-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257494, lng: 19.036007 },
       { lat: 50.259438, lng: 19.022746 },
@@ -30002,7 +29767,7 @@ export const busPoints = [
   // Data: 2022-06-03 (17:12 - 17:52) | IN_TRAM | 5524 m
   {
     id: "trip-2022-06-03-10262-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256143, lng: 19.035838 },
       { lat: 50.258586, lng: 19.043501 },
@@ -30019,7 +29784,7 @@ export const busPoints = [
   // Data: 2022-06-05 (11:40 - 11:50) | IN_TRAM | 2187 m
   {
     id: "trip-2022-06-05-10264-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255756, lng: 19.036565 },
       { lat: 50.257746, lng: 19.037948 },
@@ -30031,7 +29796,7 @@ export const busPoints = [
   // Data: 2022-06-05 (11:58 - 12:24) | IN_BUS | 9458 m
   {
     id: "trip-2022-06-05-10265-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259723, lng: 19.064097 },
       { lat: 50.251325, lng: 19.11147 },
@@ -30047,7 +29812,7 @@ export const busPoints = [
   // Data: 2022-06-06 (07:35 - 07:46) | IN_TRAM | 1807 m
   {
     id: "trip-2022-06-06-10268-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256045, lng: 19.035815 },
       { lat: 50.256044, lng: 19.035817 },
@@ -30058,7 +29823,7 @@ export const busPoints = [
   // Data: 2022-06-07 (11:38 - 11:49) | IN_TRAM | 1564 m
   {
     id: "trip-2022-06-07-10279-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256073, lng: 19.035494 },
       { lat: 50.257553, lng: 19.036283 },
@@ -30069,7 +29834,7 @@ export const busPoints = [
   // Data: 2022-06-07 (18:24 - 18:36) | IN_TRAM | 1724 m
   {
     id: "trip-2022-06-07-10286-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258212, lng: 19.016612 },
       { lat: 50.259284, lng: 19.021546 },
@@ -30080,7 +29845,7 @@ export const busPoints = [
   // Data: 2022-06-08 (20:25 - 20:36) | IN_TRAM | 2295 m
   {
     id: "trip-2022-06-08-10287-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25598, lng: 19.036474 },
       { lat: 50.259307, lng: 19.054074 },
@@ -30091,7 +29856,7 @@ export const busPoints = [
   // Data: 2022-06-08 (20:41 - 20:57) | IN_BUS | 7179 m
   {
     id: "trip-2022-06-08-10288-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259724, lng: 19.064074 },
       { lat: 50.25297, lng: 19.084142 },
@@ -30104,7 +29869,7 @@ export const busPoints = [
   // Data: 2022-06-10 (09:13 - 09:22) | IN_TRAM | 1488 m
   {
     id: "trip-2022-06-10-10297-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256029, lng: 19.036288 },
       { lat: 50.257285, lng: 19.035871 },
@@ -30116,7 +29881,7 @@ export const busPoints = [
   // Data: 2022-06-10 (16:51 - 17:08) | IN_BUS | 2885 m
   {
     id: "trip-2022-06-10-10303-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256195, lng: 19.035833 },
       { lat: 50.259171, lng: 19.023373 },
@@ -30130,7 +29895,7 @@ export const busPoints = [
   // Data: 2022-06-10 (17:15 - 17:26) | IN_TRAM | 1472 m
   {
     id: "trip-2022-06-10-10304-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.267548, lng: 19.011534 },
       { lat: 50.263029, lng: 19.022334 },
@@ -30143,7 +29908,7 @@ export const busPoints = [
   // Data: 2022-06-10 -> 2022-06-11 (23:59 - 00:43) | IN_BUS | 14704 m
   {
     id: "trip-2022-06-10-10311-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22349, lng: 19.153251 },
       { lat: 50.229182, lng: 19.145337 },
@@ -30164,7 +29929,7 @@ export const busPoints = [
   // Data: 2022-06-11 (18:26 - 18:35) | IN_TRAM | 2209 m
   {
     id: "trip-2022-06-11-10312-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256213, lng: 19.036197 },
       { lat: 50.257117, lng: 19.035725 },
@@ -30177,7 +29942,7 @@ export const busPoints = [
   // Data: 2022-06-11 (18:45 - 19:02) | IN_BUS | 8006 m
   {
     id: "trip-2022-06-11-10313-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259753, lng: 19.063938 },
       { lat: 50.260474, lng: 19.068491 },
@@ -30192,7 +29957,7 @@ export const busPoints = [
   // Data: 2022-06-12 (06:55 - 07:05) | IN_TRAM | 1579 m
   {
     id: "trip-2022-06-12-10319-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255673, lng: 19.036389 },
       { lat: 50.257499, lng: 19.03636 },
@@ -30203,7 +29968,7 @@ export const busPoints = [
   // Data: 2022-06-12 (18:05 - 19:20) | IN_BUS | 48898 m
   {
     id: "trip-2022-06-12-10328-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.828922, lng: 19.04454 },
       { lat: 49.837752, lng: 19.039673 },
@@ -30241,7 +30006,7 @@ export const busPoints = [
   // Data: 2022-06-14 (10:42 - 10:51) | IN_TRAM | 1509 m
   {
     id: "trip-2022-06-14-10330-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2556, lng: 19.036477 },
       { lat: 50.259666, lng: 19.035627 },
@@ -30252,7 +30017,7 @@ export const busPoints = [
   // Data: 2022-06-15 (17:36 - 17:50) | IN_TRAM | 1774 m
   {
     id: "trip-2022-06-15-10342-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258347, lng: 19.016883 },
       { lat: 50.258236, lng: 19.012921 },
@@ -30265,7 +30030,7 @@ export const busPoints = [
   // Data: 2022-06-17 (16:03 - 16:20) | IN_BUS | 2124 m
   {
     id: "trip-2022-06-17-10348-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255884, lng: 19.036587 },
       { lat: 50.256964, lng: 19.035797 },
@@ -30278,7 +30043,7 @@ export const busPoints = [
   // Data: 2022-06-17 (16:54 - 17:15) | IN_BUS | 5080 m
   {
     id: "trip-2022-06-17-10349-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258194, lng: 19.018458 },
       { lat: 50.258344, lng: 19.01524 },
@@ -30293,7 +30058,7 @@ export const busPoints = [
   // Data: 2022-06-17 (17:24 - 17:51) | IN_BUS | 9202 m
   {
     id: "trip-2022-06-17-10350-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259758, lng: 19.064292 },
       { lat: 50.250722, lng: 19.113045 },
@@ -30308,7 +30073,7 @@ export const busPoints = [
   // Data: 2022-06-17 (18:39 - 19:15) | IN_BUS | 15064 m
   {
     id: "trip-2022-06-17-10351-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217289, lng: 19.148536 },
       { lat: 50.228693, lng: 19.145566 },
@@ -30326,7 +30091,7 @@ export const busPoints = [
   // Data: 2022-06-17 (21:45 - 22:05) | IN_BUS | 9824 m
   {
     id: "trip-2022-06-17-10355-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225153, lng: 19.230893 },
       { lat: 50.222225, lng: 19.228945 },
@@ -30341,7 +30106,7 @@ export const busPoints = [
   // Data: 2022-06-20 (07:11 - 07:21) | IN_TRAM | 1512 m
   {
     id: "trip-2022-06-20-10358-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256045, lng: 19.035775 },
       { lat: 50.257681, lng: 19.0326 },
@@ -30353,7 +30118,7 @@ export const busPoints = [
   // Data: 2022-06-20 (15:53 - 16:02) | IN_TRAM | 1506 m
   {
     id: "trip-2022-06-20-10365-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259551, lng: 19.017837 },
       { lat: 50.257614, lng: 19.036009 },
@@ -30363,7 +30128,7 @@ export const busPoints = [
   // Data: 2022-06-21 (09:15 - 09:24) | IN_TRAM | 1709 m
   {
     id: "trip-2022-06-21-10366-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256047, lng: 19.035788 },
       { lat: 50.259125, lng: 19.022841 },
@@ -30374,7 +30139,7 @@ export const busPoints = [
   // Data: 2022-06-21 (16:45 - 16:56) | IN_TRAM | 1498 m
   {
     id: "trip-2022-06-21-10373-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259404, lng: 19.018112 },
       { lat: 50.258022, lng: 19.03063 },
@@ -30385,7 +30150,7 @@ export const busPoints = [
   // Data: 2022-06-22 (08:00 - 08:10) | IN_TRAM | 1651 m
   {
     id: "trip-2022-06-22-10374-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256062, lng: 19.035882 },
       { lat: 50.257684, lng: 19.036178 },
@@ -30396,7 +30161,7 @@ export const busPoints = [
   // Data: 2022-06-23 (15:40 - 16:04) | IN_TRAM | 3193 m
   {
     id: "trip-2022-06-23-10382-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255602, lng: 19.036455 },
       { lat: 50.257487, lng: 19.035905 },
@@ -30411,7 +30176,7 @@ export const busPoints = [
   // Data: 2022-06-24 (08:31 - 08:42) | IN_TRAM | 1623 m
   {
     id: "trip-2022-06-24-10385-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255735, lng: 19.036592 },
       { lat: 50.257933, lng: 19.030754 },
@@ -30423,7 +30188,7 @@ export const busPoints = [
   // Data: 2022-06-27 (07:39 - 07:46) | IN_TRAM | 1367 m
   {
     id: "trip-2022-06-27-10401-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25766, lng: 19.036025 },
       { lat: 50.258238, lng: 19.029034 },
@@ -30434,7 +30199,7 @@ export const busPoints = [
   // Data: 2022-06-27 (14:42 - 14:56) | IN_TRAM | 1537 m
   {
     id: "trip-2022-06-27-10411-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.262003, lng: 19.019096 },
       { lat: 50.259308, lng: 19.022436 },
@@ -30445,7 +30210,7 @@ export const busPoints = [
   // Data: 2022-06-27 (15:31 - 16:04) | IN_TRAM | 3463 m
   {
     id: "trip-2022-06-27-10412-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256296, lng: 19.035982 },
       { lat: 50.257682, lng: 19.036127 },
@@ -30462,7 +30227,7 @@ export const busPoints = [
   // Data: 2022-06-28 (10:34 - 10:47) | IN_TRAM | 1615 m
   {
     id: "trip-2022-06-28-10413-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256052, lng: 19.036401 },
       { lat: 50.25923, lng: 19.021695 },
@@ -30473,7 +30238,7 @@ export const busPoints = [
   // Data: 2022-06-28 (13:55 - 14:04) | IN_TRAM | 1522 m
   {
     id: "trip-2022-06-28-10418-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259695, lng: 19.017491 },
       { lat: 50.259512, lng: 19.020348 },
@@ -30484,7 +30249,7 @@ export const busPoints = [
   // Data: 2022-06-28 (21:15 - 21:38) | IN_BUS | 7803 m
   {
     id: "trip-2022-06-28-10422-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259968, lng: 19.076215 },
       { lat: 50.254725, lng: 19.083096 },
@@ -30502,7 +30267,7 @@ export const busPoints = [
   // Data: 2022-06-30 (19:31 - 19:45) | IN_BUS | 4278 m
   {
     id: "trip-2022-06-30-10432-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222338, lng: 19.155585 },
       { lat: 50.241943, lng: 19.135805 },
@@ -30514,7 +30279,7 @@ export const busPoints = [
   // Data: 2022-06-30 (20:24 - 20:40) | IN_BUS | 4773 m
   {
     id: "trip-2022-06-30-10433-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.249663, lng: 19.117297 },
       { lat: 50.246643, lng: 19.129377 },
@@ -30526,7 +30291,7 @@ export const busPoints = [
   // Data: 2022-07-01 (00:54 - 01:21) | IN_BUS | 10397 m
   {
     id: "trip-2022-07-01-10435-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222063, lng: 19.157308 },
       { lat: 50.22204, lng: 19.154061 },
@@ -30540,7 +30305,7 @@ export const busPoints = [
   // Data: 2022-07-03 (16:47 - 17:19) | IN_BUS | 10812 m
   {
     id: "trip-2022-07-03-10439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256029, lng: 19.036066 },
       { lat: 50.258896, lng: 19.046275 },
@@ -30557,7 +30322,7 @@ export const busPoints = [
   // Data: 2022-07-03 (22:14 - 22:47) | IN_BUS | 11092 m
   {
     id: "trip-2022-07-03-10442-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216942, lng: 19.157005 },
       { lat: 50.241137, lng: 19.137453 },
@@ -30574,7 +30339,7 @@ export const busPoints = [
   // Data: 2022-07-04 (13:36 - 13:44) | IN_TRAM | 1591 m
   {
     id: "trip-2022-07-04-10443-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256358, lng: 19.036076 },
       { lat: 50.258914, lng: 19.016932 },
@@ -30585,7 +30350,7 @@ export const busPoints = [
   // Data: 2022-07-05 (14:30 - 14:38) | IN_TRAM | 1501 m
   {
     id: "trip-2022-07-05-10451-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256146, lng: 19.035998 },
       { lat: 50.257651, lng: 19.032524 },
@@ -30596,7 +30361,7 @@ export const busPoints = [
   // Data: 2022-07-05 (15:05 - 15:20) | IN_TRAM | 1669 m
   {
     id: "trip-2022-07-05-10452-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258803, lng: 19.016482 },
       { lat: 50.259579, lng: 19.02056 },
@@ -30607,7 +30372,7 @@ export const busPoints = [
   // Data: 2022-07-05 (17:13 - 17:34) | IN_TRAM | 3338 m
   {
     id: "trip-2022-07-05-10453-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255623, lng: 19.036376 },
       { lat: 50.257705, lng: 19.036093 },
@@ -30620,7 +30385,7 @@ export const busPoints = [
   // Data: 2022-07-05 (21:36 - 21:49) | IN_TRAM | 1643 m
   {
     id: "trip-2022-07-05-10454-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255993, lng: 19.036011 },
       { lat: 50.257697, lng: 19.036957 },
@@ -30631,7 +30396,7 @@ export const busPoints = [
   // Data: 2022-07-05 (21:58 - 22:16) | IN_TRAM | 2025 m
   {
     id: "trip-2022-07-05-10455-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257833, lng: 19.055583 },
       { lat: 50.258124, lng: 19.039823 },
@@ -30644,7 +30409,7 @@ export const busPoints = [
   // Data: 2022-07-08 (14:39 - 15:16) | IN_BUS | 12994 m
   {
     id: "trip-2022-07-08-10459-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261913, lng: 19.036724 },
       { lat: 50.262555, lng: 19.044138 },
@@ -30670,7 +30435,7 @@ export const busPoints = [
   // Data: 2022-07-11 (17:05 - 17:21) | IN_BUS | 1774 m
   {
     id: "trip-2022-07-11-10476-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255542, lng: 19.036406 },
       { lat: 50.257297, lng: 19.035696 },
@@ -30682,7 +30447,7 @@ export const busPoints = [
   // Data: 2022-07-11 (22:20 - 22:48) | IN_BUS | 10979 m
   {
     id: "trip-2022-07-11-10480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216833, lng: 19.157125 },
       { lat: 50.218639, lng: 19.156864 },
@@ -30700,7 +30465,7 @@ export const busPoints = [
   // Data: 2022-07-12 (21:33 - 21:56) | IN_BUS | 10440 m
   {
     id: "trip-2022-07-12-10488-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.220811, lng: 19.15603 },
       { lat: 50.228433, lng: 19.145808 },
@@ -30715,7 +30480,7 @@ export const busPoints = [
   // Data: 2022-07-13 (16:11 - 16:22) | IN_TRAM | 1538 m
   {
     id: "trip-2022-07-13-10491-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256017, lng: 19.03635 },
       { lat: 50.25712, lng: 19.03586 },
@@ -30726,7 +30491,7 @@ export const busPoints = [
   // Data: 2022-07-13 (16:43 - 17:05) | IN_BUS | 11935 m
   {
     id: "trip-2022-07-13-10493-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256824, lng: 19.01898 },
       { lat: 50.256966, lng: 19.025888 },
@@ -30739,7 +30504,7 @@ export const busPoints = [
   // Data: 2022-07-14 (21:14 - 21:34) | IN_BUS | 11648 m
   {
     id: "trip-2022-07-14-10502-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217215, lng: 19.146063 },
       { lat: 50.236794, lng: 19.143989 },
@@ -30754,7 +30519,7 @@ export const busPoints = [
   // Data: 2022-07-14 (21:34 - 21:46) | IN_TRAM | 1869 m
   {
     id: "trip-2022-07-14-10503-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258196, lng: 19.016883 },
       { lat: 50.258021, lng: 19.030811 },
@@ -30766,7 +30531,7 @@ export const busPoints = [
   // Data: 2022-07-15 (18:36 - 18:45) | IN_TRAM | 1397 m
   {
     id: "trip-2022-07-15-10507-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258671, lng: 19.018565 },
       { lat: 50.258678, lng: 19.018563 },
@@ -30778,7 +30543,7 @@ export const busPoints = [
   // Data: 2022-07-15 (21:31 - 21:50) | IN_TRAM | 1793 m
   {
     id: "trip-2022-07-15-10508-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255666, lng: 19.036492 },
       { lat: 50.25594, lng: 19.03633 },
@@ -30792,7 +30557,7 @@ export const busPoints = [
   // Data: 2022-07-17 (16:22 - 16:30) | IN_TRAM | 1967 m
   {
     id: "trip-2022-07-17-10510-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257518, lng: 19.036549 },
       { lat: 50.258009, lng: 19.040007 },
@@ -30803,7 +30568,7 @@ export const busPoints = [
   // Data: 2022-07-17 (16:36 - 17:05) | IN_BUS | 12784 m
   {
     id: "trip-2022-07-17-10511-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259758, lng: 19.063966 },
       { lat: 50.250494, lng: 19.114384 },
@@ -30822,7 +30587,7 @@ export const busPoints = [
   // Data: 2022-07-17 (21:53 - 22:05) | IN_BUS | 3977 m
   {
     id: "trip-2022-07-17-10513-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185135, lng: 19.160455 },
       { lat: 50.170337, lng: 19.173206 },
@@ -30833,7 +30598,7 @@ export const busPoints = [
   // Data: 2022-07-17 (23:09 - 23:19) | IN_BUS | 4063 m
   {
     id: "trip-2022-07-17-10515-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222237, lng: 19.158512 },
       { lat: 50.248576, lng: 19.118908 },
@@ -30842,7 +30607,7 @@ export const busPoints = [
   // Data: 2022-07-17 (23:29 - 23:37) | IN_BUS | 4169 m
   {
     id: "trip-2022-07-17-10516-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.248545, lng: 19.118931 },
       { lat: 50.260218, lng: 19.06327 },
@@ -30851,7 +30616,7 @@ export const busPoints = [
   // Data: 2022-07-17 (23:43 - 23:52) | IN_BUS | 2210 m
   {
     id: "trip-2022-07-17-10517-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260188, lng: 19.063358 },
       { lat: 50.257466, lng: 19.035852 },
@@ -30861,7 +30626,7 @@ export const busPoints = [
   // Data: 2022-07-18 (14:09 - 14:33) | IN_BUS | 8422 m
   {
     id: "trip-2022-07-18-10519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259802, lng: 19.063736 },
       { lat: 50.258761, lng: 19.069729 },
@@ -30878,7 +30643,7 @@ export const busPoints = [
   // Data: 2022-07-18 (15:04 - 15:25) | IN_BUS | 6569 m
   {
     id: "trip-2022-07-18-10521-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222327, lng: 19.1539 },
       { lat: 50.222321, lng: 19.153905 },
@@ -30892,7 +30657,7 @@ export const busPoints = [
   // Data: 2022-07-18 (23:03 - 23:13) | IN_BUS | 5168 m
   {
     id: "trip-2022-07-18-10525-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.187038, lng: 19.144797 },
       { lat: 50.183251, lng: 19.144621 },
@@ -30904,7 +30669,7 @@ export const busPoints = [
   // Data: 2022-07-18 (23:20 - 23:48) | IN_BUS | 10786 m
   {
     id: "trip-2022-07-18-10526-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216364, lng: 19.157196 },
       { lat: 50.221731, lng: 19.155552 },
@@ -30922,7 +30687,7 @@ export const busPoints = [
   // Data: 2022-07-19 (10:13 - 10:21) | IN_TRAM | 2051 m
   {
     id: "trip-2022-07-19-10529-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256265, lng: 19.03587 },
       { lat: 50.258466, lng: 19.046471 },
@@ -30935,7 +30700,7 @@ export const busPoints = [
   // Data: 2022-07-19 (10:27 - 10:41) | IN_BUS | 4416 m
   {
     id: "trip-2022-07-19-10530-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259789, lng: 19.063803 },
       { lat: 50.259135, lng: 19.069492 },
@@ -30948,7 +30713,7 @@ export const busPoints = [
   // Data: 2022-07-19 (10:49 - 11:14) | IN_BUS | 5651 m
   {
     id: "trip-2022-07-19-10531-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247237, lng: 19.116303 },
       { lat: 50.24733, lng: 19.12315 },
@@ -30962,7 +30727,7 @@ export const busPoints = [
   // Data: 2022-07-19 (21:53 - 22:29) | IN_BUS | 13680 m
   {
     id: "trip-2022-07-19-10536-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.187209, lng: 19.144388 },
       { lat: 50.183819, lng: 19.159127 },
@@ -30981,7 +30746,7 @@ export const busPoints = [
   // Data: 2022-07-20 (17:15 - 17:31) | IN_TRAM | 2006 m
   {
     id: "trip-2022-07-20-10540-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255616, lng: 19.036396 },
       { lat: 50.257644, lng: 19.036271 },
@@ -30995,7 +30760,7 @@ export const busPoints = [
   // Data: 2022-07-21 (02:19 - 02:29) | IN_BUS | 3918 m
   {
     id: "trip-2022-07-21-10549-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.206, lng: 19.158316 },
       { lat: 50.19899, lng: 19.159063 },
@@ -31009,7 +30774,7 @@ export const busPoints = [
   // Data: 2022-07-21 -> 2022-07-22 (23:39 - 00:14) | IN_BUS | 15875 m
   {
     id: "trip-2022-07-21-10552-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.183511, lng: 19.145197 },
       { lat: 50.181137, lng: 19.156679 },
@@ -31029,7 +30794,7 @@ export const busPoints = [
   // Data: 2022-07-22 (14:44 - 15:16) | IN_BUS | 10302 m
   {
     id: "trip-2022-07-22-10554-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256316, lng: 19.035921 },
       { lat: 50.259425, lng: 19.055062 },
@@ -31046,7 +30811,7 @@ export const busPoints = [
   // Data: 2022-07-22 (16:04 - 16:34) | IN_BUS | 10136 m
   {
     id: "trip-2022-07-22-10557-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223791, lng: 19.152537 },
       { lat: 50.234114, lng: 19.142262 },
@@ -31064,7 +30829,7 @@ export const busPoints = [
   // Data: 2022-07-22 (17:55 - 18:15) | IN_BUS | 8838 m
   {
     id: "trip-2022-07-22-10559-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259695, lng: 19.063726 },
       { lat: 50.251872, lng: 19.108112 },
@@ -31077,7 +30842,7 @@ export const busPoints = [
   // Data: 2022-07-22 (22:12 - 22:31) | IN_BUS | 8102 m
   {
     id: "trip-2022-07-22-10562-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223568, lng: 19.152817 },
       { lat: 50.224907, lng: 19.150815 },
@@ -31093,7 +30858,7 @@ export const busPoints = [
   // Data: 2022-07-23 (06:54 - 07:02) | IN_TRAM | 1495 m
   {
     id: "trip-2022-07-23-10564-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255643, lng: 19.036384 },
       { lat: 50.257755, lng: 19.036302 },
@@ -31105,7 +30870,7 @@ export const busPoints = [
   // Data: 2022-07-23 (08:31 - 08:43) | IN_BUS | 8070 m
   {
     id: "trip-2022-07-23-10566-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.795597, lng: 18.788573 },
       { lat: 49.792137, lng: 18.796614 },
@@ -31118,7 +30883,7 @@ export const busPoints = [
   // Data: 2022-07-23 (16:08 - 16:24) | IN_BUS | 9902 m
   {
     id: "trip-2022-07-23-10572-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.721473, lng: 18.816409 },
       { lat: 49.731108, lng: 18.809849 },
@@ -31131,7 +30896,7 @@ export const busPoints = [
   // Data: 2022-07-23 (18:04 - 18:13) | IN_BUS | 1452 m
   {
     id: "trip-2022-07-23-10574-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259538, lng: 19.017803 },
       { lat: 50.258931, lng: 19.027397 },
@@ -31143,7 +30908,7 @@ export const busPoints = [
   // Data: 2022-07-23 (19:11 - 19:26) | IN_TRAM | 1731 m
   {
     id: "trip-2022-07-23-10575-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255687, lng: 19.036335 },
       { lat: 50.250099, lng: 19.03418 },
@@ -31159,7 +30924,7 @@ export const busPoints = [
   // Data: 2022-07-23 (22:11 - 22:56) | IN_BUS | 14446 m
   {
     id: "trip-2022-07-23-10579-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18519, lng: 19.161134 },
       { lat: 50.191303, lng: 19.16231 },
@@ -31179,7 +30944,7 @@ export const busPoints = [
   // Data: 2022-07-24 (08:17 - 08:26) | IN_TRAM | 2234 m
   {
     id: "trip-2022-07-24-10580-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256145, lng: 19.035861 },
       { lat: 50.257606, lng: 19.035825 },
@@ -31190,7 +30955,7 @@ export const busPoints = [
   // Data: 2022-07-24 (08:37 - 08:53) | IN_BUS | 7182 m
   {
     id: "trip-2022-07-24-10581-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259759, lng: 19.063975 },
       { lat: 50.258259, lng: 19.071587 },
@@ -31205,7 +30970,7 @@ export const busPoints = [
   // Data: 2022-07-24 (20:16 - 20:26) | IN_BUS | 6670 m
   {
     id: "trip-2022-07-24-10585-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.185129, lng: 19.160815 },
       { lat: 50.186979, lng: 19.144348 },
@@ -31218,7 +30983,7 @@ export const busPoints = [
   // Data: 2022-07-24 (20:32 - 20:40) | IN_BUS | 3768 m
   {
     id: "trip-2022-07-24-10586-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223405, lng: 19.153219 },
       { lat: 50.225433, lng: 19.149688 },
@@ -31231,7 +30996,7 @@ export const busPoints = [
   // Data: 2022-07-24 (20:40 - 20:55) | IN_BUS | 7447 m
   {
     id: "trip-2022-07-24-10587-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242413, lng: 19.135334 },
       { lat: 50.248565, lng: 19.118907 },
@@ -31246,7 +31011,7 @@ export const busPoints = [
   // Data: 2022-07-25 (11:30 - 12:07) | IN_BUS | 9162 m
   {
     id: "trip-2022-07-25-10589-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26192, lng: 19.03709 },
       { lat: 50.25601, lng: 19.035494 },
@@ -31263,7 +31028,7 @@ export const busPoints = [
   // Data: 2022-07-25 (13:14 - 13:43) | IN_BUS | 8130 m
   {
     id: "trip-2022-07-25-10591-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242398, lng: 19.13503 },
       { lat: 50.24857, lng: 19.118906 },
@@ -31280,7 +31045,7 @@ export const busPoints = [
   // Data: 2022-07-25 (20:08 - 20:18) | IN_TRAM | 2208 m
   {
     id: "trip-2022-07-25-10593-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25582, lng: 19.036517 },
       { lat: 50.257224, lng: 19.035852 },
@@ -31292,7 +31057,7 @@ export const busPoints = [
   // Data: 2022-07-25 (20:26 - 21:04) | IN_BUS | 14285 m
   {
     id: "trip-2022-07-25-10594-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259764, lng: 19.063956 },
       { lat: 50.259135, lng: 19.069492 },
@@ -31312,7 +31077,7 @@ export const busPoints = [
   // Data: 2022-07-25 (22:07 - 22:45) | IN_BUS | 16092 m
   {
     id: "trip-2022-07-25-10596-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18385, lng: 19.14288 },
       { lat: 50.183795, lng: 19.143156 },
@@ -31334,7 +31099,7 @@ export const busPoints = [
   // Data: 2022-07-27 (17:37 - 17:57) | IN_BUS | 8850 m
   {
     id: "trip-2022-07-27-10602-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2578, lng: 19.055656 },
       { lat: 50.258728, lng: 19.052222 },
@@ -31347,7 +31112,7 @@ export const busPoints = [
   // Data: 2022-07-27 (18:23 - 18:34) | IN_BUS | 4192 m
   {
     id: "trip-2022-07-27-10604-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223208, lng: 19.159632 },
       { lat: 50.217458, lng: 19.157186 },
@@ -31359,7 +31124,7 @@ export const busPoints = [
   // Data: 2022-07-27 (19:07 - 19:30) | IN_BUS | 8431 m
   {
     id: "trip-2022-07-27-10606-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18358, lng: 19.144638 },
       { lat: 50.184398, lng: 19.160503 },
@@ -31374,7 +31139,7 @@ export const busPoints = [
   // Data: 2022-07-28 (15:40 - 15:47) | IN_TRAM | 1808 m
   {
     id: "trip-2022-07-28-10610-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258055, lng: 19.030694 },
       { lat: 50.2579, lng: 19.055574 },
@@ -31384,7 +31149,7 @@ export const busPoints = [
   // Data: 2022-07-28 (16:19 - 16:33) | IN_TRAM | 1722 m
   {
     id: "trip-2022-07-28-10611-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258476, lng: 19.056443 },
       { lat: 50.258474, lng: 19.056434 },
@@ -31395,7 +31160,7 @@ export const busPoints = [
   // Data: 2022-07-30 (07:48 - 07:56) | IN_TRAM | 1569 m
   {
     id: "trip-2022-07-30-10615-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259357, lng: 19.055095 },
       { lat: 50.255641, lng: 19.035295 },
@@ -31405,7 +31170,7 @@ export const busPoints = [
   // Data: 2022-08-03 (07:50 - 08:33) | IN_BUS | 11107 m
   {
     id: "trip-2022-08-03-10623-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256219, lng: 19.035834 },
       { lat: 50.257298, lng: 19.03586 },
@@ -31424,7 +31189,7 @@ export const busPoints = [
   // Data: 2022-08-03 (17:41 - 18:36) | IN_BUS | 29107 m
   {
     id: "trip-2022-08-03-10633-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.068263, lng: 19.949967 },
       { lat: 50.069322, lng: 19.94962 },
@@ -31447,7 +31212,7 @@ export const busPoints = [
   // Data: 2022-08-04 (13:22 - 13:30) | IN_BUS | 3087 m
   {
     id: "trip-2022-08-04-10636-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.840276, lng: 19.978063 },
       { lat: 49.832713, lng: 19.943383 },
@@ -31457,7 +31222,7 @@ export const busPoints = [
   // Data: 2022-08-04 (13:39 - 14:44) | IN_BUS | 29739 m
   {
     id: "trip-2022-08-04-10637-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.833839, lng: 19.9488 },
       { lat: 49.833003, lng: 19.9309 },
@@ -31480,7 +31245,7 @@ export const busPoints = [
   // Data: 2022-08-04 (16:55 - 17:04) | IN_TRAM | 1547 m
   {
     id: "trip-2022-08-04-10640-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259314, lng: 19.017863 },
       { lat: 50.259629, lng: 19.021146 },
@@ -31492,7 +31257,7 @@ export const busPoints = [
   // Data: 2022-08-05 (15:27 - 15:41) | IN_BUS | 1951 m
   {
     id: "trip-2022-08-05-10646-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.267296, lng: 19.008415 },
       { lat: 50.264809, lng: 19.01842 },
@@ -31504,7 +31269,7 @@ export const busPoints = [
   // Data: 2022-08-06 (19:00 - 19:31) | IN_BUS | 12902 m
   {
     id: "trip-2022-08-06-10653-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259785, lng: 19.063732 },
       { lat: 50.247014, lng: 19.103434 },
@@ -31523,7 +31288,7 @@ export const busPoints = [
   // Data: 2022-08-07 (15:06 - 15:34) | IN_BUS | 10920 m
   {
     id: "trip-2022-08-07-10657-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256039, lng: 19.035806 },
       { lat: 50.257085, lng: 19.035767 },
@@ -31539,7 +31304,7 @@ export const busPoints = [
   // Data: 2022-08-07 (23:20 - 23:53) | IN_BUS | 10293 m
   {
     id: "trip-2022-08-07-10660-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223565, lng: 19.15285 },
       { lat: 50.240862, lng: 19.138208 },
@@ -31555,7 +31320,7 @@ export const busPoints = [
   // Data: 2022-08-10 (21:02 - 21:38) | IN_BUS | 10810 m
   {
     id: "trip-2022-08-10-10669-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255512, lng: 19.03666 },
       { lat: 50.259359, lng: 19.050951 },
@@ -31574,7 +31339,7 @@ export const busPoints = [
   // Data: 2022-08-10 (22:20 - 22:46) | IN_BUS | 10927 m
   {
     id: "trip-2022-08-10-10671-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223668, lng: 19.152796 },
       { lat: 50.22513, lng: 19.151003 },
@@ -31590,7 +31355,7 @@ export const busPoints = [
   // Data: 2022-08-11 (18:22 - 18:54) | IN_BUS | 10317 m
   {
     id: "trip-2022-08-11-10674-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261332, lng: 19.038219 },
       { lat: 50.262568, lng: 19.039436 },
@@ -31608,7 +31373,7 @@ export const busPoints = [
   // Data: 2022-08-12 (01:00 - 01:33) | IN_BUS | 11132 m
   {
     id: "trip-2022-08-12-10680-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223537, lng: 19.152916 },
       { lat: 50.227816, lng: 19.147875 },
@@ -31628,7 +31393,7 @@ export const busPoints = [
   // Data: 2022-08-13 (16:50 - 17:14) | IN_BUS | 6209 m
   {
     id: "trip-2022-08-13-10688-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255657, lng: 19.036305 },
       { lat: 50.257481, lng: 19.035978 },
@@ -31643,7 +31408,7 @@ export const busPoints = [
   // Data: 2022-08-13 (17:23 - 17:39) | IN_BUS | 4769 m
   {
     id: "trip-2022-08-13-10689-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.249964, lng: 19.118078 },
       { lat: 50.251067, lng: 19.122786 },
@@ -31656,7 +31421,7 @@ export const busPoints = [
   // Data: 2022-08-13 (19:30 - 19:53) | IN_TRAM | 7300 m
   {
     id: "trip-2022-08-13-10691-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.249213, lng: 19.11798 },
       { lat: 50.259828, lng: 19.06361 },
@@ -31668,7 +31433,7 @@ export const busPoints = [
   // Data: 2022-08-14 (18:00 - 18:07) | IN_TRAM | 1935 m
   {
     id: "trip-2022-08-14-10694-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257602, lng: 19.036564 },
       { lat: 50.258073, lng: 19.039859 },
@@ -31678,7 +31443,7 @@ export const busPoints = [
   // Data: 2022-08-14 (18:16 - 18:27) | IN_BUS | 3869 m
   {
     id: "trip-2022-08-14-10695-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259747, lng: 19.063935 },
       { lat: 50.254306, lng: 19.082811 },
@@ -31693,7 +31458,7 @@ export const busPoints = [
   // Data: 2022-08-14 (21:30 - 21:53) | IN_BUS | 10030 m
   {
     id: "trip-2022-08-14-10698-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223592, lng: 19.152799 },
       { lat: 50.225645, lng: 19.15074 },
@@ -31714,7 +31479,7 @@ export const busPoints = [
   // Data: 2022-08-15 (12:16 - 12:23) | IN_TRAM | 2077 m
   {
     id: "trip-2022-08-15-10701-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257689, lng: 19.036596 },
       { lat: 50.259345, lng: 19.05511 },
@@ -31725,7 +31490,7 @@ export const busPoints = [
   // Data: 2022-08-15 (12:33 - 12:43) | IN_BUS | 4371 m
   {
     id: "trip-2022-08-15-10702-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259731, lng: 19.063973 },
       { lat: 50.261426, lng: 19.079598 },
@@ -31738,7 +31503,7 @@ export const busPoints = [
   // Data: 2022-08-15 (21:52 - 22:29) | IN_BUS | 11123 m
   {
     id: "trip-2022-08-15-10709-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216348, lng: 19.157323 },
       { lat: 50.216349, lng: 19.157319 },
@@ -31758,7 +31523,7 @@ export const busPoints = [
   // Data: 2022-08-16 (15:42 - 15:59) | IN_TRAM | 3138 m
   {
     id: "trip-2022-08-16-10710-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255253, lng: 19.0353 },
       { lat: 50.258091, lng: 19.036293 },
@@ -31772,7 +31537,7 @@ export const busPoints = [
   // Data: 2022-08-16 (17:11 - 17:32) | IN_BUS | 2809 m
   {
     id: "trip-2022-08-16-10712-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.271086, lng: 19.003395 },
       { lat: 50.270269, lng: 18.9999 },
@@ -31787,7 +31552,7 @@ export const busPoints = [
   // Data: 2022-08-18 (18:02 - 18:11) | IN_BUS | 2158 m
   {
     id: "trip-2022-08-18-10719-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256324, lng: 19.036274 },
       { lat: 50.257824, lng: 19.03885 },
@@ -31798,7 +31563,7 @@ export const busPoints = [
   // Data: 2022-08-18 (18:15 - 18:33) | IN_BUS | 8181 m
   {
     id: "trip-2022-08-18-10720-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259736, lng: 19.063995 },
       { lat: 50.25924, lng: 19.077718 },
@@ -31812,7 +31577,7 @@ export const busPoints = [
   // Data: 2022-08-19 (15:58 - 16:07) | IN_TRAM | 1584 m
   {
     id: "trip-2022-08-19-10728-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256096, lng: 19.035847 },
       { lat: 50.257596, lng: 19.031616 },
@@ -31823,7 +31588,7 @@ export const busPoints = [
   // Data: 2022-08-19 (16:40 - 17:09) | IN_BUS | 12037 m
   {
     id: "trip-2022-08-19-10729-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25834, lng: 19.017409 },
       { lat: 50.25713, lng: 19.026601 },
@@ -31840,7 +31605,7 @@ export const busPoints = [
   // Data: 2022-08-19 (21:59 - 22:18) | IN_BUS | 9050 m
   {
     id: "trip-2022-08-19-10733-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216467, lng: 19.157324 },
       { lat: 50.223746, lng: 19.152727 },
@@ -31858,7 +31623,7 @@ export const busPoints = [
   // Data: 2022-08-22 (10:41 - 11:02) | IN_BUS | 8262 m
   {
     id: "trip-2022-08-22-10741-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259882, lng: 19.063604 },
       { lat: 50.255663, lng: 19.03633 },
@@ -31873,7 +31638,7 @@ export const busPoints = [
   // Data: 2022-08-22 (11:23 - 11:50) | IN_BUS | 10612 m
   {
     id: "trip-2022-08-22-10744-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222563, lng: 19.15375 },
       { lat: 50.240952, lng: 19.137904 },
@@ -31892,7 +31657,7 @@ export const busPoints = [
   // Data: 2022-08-24 (08:26 - 08:35) | IN_BUS | 2211 m
   {
     id: "trip-2022-08-24-10751-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25622, lng: 19.035806 },
       { lat: 50.256988, lng: 19.035635 },
@@ -31903,7 +31668,7 @@ export const busPoints = [
   // Data: 2022-08-24 (08:42 - 09:00) | IN_BUS | 5861 m
   {
     id: "trip-2022-08-24-10752-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260151, lng: 19.063374 },
       { lat: 50.256495, lng: 19.079127 },
@@ -31920,7 +31685,7 @@ export const busPoints = [
   // Data: 2022-08-24 (09:59 - 10:15) | IN_BUS | 5922 m
   {
     id: "trip-2022-08-24-10753-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242444, lng: 19.137989 },
       { lat: 50.245278, lng: 19.130758 },
@@ -31935,7 +31700,7 @@ export const busPoints = [
   // Data: 2022-08-25 (16:40 - 17:14) | IN_BUS | 11936 m
   {
     id: "trip-2022-08-25-10760-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258232, lng: 19.017171 },
       { lat: 50.257614, lng: 19.013494 },
@@ -31955,7 +31720,7 @@ export const busPoints = [
   // Data: 2022-08-25 (18:24 - 18:34) | IN_BUS | 1882 m
   {
     id: "trip-2022-08-25-10761-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217148, lng: 19.148877 },
       { lat: 50.214228, lng: 19.15077 },
@@ -31965,7 +31730,7 @@ export const busPoints = [
   // Data: 2022-08-25 (18:41 - 18:44) | IN_BUS | 1585 m
   {
     id: "trip-2022-08-25-10762-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221862, lng: 19.154356 },
       { lat: 50.224787, lng: 19.151604 },
@@ -31977,7 +31742,7 @@ export const busPoints = [
   // Data: 2022-08-26 (19:05 - 19:15) | IN_BUS | 5710 m
   {
     id: "trip-2022-08-26-10770-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.186983, lng: 19.14479 },
       { lat: 50.183733, lng: 19.159575 },
@@ -31989,7 +31754,7 @@ export const busPoints = [
   // Data: 2022-08-26 (21:20 - 21:42) | IN_BUS | 10188 m
   {
     id: "trip-2022-08-26-10773-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224788, lng: 19.151422 },
       { lat: 50.23072, lng: 19.14391 },
@@ -32007,7 +31772,7 @@ export const busPoints = [
   // Data: 2022-08-27 (10:14 - 10:25) | IN_BUS | 2253 m
   {
     id: "trip-2022-08-27-10775-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255648, lng: 19.036409 },
       { lat: 50.257191, lng: 19.03586 },
@@ -32020,7 +31785,7 @@ export const busPoints = [
   // Data: 2022-08-27 (10:32 - 10:51) | IN_BUS | 8647 m
   {
     id: "trip-2022-08-27-10776-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259749, lng: 19.064185 },
       { lat: 50.251771, lng: 19.085297 },
@@ -32037,7 +31802,7 @@ export const busPoints = [
   // Data: 2022-08-29 (00:43 - 01:05) | IN_BUS | 10494 m
   {
     id: "trip-2022-08-29-10790-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223493, lng: 19.153409 },
       { lat: 50.229614, lng: 19.144599 },
@@ -32054,7 +31819,7 @@ export const busPoints = [
   // Data: 2022-08-29 (19:00 - 19:11) | IN_TRAM | 2305 m
   {
     id: "trip-2022-08-29-10792-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256126, lng: 19.03541 },
       { lat: 50.257666, lng: 19.036635 },
@@ -32068,7 +31833,7 @@ export const busPoints = [
   // Data: 2022-08-29 (19:18 - 19:42) | IN_BUS | 8665 m
   {
     id: "trip-2022-08-29-10793-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259745, lng: 19.064031 },
       { lat: 50.254516, lng: 19.082977 },
@@ -32085,7 +31850,7 @@ export const busPoints = [
   // Data: 2022-08-31 (14:35 - 14:49) | IN_BUS | 2406 m
   {
     id: "trip-2022-08-31-10801-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243025, lng: 19.035512 },
       { lat: 50.242207, lng: 19.038238 },
@@ -32100,7 +31865,7 @@ export const busPoints = [
   // Data: 2022-09-01 (10:30 - 11:10) | IN_TRAM | 4223 m
   {
     id: "trip-2022-09-01-10805-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 48.18651, lng: 16.377788 },
       { lat: 48.187842, lng: 16.379925 },
@@ -32117,7 +31882,7 @@ export const busPoints = [
   // Data: 2022-09-03 (11:11 - 12:27) | IN_BUS | 51150 m
   {
     id: "trip-2022-09-03-10822-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 46.166401, lng: 9.87298 },
       { lat: 46.162921, lng: 9.868142 },
@@ -32135,7 +31900,7 @@ export const busPoints = [
   // Data: 2022-09-08 (16:45 - 17:25) | IN_BUS | 30987 m
   {
     id: "trip-2022-09-08-10865-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 41.977569, lng: 2.815622 },
       { lat: 41.975156, lng: 2.816598 },
@@ -32152,7 +31917,7 @@ export const busPoints = [
   // Data: 2022-09-12 (12:05 - 13:10) | IN_BUS | 65292 m
   {
     id: "trip-2022-09-12-10879-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 41.7008, lng: 2.842549 },
       { lat: 41.697501, lng: 2.82459 },
@@ -32170,7 +31935,7 @@ export const busPoints = [
   // Data: 2022-09-12 (16:04 - 16:32) | IN_BUS | 4939 m
   {
     id: "trip-2022-09-12-10883-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 41.409326, lng: 2.154804 },
       { lat: 41.408322, lng: 2.151483 },
@@ -32187,7 +31952,7 @@ export const busPoints = [
   // Data: 2022-09-12 (20:39 - 21:49) | IN_BUS | 70143 m
   {
     id: "trip-2022-09-12-10887-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 41.394336, lng: 2.181952 },
       { lat: 41.393934, lng: 2.179028 },
@@ -32229,7 +31994,7 @@ export const busPoints = [
   // Data: 2022-09-13 (08:02 - 09:04) | IN_BUS | 32867 m
   {
     id: "trip-2022-09-13-10888-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 41.700996, lng: 2.842792 },
       { lat: 41.702516, lng: 2.839168 },
@@ -32253,7 +32018,7 @@ export const busPoints = [
   // Data: 2022-09-13 (21:53 - 22:05) | IN_BUS | 2237 m
   {
     id: "trip-2022-09-13-10897-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 48.867234, lng: 2.321161 },
       { lat: 48.864729, lng: 2.320747 },
@@ -32267,7 +32032,7 @@ export const busPoints = [
   // Data: 2022-09-14 (12:49 - 13:11) | IN_BUS | 3334 m
   {
     id: "trip-2022-09-14-10902-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 48.860688, lng: 2.334122 },
       { lat: 48.858958, lng: 2.331031 },
@@ -32283,7 +32048,7 @@ export const busPoints = [
   // Data: 2022-09-14 (16:19 - 16:41) | IN_BUS | 3726 m
   {
     id: "trip-2022-09-14-10905-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 48.862278, lng: 2.303114 },
       { lat: 48.862465, lng: 2.310993 },
@@ -32301,7 +32066,7 @@ export const busPoints = [
   // Data: 2022-09-18 (19:08 - 19:34) | IN_BUS | 10754 m
   {
     id: "trip-2022-09-18-10930-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261719, lng: 19.036911 },
       { lat: 50.261474, lng: 19.038872 },
@@ -32319,7 +32084,7 @@ export const busPoints = [
   // Data: 2022-09-18 (22:52 - 23:07) | IN_BUS | 7176 m
   {
     id: "trip-2022-09-18-10934-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229188, lng: 19.145075 },
       { lat: 50.240899, lng: 19.137975 },
@@ -32331,7 +32096,7 @@ export const busPoints = [
   // Data: 2022-09-25 (02:19 - 02:42) | IN_BUS | 10326 m
   {
     id: "trip-2022-09-25-10957-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223556, lng: 19.152852 },
       { lat: 50.231374, lng: 19.142418 },
@@ -32348,7 +32113,7 @@ export const busPoints = [
   // Data: 2022-09-28 (16:28 - 17:13) | IN_BUS | 11498 m
   {
     id: "trip-2022-09-28-10965-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261219, lng: 19.03021 },
       { lat: 50.257957, lng: 19.031035 },
@@ -32369,7 +32134,7 @@ export const busPoints = [
   // Data: 2022-09-29 (00:33 - 00:57) | IN_BUS | 10177 m
   {
     id: "trip-2022-09-29-10970-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223591, lng: 19.152846 },
       { lat: 50.231246, lng: 19.143443 },
@@ -32387,7 +32152,7 @@ export const busPoints = [
   // Data: 2022-10-01 (17:39 - 18:00) | IN_BUS | 6335 m
   {
     id: "trip-2022-10-01-10977-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261866, lng: 19.036749 },
       { lat: 50.261865, lng: 19.03675 },
@@ -32407,7 +32172,7 @@ export const busPoints = [
   // Data: 2022-10-01 (21:50 - 21:52) | IN_BUS | 700 m
   {
     id: "trip-2022-10-01-10980-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217693, lng: 19.157086 },
       { lat: 50.221784, lng: 19.15436 },
@@ -32417,7 +32182,7 @@ export const busPoints = [
   // Data: 2022-10-02 (08:14 - 08:25) | IN_TRAM | 2195 m
   {
     id: "trip-2022-10-02-10982-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256005, lng: 19.036258 },
       { lat: 50.257189, lng: 19.0358 },
@@ -32428,7 +32193,7 @@ export const busPoints = [
   // Data: 2022-10-02 (08:33 - 09:06) | IN_BUS | 12097 m
   {
     id: "trip-2022-10-02-10983-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259726, lng: 19.064096 },
       { lat: 50.254086, lng: 19.088922 },
@@ -32445,7 +32210,7 @@ export const busPoints = [
   // Data: 2022-10-02 (18:49 - 19:29) | IN_BUS | 14331 m
   {
     id: "trip-2022-10-02-10986-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279854, lng: 19.174859 },
       { lat: 50.271564, lng: 19.176394 },
@@ -32464,7 +32229,7 @@ export const busPoints = [
   // Data: 2022-10-02 (21:04 - 21:18) | IN_BUS | 9911 m
   {
     id: "trip-2022-10-02-10989-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261883, lng: 19.036715 },
       { lat: 50.261722, lng: 19.036864 },
@@ -32478,7 +32243,7 @@ export const busPoints = [
   // Data: 2022-10-04 (06:11 - 06:35) | IN_BUS | 6862 m
   {
     id: "trip-2022-10-04-10994-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.275735, lng: 19.166224 },
       { lat: 50.270487, lng: 19.191054 },
@@ -32500,7 +32265,7 @@ export const busPoints = [
   // Data: 2022-10-04 (16:41 - 16:58) | IN_BUS | 5037 m
   {
     id: "trip-2022-10-04-11003-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.277667, lng: 19.127223 },
       { lat: 50.281395, lng: 19.135645 },
@@ -32514,7 +32279,7 @@ export const busPoints = [
   // Data: 2022-10-05 (10:05 - 10:52) | IN_BUS | 13849 m
   {
     id: "trip-2022-10-05-11007-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.28588, lng: 19.177469 },
       { lat: 50.29072, lng: 19.175263 },
@@ -32542,7 +32307,7 @@ export const busPoints = [
   // Data: 2022-10-05 (15:03 - 15:25) | IN_BUS | 4899 m
   {
     id: "trip-2022-10-05-11012-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.277906, lng: 19.127684 },
       { lat: 50.280613, lng: 19.134176 },
@@ -32555,7 +32320,7 @@ export const busPoints = [
   // Data: 2022-10-06 (11:40 - 12:27) | IN_BUS | 14785 m
   {
     id: "trip-2022-10-06-11017-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.278849, lng: 19.1758 },
       { lat: 50.272481, lng: 19.177441 },
@@ -32576,7 +32341,7 @@ export const busPoints = [
   // Data: 2022-10-06 (17:14 - 17:50) | IN_BUS | 13188 m
   {
     id: "trip-2022-10-06-11024-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263198, lng: 19.028249 },
       { lat: 50.261738, lng: 19.041847 },
@@ -32598,7 +32363,7 @@ export const busPoints = [
   // Data: 2022-10-06 (20:29 - 21:07) | IN_BUS | 13852 m
   {
     id: "trip-2022-10-06-11027-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.27884, lng: 19.175858 },
       { lat: 50.279281, lng: 19.17589 },
@@ -32623,7 +32388,7 @@ export const busPoints = [
   // Data: 2022-10-07 (02:40 - 03:14) | IN_BUS | 15860 m
   {
     id: "trip-2022-10-07-11030-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258206, lng: 19.017806 },
       { lat: 50.258882, lng: 19.014774 },
@@ -32645,7 +32410,7 @@ export const busPoints = [
   // Data: 2022-10-07 (18:31 - 19:03) | IN_BUS | 10995 m
   {
     id: "trip-2022-10-07-11035-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279519, lng: 19.175551 },
       { lat: 50.278852, lng: 19.178523 },
@@ -32667,7 +32432,7 @@ export const busPoints = [
   // Data: 2022-10-07 (22:44 - 22:57) | IN_BUS | 3390 m
   {
     id: "trip-2022-10-07-11038-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.221361, lng: 19.15471 },
@@ -32679,7 +32444,7 @@ export const busPoints = [
   // Data: 2022-10-07 (23:15 - 23:32) | IN_BUS | 6364 m
   {
     id: "trip-2022-10-07-11039-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242003, lng: 19.13852 },
       { lat: 50.241557, lng: 19.149195 },
@@ -32693,7 +32458,7 @@ export const busPoints = [
   // Data: 2022-10-09 (18:40 - 19:14) | IN_BUS | 11764 m
   {
     id: "trip-2022-10-09-11050-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286321, lng: 19.177751 },
       { lat: 50.290053, lng: 19.179173 },
@@ -32715,7 +32480,7 @@ export const busPoints = [
   // Data: 2022-10-10 (18:21 - 18:28) | IN_TRAM | 1998 m
   {
     id: "trip-2022-10-10-11055-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257576, lng: 19.036351 },
       { lat: 50.259468, lng: 19.060999 },
@@ -32725,7 +32490,7 @@ export const busPoints = [
   // Data: 2022-10-10 (18:35 - 19:00) | IN_BUS | 9820 m
   {
     id: "trip-2022-10-10-11056-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260099, lng: 19.063983 },
       { lat: 50.252519, lng: 19.090862 },
@@ -32744,7 +32509,7 @@ export const busPoints = [
   // Data: 2022-10-10 (22:18 - 22:50) | IN_BUS | 10838 m
   {
     id: "trip-2022-10-10-11061-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21644, lng: 19.157391 },
       { lat: 50.238483, lng: 19.140528 },
@@ -32760,7 +32525,7 @@ export const busPoints = [
   // Data: 2022-10-11 (07:30 - 07:42) | IN_TRAM | 1634 m
   {
     id: "trip-2022-10-11-11063-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255673, lng: 19.036349 },
       { lat: 50.257693, lng: 19.03609 },
@@ -32772,7 +32537,7 @@ export const busPoints = [
   // Data: 2022-10-13 (07:32 - 07:42) | IN_TRAM | 1588 m
   {
     id: "trip-2022-10-13-11075-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255639, lng: 19.036437 },
       { lat: 50.257478, lng: 19.036152 },
@@ -32783,7 +32548,7 @@ export const busPoints = [
   // Data: 2022-10-13 (18:15 - 18:56) | IN_BUS | 26705 m
   {
     id: "trip-2022-10-13-11080-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.298336, lng: 18.676628 },
       { lat: 50.267814, lng: 18.728291 },
@@ -32814,7 +32579,7 @@ export const busPoints = [
   // Data: 2022-10-16 (09:13 - 09:23) | IN_TRAM | 1788 m
   {
     id: "trip-2022-10-16-11084-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255473, lng: 19.036569 },
       { lat: 50.255329, lng: 19.034854 },
@@ -32826,7 +32591,7 @@ export const busPoints = [
   // Data: 2022-10-18 (07:54 - 08:02) | IN_TRAM | 1441 m
   {
     id: "trip-2022-10-18-11097-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255997, lng: 19.035946 },
       { lat: 50.257508, lng: 19.035878 },
@@ -32837,7 +32602,7 @@ export const busPoints = [
   // Data: 2022-10-19 (09:17 - 09:26) | IN_TRAM | 1534 m
   {
     id: "trip-2022-10-19-11105-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255793, lng: 19.035954 },
       { lat: 50.257284, lng: 19.031158 },
@@ -32849,7 +32614,7 @@ export const busPoints = [
   // Data: 2022-10-23 (15:08 - 15:36) | IN_BUS | 10746 m
   {
     id: "trip-2022-10-23-11127-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26249, lng: 19.037031 },
       { lat: 50.259624, lng: 19.059257 },
@@ -32866,7 +32631,7 @@ export const busPoints = [
   // Data: 2022-10-26 (10:52 - 11:03) | IN_BUS | 1599 m
   {
     id: "trip-2022-10-26-11137-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256252, lng: 19.035891 },
       { lat: 50.257044, lng: 19.035767 },
@@ -32877,7 +32642,7 @@ export const busPoints = [
   // Data: 2022-10-29 (20:26 - 20:33) | IN_TRAM | 1974 m
   {
     id: "trip-2022-10-29-11153-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256532, lng: 19.035756 },
       { lat: 50.258224, lng: 19.039978 },
@@ -32893,7 +32658,7 @@ export const busPoints = [
   // Data: 2022-10-29 (20:45 - 21:03) | IN_BUS | 8180 m
   {
     id: "trip-2022-10-29-11154-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259921, lng: 19.063351 },
       { lat: 50.251096, lng: 19.112809 },
@@ -32906,7 +32671,7 @@ export const busPoints = [
   // Data: 2022-10-30 (00:56 - 01:22) | IN_BUS | 11534 m
   {
     id: "trip-2022-10-30-11157-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21647, lng: 19.157429 },
       { lat: 50.222023, lng: 19.154297 },
@@ -32923,7 +32688,7 @@ export const busPoints = [
   // Data: 2022-10-30 (15:28 - 15:55) | IN_BUS | 10631 m
   {
     id: "trip-2022-10-30-11160-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257593, lng: 19.036516 },
       { lat: 50.260703, lng: 19.070095 },
@@ -32938,7 +32703,7 @@ export const busPoints = [
   // Data: 2022-11-01 (18:03 - 18:09) | IN_BUS | 2830 m
   {
     id: "trip-2022-11-01-11169-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26075, lng: 19.036249 },
       { lat: 50.262487, lng: 19.037036 },
@@ -32954,7 +32719,7 @@ export const busPoints = [
   // Data: 2022-11-01 (18:24 - 18:45) | IN_BUS | 7331 m
   {
     id: "trip-2022-11-01-11170-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.273465, lng: 19.070008 },
       { lat: 50.282842, lng: 19.093173 },
@@ -32971,7 +32736,7 @@ export const busPoints = [
   // Data: 2022-11-01 (19:38 - 19:45) | IN_BUS | 2133 m
   {
     id: "trip-2022-11-01-11173-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.272456, lng: 19.153112 },
       { lat: 50.272448, lng: 19.153088 },
@@ -32982,7 +32747,7 @@ export const busPoints = [
   // Data: 2022-11-01 (19:50 - 20:21) | IN_BUS | 8089 m
   {
     id: "trip-2022-11-01-11174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.277905, lng: 19.127026 },
       { lat: 50.274435, lng: 19.114432 },
@@ -33002,7 +32767,7 @@ export const busPoints = [
   // Data: 2022-11-02 (09:14 - 09:26) | IN_TRAM | 2047 m
   {
     id: "trip-2022-11-02-11175-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255667, lng: 19.036365 },
       { lat: 50.257641, lng: 19.036243 },
@@ -33014,7 +32779,7 @@ export const busPoints = [
   // Data: 2022-11-04 (17:44 - 18:31) | IN_BUS | 13495 m
   {
     id: "trip-2022-11-04-11190-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258717, lng: 19.016752 },
       { lat: 50.258772, lng: 19.016504 },
@@ -33041,7 +32806,7 @@ export const busPoints = [
   // Data: 2022-11-04 (22:52 - 23:17) | IN_BUS | 10090 m
   {
     id: "trip-2022-11-04-11193-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223532, lng: 19.153244 },
       { lat: 50.228745, lng: 19.145787 },
@@ -33058,7 +32823,7 @@ export const busPoints = [
   // Data: 2022-11-09 (10:58 - 11:08) | IN_TRAM | 1504 m
   {
     id: "trip-2022-11-09-11209-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255655, lng: 19.03641 },
       { lat: 50.257524, lng: 19.036138 },
@@ -33068,7 +32833,7 @@ export const busPoints = [
   // Data: 2022-11-10 (09:19 - 09:35) | IN_BUS | 1904 m
   {
     id: "trip-2022-11-10-11217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256316, lng: 19.035704 },
       { lat: 50.257435, lng: 19.03593 },
@@ -33085,7 +32850,7 @@ export const busPoints = [
   // Data: 2022-11-12 (17:35 - 17:40) | IN_TRAM | 1381 m
   {
     id: "trip-2022-11-12-11234-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257693, lng: 19.03722 },
       { lat: 50.259373, lng: 19.053717 },
@@ -33095,7 +32860,7 @@ export const busPoints = [
   // Data: 2022-11-12 (22:44 - 23:20) | IN_BUS | 12272 m
   {
     id: "trip-2022-11-12-11240-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216396, lng: 19.157398 },
       { lat: 50.24123, lng: 19.139379 },
@@ -33112,7 +32877,7 @@ export const busPoints = [
   // Data: 2022-11-14 (12:38 - 12:48) | IN_TRAM | 2028 m
   {
     id: "trip-2022-11-14-11244-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257445, lng: 19.035875 },
       { lat: 50.257633, lng: 19.038015 },
@@ -33124,7 +32889,7 @@ export const busPoints = [
   // Data: 2022-11-14 (12:57 - 13:10) | IN_BUS | 4987 m
   {
     id: "trip-2022-11-14-11245-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25864, lng: 19.067294 },
       { lat: 50.257975, lng: 19.070145 },
@@ -33141,7 +32906,7 @@ export const busPoints = [
   // Data: 2022-11-14 (13:22 - 13:36) | IN_BUS | 4122 m
   {
     id: "trip-2022-11-14-11246-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247335, lng: 19.130882 },
       { lat: 50.245983, lng: 19.127403 },
@@ -33156,7 +32921,7 @@ export const busPoints = [
   // Data: 2022-11-14 (13:53 - 14:03) | IN_BUS | 2436 m
   {
     id: "trip-2022-11-14-11248-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223388, lng: 19.154769 },
       { lat: 50.223122, lng: 19.155557 },
@@ -33171,7 +32936,7 @@ export const busPoints = [
   // Data: 2022-11-14 (15:05 - 15:32) | IN_BUS | 7708 m
   {
     id: "trip-2022-11-14-11250-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24264, lng: 19.134366 },
       { lat: 50.244317, lng: 19.131024 },
@@ -33187,7 +32952,7 @@ export const busPoints = [
   // Data: 2022-11-15 (09:18 - 09:28) | IN_TRAM | 1506 m
   {
     id: "trip-2022-11-15-11254-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257423, lng: 19.035838 },
       { lat: 50.259512, lng: 19.018584 },
@@ -33197,7 +32962,7 @@ export const busPoints = [
   // Data: 2022-11-17 (10:56 - 11:03) | IN_TRAM | 1529 m
   {
     id: "trip-2022-11-17-11264-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256211, lng: 19.035841 },
       { lat: 50.258242, lng: 19.035401 },
@@ -33208,7 +32973,7 @@ export const busPoints = [
   // Data: 2022-11-19 (16:36 - 16:59) | IN_BUS | 6198 m
   {
     id: "trip-2022-11-19-11274-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257487, lng: 19.035929 },
       { lat: 50.259343, lng: 19.055094 },
@@ -33222,7 +32987,7 @@ export const busPoints = [
   // Data: 2022-11-19 (22:47 - 23:11) | IN_BUS | 10566 m
   {
     id: "trip-2022-11-19-11280-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216458, lng: 19.157436 },
       { lat: 50.223236, lng: 19.153412 },
@@ -33239,7 +33004,7 @@ export const busPoints = [
   // Data: 2022-11-21 (08:51 - 08:59) | IN_TRAM | 2022 m
   {
     id: "trip-2022-11-21-11283-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257636, lng: 19.035974 },
       { lat: 50.259451, lng: 19.055055 },
@@ -33251,7 +33016,7 @@ export const busPoints = [
   // Data: 2022-11-21 (09:04 - 09:16) | IN_BUS | 5518 m
   {
     id: "trip-2022-11-21-11284-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259371, lng: 19.067384 },
       { lat: 50.258152, lng: 19.076965 },
@@ -33265,7 +33030,7 @@ export const busPoints = [
   // Data: 2022-11-21 (10:20 - 10:47) | IN_BUS | 8071 m
   {
     id: "trip-2022-11-21-11285-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242652, lng: 19.138128 },
       { lat: 50.24427, lng: 19.131274 },
@@ -33281,7 +33046,7 @@ export const busPoints = [
   // Data: 2022-11-22 (08:03 - 08:09) | IN_TRAM | 1274 m
   {
     id: "trip-2022-11-22-11288-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257583, lng: 19.035896 },
       { lat: 50.257593, lng: 19.035912 },
@@ -33291,7 +33056,7 @@ export const busPoints = [
   // Data: 2022-11-22 (16:43 - 16:56) | IN_TRAM | 1422 m
   {
     id: "trip-2022-11-22-11296-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258631, lng: 19.019474 },
       { lat: 50.259356, lng: 19.022243 },
@@ -33302,7 +33067,7 @@ export const busPoints = [
   // Data: 2022-11-24 (12:37 - 12:50) | IN_TRAM | 1550 m
   {
     id: "trip-2022-11-24-11297-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255671, lng: 19.036366 },
       { lat: 50.25873, lng: 19.021777 },
@@ -33313,7 +33078,7 @@ export const busPoints = [
   // Data: 2022-11-29 (07:34 - 07:43) | IN_TRAM | 1493 m
   {
     id: "trip-2022-11-29-11310-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25566, lng: 19.036419 },
       { lat: 50.259358, lng: 19.018235 },
@@ -33324,7 +33089,7 @@ export const busPoints = [
   // Data: 2022-12-01 (18:17 - 18:27) | IN_TRAM | 1477 m
   {
     id: "trip-2022-12-01-11329-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259723, lng: 19.017658 },
       { lat: 50.257474, lng: 19.035145 },
@@ -33334,7 +33099,7 @@ export const busPoints = [
   // Data: 2022-12-02 (16:40 - 17:12) | IN_BUS | 10294 m
   {
     id: "trip-2022-12-02-11330-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255657, lng: 19.036347 },
       { lat: 50.257844, lng: 19.038912 },
@@ -33355,7 +33120,7 @@ export const busPoints = [
   // Data: 2022-12-02 (18:53 - 19:03) | IN_BUS | 4690 m
   {
     id: "trip-2022-12-02-11333-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222022, lng: 19.154106 },
       { lat: 50.191638, lng: 19.16379 },
@@ -33366,7 +33131,7 @@ export const busPoints = [
   // Data: 2022-12-02 (21:39 - 21:49) | IN_BUS | 4188 m
   {
     id: "trip-2022-12-02-11334-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.181229, lng: 19.155833 },
       { lat: 50.18439, lng: 19.159996 },
@@ -33379,7 +33144,7 @@ export const busPoints = [
   // Data: 2022-12-02 (22:18 - 22:45) | IN_BUS | 10362 m
   {
     id: "trip-2022-12-02-11337-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223632, lng: 19.152823 },
       { lat: 50.227617, lng: 19.166229 },
@@ -33398,7 +33163,7 @@ export const busPoints = [
   // Data: 2022-12-04 (17:47 - 18:15) | IN_BUS | 10133 m
   {
     id: "trip-2022-12-04-11343-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257609, lng: 19.03646 },
       { lat: 50.260844, lng: 19.064066 },
@@ -33413,7 +33178,7 @@ export const busPoints = [
   // Data: 2022-12-04 (22:28 - 22:54) | IN_BUS | 10802 m
   {
     id: "trip-2022-12-04-11347-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216533, lng: 19.157379 },
       { lat: 50.223938, lng: 19.150445 },
@@ -33435,7 +33200,7 @@ export const busPoints = [
   // Data: 2022-12-08 (11:03 - 11:12) | IN_BUS | 1556 m
   {
     id: "trip-2022-12-08-11352-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25602, lng: 19.036043 },
       { lat: 50.257379, lng: 19.033987 },
@@ -33447,7 +33212,7 @@ export const busPoints = [
   // Data: 2022-12-11 (15:53 - 16:45) | IN_BUS | 13379 m
   {
     id: "trip-2022-12-11-11362-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258667, lng: 19.017469 },
       { lat: 50.259116, lng: 19.013869 },
@@ -33471,7 +33236,7 @@ export const busPoints = [
   // Data: 2022-12-13 (16:15 - 16:26) | IN_BUS | 1480 m
   {
     id: "trip-2022-12-13-11376-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259081, lng: 19.017781 },
       { lat: 50.25919, lng: 19.024034 },
@@ -33482,7 +33247,7 @@ export const busPoints = [
   // Data: 2022-12-15 (12:29 - 12:43) | IN_TRAM | 1563 m
   {
     id: "trip-2022-12-15-11377-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255662, lng: 19.036355 },
       { lat: 50.259329, lng: 19.02287 },
@@ -33492,7 +33257,7 @@ export const busPoints = [
   // Data: 2022-12-16 (18:09 - 18:40) | IN_BUS | 10877 m
   {
     id: "trip-2022-12-16-11386-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257634, lng: 19.036413 },
       { lat: 50.25566, lng: 19.036317 },
@@ -33513,7 +33278,7 @@ export const busPoints = [
   // Data: 2022-12-16 (22:48 - 23:14) | IN_BUS | 10982 m
   {
     id: "trip-2022-12-16-11389-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216463, lng: 19.157309 },
       { lat: 50.223751, lng: 19.152963 },
@@ -33529,7 +33294,7 @@ export const busPoints = [
   // Data: 2022-12-19 (19:56 - 21:32) | IN_BUS | 1375 m
   {
     id: "trip-2022-12-19-11392-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26096, lng: 19.018862 },
       { lat: 50.255669, lng: 19.03636 },
@@ -33539,7 +33304,7 @@ export const busPoints = [
   // Data: 2022-12-20 (16:16 - 16:27) | IN_BUS | 1498 m
   {
     id: "trip-2022-12-20-11401-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259622, lng: 19.017746 },
       { lat: 50.25803, lng: 19.030919 },
@@ -33550,7 +33315,7 @@ export const busPoints = [
   // Data: 2022-12-21 (10:56 - 11:14) | IN_BUS | 1787 m
   {
     id: "trip-2022-12-21-11402-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25566, lng: 19.036318 },
       { lat: 50.258242, lng: 19.035401 },
@@ -33565,7 +33330,7 @@ export const busPoints = [
   // Data: 2022-12-22 (18:32 - 19:03) | IN_BUS | 10855 m
   {
     id: "trip-2022-12-22-11415-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256021, lng: 19.035922 },
       { lat: 50.255656, lng: 19.036321 },
@@ -33592,7 +33357,7 @@ export const busPoints = [
   // Data: 2022-12-22 (19:08 - 19:32) | IN_BUS | 3151 m
   {
     id: "trip-2022-12-22-11416-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222228, lng: 19.158938 },
       { lat: 50.222475, lng: 19.153821 },
@@ -33606,7 +33371,7 @@ export const busPoints = [
   // Data: 2022-12-23 (00:37 - 00:52) | IN_BUS | 6972 m
   {
     id: "trip-2022-12-23-11419-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.245563, lng: 19.130472 },
       { lat: 50.245944, lng: 19.126698 },
@@ -33622,7 +33387,7 @@ export const busPoints = [
   // Data: 2022-12-24 (14:28 - 15:28) | IN_BUS | 31612 m
   {
     id: "trip-2022-12-24-11426-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.069401, lng: 19.949175 },
       { lat: 50.075709, lng: 19.93818 },
@@ -33660,7 +33425,7 @@ export const busPoints = [
   // Data: 2022-12-26 (11:23 - 11:36) | IN_TRAM | 1689 m
   {
     id: "trip-2022-12-26-11432-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255656, lng: 19.036343 },
       { lat: 50.257533, lng: 19.035936 },
@@ -33671,7 +33436,7 @@ export const busPoints = [
   // Data: 2022-12-29 (19:06 - 19:16) | IN_BUS | 1262 m
   {
     id: "trip-2022-12-29-11444-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.224165, lng: 19.152266 },
       { lat: 50.217717, lng: 19.156972 },
@@ -33683,7 +33448,7 @@ export const busPoints = [
   // Data: 2023-01-07 (18:23 - 18:36) | IN_TRAM | 2424 m
   {
     id: "trip-2023-01-07-11456-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255673, lng: 19.036383 },
       { lat: 50.257885, lng: 19.037058 },
@@ -33694,7 +33459,7 @@ export const busPoints = [
   // Data: 2023-01-07 (18:44 - 19:03) | IN_BUS | 8389 m
   {
     id: "trip-2023-01-07-11457-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259747, lng: 19.06409 },
       { lat: 50.266281, lng: 19.080516 },
@@ -33710,7 +33475,7 @@ export const busPoints = [
   // Data: 2023-01-14 (18:33 - 19:02) | IN_BUS | 10756 m
   {
     id: "trip-2023-01-14-11489-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257753, lng: 19.036366 },
       { lat: 50.258105, lng: 19.039916 },
@@ -33729,7 +33494,7 @@ export const busPoints = [
   // Data: 2023-01-14 (22:33 - 22:51) | IN_BUS | 8838 m
   {
     id: "trip-2023-01-14-11492-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216585, lng: 19.157225 },
       { lat: 50.23852, lng: 19.140406 },
@@ -33741,7 +33506,7 @@ export const busPoints = [
   // Data: 2023-01-17 (09:03 - 09:18) | IN_TRAM | 1544 m
   {
     id: "trip-2023-01-17-11494-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255669, lng: 19.036389 },
       { lat: 50.258674, lng: 19.026605 },
@@ -33752,7 +33517,7 @@ export const busPoints = [
   // Data: 2023-01-18 (07:28 - 07:41) | IN_TRAM | 1642 m
   {
     id: "trip-2023-01-18-11503-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256174, lng: 19.035608 },
       { lat: 50.25897, lng: 19.018279 },
@@ -33762,7 +33527,7 @@ export const busPoints = [
   // Data: 2023-01-20 (17:29 - 17:41) | IN_TRAM | 2212 m
   {
     id: "trip-2023-01-20-11518-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256376, lng: 19.035591 },
       { lat: 50.256137, lng: 19.035547 },
@@ -33776,7 +33541,7 @@ export const busPoints = [
   // Data: 2023-01-20 (17:56 - 18:20) | IN_BUS | 8514 m
   {
     id: "trip-2023-01-20-11519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259748, lng: 19.064029 },
       { lat: 50.259749, lng: 19.064025 },
@@ -33791,7 +33556,7 @@ export const busPoints = [
   // Data: 2023-01-21 (02:57 - 03:22) | IN_BUS | 10887 m
   {
     id: "trip-2023-01-21-11522-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216433, lng: 19.157394 },
@@ -33808,7 +33573,7 @@ export const busPoints = [
   // Data: 2023-01-21 (17:21 - 17:26) | IN_TRAM | 1184 m
   {
     id: "trip-2023-01-21-11525-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258057, lng: 19.039817 },
       { lat: 50.255604, lng: 19.035975 },
@@ -33821,7 +33586,7 @@ export const busPoints = [
   // Data: 2023-01-21 (23:01 - 23:20) | IN_BUS | 8833 m
   {
     id: "trip-2023-01-21-11528-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216424, lng: 19.157334 },
       { lat: 50.222511, lng: 19.153821 },
@@ -33837,7 +33602,7 @@ export const busPoints = [
   // Data: 2023-01-24 (07:34 - 07:44) | IN_BUS | 1393 m
   {
     id: "trip-2023-01-24-11532-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257569, lng: 19.036244 },
       { lat: 50.258874, lng: 19.020946 },
@@ -33848,7 +33613,7 @@ export const busPoints = [
   // Data: 2023-01-25 (10:57 - 11:11) | IN_BUS | 1749 m
   {
     id: "trip-2023-01-25-11539-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255667, lng: 19.036406 },
       { lat: 50.257637, lng: 19.036074 },
@@ -33860,7 +33625,7 @@ export const busPoints = [
   // Data: 2023-01-25 (18:05 - 18:26) | IN_BUS | 6454 m
   {
     id: "trip-2023-01-25-11546-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257492, lng: 19.036496 },
       { lat: 50.2575, lng: 19.036793 },
@@ -33877,7 +33642,7 @@ export const busPoints = [
   // Data: 2023-01-25 (18:34 - 18:46) | IN_BUS | 2273 m
   {
     id: "trip-2023-01-25-11547-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.247779, lng: 19.116779 },
       { lat: 50.249371, lng: 19.115092 },
@@ -33891,7 +33656,7 @@ export const busPoints = [
   // Data: 2023-01-25 (20:58 - 21:08) | IN_BUS | 4123 m
   {
     id: "trip-2023-01-25-11548-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.240065, lng: 19.136636 },
       { lat: 50.240198, lng: 19.136212 },
@@ -33905,7 +33670,7 @@ export const busPoints = [
   // Data: 2023-01-25 (21:50 - 22:18) | IN_BUS | 10385 m
   {
     id: "trip-2023-01-25-11549-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223813, lng: 19.152993 },
       { lat: 50.23141, lng: 19.143803 },
@@ -33921,7 +33686,7 @@ export const busPoints = [
   // Data: 2023-01-26 (13:09 - 13:18) | IN_BUS | 1422 m
   {
     id: "trip-2023-01-26-11551-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256129, lng: 19.035636 },
       { lat: 50.259281, lng: 19.022642 },
@@ -33931,7 +33696,7 @@ export const busPoints = [
   // Data: 2023-01-26 (17:53 - 18:06) | IN_BUS | 1608 m
   {
     id: "trip-2023-01-26-11557-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258258, lng: 19.017442 },
       { lat: 50.257324, lng: 19.0359 },
@@ -33941,7 +33706,7 @@ export const busPoints = [
   // Data: 2023-01-27 (18:46 - 18:56) | IN_TRAM | 2024 m
   {
     id: "trip-2023-01-27-11560-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256437, lng: 19.035765 },
       { lat: 50.255651, lng: 19.036392 },
@@ -33955,7 +33720,7 @@ export const busPoints = [
   // Data: 2023-01-27 (19:04 - 19:24) | IN_BUS | 8704 m
   {
     id: "trip-2023-01-27-11561-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259752, lng: 19.064012 },
       { lat: 50.256191, lng: 19.080912 },
@@ -33975,7 +33740,7 @@ export const busPoints = [
   // Data: 2023-01-28 (00:59 - 01:22) | IN_BUS | 10814 m
   {
     id: "trip-2023-01-28-11565-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216433, lng: 19.157418 },
       { lat: 50.225103, lng: 19.150964 },
@@ -33999,7 +33764,7 @@ export const busPoints = [
   // Data: 2023-01-29 (17:33 - 17:48) | IN_BUS | 2301 m
   {
     id: "trip-2023-01-29-11567-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256035, lng: 19.036065 },
       { lat: 50.256035, lng: 19.036061 },
@@ -34013,7 +33778,7 @@ export const busPoints = [
   // Data: 2023-01-29 (17:56 - 18:17) | IN_BUS | 8770 m
   {
     id: "trip-2023-01-29-11568-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259749, lng: 19.063938 },
       { lat: 50.250833, lng: 19.110036 },
@@ -34027,7 +33792,7 @@ export const busPoints = [
   // Data: 2023-02-02 (10:36 - 10:49) | IN_BUS | 1640 m
   {
     id: "trip-2023-02-02-11574-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255668, lng: 19.036313 },
       { lat: 50.257479, lng: 19.035858 },
@@ -34038,7 +33803,7 @@ export const busPoints = [
   // Data: 2023-02-03 (16:06 - 16:13) | IN_TRAM | 1994 m
   {
     id: "trip-2023-02-03-11582-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257585, lng: 19.036212 },
       { lat: 50.258992, lng: 19.046324 },
@@ -34049,7 +33814,7 @@ export const busPoints = [
   // Data: 2023-02-03 (16:28 - 17:07) | IN_BUS | 7974 m
   {
     id: "trip-2023-02-03-11583-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259734, lng: 19.064034 },
       { lat: 50.252755, lng: 19.091237 },
@@ -34068,7 +33833,7 @@ export const busPoints = [
   // Data: 2023-02-03 (17:37 - 18:09) | IN_BUS | 10132 m
   {
     id: "trip-2023-02-03-11586-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223612, lng: 19.153031 },
       { lat: 50.240483, lng: 19.138192 },
@@ -34086,7 +33851,7 @@ export const busPoints = [
   // Data: 2023-02-04 (17:03 - 17:13) | IN_TRAM | 1671 m
   {
     id: "trip-2023-02-04-11590-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255666, lng: 19.036366 },
       { lat: 50.258591, lng: 19.045387 },
@@ -34098,7 +33863,7 @@ export const busPoints = [
   // Data: 2023-02-04 (22:33 - 23:03) | IN_BUS | 11134 m
   {
     id: "trip-2023-02-04-11594-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216617, lng: 19.15732 },
       { lat: 50.238684, lng: 19.140256 },
@@ -34114,7 +33879,7 @@ export const busPoints = [
   // Data: 2023-02-06 (15:39 - 15:51) | IN_TRAM | 1463 m
   {
     id: "trip-2023-02-06-11603-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259656, lng: 19.01773 },
       { lat: 50.259544, lng: 19.022543 },
@@ -34125,7 +33890,7 @@ export const busPoints = [
   // Data: 2023-02-08 (08:42 - 08:56) | IN_BUS | 1655 m
   {
     id: "trip-2023-02-08-11606-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255672, lng: 19.036402 },
       { lat: 50.257798, lng: 19.035966 },
@@ -34136,7 +33901,7 @@ export const busPoints = [
   // Data: 2023-02-10 (09:16 - 09:46) | IN_BUS | 8136 m
   {
     id: "trip-2023-02-10-11613-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255677, lng: 19.036359 },
       { lat: 50.257974, lng: 19.038669 },
@@ -34151,7 +33916,7 @@ export const busPoints = [
   // Data: 2023-02-10 (10:56 - 11:07) | IN_BUS | 7186 m
   {
     id: "trip-2023-02-10-11615-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242195, lng: 19.13549 },
       { lat: 50.250667, lng: 19.110356 },
@@ -34161,7 +33926,7 @@ export const busPoints = [
   // Data: 2023-02-11 (18:16 - 18:37) | IN_TRAM | 5424 m
   {
     id: "trip-2023-02-11-11618-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258049, lng: 19.040149 },
       { lat: 50.259361, lng: 19.062215 },
@@ -34175,7 +33940,7 @@ export const busPoints = [
   // Data: 2023-02-11 (18:54 - 19:19) | IN_TRAM | 9073 m
   {
     id: "trip-2023-02-11-11620-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.263702, lng: 19.105486 },
       { lat: 50.274917, lng: 19.115825 },
@@ -34190,7 +33955,7 @@ export const busPoints = [
   // Data: 2023-02-12 (16:30 - 16:58) | IN_BUS | 11369 m
   {
     id: "trip-2023-02-12-11625-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285915, lng: 19.178798 },
       { lat: 50.285903, lng: 19.177134 },
@@ -34211,7 +33976,7 @@ export const busPoints = [
   // Data: 2023-02-12 (17:46 - 18:00) | IN_BUS | 5521 m
   {
     id: "trip-2023-02-12-11628-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262055, lng: 19.018483 },
       { lat: 50.263543, lng: 19.026661 },
@@ -34224,7 +33989,7 @@ export const busPoints = [
   // Data: 2023-02-12 (18:41 - 18:59) | IN_BUS | 6778 m
   {
     id: "trip-2023-02-12-11630-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285605, lng: 19.106424 },
       { lat: 50.279003, lng: 19.108862 },
@@ -34241,7 +34006,7 @@ export const busPoints = [
   // Data: 2023-02-13 (13:27 - 13:59) | IN_BUS | 12091 m
   {
     id: "trip-2023-02-13-11635-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285896, lng: 19.177307 },
       { lat: 50.28944, lng: 19.179648 },
@@ -34264,7 +34029,7 @@ export const busPoints = [
   // Data: 2023-02-17 (22:37 - 23:03) | IN_BUS | 10900 m
   {
     id: "trip-2023-02-17-11647-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216676, lng: 19.157244 },
       { lat: 50.242198, lng: 19.139528 },
@@ -34280,7 +34045,7 @@ export const busPoints = [
   // Data: 2023-02-19 (17:34 - 17:57) | IN_BUS | 8656 m
   {
     id: "trip-2023-02-19-11649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259753, lng: 19.064132 },
       { lat: 50.256191, lng: 19.080912 },
@@ -34296,7 +34061,7 @@ export const busPoints = [
   // Data: 2023-02-19 (22:20 - 23:09) | IN_BUS | 9360 m
   {
     id: "trip-2023-02-19-11652-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221438, lng: 19.156624 },
       { lat: 50.249725, lng: 19.034416 },
@@ -34306,7 +34071,7 @@ export const busPoints = [
   // Data: 2023-02-22 (19:32 - 19:49) | IN_BUS | 7931 m
   {
     id: "trip-2023-02-22-11656-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223915, lng: 19.152962 },
       { lat: 50.241139, lng: 19.137214 },
@@ -34317,7 +34082,7 @@ export const busPoints = [
   // Data: 2023-02-24 (18:36 - 18:44) | IN_TRAM | 1998 m
   {
     id: "trip-2023-02-24-11661-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257593, lng: 19.036173 },
       { lat: 50.258488, lng: 19.043228 },
@@ -34327,7 +34092,7 @@ export const busPoints = [
   // Data: 2023-02-24 (18:58 - 19:14) | IN_BUS | 7037 m
   {
     id: "trip-2023-02-24-11662-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259774, lng: 19.063932 },
       { lat: 50.253075, lng: 19.09902 },
@@ -34339,7 +34104,7 @@ export const busPoints = [
   // Data: 2023-02-24 (20:46 - 21:05) | IN_BUS | 2473 m
   {
     id: "trip-2023-02-24-11664-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22656, lng: 19.141024 },
       { lat: 50.22814, lng: 19.142129 },
@@ -34352,7 +34117,7 @@ export const busPoints = [
   // Data: 2023-02-24 (23:12 - 23:51) | IN_BUS | 12957 m
   {
     id: "trip-2023-02-24-11666-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242682, lng: 19.13444 },
       { lat: 50.240652, lng: 19.138496 },
@@ -34367,7 +34132,7 @@ export const busPoints = [
   // Data: 2023-02-25 (00:03 - 00:11) | IN_BUS | 2036 m
   {
     id: "trip-2023-02-25-11667-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25993, lng: 19.06357 },
       { lat: 50.257994, lng: 19.041477 },
@@ -34377,7 +34142,7 @@ export const busPoints = [
   // Data: 2023-02-25 (08:24 - 08:38) | IN_BUS | 2235 m
   {
     id: "trip-2023-02-25-11668-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255668, lng: 19.036382 },
       { lat: 50.257704, lng: 19.037108 },
@@ -34388,7 +34153,7 @@ export const busPoints = [
   // Data: 2023-02-25 (08:44 - 09:05) | IN_BUS | 8721 m
   {
     id: "trip-2023-02-25-11669-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259772, lng: 19.064146 },
       { lat: 50.255282, lng: 19.083111 },
@@ -34404,7 +34169,7 @@ export const busPoints = [
   // Data: 2023-03-02 (11:05 - 11:12) | IN_BUS | 1350 m
   {
     id: "trip-2023-03-02-11684-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255108, lng: 19.036725 },
       { lat: 50.257858, lng: 19.032153 },
@@ -34415,7 +34180,7 @@ export const busPoints = [
   // Data: 2023-03-04 (09:19 - 09:34) | IN_TRAM | 1678 m
   {
     id: "trip-2023-03-04-11696-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25565, lng: 19.036341 },
       { lat: 50.249725, lng: 19.034416 },
@@ -34427,7 +34192,7 @@ export const busPoints = [
   // Data: 2023-03-04 (09:44 - 09:52) | IN_TRAM | 1568 m
   {
     id: "trip-2023-03-04-11697-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259128, lng: 19.054928 },
       { lat: 50.257561, lng: 19.036054 },
@@ -34437,7 +34202,7 @@ export const busPoints = [
   // Data: 2023-03-05 (15:47 - 16:00) | IN_TRAM | 2150 m
   {
     id: "trip-2023-03-05-11698-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256364, lng: 19.036137 },
       { lat: 50.257519, lng: 19.03678 },
@@ -34447,7 +34212,7 @@ export const busPoints = [
   // Data: 2023-03-05 (16:14 - 16:42) | IN_BUS | 9137 m
   {
     id: "trip-2023-03-05-11699-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259761, lng: 19.064095 },
       { lat: 50.259433, lng: 19.069702 },
@@ -34464,7 +34229,7 @@ export const busPoints = [
   // Data: 2023-03-05 (21:13 - 21:31) | IN_BUS | 8653 m
   {
     id: "trip-2023-03-05-11701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.213034, lng: 19.148413 },
       { lat: 50.239274, lng: 19.142963 },
@@ -34477,7 +34242,7 @@ export const busPoints = [
   // Data: 2023-03-08 (15:55 - 16:05) | IN_TRAM | 1698 m
   {
     id: "trip-2023-03-08-11719-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258062, lng: 19.03988 },
       { lat: 50.257736, lng: 19.035914 },
@@ -34491,7 +34256,7 @@ export const busPoints = [
   // Data: 2023-03-08 (20:34 - 21:00) | IN_BUS | 10215 m
   {
     id: "trip-2023-03-08-11724-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223453, lng: 19.15315 },
       { lat: 50.225163, lng: 19.15071 },
@@ -34510,7 +34275,7 @@ export const busPoints = [
   // Data: 2023-03-09 (10:58 - 11:06) | IN_TRAM | 1470 m
   {
     id: "trip-2023-03-09-11725-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255649, lng: 19.036345 },
       { lat: 50.258238, lng: 19.037395 },
@@ -34520,7 +34285,7 @@ export const busPoints = [
   // Data: 2023-03-10 (10:56 - 11:13) | IN_BUS | 1966 m
   {
     id: "trip-2023-03-10-11732-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255647, lng: 19.036426 },
       { lat: 50.257566, lng: 19.035548 },
@@ -34533,7 +34298,7 @@ export const busPoints = [
   // Data: 2023-03-10 (18:26 - 18:53) | IN_BUS | 10710 m
   {
     id: "trip-2023-03-10-11739-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261374, lng: 19.038598 },
       { lat: 50.261803, lng: 19.052691 },
@@ -34553,7 +34318,7 @@ export const busPoints = [
   // Data: 2023-03-10 (22:44 - 23:12) | IN_BUS | 10736 m
   {
     id: "trip-2023-03-10-11742-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216462, lng: 19.157449 },
       { lat: 50.24084, lng: 19.138387 },
@@ -34569,7 +34334,7 @@ export const busPoints = [
   // Data: 2023-03-14 (07:02 - 07:12) | IN_TRAM | 1511 m
   {
     id: "trip-2023-03-14-11748-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255657, lng: 19.036458 },
       { lat: 50.25745, lng: 19.036146 },
@@ -34579,7 +34344,7 @@ export const busPoints = [
   // Data: 2023-03-14 (14:26 - 14:34) | IN_TRAM | 1443 m
   {
     id: "trip-2023-03-14-11755-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259659, lng: 19.017646 },
       { lat: 50.257369, lng: 19.034301 },
@@ -34589,7 +34354,7 @@ export const busPoints = [
   // Data: 2023-03-17 (10:52 - 11:03) | IN_TRAM | 1602 m
   {
     id: "trip-2023-03-17-11763-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255904, lng: 19.036432 },
       { lat: 50.257693, lng: 19.036084 },
@@ -34601,7 +34366,7 @@ export const busPoints = [
   // Data: 2023-03-17 (17:30 - 17:40) | IN_TRAM | 2006 m
   {
     id: "trip-2023-03-17-11771-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257611, lng: 19.036068 },
       { lat: 50.25805, lng: 19.039841 },
@@ -34612,7 +34377,7 @@ export const busPoints = [
   // Data: 2023-03-17 (17:53 - 18:11) | IN_BUS | 8673 m
   {
     id: "trip-2023-03-17-11772-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259751, lng: 19.063997 },
       { lat: 50.246657, lng: 19.123176 },
@@ -34626,7 +34391,7 @@ export const busPoints = [
   // Data: 2023-03-17 (22:47 - 23:12) | IN_BUS | 9874 m
   {
     id: "trip-2023-03-17-11777-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223503, lng: 19.153043 },
       { lat: 50.24108, lng: 19.13762 },
@@ -34640,7 +34405,7 @@ export const busPoints = [
   // Data: 2023-03-20 (10:47 - 10:58) | IN_TRAM | 1497 m
   {
     id: "trip-2023-03-20-11783-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255671, lng: 19.036393 },
       { lat: 50.258962, lng: 19.018292 },
@@ -34650,7 +34415,7 @@ export const busPoints = [
   // Data: 2023-03-21 (16:11 - 16:18) | IN_BUS | 1375 m
   {
     id: "trip-2023-03-21-11795-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259626, lng: 19.017343 },
       { lat: 50.258697, lng: 19.036634 },
@@ -34659,7 +34424,7 @@ export const busPoints = [
   // Data: 2023-03-23 (10:49 - 11:03) | IN_TRAM | 1644 m
   {
     id: "trip-2023-03-23-11799-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255668, lng: 19.03641 },
       { lat: 50.25723, lng: 19.033403 },
@@ -34671,7 +34436,7 @@ export const busPoints = [
   // Data: 2023-03-24 (12:24 - 12:33) | IN_TRAM | 1510 m
   {
     id: "trip-2023-03-24-11805-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255759, lng: 19.036591 },
       { lat: 50.2557, lng: 19.036371 },
@@ -34688,7 +34453,7 @@ export const busPoints = [
   // Data: 2023-03-25 (10:10 - 10:55) | IN_BUS | 24024 m
   {
     id: "trip-2023-03-25-11812-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258319, lng: 19.017357 },
       { lat: 50.262541, lng: 19.01619 },
@@ -34706,7 +34471,7 @@ export const busPoints = [
   // Data: 2023-03-30 (10:52 - 11:06) | IN_BUS | 1659 m
   {
     id: "trip-2023-03-30-11843-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255661, lng: 19.036396 },
       { lat: 50.257524, lng: 19.036059 },
@@ -34717,7 +34482,7 @@ export const busPoints = [
   // Data: 2023-03-31 (10:54 - 11:06) | IN_BUS | 1528 m
   {
     id: "trip-2023-03-31-11852-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255662, lng: 19.036372 },
       { lat: 50.257577, lng: 19.036154 },
@@ -34730,7 +34495,7 @@ export const busPoints = [
   // Data: 2023-04-03 (10:52 - 11:07) | IN_BUS | 1740 m
   {
     id: "trip-2023-04-03-11861-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255667, lng: 19.036399 },
       { lat: 50.257587, lng: 19.036104 },
@@ -34743,7 +34508,7 @@ export const busPoints = [
   // Data: 2023-04-03 (15:59 - 16:06) | IN_BUS | 1526 m
   {
     id: "trip-2023-04-03-11866-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258461, lng: 19.020176 },
       { lat: 50.258637, lng: 19.019424 },
@@ -34756,7 +34521,7 @@ export const busPoints = [
   // Data: 2023-04-04 (16:08 - 16:18) | IN_TRAM | 1598 m
   {
     id: "trip-2023-04-04-11873-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25968, lng: 19.017669 },
       { lat: 50.25968, lng: 19.017668 },
@@ -34769,7 +34534,7 @@ export const busPoints = [
   // Data: 2023-04-10 (13:32 - 13:38) | IN_TRAM | 1510 m
   {
     id: "trip-2023-04-10-11888-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257671, lng: 19.036165 },
       { lat: 50.257931, lng: 19.041174 },
@@ -34779,7 +34544,7 @@ export const busPoints = [
   // Data: 2023-04-10 (16:48 - 17:07) | IN_BUS | 8580 m
   {
     id: "trip-2023-04-10-11891-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216342, lng: 19.157417 },
       { lat: 50.22353, lng: 19.153057 },
@@ -34795,7 +34560,7 @@ export const busPoints = [
   // Data: 2023-04-21 (22:32 - 22:51) | IN_BUS | 8891 m
   {
     id: "trip-2023-04-21-11933-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216399, lng: 19.157295 },
       { lat: 50.227602, lng: 19.14872 },
@@ -34807,7 +34572,7 @@ export const busPoints = [
   // Data: 2023-04-22 (07:45 - 07:54) | IN_TRAM | 2296 m
   {
     id: "trip-2023-04-22-11935-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256038, lng: 19.036068 },
       { lat: 50.25935, lng: 19.054845 },
@@ -34818,7 +34583,7 @@ export const busPoints = [
   // Data: 2023-04-22 (08:03 - 08:23) | IN_BUS | 8810 m
   {
     id: "trip-2023-04-22-11936-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25938, lng: 19.064239 },
       { lat: 50.252959, lng: 19.088132 },
@@ -34835,7 +34600,7 @@ export const busPoints = [
   // Data: 2023-04-24 (11:42 - 12:01) | IN_BUS | 1817 m
   {
     id: "trip-2023-04-24-11948-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255663, lng: 19.036422 },
       { lat: 50.257812, lng: 19.036015 },
@@ -34846,7 +34611,7 @@ export const busPoints = [
   // Data: 2023-04-24 (16:08 - 16:17) | IN_BUS | 1492 m
   {
     id: "trip-2023-04-24-11953-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259649, lng: 19.017648 },
       { lat: 50.260356, lng: 19.024901 },
@@ -34858,7 +34623,7 @@ export const busPoints = [
   // Data: 2023-04-24 (18:14 - 18:30) | IN_TRAM | 2052 m
   {
     id: "trip-2023-04-24-11954-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255658, lng: 19.036409 },
       { lat: 50.254549, lng: 19.017194 },
@@ -34868,7 +34633,7 @@ export const busPoints = [
   // Data: 2023-04-25 (12:40 - 12:54) | IN_BUS | 1881 m
   {
     id: "trip-2023-04-25-11956-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256126, lng: 19.035817 },
       { lat: 50.257594, lng: 19.031894 },
@@ -34883,7 +34648,7 @@ export const busPoints = [
   // Data: 2023-04-26 (16:32 - 16:40) | IN_BUS | 1064 m
   {
     id: "trip-2023-04-26-11968-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259301, lng: 19.02272 },
       { lat: 50.257466, lng: 19.035293 },
@@ -34893,7 +34658,7 @@ export const busPoints = [
   // Data: 2023-04-30 (14:22 - 14:31) | IN_TRAM | 2166 m
   {
     id: "trip-2023-04-30-11978-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256359, lng: 19.035741 },
       { lat: 50.257883, lng: 19.038134 },
@@ -34908,7 +34673,7 @@ export const busPoints = [
   // Data: 2023-04-30 (14:40 - 15:24) | IN_BUS | 16200 m
   {
     id: "trip-2023-04-30-11979-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259831, lng: 19.063681 },
       { lat: 50.255665, lng: 19.036366 },
@@ -34933,7 +34698,7 @@ export const busPoints = [
   // Data: 2023-04-30 (18:15 - 18:27) | IN_BUS | 4136 m
   {
     id: "trip-2023-04-30-11985-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216643, lng: 19.157386 },
       { lat: 50.206109, lng: 19.167022 },
@@ -34945,7 +34710,7 @@ export const busPoints = [
   // Data: 2023-05-01 (17:49 - 18:38) | IN_BUS | 17405 m
   {
     id: "trip-2023-05-01-11990-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279804, lng: 19.174885 },
       { lat: 50.277998, lng: 19.174363 },
@@ -34970,7 +34735,7 @@ export const busPoints = [
   // Data: 2023-05-05 (19:08 - 19:19) | IN_TRAM | 2162 m
   {
     id: "trip-2023-05-05-11998-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256052, lng: 19.035844 },
       { lat: 50.259698, lng: 19.05917 },
@@ -34980,7 +34745,7 @@ export const busPoints = [
   // Data: 2023-05-08 (10:56 - 11:10) | IN_BUS | 1629 m
   {
     id: "trip-2023-05-08-12006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256048, lng: 19.035896 },
       { lat: 50.259413, lng: 19.022645 },
@@ -34991,7 +34756,7 @@ export const busPoints = [
   // Data: 2023-05-11 (10:47 - 11:00) | IN_TRAM | 1640 m
   {
     id: "trip-2023-05-11-12015-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255655, lng: 19.036469 },
       { lat: 50.25944, lng: 19.034244 },
@@ -35004,7 +34769,7 @@ export const busPoints = [
   // Data: 2023-05-18 (12:42 - 12:51) | IN_TRAM | 1503 m
   {
     id: "trip-2023-05-18-12054-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257505, lng: 19.036583 },
       { lat: 50.257561, lng: 19.032438 },
@@ -35015,7 +34780,7 @@ export const busPoints = [
   // Data: 2023-05-18 (20:18 - 20:47) | IN_BUS | 10349 m
   {
     id: "trip-2023-05-18-12061-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26188, lng: 19.036718 },
       { lat: 50.25962, lng: 19.062708 },
@@ -35030,7 +34795,7 @@ export const busPoints = [
   // Data: 2023-05-19 (00:20 - 00:36) | IN_BUS | 8011 m
   {
     id: "trip-2023-05-19-12063-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223793, lng: 19.152658 },
       { lat: 50.232622, lng: 19.142231 },
@@ -35044,7 +34809,7 @@ export const busPoints = [
   // Data: 2023-05-21 (16:16 - 16:31) | IN_TRAM | 2277 m
   {
     id: "trip-2023-05-21-12069-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255661, lng: 19.036351 },
       { lat: 50.257618, lng: 19.03547 },
@@ -35055,7 +34820,7 @@ export const busPoints = [
   // Data: 2023-05-21 (16:35 - 16:56) | IN_BUS | 8666 m
   {
     id: "trip-2023-05-21-12070-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259752, lng: 19.064032 },
       { lat: 50.250892, lng: 19.106166 },
@@ -35069,7 +34834,7 @@ export const busPoints = [
   // Data: 2023-05-23 (12:37 - 12:49) | IN_TRAM | 1511 m
   {
     id: "trip-2023-05-23-12075-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255663, lng: 19.036393 },
       { lat: 50.259177, lng: 19.024902 },
@@ -35079,7 +34844,7 @@ export const busPoints = [
   // Data: 2023-05-27 (07:12 - 07:25) | IN_TRAM | 2084 m
   {
     id: "trip-2023-05-27-12096-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257567, lng: 19.036684 },
       { lat: 50.255671, lng: 19.036434 },
@@ -35093,7 +34858,7 @@ export const busPoints = [
   // Data: 2023-06-04 (22:46 - 23:19) | IN_BUS | 11226 m
   {
     id: "trip-2023-06-04-12127-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223773, lng: 19.151709 },
       { lat: 50.23656, lng: 19.138184 },
@@ -35113,7 +34878,7 @@ export const busPoints = [
   // Data: 2023-06-06 (12:38 - 12:49) | IN_BUS | 1616 m
   {
     id: "trip-2023-06-06-12132-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257516, lng: 19.036023 },
       { lat: 50.257486, lng: 19.036104 },
@@ -35127,7 +34892,7 @@ export const busPoints = [
   // Data: 2023-06-08 (15:50 - 16:04) | IN_TRAM | 2063 m
   {
     id: "trip-2023-06-08-12140-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255664, lng: 19.036495 },
       { lat: 50.257993, lng: 19.039061 },
@@ -35138,7 +34903,7 @@ export const busPoints = [
   // Data: 2023-06-08 (16:10 - 16:58) | IN_BUS | 15075 m
   {
     id: "trip-2023-06-08-12141-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259029, lng: 19.055392 },
       { lat: 50.259358, lng: 19.070148 },
@@ -35160,7 +34925,7 @@ export const busPoints = [
   // Data: 2023-06-09 (00:51 - 01:22) | IN_BUS | 15278 m
   {
     id: "trip-2023-06-09-12143-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.181432, lng: 19.155597 },
       { lat: 50.188785, lng: 19.161701 },
@@ -35179,7 +34944,7 @@ export const busPoints = [
   // Data: 2023-06-12 (14:14 - 14:26) | IN_BUS | 1465 m
   {
     id: "trip-2023-06-12-12145-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255595, lng: 19.036567 },
       { lat: 50.257562, lng: 19.036041 },
@@ -35190,7 +34955,7 @@ export const busPoints = [
   // Data: 2023-06-12 (14:59 - 15:39) | IN_BUS | 12934 m
   {
     id: "trip-2023-06-12-12146-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262075, lng: 19.018106 },
       { lat: 50.260293, lng: 19.036691 },
@@ -35212,7 +34977,7 @@ export const busPoints = [
   // Data: 2023-06-12 (16:46 - 17:09) | IN_BUS | 11720 m
   {
     id: "trip-2023-06-12-12149-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285753, lng: 19.179295 },
       { lat: 50.28575, lng: 19.17924 },
@@ -35229,7 +34994,7 @@ export const busPoints = [
   // Data: 2023-06-13 (12:34 - 12:44) | IN_BUS | 1474 m
   {
     id: "trip-2023-06-13-12153-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255633, lng: 19.036549 },
       { lat: 50.257402, lng: 19.034281 },
@@ -35240,7 +35005,7 @@ export const busPoints = [
   // Data: 2023-06-17 (16:21 - 16:39) | IN_TRAM | 2287 m
   {
     id: "trip-2023-06-17-12177-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255246, lng: 19.037288 },
       { lat: 50.256493, lng: 19.039961 },
@@ -35251,7 +35016,7 @@ export const busPoints = [
   // Data: 2023-06-19 (14:50 - 15:21) | IN_BUS | 10161 m
   {
     id: "trip-2023-06-19-12185-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223559, lng: 19.153046 },
       { lat: 50.22915, lng: 19.145015 },
@@ -35270,7 +35035,7 @@ export const busPoints = [
   // Data: 2023-06-20 (18:08 - 18:16) | IN_TRAM | 1967 m
   {
     id: "trip-2023-06-20-12193-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257822, lng: 19.036604 },
       { lat: 50.258719, lng: 19.045744 },
@@ -35280,7 +35045,7 @@ export const busPoints = [
   // Data: 2023-06-20 (18:27 - 19:21) | IN_BUS | 21179 m
   {
     id: "trip-2023-06-20-12194-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258958, lng: 19.06272 },
       { lat: 50.253187, lng: 19.086793 },
@@ -35305,7 +35070,7 @@ export const busPoints = [
   // Data: 2023-06-20 (22:47 - 23:19) | IN_BUS | 11306 m
   {
     id: "trip-2023-06-20-12198-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223779, lng: 19.151705 },
       { lat: 50.240943, lng: 19.137913 },
@@ -35320,7 +35085,7 @@ export const busPoints = [
   // Data: 2023-06-21 (18:18 - 18:56) | IN_BUS | 14425 m
   {
     id: "trip-2023-06-21-12207-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261885, lng: 19.018687 },
       { lat: 50.264606, lng: 19.018707 },
@@ -35342,7 +35107,7 @@ export const busPoints = [
   // Data: 2023-06-22 (10:27 - 11:01) | IN_BUS | 12761 m
   {
     id: "trip-2023-06-22-12211-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285926, lng: 19.177673 },
       { lat: 50.294083, lng: 19.178201 },
@@ -35365,7 +35130,7 @@ export const busPoints = [
   // Data: 2023-06-22 (14:06 - 14:42) | IN_BUS | 12687 m
   {
     id: "trip-2023-06-22-12218-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261643, lng: 19.018115 },
       { lat: 50.263882, lng: 19.01754 },
@@ -35382,7 +35147,7 @@ export const busPoints = [
   // Data: 2023-06-22 (18:00 - 18:30) | IN_BUS | 12474 m
   {
     id: "trip-2023-06-22-12222-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286098, lng: 19.177144 },
       { lat: 50.289133, lng: 19.179484 },
@@ -35402,7 +35167,7 @@ export const busPoints = [
   // Data: 2023-06-24 (00:26 - 00:54) | IN_BUS | 11015 m
   {
     id: "trip-2023-06-24-12231-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216307, lng: 19.157467 },
       { lat: 50.23661, lng: 19.141019 },
@@ -35417,7 +35182,7 @@ export const busPoints = [
   // Data: 2023-06-24 (12:00 - 12:32) | IN_BUS | 7980 m
   {
     id: "trip-2023-06-24-12233-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256294, lng: 19.035897 },
       { lat: 50.256294, lng: 19.035902 },
@@ -35435,7 +35200,7 @@ export const busPoints = [
   // Data: 2023-06-24 (13:04 - 13:17) | IN_BUS | 5591 m
   {
     id: "trip-2023-06-24-12235-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242413, lng: 19.135334 },
       { lat: 50.242181, lng: 19.135389 },
@@ -35449,7 +35214,7 @@ export const busPoints = [
   // Data: 2023-06-25 (00:41 - 01:04) | IN_BUS | 9992 m
   {
     id: "trip-2023-06-25-12240-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223481, lng: 19.152939 },
       { lat: 50.22922, lng: 19.145099 },
@@ -35464,7 +35229,7 @@ export const busPoints = [
   // Data: 2023-06-28 (07:26 - 07:35) | IN_TRAM | 1596 m
   {
     id: "trip-2023-06-28-12248-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255512, lng: 19.036639 },
       { lat: 50.257563, lng: 19.036424 },
@@ -35474,7 +35239,7 @@ export const busPoints = [
   // Data: 2023-07-02 (17:40 - 17:54) | IN_TRAM | 2264 m
   {
     id: "trip-2023-07-02-12265-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255707, lng: 19.036579 },
       { lat: 50.257526, lng: 19.036152 },
@@ -35486,7 +35251,7 @@ export const busPoints = [
   // Data: 2023-07-02 (17:54 - 18:16) | IN_BUS | 8894 m
   {
     id: "trip-2023-07-02-12266-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25976, lng: 19.064078 },
       { lat: 50.252752, lng: 19.090335 },
@@ -35501,7 +35266,7 @@ export const busPoints = [
   // Data: 2023-07-02 (22:13 - 22:30) | IN_BUS | 8844 m
   {
     id: "trip-2023-07-02-12271-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216508, lng: 19.157589 },
       { lat: 50.218389, lng: 19.157131 },
@@ -35515,7 +35280,7 @@ export const busPoints = [
   // Data: 2023-07-03 (08:40 - 08:45) | IN_TRAM | 1538 m
   {
     id: "trip-2023-07-03-12274-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258099, lng: 19.040863 },
       { lat: 50.259395, lng: 19.062287 },
@@ -35524,7 +35289,7 @@ export const busPoints = [
   // Data: 2023-07-03 (08:53 - 09:19) | IN_BUS | 8508 m
   {
     id: "trip-2023-07-03-12275-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259955, lng: 19.063703 },
       { lat: 50.273859, lng: 19.069352 },
@@ -35541,7 +35306,7 @@ export const busPoints = [
   // Data: 2023-07-03 (19:51 - 20:15) | IN_BUS | 9867 m
   {
     id: "trip-2023-07-03-12287-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223657, lng: 19.1528 },
       { lat: 50.244463, lng: 19.132127 },
@@ -35555,7 +35320,7 @@ export const busPoints = [
   // Data: 2023-07-06 (18:32 - 18:43) | IN_BUS | 2314 m
   {
     id: "trip-2023-07-06-12297-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.215466, lng: 19.157686 },
       { lat: 50.203348, lng: 19.148911 },
@@ -35566,7 +35331,7 @@ export const busPoints = [
   // Data: 2023-07-06 (22:48 - 23:13) | IN_BUS | 10510 m
   {
     id: "trip-2023-07-06-12299-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.218751, lng: 19.156585 },
       { lat: 50.240926, lng: 19.138037 },
@@ -35582,7 +35347,7 @@ export const busPoints = [
   // Data: 2023-07-08 (16:15 - 16:47) | IN_BUS | 10314 m
   {
     id: "trip-2023-07-08-12303-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256036, lng: 19.036455 },
       { lat: 50.256969, lng: 19.035863 },
@@ -35597,7 +35362,7 @@ export const busPoints = [
   // Data: 2023-07-08 (22:45 - 23:10) | IN_BUS | 9203 m
   {
     id: "trip-2023-07-08-12312-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22363, lng: 19.152958 },
       { lat: 50.223733, lng: 19.149626 },
@@ -35616,7 +35381,7 @@ export const busPoints = [
   // Data: 2023-07-15 (01:52 - 02:18) | IN_BUS | 10522 m
   {
     id: "trip-2023-07-15-12324-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261841, lng: 19.036796 },
       { lat: 50.259358, lng: 19.070148 },
@@ -35632,7 +35397,7 @@ export const busPoints = [
   // Data: 2023-07-15 (04:08 - 04:41) | IN_BUS | 10421 m
   {
     id: "trip-2023-07-15-12327-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223511, lng: 19.152927 },
       { lat: 50.224311, lng: 19.150394 },
@@ -35648,7 +35413,7 @@ export const busPoints = [
   // Data: 2023-07-16 (12:16 - 12:26) | IN_TRAM | 2262 m
   {
     id: "trip-2023-07-16-12331-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255642, lng: 19.036584 },
       { lat: 50.257896, lng: 19.038847 },
@@ -35658,7 +35423,7 @@ export const busPoints = [
   // Data: 2023-07-16 (12:33 - 13:22) | IN_BUS | 19155 m
   {
     id: "trip-2023-07-16-12332-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259797, lng: 19.064267 },
       { lat: 50.259794, lng: 19.064258 },
@@ -35682,7 +35447,7 @@ export const busPoints = [
   // Data: 2023-07-16 (20:34 - 21:17) | IN_BUS | 19141 m
   {
     id: "trip-2023-07-16-12336-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.130215, lng: 19.199275 },
       { lat: 50.142012, lng: 19.193058 },
@@ -35701,7 +35466,7 @@ export const busPoints = [
   // Data: 2023-07-16 (21:17 - 21:25) | IN_TRAM | 1688 m
   {
     id: "trip-2023-07-16-12337-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260023, lng: 19.063478 },
       { lat: 50.258929, lng: 19.04638 },
@@ -35711,7 +35476,7 @@ export const busPoints = [
   // Data: 2023-07-20 (21:03 - 22:01) | IN_BUS | 32514 m
   {
     id: "trip-2023-07-20-12352-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.834428, lng: 19.948635 },
       { lat: 49.830812, lng: 19.940068 },
@@ -35735,7 +35500,7 @@ export const busPoints = [
   // Data: 2023-07-21 (19:10 - 19:46) | IN_BUS | 11016 m
   {
     id: "trip-2023-07-21-12357-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256065, lng: 19.035863 },
       { lat: 50.259487, lng: 19.057207 },
@@ -35753,7 +35518,7 @@ export const busPoints = [
   // Data: 2023-07-21 (22:09 - 22:38) | IN_BUS | 11420 m
   {
     id: "trip-2023-07-21-12361-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.218024, lng: 19.157304 },
@@ -35769,7 +35534,7 @@ export const busPoints = [
   // Data: 2023-07-23 (09:21 - 09:31) | IN_TRAM | 1514 m
   {
     id: "trip-2023-07-23-12364-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256243, lng: 19.036002 },
       { lat: 50.259146, lng: 19.052003 },
@@ -35779,7 +35544,7 @@ export const busPoints = [
   // Data: 2023-07-23 (09:37 - 09:55) | IN_TRAM | 1926 m
   {
     id: "trip-2023-07-23-12365-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257801, lng: 19.055515 },
       { lat: 50.255315, lng: 19.057345 },
@@ -35793,7 +35558,7 @@ export const busPoints = [
   // Data: 2023-07-28 (17:55 - 18:24) | IN_BUS | 10143 m
   {
     id: "trip-2023-07-28-12376-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261819, lng: 19.036763 },
       { lat: 50.259813, lng: 19.067471 },
@@ -35810,7 +35575,7 @@ export const busPoints = [
   // Data: 2023-07-28 (23:34 - 23:50) | IN_BUS | 7982 m
   {
     id: "trip-2023-07-28-12379-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223371, lng: 19.152907 },
       { lat: 50.229299, lng: 19.144975 },
@@ -35825,7 +35590,7 @@ export const busPoints = [
   // Data: 2023-07-30 (21:49 - 22:05) | IN_BUS | 8439 m
   {
     id: "trip-2023-07-30-12387-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21633, lng: 19.157481 },
       { lat: 50.237582, lng: 19.140975 },
@@ -35836,7 +35601,7 @@ export const busPoints = [
   // Data: 2023-08-02 (17:11 - 17:27) | IN_TRAM | 4028 m
   {
     id: "trip-2023-08-02-12391-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257565, lng: 19.036157 },
       { lat: 50.259318, lng: 19.054878 },
@@ -35849,7 +35614,7 @@ export const busPoints = [
   // Data: 2023-08-15 (01:20 - 01:52) | IN_BUS | 23657 m
   {
     id: "trip-2023-08-15-12431-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.470662, lng: 19.069753 },
       { lat: 50.464923, lng: 19.071507 },
@@ -35866,7 +35631,7 @@ export const busPoints = [
   // Data: 2023-08-19 (18:07 - 18:18) | IN_TRAM | 2216 m
   {
     id: "trip-2023-08-19-12439-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256034, lng: 19.035953 },
       { lat: 50.257048, lng: 19.034563 },
@@ -35881,7 +35646,7 @@ export const busPoints = [
   // Data: 2023-08-19 (18:28 - 18:44) | IN_BUS | 8545 m
   {
     id: "trip-2023-08-19-12440-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259701, lng: 19.06393 },
       { lat: 50.259765, lng: 19.064157 },
@@ -35895,7 +35660,7 @@ export const busPoints = [
   // Data: 2023-08-19 (18:50 - 19:22) | IN_BUS | 13093 m
   {
     id: "trip-2023-08-19-12441-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.219119, lng: 19.157652 },
       { lat: 50.205208, lng: 19.168384 },
@@ -35915,7 +35680,7 @@ export const busPoints = [
   // Data: 2023-08-26 (12:17 - 12:33) | IN_TRAM | 1494 m
   {
     id: "trip-2023-08-26-12467-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255643, lng: 19.036439 },
       { lat: 50.257622, lng: 19.036398 },
@@ -35925,7 +35690,7 @@ export const busPoints = [
   // Data: 2023-08-26 (13:01 - 13:49) | IN_BUS | 24019 m
   {
     id: "trip-2023-08-26-12469-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260506, lng: 19.010251 },
       { lat: 50.264573, lng: 19.018747 },
@@ -35945,7 +35710,7 @@ export const busPoints = [
   // Data: 2023-09-01 (14:25 - 16:02) | IN_BUS | 23446 m
   {
     id: "trip-2023-09-01-12502-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 32.647584, lng: -16.91603 },
       { lat: 32.646489, lng: -16.872215 },
@@ -35960,7 +35725,7 @@ export const busPoints = [
   // Data: 2023-09-02 (17:31 - 18:14) | IN_BUS | 17608 m
   {
     id: "trip-2023-09-02-12508-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 32.635517, lng: -16.942333 },
       { lat: 32.643569, lng: -16.92214 },
@@ -35976,7 +35741,7 @@ export const busPoints = [
   // Data: 2023-09-09 (13:55 - 14:22) | IN_BUS | 11009 m
   {
     id: "trip-2023-09-09-12519-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261887, lng: 19.036785 },
       { lat: 50.261888, lng: 19.036785 },
@@ -35992,7 +35757,7 @@ export const busPoints = [
   // Data: 2023-09-09 (15:50 - 16:24) | IN_BUS | 6432 m
   {
     id: "trip-2023-09-09-12521-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.27955, lng: 19.17554 },
       { lat: 50.27955, lng: 19.175539 },
@@ -36006,7 +35771,7 @@ export const busPoints = [
   // Data: 2023-09-09 (16:32 - 16:38) | IN_BUS | 2659 m
   {
     id: "trip-2023-09-09-12522-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24088, lng: 19.138174 },
       { lat: 50.228808, lng: 19.145572 },
@@ -36017,7 +35782,7 @@ export const busPoints = [
   // Data: 2023-09-09 (16:50 - 16:56) | IN_BUS | 395 m
   {
     id: "trip-2023-09-09-12523-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222889, lng: 19.159555 },
       { lat: 50.226466, lng: 19.153417 },
@@ -36027,7 +35792,7 @@ export const busPoints = [
   // Data: 2023-09-09 (17:14 - 17:29) | IN_BUS | 2518 m
   {
     id: "trip-2023-09-09-12524-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222316, lng: 19.15381 },
       { lat: 50.216699, lng: 19.157196 },
@@ -36042,7 +35807,7 @@ export const busPoints = [
   // Data: 2023-09-09 (18:37 - 19:06) | IN_BUS | 9841 m
   {
     id: "trip-2023-09-09-12526-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223805, lng: 19.152576 },
       { lat: 50.227672, lng: 19.150269 },
@@ -36054,7 +35819,7 @@ export const busPoints = [
   // Data: 2023-09-09 (19:57 - 20:12) | IN_TRAM | 1730 m
   {
     id: "trip-2023-09-09-12527-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256302, lng: 19.036002 },
       { lat: 50.258111, lng: 19.036376 },
@@ -36066,7 +35831,7 @@ export const busPoints = [
   // Data: 2023-09-09 (20:26 - 20:59) | IN_BUS | 12897 m
   {
     id: "trip-2023-09-09-12528-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262313, lng: 19.017687 },
       { lat: 50.264564, lng: 19.018749 },
@@ -36081,7 +35846,7 @@ export const busPoints = [
   // Data: 2023-09-10 (10:49 - 11:48) | IN_BUS | 23830 m
   {
     id: "trip-2023-09-10-12531-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279558, lng: 19.175468 },
       { lat: 50.279861, lng: 19.17487 },
@@ -36107,7 +35872,7 @@ export const busPoints = [
   // Data: 2023-09-11 (17:47 - 18:12) | IN_BUS | 12317 m
   {
     id: "trip-2023-09-11-12537-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.287452, lng: 19.178634 },
       { lat: 50.289673, lng: 19.179275 },
@@ -36129,7 +35894,7 @@ export const busPoints = [
   // Data: 2023-09-22 (00:00 - 00:31) | IN_BUS | 15473 m
   {
     id: "trip-2023-09-22-12587-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.18513, lng: 19.160892 },
       { lat: 50.240111, lng: 19.138055 },
@@ -36140,27 +35905,10 @@ export const busPoints = [
       { lat: 50.256137, lng: 19.035738 },
     ],
   },
-  // Data: 2023-09-27 (09:26 - 09:58) | IN_TRAM | 10890 m
-  {
-    id: "trip-2023-09-27-12598-in_tram",
-    typ: "n",
-    path: [
-      { lat: 50.256049, lng: 19.036008 },
-      { lat: 50.256447, lng: 19.036138 },
-      { lat: 50.258603, lng: 19.041147 },
-      { lat: 50.259638, lng: 19.059218 },
-      { lat: 50.259767, lng: 19.064104 },
-      { lat: 50.252585, lng: 19.088368 },
-      { lat: 50.253469, lng: 19.092988 },
-      { lat: 50.218155, lng: 19.157869 },
-      { lat: 50.229843, lng: 19.144214 },
-      { lat: 50.218155, lng: 19.157869 },
-    ],
-  },
   // Data: 2023-10-07 (18:18 - 18:39) | IN_BUS | 8703 m
   {
     id: "trip-2023-10-07-12638-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259732, lng: 19.064049 },
       { lat: 50.25265, lng: 19.091912 },
@@ -36174,7 +35922,7 @@ export const busPoints = [
   // Data: 2023-10-07 (23:04 - 23:21) | IN_BUS | 7888 m
   {
     id: "trip-2023-10-07-12641-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223411, lng: 19.152923 },
       { lat: 50.228694, lng: 19.145532 },
@@ -36189,7 +35937,7 @@ export const busPoints = [
   // Data: 2023-10-12 (14:45 - 15:45) | IN_BUS | 27653 m
   {
     id: "trip-2023-10-12-12670-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30162, lng: 18.677552 },
       { lat: 50.305579, lng: 18.673816 },
@@ -36217,7 +35965,7 @@ export const busPoints = [
   // Data: 2023-10-15 (15:40 - 15:45) | IN_TRAM | 1297 m
   {
     id: "trip-2023-10-15-12675-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258845, lng: 19.046085 },
       { lat: 50.259558, lng: 19.061124 },
@@ -36227,7 +35975,7 @@ export const busPoints = [
   // Data: 2023-10-15 (15:53 - 16:16) | IN_BUS | 8843 m
   {
     id: "trip-2023-10-15-12676-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259738, lng: 19.064089 },
       { lat: 50.259423, lng: 19.073692 },
@@ -36246,7 +35994,7 @@ export const busPoints = [
   // Data: 2023-10-15 (20:09 - 20:28) | IN_BUS | 8806 m
   {
     id: "trip-2023-10-15-12680-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216386, lng: 19.157476 },
       { lat: 50.216387, lng: 19.157476 },
@@ -36259,7 +36007,7 @@ export const busPoints = [
   // Data: 2023-10-22 (17:13 - 17:25) | IN_TRAM | 2164 m
   {
     id: "trip-2023-10-22-12703-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256352, lng: 19.035978 },
       { lat: 50.258166, lng: 19.035847 },
@@ -36271,7 +36019,7 @@ export const busPoints = [
   // Data: 2023-10-22 (17:33 - 17:53) | IN_BUS | 8677 m
   {
     id: "trip-2023-10-22-12704-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25974, lng: 19.064298 },
       { lat: 50.259741, lng: 19.064301 },
@@ -36287,7 +36035,7 @@ export const busPoints = [
   // Data: 2023-10-22 (21:29 - 21:57) | IN_BUS | 11168 m
   {
     id: "trip-2023-10-22-12707-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216509, lng: 19.157355 },
       { lat: 50.216511, lng: 19.157349 },
@@ -36306,7 +36054,7 @@ export const busPoints = [
   // Data: 2023-10-24 (09:07 - 09:18) | IN_TRAM | 1496 m
   {
     id: "trip-2023-10-24-12715-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255581, lng: 19.036637 },
       { lat: 50.246016, lng: 19.056275 },
@@ -36318,7 +36066,7 @@ export const busPoints = [
   // Data: 2023-10-29 (16:28 - 16:54) | IN_BUS | 9936 m
   {
     id: "trip-2023-10-29-12737-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258066, lng: 19.04038 },
       { lat: 50.259211, lng: 19.069046 },
@@ -36332,7 +36080,7 @@ export const busPoints = [
   // Data: 2023-10-29 (21:32 - 21:55) | IN_BUS | 9228 m
   {
     id: "trip-2023-10-29-12742-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229801, lng: 19.145047 },
       { lat: 50.230513, lng: 19.149276 },
@@ -36350,7 +36098,7 @@ export const busPoints = [
   // Data: 2023-11-03 (19:22 - 19:46) | IN_BUS | 10129 m
   {
     id: "trip-2023-11-03-12752-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261359, lng: 19.036577 },
       { lat: 50.260449, lng: 19.068501 },
@@ -36364,7 +36112,7 @@ export const busPoints = [
   // Data: 2023-11-04 (02:56 - 03:23) | IN_BUS | 10817 m
   {
     id: "trip-2023-11-04-12755-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216473, lng: 19.157309 },
       { lat: 50.21721, lng: 19.156146 },
@@ -36384,7 +36132,7 @@ export const busPoints = [
   // Data: 2023-11-08 (07:23 - 07:35) | IN_TRAM | 1549 m
   {
     id: "trip-2023-11-08-12768-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255644, lng: 19.036475 },
       { lat: 50.258107, lng: 19.028316 },
@@ -36395,7 +36143,7 @@ export const busPoints = [
   // Data: 2023-11-11 (17:55 - 18:15) | IN_BUS | 8709 m
   {
     id: "trip-2023-11-11-12777-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259781, lng: 19.064271 },
       { lat: 50.253144, lng: 19.09173 },
@@ -36409,7 +36157,7 @@ export const busPoints = [
   // Data: 2023-11-12 (01:58 - 02:24) | IN_BUS | 9860 m
   {
     id: "trip-2023-11-12-12781-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216336, lng: 19.157502 },
       { lat: 50.223639, lng: 19.153061 },
@@ -36429,7 +36177,7 @@ export const busPoints = [
   // Data: 2023-11-15 (07:26 - 07:38) | IN_TRAM | 1513 m
   {
     id: "trip-2023-11-15-12788-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256061, lng: 19.035735 },
       { lat: 50.258065, lng: 19.035856 },
@@ -36439,7 +36187,7 @@ export const busPoints = [
   // Data: 2023-11-17 (17:11 - 17:23) | IN_TRAM | 2173 m
   {
     id: "trip-2023-11-17-12796-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256137, lng: 19.035868 },
       { lat: 50.256134, lng: 19.035868 },
@@ -36450,7 +36198,7 @@ export const busPoints = [
   // Data: 2023-11-17 (17:35 - 17:57) | IN_BUS | 8842 m
   {
     id: "trip-2023-11-17-12797-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259766, lng: 19.063924 },
       { lat: 50.24958, lng: 19.116332 },
@@ -36464,7 +36212,7 @@ export const busPoints = [
   // Data: 2023-11-18 (02:01 - 02:30) | IN_BUS | 10458 m
   {
     id: "trip-2023-11-18-12800-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223465, lng: 19.152895 },
       { lat: 50.240575, lng: 19.138326 },
@@ -36484,7 +36232,7 @@ export const busPoints = [
   // Data: 2023-11-28 (13:53 - 14:21) | IN_BUS | 6565 m
   {
     id: "trip-2023-11-28-12839-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255516, lng: 19.036607 },
       { lat: 50.257579, lng: 19.037135 },
@@ -36500,7 +36248,7 @@ export const busPoints = [
   // Data: 2023-12-02 (16:11 - 16:21) | IN_BUS | 2160 m
   {
     id: "trip-2023-12-02-12846-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256059, lng: 19.035934 },
       { lat: 50.258166, lng: 19.035847 },
@@ -36512,7 +36260,7 @@ export const busPoints = [
   // Data: 2023-12-02 (16:23 - 16:45) | IN_BUS | 8330 m
   {
     id: "trip-2023-12-02-12847-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260102, lng: 19.063337 },
       { lat: 50.260104, lng: 19.063328 },
@@ -36528,7 +36276,7 @@ export const busPoints = [
   // Data: 2023-12-02 (21:58 - 22:19) | IN_BUS | 8934 m
   {
     id: "trip-2023-12-02-12854-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216468, lng: 19.157443 },
       { lat: 50.239813, lng: 19.137844 },
@@ -36544,7 +36292,7 @@ export const busPoints = [
   // Data: 2023-12-02 (22:28 - 22:40) | IN_TRAM | 2245 m
   {
     id: "trip-2023-12-02-12855-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260198, lng: 19.063745 },
       { lat: 50.258541, lng: 19.044631 },
@@ -36555,7 +36303,7 @@ export const busPoints = [
   // Data: 2023-12-04 (12:15 - 12:28) | IN_TRAM | 1510 m
   {
     id: "trip-2023-12-04-12856-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255592, lng: 19.036261 },
       { lat: 50.257456, lng: 19.03612 },
@@ -36565,7 +36313,7 @@ export const busPoints = [
   // Data: 2023-12-05 (10:33 - 10:46) | IN_TRAM | 1462 m
   {
     id: "trip-2023-12-05-12862-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256145, lng: 19.03612 },
       { lat: 50.257527, lng: 19.036117 },
@@ -36577,7 +36325,7 @@ export const busPoints = [
   // Data: 2023-12-06 (20:16 - 20:45) | IN_BUS | 10277 m
   {
     id: "trip-2023-12-06-12872-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256044, lng: 19.035844 },
       { lat: 50.258015, lng: 19.036739 },
@@ -36594,7 +36342,7 @@ export const busPoints = [
   // Data: 2023-12-07 (01:00 - 01:22) | IN_BUS | 10276 m
   {
     id: "trip-2023-12-07-12875-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22322, lng: 19.153298 },
       { lat: 50.243936, lng: 19.133255 },
@@ -36608,7 +36356,7 @@ export const busPoints = [
   // Data: 2023-12-09 (19:43 - 20:02) | IN_TRAM | 6221 m
   {
     id: "trip-2023-12-09-12884-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.24744, lng: 19.116432 },
       { lat: 50.249447, lng: 19.114645 },
@@ -36621,7 +36369,7 @@ export const busPoints = [
   // Data: 2023-12-10 (16:13 - 16:47) | IN_BUS | 11144 m
   {
     id: "trip-2023-12-10-12886-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261896, lng: 19.036617 },
       { lat: 50.256455, lng: 19.03215 },
@@ -36640,7 +36388,7 @@ export const busPoints = [
   // Data: 2023-12-10 (21:08 - 21:37) | IN_BUS | 11061 m
   {
     id: "trip-2023-12-10-12889-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216404, lng: 19.157332 },
       { lat: 50.21682, lng: 19.157099 },
@@ -36658,7 +36406,7 @@ export const busPoints = [
   // Data: 2023-12-15 (13:36 - 13:56) | IN_BUS | 9487 m
   {
     id: "trip-2023-12-15-12906-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25757, lng: 19.036569 },
       { lat: 50.259332, lng: 19.05092 },
@@ -36673,7 +36421,7 @@ export const busPoints = [
   // Data: 2023-12-24 (15:30 - 16:43) | IN_BUS | 33025 m
   {
     id: "trip-2023-12-24-12938-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.067634, lng: 19.94997 },
       { lat: 50.073565, lng: 19.940039 },
@@ -36704,7 +36452,7 @@ export const busPoints = [
   // Data: 2023-12-27 (14:01 - 14:27) | IN_BUS | 10549 m
   {
     id: "trip-2023-12-27-12944-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255646, lng: 19.036451 },
       { lat: 50.257087, lng: 19.035873 },
@@ -36719,7 +36467,7 @@ export const busPoints = [
   // Data: 2023-12-27 (14:43 - 15:03) | IN_BUS | 9997 m
   {
     id: "trip-2023-12-27-12945-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222285, lng: 19.159926 },
       { lat: 50.224029, lng: 19.153731 },
@@ -36733,7 +36481,7 @@ export const busPoints = [
   // Data: 2024-01-04 (08:34 - 08:44) | IN_TRAM | 1458 m
   {
     id: "trip-2024-01-04-12975-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256025, lng: 19.036141 },
       { lat: 50.256027, lng: 19.036135 },
@@ -36744,7 +36492,7 @@ export const busPoints = [
   // Data: 2024-01-04 (09:30 - 09:37) | IN_BUS | 2543 m
   {
     id: "trip-2024-01-04-12978-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31647, lng: 18.856609 },
       { lat: 50.319094, lng: 18.872835 },
@@ -36755,7 +36503,7 @@ export const busPoints = [
   // Data: 2024-01-04 (10:40 - 11:21) | IN_BUS | 11862 m
   {
     id: "trip-2024-01-04-12980-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318576, lng: 18.887957 },
       { lat: 50.326861, lng: 18.896187 },
@@ -36778,7 +36526,7 @@ export const busPoints = [
   // Data: 2024-01-04 (12:11 - 12:23) | IN_TRAM | 1495 m
   {
     id: "trip-2024-01-04-12982-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260422, lng: 19.0183 },
       { lat: 50.257948, lng: 19.031166 },
@@ -36786,29 +36534,10 @@ export const busPoints = [
       { lat: 50.256061, lng: 19.035486 },
     ],
   },
-  // Data: 2024-01-05 (16:58 - 17:39) | IN_TRAM | 12784 m
-  {
-    id: "trip-2024-01-05-12984-in_tram",
-    typ: "n",
-    path: [
-      { lat: 50.257561, lng: 19.036686 },
-      { lat: 50.25849, lng: 19.044338 },
-      { lat: 50.259211, lng: 19.069046 },
-      { lat: 50.26554, lng: 19.072581 },
-      { lat: 50.267641, lng: 19.085046 },
-      { lat: 50.262423, lng: 19.099046 },
-      { lat: 50.262777, lng: 19.105548 },
-      { lat: 50.272306, lng: 19.11776 },
-      { lat: 50.276756, lng: 19.119375 },
-      { lat: 50.290332, lng: 19.1949 },
-      { lat: 50.282242, lng: 19.187824 },
-      { lat: 50.284323, lng: 19.179029 },
-    ],
-  },
   // Data: 2024-01-07 (15:24 - 16:13) | IN_BUS | 15090 m
   {
     id: "trip-2024-01-07-12989-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.284422, lng: 19.179135 },
       { lat: 50.284007, lng: 19.185275 },
@@ -36835,7 +36564,7 @@ export const busPoints = [
   // Data: 2024-01-07 (17:45 - 18:13) | IN_BUS | 10740 m
   {
     id: "trip-2024-01-07-12991-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257544, lng: 19.03613 },
       { lat: 50.258078, lng: 19.040104 },
@@ -36853,7 +36582,7 @@ export const busPoints = [
   // Data: 2024-01-09 (10:04 - 10:16) | IN_TRAM | 1453 m
   {
     id: "trip-2024-01-09-12999-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25693, lng: 19.035713 },
       { lat: 50.257944, lng: 19.035191 },
@@ -36865,7 +36594,7 @@ export const busPoints = [
   // Data: 2024-01-09 (13:37 - 13:51) | IN_TRAM | 1563 m
   {
     id: "trip-2024-01-09-13005-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258887, lng: 19.017754 },
       { lat: 50.258021, lng: 19.031053 },
@@ -36876,7 +36605,7 @@ export const busPoints = [
   // Data: 2024-01-11 (07:27 - 07:38) | IN_TRAM | 1799 m
   {
     id: "trip-2024-01-11-13006-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256433, lng: 19.036244 },
       { lat: 50.256224, lng: 19.035483 },
@@ -36888,7 +36617,7 @@ export const busPoints = [
   // Data: 2024-01-11 (12:00 - 12:09) | IN_TRAM | 1495 m
   {
     id: "trip-2024-01-11-13011-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259659, lng: 19.017567 },
       { lat: 50.259324, lng: 19.021377 },
@@ -36900,7 +36629,7 @@ export const busPoints = [
   // Data: 2024-01-12 (07:42 - 08:00) | IN_TRAM | 1966 m
   {
     id: "trip-2024-01-12-13012-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255598, lng: 19.036394 },
       { lat: 50.25799, lng: 19.035846 },
@@ -36914,7 +36643,7 @@ export const busPoints = [
   // Data: 2024-01-14 (02:57 - 03:22) | IN_BUS | 10803 m
   {
     id: "trip-2024-01-14-13019-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216399, lng: 19.15742 },
       { lat: 50.223024, lng: 19.153319 },
@@ -36934,7 +36663,7 @@ export const busPoints = [
   // Data: 2024-01-16 (09:17 - 09:37) | IN_TRAM | 2543 m
   {
     id: "trip-2024-01-16-13021-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256353, lng: 19.036089 },
       { lat: 50.259771, lng: 19.0185 },
@@ -36945,7 +36674,7 @@ export const busPoints = [
   // Data: 2024-01-16 (13:20 - 13:33) | IN_TRAM | 1560 m
   {
     id: "trip-2024-01-16-13027-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260493, lng: 19.0177 },
       { lat: 50.257428, lng: 19.035471 },
@@ -36955,7 +36684,7 @@ export const busPoints = [
   // Data: 2024-01-18 (13:57 - 14:05) | IN_TRAM | 1480 m
   {
     id: "trip-2024-01-18-13028-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256249, lng: 19.036158 },
       { lat: 50.259692, lng: 19.022459 },
@@ -36965,7 +36694,7 @@ export const busPoints = [
   // Data: 2024-01-18 (16:53 - 17:05) | IN_TRAM | 1467 m
   {
     id: "trip-2024-01-18-13033-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258521, lng: 19.018525 },
       { lat: 50.259262, lng: 19.023766 },
@@ -36976,7 +36705,7 @@ export const busPoints = [
   // Data: 2024-01-23 (09:46 - 09:57) | IN_BUS | 1482 m
   {
     id: "trip-2024-01-23-13037-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255588, lng: 19.036486 },
       { lat: 50.25956, lng: 19.035657 },
@@ -36986,7 +36715,7 @@ export const busPoints = [
   // Data: 2024-01-24 (07:49 - 07:58) | IN_TRAM | 1551 m
   {
     id: "trip-2024-01-24-13043-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255625, lng: 19.036459 },
       { lat: 50.255608, lng: 19.036414 },
@@ -36998,7 +36727,7 @@ export const busPoints = [
   // Data: 2024-01-24 (08:03 - 08:49) | IN_BUS | 26363 m
   {
     id: "trip-2024-01-24-13044-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260942, lng: 19.018828 },
       { lat: 50.26349, lng: 19.016425 },
@@ -37026,7 +36755,7 @@ export const busPoints = [
   // Data: 2024-01-24 (14:37 - 14:47) | IN_BUS | 1590 m
   {
     id: "trip-2024-01-24-13047-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259703, lng: 19.017695 },
       { lat: 50.260134, lng: 19.024246 },
@@ -37038,7 +36767,7 @@ export const busPoints = [
   // Data: 2024-01-25 (11:43 - 11:59) | IN_BUS | 1449 m
   {
     id: "trip-2024-01-25-13048-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255621, lng: 19.036453 },
       { lat: 50.25757, lng: 19.035428 },
@@ -37049,7 +36778,7 @@ export const busPoints = [
   // Data: 2024-01-25 (17:39 - 17:55) | IN_TRAM | 1506 m
   {
     id: "trip-2024-01-25-13053-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25987, lng: 19.01832 },
       { lat: 50.257988, lng: 19.030918 },
@@ -37060,7 +36789,7 @@ export const busPoints = [
   // Data: 2024-01-27 (14:24 - 14:37) | IN_TRAM | 1718 m
   {
     id: "trip-2024-01-27-13058-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255637, lng: 19.036479 },
       { lat: 50.257883, lng: 19.036072 },
@@ -37070,7 +36799,7 @@ export const busPoints = [
   // Data: 2024-01-27 (15:32 - 15:41) | IN_TRAM | 1435 m
   {
     id: "trip-2024-01-27-13059-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259645, lng: 19.017837 },
       { lat: 50.25954, lng: 19.021833 },
@@ -37081,7 +36810,7 @@ export const busPoints = [
   // Data: 2024-01-27 (17:06 - 17:31) | IN_BUS | 10022 m
   {
     id: "trip-2024-01-27-13061-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257526, lng: 19.036487 },
       { lat: 50.256719, lng: 19.048314 },
@@ -37097,7 +36826,7 @@ export const busPoints = [
   // Data: 2024-01-28 (04:48 - 05:13) | IN_BUS | 11350 m
   {
     id: "trip-2024-01-28-13065-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216504, lng: 19.157309 },
       { lat: 50.229556, lng: 19.145101 },
@@ -37113,7 +36842,7 @@ export const busPoints = [
   // Data: 2024-01-29 (12:04 - 12:19) | IN_TRAM | 1515 m
   {
     id: "trip-2024-01-29-13067-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255753, lng: 19.03655 },
       { lat: 50.259667, lng: 19.032906 },
@@ -37126,7 +36855,7 @@ export const busPoints = [
   // Data: 2024-01-29 (16:26 - 16:42) | IN_TRAM | 1576 m
   {
     id: "trip-2024-01-29-13074-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258263, lng: 19.016819 },
       { lat: 50.259433, lng: 19.019423 },
@@ -37138,7 +36867,7 @@ export const busPoints = [
   // Data: 2024-01-31 (07:00 - 07:13) | IN_TRAM | 1432 m
   {
     id: "trip-2024-01-31-13075-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256038, lng: 19.036269 },
       { lat: 50.257868, lng: 19.035637 },
@@ -37149,7 +36878,7 @@ export const busPoints = [
   // Data: 2024-01-31 (14:15 - 15:07) | IN_BUS | 27993 m
   {
     id: "trip-2024-01-31-13082-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.304829, lng: 18.675498 },
       { lat: 50.30263, lng: 18.676644 },
@@ -37179,7 +36908,7 @@ export const busPoints = [
   // Data: 2024-01-31 (15:07 - 15:17) | IN_TRAM | 1346 m
   {
     id: "trip-2024-01-31-13083-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.261394, lng: 19.021978 },
       { lat: 50.259535, lng: 19.022471 },
@@ -37190,7 +36919,7 @@ export const busPoints = [
   // Data: 2024-01-31 (20:32 - 20:56) | IN_BUS | 11494 m
   {
     id: "trip-2024-01-31-13085-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262408, lng: 19.044318 },
       { lat: 50.276085, lng: 19.075917 },
@@ -37208,7 +36937,7 @@ export const busPoints = [
   // Data: 2024-02-01 (17:06 - 17:38) | IN_BUS | 13626 m
   {
     id: "trip-2024-02-01-13090-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286772, lng: 19.178492 },
       { lat: 50.289595, lng: 19.180563 },
@@ -37229,7 +36958,7 @@ export const busPoints = [
   // Data: 2024-02-02 (16:32 - 17:27) | IN_TRAM | 14279 m
   {
     id: "trip-2024-02-02-13096-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.279859, lng: 19.178772 },
       { lat: 50.283368, lng: 19.178259 },
@@ -37257,7 +36986,7 @@ export const busPoints = [
   // Data: 2024-02-02 (18:31 - 19:00) | IN_BUS | 12081 m
   {
     id: "trip-2024-02-02-13099-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261747, lng: 19.037172 },
       { lat: 50.261495, lng: 19.044285 },
@@ -37276,7 +37005,7 @@ export const busPoints = [
   // Data: 2024-02-04 (02:14 - 02:45) | IN_BUS | 11427 m
   {
     id: "trip-2024-02-04-13108-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.218814, lng: 19.156531 },
       { lat: 50.216538, lng: 19.157332 },
@@ -37294,7 +37023,7 @@ export const busPoints = [
   // Data: 2024-02-04 (02:49 - 03:17) | IN_BUS | 12943 m
   {
     id: "trip-2024-02-04-13109-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261554, lng: 19.036474 },
       { lat: 50.283715, lng: 19.09876 },
@@ -37313,7 +37042,7 @@ export const busPoints = [
   // Data: 2024-02-08 (18:27 - 18:56) | IN_BUS | 12124 m
   {
     id: "trip-2024-02-08-13115-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286181, lng: 19.178637 },
       { lat: 50.290274, lng: 19.177009 },
@@ -37332,7 +37061,7 @@ export const busPoints = [
   // Data: 2024-02-08 (19:49 - 20:20) | IN_BUS | 12192 m
   {
     id: "trip-2024-02-08-13119-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261888, lng: 19.036716 },
       { lat: 50.261851, lng: 19.036756 },
@@ -37353,7 +37082,7 @@ export const busPoints = [
   // Data: 2024-02-09 (18:29 - 18:56) | IN_BUS | 8658 m
   {
     id: "trip-2024-02-09-13122-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.279855, lng: 19.178778 },
       { lat: 50.282642, lng: 19.178622 },
@@ -37370,7 +37099,7 @@ export const busPoints = [
   // Data: 2024-02-10 (02:17 - 02:37) | IN_BUS | 8947 m
   {
     id: "trip-2024-02-10-13126-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216377, lng: 19.157477 },
       { lat: 50.242325, lng: 19.135075 },
@@ -37384,7 +37113,7 @@ export const busPoints = [
   // Data: 2024-02-11 (17:07 - 17:38) | IN_BUS | 9719 m
   {
     id: "trip-2024-02-11-13132-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261929, lng: 19.039858 },
       { lat: 50.261897, lng: 19.036684 },
@@ -37399,7 +37128,7 @@ export const busPoints = [
   // Data: 2024-02-11 (22:28 - 22:55) | IN_BUS | 10381 m
   {
     id: "trip-2024-02-11-13136-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.220587, lng: 19.156046 },
       { lat: 50.223462, lng: 19.152957 },
@@ -37420,7 +37149,7 @@ export const busPoints = [
   // Data: 2024-02-13 (19:34 - 19:42) | IN_TRAM | 1401 m
   {
     id: "trip-2024-02-13-13145-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259575, lng: 19.017551 },
       { lat: 50.259641, lng: 19.017516 },
@@ -37432,7 +37161,7 @@ export const busPoints = [
   // Data: 2024-02-18 (17:44 - 18:14) | IN_BUS | 10993 m
   {
     id: "trip-2024-02-18-13150-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255619, lng: 19.036459 },
       { lat: 50.258209, lng: 19.036903 },
@@ -37450,7 +37179,7 @@ export const busPoints = [
   // Data: 2024-02-18 (22:08 - 22:28) | IN_BUS | 9003 m
   {
     id: "trip-2024-02-18-13152-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216301, lng: 19.157529 },
       { lat: 50.219408, lng: 19.156109 },
@@ -37463,7 +37192,7 @@ export const busPoints = [
   // Data: 2024-02-21 (11:44 - 12:34) | IN_BUS | 31944 m
   {
     id: "trip-2024-02-21-13162-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30255, lng: 18.67648 },
       { lat: 50.302661, lng: 18.676566 },
@@ -37488,7 +37217,7 @@ export const busPoints = [
   // Data: 2024-02-24 (17:40 - 18:10) | IN_BUS | 10930 m
   {
     id: "trip-2024-02-24-13174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261897, lng: 19.036702 },
       { lat: 50.255859, lng: 19.031731 },
@@ -37508,7 +37237,7 @@ export const busPoints = [
   // Data: 2024-02-25 (04:49 - 05:14) | IN_BUS | 12637 m
   {
     id: "trip-2024-02-25-13178-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.21732, lng: 19.16395 },
@@ -37525,7 +37254,7 @@ export const busPoints = [
   // Data: 2024-02-25 (16:32 - 17:15) | IN_BUS | 36095 m
   {
     id: "trip-2024-02-25-13181-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257829, lng: 19.018137 },
       { lat: 50.258874, lng: 19.014117 },
@@ -37544,7 +37273,7 @@ export const busPoints = [
   // Data: 2024-02-25 (21:25 - 21:42) | IN_BUS | 4568 m
   {
     id: "trip-2024-02-25-13184-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.470967, lng: 15.065026 },
       { lat: 37.484552, lng: 15.079893 },
@@ -37557,7 +37286,7 @@ export const busPoints = [
   // Data: 2024-02-26 (11:11 - 12:28) | IN_BUS | 47147 m
   {
     id: "trip-2024-02-26-13188-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.50872, lng: 15.098641 },
       { lat: 37.507426, lng: 15.097933 },
@@ -37588,7 +37317,7 @@ export const busPoints = [
   // Data: 2024-02-26 (18:06 - 19:01) | IN_BUS | 50824 m
   {
     id: "trip-2024-02-26-13194-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.852942, lng: 15.294105 },
       { lat: 37.852896, lng: 15.293994 },
@@ -37612,7 +37341,7 @@ export const busPoints = [
   // Data: 2024-02-27 (07:51 - 09:04) | IN_BUS | 406 m
   {
     id: "trip-2024-02-27-13198-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.507378, lng: 15.098637 },
       { lat: 37.511023, lng: 15.098305 },
@@ -37621,7 +37350,7 @@ export const busPoints = [
   // Data: 2024-02-27 (16:20 - 17:49) | IN_BUS | 30855 m
   {
     id: "trip-2024-02-27-13202-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.699157, lng: 14.995437 },
       { lat: 37.700309, lng: 14.998459 },
@@ -37651,7 +37380,7 @@ export const busPoints = [
   // Data: 2024-02-29 (07:42 - 08:02) | IN_BUS | 3313 m
   {
     id: "trip-2024-02-29-13215-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 37.501587, lng: 15.090367 },
       { lat: 37.501312, lng: 15.092824 },
@@ -37667,7 +37396,7 @@ export const busPoints = [
   // Data: 2024-02-29 (12:13 - 13:05) | IN_BUS | 35838 m
   {
     id: "trip-2024-02-29-13217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.470639, lng: 19.06984 },
       { lat: 50.464433, lng: 19.086238 },
@@ -37691,7 +37420,7 @@ export const busPoints = [
   // Data: 2024-02-29 (19:21 - 19:51) | IN_BUS | 10032 m
   {
     id: "trip-2024-02-29-13220-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257962, lng: 19.036145 },
       { lat: 50.259772, lng: 19.064052 },
@@ -37707,7 +37436,7 @@ export const busPoints = [
   // Data: 2024-02-29 (21:15 - 21:43) | IN_BUS | 10782 m
   {
     id: "trip-2024-02-29-13222-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.222532, lng: 19.160441 },
       { lat: 50.219814, lng: 19.155215 },
@@ -37725,7 +37454,7 @@ export const busPoints = [
   // Data: 2024-03-01 (07:31 - 07:50) | IN_TRAM | 1929 m
   {
     id: "trip-2024-03-01-13224-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255647, lng: 19.036471 },
       { lat: 50.257766, lng: 19.036089 },
@@ -37737,7 +37466,7 @@ export const busPoints = [
   // Data: 2024-03-01 (08:18 - 08:23) | IN_BUS | 1492 m
   {
     id: "trip-2024-03-01-13226-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300987, lng: 18.882005 },
       { lat: 50.302629, lng: 18.8853 },
@@ -37749,7 +37478,7 @@ export const busPoints = [
   // Data: 2024-03-01 (10:35 - 10:56) | IN_BUS | 7937 m
   {
     id: "trip-2024-03-01-13228-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318651, lng: 18.889323 },
       { lat: 50.330676, lng: 18.897348 },
@@ -37767,7 +37496,7 @@ export const busPoints = [
   // Data: 2024-03-01 (11:15 - 11:37) | IN_BUS | 11152 m
   {
     id: "trip-2024-03-01-13229-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299748, lng: 18.881857 },
       { lat: 50.300996, lng: 18.881623 },
@@ -37783,7 +37512,7 @@ export const busPoints = [
   // Data: 2024-03-01 (11:37 - 11:52) | IN_TRAM | 1369 m
   {
     id: "trip-2024-03-01-13230-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.261121, lng: 19.021942 },
       { lat: 50.259299, lng: 19.022935 },
@@ -37794,7 +37523,7 @@ export const busPoints = [
   // Data: 2024-03-02 (18:24 - 18:59) | IN_BUS | 10703 m
   {
     id: "trip-2024-03-02-13235-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257878, lng: 19.036084 },
       { lat: 50.259036, lng: 19.052783 },
@@ -37811,7 +37540,7 @@ export const busPoints = [
   // Data: 2024-03-03 (04:06 - 04:36) | IN_BUS | 10682 m
   {
     id: "trip-2024-03-03-13239-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216411, lng: 19.15742 },
       { lat: 50.221062, lng: 19.155406 },
@@ -37830,7 +37559,7 @@ export const busPoints = [
   // Data: 2024-03-04 (06:59 - 07:09) | IN_TRAM | 1128 m
   {
     id: "trip-2024-03-04-13244-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257868, lng: 19.035637 },
       { lat: 50.257651, lng: 19.032452 },
@@ -37841,7 +37570,7 @@ export const busPoints = [
   // Data: 2024-03-04 (07:15 - 07:40) | IN_BUS | 11868 m
   {
     id: "trip-2024-03-04-13245-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261073, lng: 19.019013 },
       { lat: 50.260891, lng: 19.019123 },
@@ -37859,7 +37588,7 @@ export const busPoints = [
   // Data: 2024-03-04 (07:40 - 07:45) | IN_BUS | 2003 m
   {
     id: "trip-2024-03-04-13246-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300812, lng: 18.881726 },
       { lat: 50.304923, lng: 18.885367 },
@@ -37871,7 +37600,7 @@ export const busPoints = [
   // Data: 2024-03-04 (15:04 - 15:23) | IN_BUS | 11164 m
   {
     id: "trip-2024-03-04-13248-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299858, lng: 18.881801 },
       { lat: 50.296561, lng: 18.901519 },
@@ -37886,7 +37615,7 @@ export const busPoints = [
   // Data: 2024-03-04 (15:29 - 15:37) | IN_TRAM | 1127 m
   {
     id: "trip-2024-03-04-13249-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259262, lng: 19.023082 },
       { lat: 50.257378, lng: 19.034927 },
@@ -37896,7 +37625,7 @@ export const busPoints = [
   // Data: 2024-03-05 (07:05 - 07:39) | IN_BUS | 11518 m
   {
     id: "trip-2024-03-05-13252-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258663, lng: 19.026494 },
       { lat: 50.256222, lng: 19.035891 },
@@ -37916,7 +37645,7 @@ export const busPoints = [
   // Data: 2024-03-05 (07:45 - 07:57) | IN_BUS | 2129 m
   {
     id: "trip-2024-03-05-13253-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300237, lng: 18.883635 },
       { lat: 50.293349, lng: 18.894794 },
@@ -37930,7 +37659,7 @@ export const busPoints = [
   // Data: 2024-03-05 (15:17 - 15:33) | IN_BUS | 3999 m
   {
     id: "trip-2024-03-05-13254-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31869, lng: 18.888119 },
       { lat: 50.322831, lng: 18.878413 },
@@ -37944,7 +37673,7 @@ export const busPoints = [
   // Data: 2024-03-05 (15:35 - 15:54) | IN_BUS | 10371 m
   {
     id: "trip-2024-03-05-13255-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299775, lng: 18.881623 },
       { lat: 50.297896, lng: 18.915417 },
@@ -37958,7 +37687,7 @@ export const busPoints = [
   // Data: 2024-03-06 (07:59 - 08:07) | IN_TRAM | 1186 m
   {
     id: "trip-2024-03-06-13259-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255638, lng: 19.036467 },
       { lat: 50.258242, lng: 19.035401 },
@@ -37969,7 +37698,7 @@ export const busPoints = [
   // Data: 2024-03-06 (08:19 - 08:36) | IN_BUS | 11305 m
   {
     id: "trip-2024-03-06-13261-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261105, lng: 19.017948 },
       { lat: 50.265001, lng: 19.019172 },
@@ -37983,7 +37712,7 @@ export const busPoints = [
   // Data: 2024-03-06 (08:46 - 08:52) | IN_BUS | 1986 m
   {
     id: "trip-2024-03-06-13262-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301027, lng: 18.881733 },
       { lat: 50.312893, lng: 18.886851 },
@@ -37993,7 +37722,7 @@ export const busPoints = [
   // Data: 2024-03-06 (16:09 - 16:46) | IN_BUS | 11971 m
   {
     id: "trip-2024-03-06-13263-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300848, lng: 18.881762 },
       { lat: 50.31866, lng: 18.888047 },
@@ -38011,7 +37740,7 @@ export const busPoints = [
   // Data: 2024-03-07 (07:43 - 08:03) | IN_BUS | 10853 m
   {
     id: "trip-2024-03-07-13266-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260996, lng: 19.018782 },
       { lat: 50.269618, lng: 19.001504 },
@@ -38025,7 +37754,7 @@ export const busPoints = [
   // Data: 2024-03-07 (08:08 - 08:17) | IN_BUS | 2034 m
   {
     id: "trip-2024-03-07-13267-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301026, lng: 18.881686 },
       { lat: 50.301807, lng: 18.884229 },
@@ -38036,7 +37765,7 @@ export const busPoints = [
   // Data: 2024-03-07 (15:09 - 15:19) | IN_BUS | 3518 m
   {
     id: "trip-2024-03-07-13268-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318711, lng: 18.888176 },
       { lat: 50.311455, lng: 18.886457 },
@@ -38048,7 +37777,7 @@ export const busPoints = [
   // Data: 2024-03-07 (15:25 - 15:43) | IN_BUS | 11134 m
   {
     id: "trip-2024-03-07-13269-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300052, lng: 18.881154 },
       { lat: 50.296711, lng: 18.900626 },
@@ -38063,7 +37792,7 @@ export const busPoints = [
   // Data: 2024-03-07 (15:49 - 15:57) | IN_TRAM | 1086 m
   {
     id: "trip-2024-03-07-13270-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259254, lng: 19.023202 },
       { lat: 50.25744, lng: 19.036123 },
@@ -38073,7 +37802,7 @@ export const busPoints = [
   // Data: 2024-03-08 (07:57 - 08:09) | IN_TRAM | 1437 m
   {
     id: "trip-2024-03-08-13273-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255537, lng: 19.036607 },
       { lat: 50.257547, lng: 19.036088 },
@@ -38084,7 +37813,7 @@ export const busPoints = [
   // Data: 2024-03-08 (08:15 - 08:44) | IN_BUS | 11344 m
   {
     id: "trip-2024-03-08-13274-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.270443, lng: 18.998853 },
       { lat: 50.260951, lng: 19.019008 },
@@ -38101,7 +37830,7 @@ export const busPoints = [
   // Data: 2024-03-08 (14:08 - 14:19) | IN_BUS | 2017 m
   {
     id: "trip-2024-03-08-13275-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318899, lng: 18.888267 },
       { lat: 50.314499, lng: 18.886374 },
@@ -38112,7 +37841,7 @@ export const busPoints = [
   // Data: 2024-03-08 (14:24 - 14:48) | IN_BUS | 11732 m
   {
     id: "trip-2024-03-08-13276-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300098, lng: 18.880778 },
       { lat: 50.29875, lng: 18.879642 },
@@ -38127,7 +37856,7 @@ export const busPoints = [
   // Data: 2024-03-08 (14:48 - 15:00) | IN_TRAM | 1152 m
   {
     id: "trip-2024-03-08-13277-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260511, lng: 19.021206 },
       { lat: 50.258731, lng: 19.025755 },
@@ -38138,7 +37867,7 @@ export const busPoints = [
   // Data: 2024-03-09 (16:29 - 17:04) | IN_BUS | 12140 m
   {
     id: "trip-2024-03-09-13281-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259257, lng: 19.023357 },
       { lat: 50.257382, lng: 19.035614 },
@@ -38159,7 +37888,7 @@ export const busPoints = [
   // Data: 2024-03-10 (02:16 - 02:44) | IN_BUS | 11937 m
   {
     id: "trip-2024-03-10-13285-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.21629, lng: 19.157516 },
       { lat: 50.220062, lng: 19.155704 },
@@ -38176,7 +37905,7 @@ export const busPoints = [
   // Data: 2024-03-11 (07:30 - 07:40) | IN_TRAM | 1379 m
   {
     id: "trip-2024-03-11-13289-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25617, lng: 19.035802 },
       { lat: 50.259338, lng: 19.022904 },
@@ -38186,7 +37915,7 @@ export const busPoints = [
   // Data: 2024-03-11 (07:46 - 08:08) | IN_BUS | 10927 m
   {
     id: "trip-2024-03-11-13290-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260976, lng: 19.018939 },
       { lat: 50.266745, lng: 19.015729 },
@@ -38199,7 +37928,7 @@ export const busPoints = [
   // Data: 2024-03-11 (08:18 - 08:26) | IN_BUS | 2229 m
   {
     id: "trip-2024-03-11-13291-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301018, lng: 18.881788 },
       { lat: 50.318696, lng: 18.889452 },
@@ -38208,7 +37937,7 @@ export const busPoints = [
   // Data: 2024-03-11 (16:09 - 16:35) | IN_BUS | 13301 m
   {
     id: "trip-2024-03-11-13292-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318434, lng: 18.887942 },
       { lat: 50.310261, lng: 18.881636 },
@@ -38224,7 +37953,7 @@ export const busPoints = [
   // Data: 2024-03-12 (07:45 - 07:55) | IN_BUS | 1269 m
   {
     id: "trip-2024-03-12-13295-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255639, lng: 19.036469 },
       { lat: 50.257427, lng: 19.032332 },
@@ -38234,7 +37963,7 @@ export const busPoints = [
   // Data: 2024-03-12 (08:07 - 08:45) | IN_BUS | 25360 m
   {
     id: "trip-2024-03-12-13296-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260939, lng: 19.018672 },
       { lat: 50.266287, lng: 19.011586 },
@@ -38253,7 +37982,7 @@ export const busPoints = [
   // Data: 2024-03-12 (10:28 - 10:42) | IN_BUS | 2535 m
   {
     id: "trip-2024-03-12-13299-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.289161, lng: 18.666988 },
       { lat: 50.296615, lng: 18.681561 },
@@ -38265,7 +37994,7 @@ export const busPoints = [
   // Data: 2024-03-12 (16:55 - 17:39) | IN_BUS | 26139 m
   {
     id: "trip-2024-03-12-13302-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.287025, lng: 18.677626 },
       { lat: 50.286368, lng: 18.680968 },
@@ -38288,7 +38017,7 @@ export const busPoints = [
   // Data: 2024-03-12 (17:39 - 17:49) | IN_TRAM | 1245 m
   {
     id: "trip-2024-03-12-13303-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26051, lng: 19.022574 },
       { lat: 50.257506, lng: 19.036087 },
@@ -38298,7 +38027,7 @@ export const busPoints = [
   // Data: 2024-03-13 (07:33 - 07:41) | IN_BUS | 1282 m
   {
     id: "trip-2024-03-13-13307-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256046, lng: 19.035835 },
       { lat: 50.257948, lng: 19.035985 },
@@ -38309,7 +38038,7 @@ export const busPoints = [
   // Data: 2024-03-13 (07:49 - 08:22) | IN_BUS | 11592 m
   {
     id: "trip-2024-03-13-13309-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261574, lng: 19.01754 },
       { lat: 50.264321, lng: 19.018331 },
@@ -38328,7 +38057,7 @@ export const busPoints = [
   // Data: 2024-03-13 (15:11 - 15:37) | IN_BUS | 11387 m
   {
     id: "trip-2024-03-13-13311-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299995, lng: 18.881042 },
       { lat: 50.31441, lng: 18.886717 },
@@ -38344,7 +38073,7 @@ export const busPoints = [
   // Data: 2024-03-20 (15:14 - 15:40) | IN_BUS | 15040 m
   {
     id: "trip-2024-03-20-13353-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318869, lng: 18.888197 },
       { lat: 50.302629, lng: 18.8853 },
@@ -38360,7 +38089,7 @@ export const busPoints = [
   // Data: 2024-03-21 (09:16 - 09:33) | IN_BUS | 10948 m
   {
     id: "trip-2024-03-21-13358-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261491, lng: 19.018209 },
       { lat: 50.263074, lng: 19.016362 },
@@ -38375,7 +38104,7 @@ export const busPoints = [
   // Data: 2024-03-21 (09:38 - 09:46) | IN_BUS | 2037 m
   {
     id: "trip-2024-03-21-13359-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300712, lng: 18.883959 },
       { lat: 50.314359, lng: 18.88719 },
@@ -38385,7 +38114,7 @@ export const busPoints = [
   // Data: 2024-03-21 (15:34 - 15:45) | IN_BUS | 2460 m
   {
     id: "trip-2024-03-21-13360-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318203, lng: 18.888277 },
       { lat: 50.318558, lng: 18.888242 },
@@ -38397,7 +38126,7 @@ export const busPoints = [
   // Data: 2024-03-21 (15:45 - 16:17) | IN_BUS | 16398 m
   {
     id: "trip-2024-03-21-13361-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318558, lng: 18.888242 },
       { lat: 50.293349, lng: 18.894794 },
@@ -38419,7 +38148,7 @@ export const busPoints = [
   // Data: 2024-03-21 (16:19 - 16:25) | IN_TRAM | 1005 m
   {
     id: "trip-2024-03-21-13362-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259309, lng: 19.023079 },
       { lat: 50.259414, lng: 19.022971 },
@@ -38431,7 +38160,7 @@ export const busPoints = [
   // Data: 2024-03-22 (07:38 - 08:04) | IN_BUS | 12366 m
   {
     id: "trip-2024-03-22-13363-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255656, lng: 19.036473 },
       { lat: 50.259933, lng: 19.021388 },
@@ -38449,7 +38178,7 @@ export const busPoints = [
   // Data: 2024-03-22 (08:17 - 08:25) | IN_BUS | 1709 m
   {
     id: "trip-2024-03-22-13364-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301019, lng: 18.881741 },
       { lat: 50.302629, lng: 18.8853 },
@@ -38461,7 +38190,7 @@ export const busPoints = [
   // Data: 2024-03-22 (15:14 - 15:18) | IN_BUS | 1400 m
   {
     id: "trip-2024-03-22-13367-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.313205, lng: 18.887024 },
       { lat: 50.302555, lng: 18.883753 },
@@ -38471,7 +38200,7 @@ export const busPoints = [
   // Data: 2024-03-22 (15:22 - 15:50) | IN_TRAM | 11404 m
   {
     id: "trip-2024-03-22-13368-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.300183, lng: 18.880746 },
       { lat: 50.272067, lng: 18.974701 },
@@ -38487,7 +38216,7 @@ export const busPoints = [
   // Data: 2024-03-22 (16:20 - 16:32) | IN_TRAM | 1507 m
   {
     id: "trip-2024-03-22-13369-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259701, lng: 19.017661 },
       { lat: 50.257939, lng: 19.037186 },
@@ -38499,7 +38228,7 @@ export const busPoints = [
   // Data: 2024-03-23 (18:59 - 19:14) | IN_BUS | 2088 m
   {
     id: "trip-2024-03-23-13374-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255624, lng: 19.036374 },
       { lat: 50.25547, lng: 19.031962 },
@@ -38514,7 +38243,7 @@ export const busPoints = [
   // Data: 2024-03-23 (21:45 - 21:55) | IN_BUS | 2225 m
   {
     id: "trip-2024-03-23-13375-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25869, lng: 19.015481 },
       { lat: 50.256067, lng: 19.015739 },
@@ -38527,7 +38256,7 @@ export const busPoints = [
   // Data: 2024-03-26 (07:31 - 07:39) | IN_BUS | 1244 m
   {
     id: "trip-2024-03-26-13381-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256224, lng: 19.035483 },
       { lat: 50.257208, lng: 19.029682 },
@@ -38538,7 +38267,7 @@ export const busPoints = [
   // Data: 2024-03-26 (07:47 - 08:26) | IN_BUS | 11038 m
   {
     id: "trip-2024-03-26-13382-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260927, lng: 19.018975 },
       { lat: 50.262237, lng: 19.01603 },
@@ -38562,7 +38291,7 @@ export const busPoints = [
   // Data: 2024-03-26 (13:39 - 13:54) | IN_BUS | 4346 m
   {
     id: "trip-2024-03-26-13383-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318571, lng: 18.887971 },
       { lat: 50.326936, lng: 18.895741 },
@@ -38580,7 +38309,7 @@ export const busPoints = [
   // Data: 2024-03-26 (14:33 - 15:02) | IN_BUS | 15208 m
   {
     id: "trip-2024-03-26-13384-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301065, lng: 18.884981 },
       { lat: 50.299115, lng: 18.882356 },
@@ -38599,7 +38328,7 @@ export const busPoints = [
   // Data: 2024-03-26 (16:58 - 17:39) | IN_BUS | 28418 m
   {
     id: "trip-2024-03-26-13387-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.28699, lng: 18.67798 },
       { lat: 50.286824, lng: 18.678142 },
@@ -38624,7 +38353,7 @@ export const busPoints = [
   // Data: 2024-03-26 (17:43 - 17:49) | IN_TRAM | 1005 m
   {
     id: "trip-2024-03-26-13388-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259309, lng: 19.023079 },
       { lat: 50.259256, lng: 19.023157 },
@@ -38637,7 +38366,7 @@ export const busPoints = [
   // Data: 2024-03-27 (07:28 - 07:43) | IN_TRAM | 1464 m
   {
     id: "trip-2024-03-27-13389-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255644, lng: 19.036458 },
       { lat: 50.257662, lng: 19.036021 },
@@ -38648,7 +38377,7 @@ export const busPoints = [
   // Data: 2024-03-27 (07:47 - 08:14) | IN_BUS | 12285 m
   {
     id: "trip-2024-03-27-13390-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261501, lng: 19.017583 },
       { lat: 50.262569, lng: 19.029702 },
@@ -38669,7 +38398,7 @@ export const busPoints = [
   // Data: 2024-03-27 (15:28 - 15:36) | IN_BUS | 2029 m
   {
     id: "trip-2024-03-27-13391-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318328, lng: 18.889291 },
       { lat: 50.305516, lng: 18.881595 },
@@ -38679,7 +38408,7 @@ export const busPoints = [
   // Data: 2024-03-27 (15:48 - 16:15) | IN_BUS | 11361 m
   {
     id: "trip-2024-03-27-13392-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300884, lng: 18.881488 },
       { lat: 50.29697, lng: 18.916299 },
@@ -38695,7 +38424,7 @@ export const busPoints = [
   // Data: 2024-03-27 (16:15 - 16:23) | IN_TRAM | 1246 m
   {
     id: "trip-2024-03-27-13393-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.261039, lng: 19.022688 },
       { lat: 50.257374, lng: 19.035357 },
@@ -38705,7 +38434,7 @@ export const busPoints = [
   // Data: 2024-03-28 (07:57 - 08:06) | IN_TRAM | 1130 m
   {
     id: "trip-2024-03-28-13397-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25564, lng: 19.036461 },
       { lat: 50.25967, lng: 19.021869 },
@@ -38714,7 +38443,7 @@ export const busPoints = [
   // Data: 2024-03-28 (08:19 - 08:34) | IN_BUS | 11307 m
   {
     id: "trip-2024-03-28-13399-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261987, lng: 19.016527 },
       { lat: 50.264363, lng: 19.020677 },
@@ -38728,7 +38457,7 @@ export const busPoints = [
   // Data: 2024-03-28 (08:47 - 08:55) | IN_BUS | 2048 m
   {
     id: "trip-2024-03-28-13400-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301, lng: 18.881612 },
       { lat: 50.30061, lng: 18.88539 },
@@ -38740,7 +38469,7 @@ export const busPoints = [
   // Data: 2024-03-28 (15:24 - 15:59) | IN_BUS | 14590 m
   {
     id: "trip-2024-03-28-13401-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318438, lng: 18.888298 },
       { lat: 50.315067, lng: 18.880533 },
@@ -38761,7 +38490,7 @@ export const busPoints = [
   // Data: 2024-03-29 (08:25 - 09:04) | IN_BUS | 12061 m
   {
     id: "trip-2024-03-29-13404-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258013, lng: 19.030559 },
       { lat: 50.260954, lng: 19.018717 },
@@ -38781,7 +38510,7 @@ export const busPoints = [
   // Data: 2024-03-29 (13:27 - 13:35) | IN_BUS | 1987 m
   {
     id: "trip-2024-03-29-13405-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314449, lng: 18.88656 },
       { lat: 50.318547, lng: 18.888205 },
@@ -38797,7 +38526,7 @@ export const busPoints = [
   // Data: 2024-03-29 (13:35 - 14:07) | IN_BUS | 12153 m
   {
     id: "trip-2024-03-29-13406-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300559, lng: 18.881035 },
       { lat: 50.30173, lng: 18.881155 },
@@ -38818,7 +38547,7 @@ export const busPoints = [
   // Data: 2024-03-30 (16:09 - 16:18) | IN_TRAM | 373 m
   {
     id: "trip-2024-03-30-13412-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258035, lng: 19.030628 },
       { lat: 50.256999, lng: 19.03563 },
@@ -38827,7 +38556,7 @@ export const busPoints = [
   // Data: 2024-03-30 (16:25 - 16:34) | IN_TRAM | 1257 m
   {
     id: "trip-2024-03-30-13413-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2579, lng: 19.035886 },
       { lat: 50.259315, lng: 19.022607 },
@@ -38838,7 +38567,7 @@ export const busPoints = [
   // Data: 2024-03-30 (18:30 - 18:35) | IN_BUS | 1564 m
   {
     id: "trip-2024-03-30-13415-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.073751, lng: 19.934433 },
       { lat: 50.073893, lng: 19.939244 },
@@ -38851,7 +38580,7 @@ export const busPoints = [
   // Data: 2024-03-30 (18:35 - 19:10) | IN_BUS | 26022 m
   {
     id: "trip-2024-03-30-13416-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.062747, lng: 19.923094 },
       { lat: 50.058661, lng: 19.925115 },
@@ -38868,7 +38597,7 @@ export const busPoints = [
   // Data: 2024-04-01 (11:59 - 12:17) | IN_TRAM | 2293 m
   {
     id: "trip-2024-04-01-13428-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255652, lng: 19.036352 },
       { lat: 50.257902, lng: 19.03609 },
@@ -38880,7 +38609,7 @@ export const busPoints = [
   // Data: 2024-04-01 (12:17 - 12:37) | IN_BUS | 8684 m
   {
     id: "trip-2024-04-01-13429-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259889, lng: 19.06413 },
       { lat: 50.253187, lng: 19.086793 },
@@ -38894,7 +38623,7 @@ export const busPoints = [
   // Data: 2024-04-02 (07:32 - 07:39) | IN_TRAM | 1239 m
   {
     id: "trip-2024-04-02-13434-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256287, lng: 19.0359 },
       { lat: 50.260176, lng: 19.020898 },
@@ -38904,7 +38633,7 @@ export const busPoints = [
   // Data: 2024-04-02 (07:46 - 08:05) | IN_BUS | 11020 m
   {
     id: "trip-2024-04-02-13435-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26097, lng: 19.018778 },
       { lat: 50.269661, lng: 19.005465 },
@@ -38918,7 +38647,7 @@ export const busPoints = [
   // Data: 2024-04-02 (08:16 - 08:23) | IN_BUS | 1875 m
   {
     id: "trip-2024-04-02-13436-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301013, lng: 18.881674 },
       { lat: 50.301051, lng: 18.884981 },
@@ -38929,7 +38658,7 @@ export const busPoints = [
   // Data: 2024-04-02 (15:30 - 15:44) | IN_BUS | 1666 m
   {
     id: "trip-2024-04-02-13438-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.3185, lng: 18.887864 },
       { lat: 50.327762, lng: 18.890827 },
@@ -38942,7 +38671,7 @@ export const busPoints = [
   // Data: 2024-04-02 (15:48 - 16:07) | IN_BUS | 10996 m
   {
     id: "trip-2024-04-02-13439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300176, lng: 18.880929 },
       { lat: 50.300834, lng: 18.886045 },
@@ -38957,7 +38686,7 @@ export const busPoints = [
   // Data: 2024-04-03 (08:06 - 08:39) | IN_BUS | 11839 m
   {
     id: "trip-2024-04-03-13445-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25781, lng: 19.032025 },
       { lat: 50.258465, lng: 19.036057 },
@@ -38972,7 +38701,7 @@ export const busPoints = [
   // Data: 2024-04-03 (08:45 - 08:53) | IN_BUS | 2093 m
   {
     id: "trip-2024-04-03-13446-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301027, lng: 18.881694 },
       { lat: 50.302629, lng: 18.8853 },
@@ -38983,7 +38712,7 @@ export const busPoints = [
   // Data: 2024-04-03 (15:28 - 15:35) | IN_BUS | 1476 m
   {
     id: "trip-2024-04-03-13448-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314449, lng: 18.886512 },
       { lat: 50.314425, lng: 18.886544 },
@@ -38994,7 +38723,7 @@ export const busPoints = [
   // Data: 2024-04-03 (15:38 - 15:59) | IN_BUS | 11273 m
   {
     id: "trip-2024-04-03-13449-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301314, lng: 18.881377 },
       { lat: 50.29305, lng: 18.894586 },
@@ -39009,7 +38738,7 @@ export const busPoints = [
   // Data: 2024-04-03 (15:59 - 16:05) | IN_TRAM | 1062 m
   {
     id: "trip-2024-04-03-13450-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260314, lng: 19.022292 },
       { lat: 50.258374, lng: 19.028007 },
@@ -39019,7 +38748,7 @@ export const busPoints = [
   // Data: 2024-04-04 (15:38 - 15:50) | IN_BUS | 344 m
   {
     id: "trip-2024-04-04-13454-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31463, lng: 18.886484 },
       { lat: 50.311755, lng: 18.884671 },
@@ -39032,7 +38761,7 @@ export const busPoints = [
   // Data: 2024-04-04 (15:56 - 16:20) | IN_BUS | 10793 m
   {
     id: "trip-2024-04-04-13455-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299343, lng: 18.881563 },
       { lat: 50.294106, lng: 18.880365 },
@@ -39049,7 +38778,7 @@ export const busPoints = [
   // Data: 2024-04-05 (07:57 - 08:08) | IN_TRAM | 1104 m
   {
     id: "trip-2024-04-05-13457-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258166, lng: 19.035847 },
       { lat: 50.255645, lng: 19.036471 },
@@ -39061,7 +38790,7 @@ export const busPoints = [
   // Data: 2024-04-05 (08:17 - 08:48) | IN_BUS | 11162 m
   {
     id: "trip-2024-04-05-13458-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260979, lng: 19.018736 },
       { lat: 50.263584, lng: 19.01768 },
@@ -39078,7 +38807,7 @@ export const busPoints = [
   // Data: 2024-04-05 (14:57 - 15:18) | IN_BUS | 1011 m
   {
     id: "trip-2024-04-05-13459-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318618, lng: 18.888141 },
       { lat: 50.327762, lng: 18.890827 },
@@ -39092,7 +38821,7 @@ export const busPoints = [
   // Data: 2024-04-05 (15:25 - 15:45) | IN_BUS | 11565 m
   {
     id: "trip-2024-04-05-13460-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299864, lng: 18.88188 },
       { lat: 50.296397, lng: 18.918362 },
@@ -39107,7 +38836,7 @@ export const busPoints = [
   // Data: 2024-04-05 (19:03 - 19:11) | IN_TRAM | 2251 m
   {
     id: "trip-2024-04-05-13463-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256043, lng: 19.035896 },
       { lat: 50.258108, lng: 19.035878 },
@@ -39118,7 +38847,7 @@ export const busPoints = [
   // Data: 2024-04-05 (19:15 - 19:35) | IN_BUS | 8556 m
   {
     id: "trip-2024-04-05-13464-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259743, lng: 19.064081 },
       { lat: 50.259509, lng: 19.069256 },
@@ -39133,7 +38862,7 @@ export const busPoints = [
   // Data: 2024-04-06 (04:45 - 05:03) | IN_BUS | 8897 m
   {
     id: "trip-2024-04-06-13467-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216429, lng: 19.157426 },
       { lat: 50.223577, lng: 19.152944 },
@@ -39148,7 +38877,7 @@ export const busPoints = [
   // Data: 2024-04-06 (05:09 - 05:16) | IN_BUS | 2033 m
   {
     id: "trip-2024-04-06-13468-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259986, lng: 19.063474 },
       { lat: 50.257855, lng: 19.04162 },
@@ -39158,7 +38887,7 @@ export const busPoints = [
   // Data: 2024-04-07 (18:15 - 18:36) | IN_BUS | 8695 m
   {
     id: "trip-2024-04-07-13470-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259763, lng: 19.064063 },
       { lat: 50.253399, lng: 19.091105 },
@@ -39172,7 +38901,7 @@ export const busPoints = [
   // Data: 2024-04-07 (21:28 - 21:56) | IN_BUS | 13303 m
   {
     id: "trip-2024-04-07-13474-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216474, lng: 19.157438 },
@@ -39191,7 +38920,7 @@ export const busPoints = [
   // Data: 2024-04-08 (20:58 - 21:18) | IN_BUS | 8825 m
   {
     id: "trip-2024-04-08-13479-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216599, lng: 19.157186 },
       { lat: 50.241378, lng: 19.136618 },
@@ -39204,7 +38933,7 @@ export const busPoints = [
   // Data: 2024-04-08 (21:22 - 21:30) | IN_BUS | 1926 m
   {
     id: "trip-2024-04-08-13480-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259934, lng: 19.063419 },
       { lat: 50.258016, lng: 19.039806 },
@@ -39214,7 +38943,7 @@ export const busPoints = [
   // Data: 2024-04-09 (07:54 - 08:05) | IN_TRAM | 1436 m
   {
     id: "trip-2024-04-09-13482-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256006, lng: 19.035667 },
       { lat: 50.257987, lng: 19.029792 },
@@ -39225,7 +38954,7 @@ export const busPoints = [
   // Data: 2024-04-09 (08:10 - 08:40) | IN_BUS | 11165 m
   {
     id: "trip-2024-04-09-13483-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260935, lng: 19.018812 },
       { lat: 50.26256, lng: 19.016202 },
@@ -39244,7 +38973,7 @@ export const busPoints = [
   // Data: 2024-04-09 (14:04 - 14:57) | IN_BUS | 2784 m
   {
     id: "trip-2024-04-09-13484-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31865, lng: 18.888002 },
       { lat: 50.327762, lng: 18.890827 },
@@ -39262,7 +38991,7 @@ export const busPoints = [
   // Data: 2024-04-09 (17:15 - 17:57) | IN_BUS | 27738 m
   {
     id: "trip-2024-04-09-13487-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286538, lng: 18.679236 },
       { lat: 50.282573, lng: 18.693432 },
@@ -39286,7 +39015,7 @@ export const busPoints = [
   // Data: 2024-04-09 (17:57 - 18:07) | IN_TRAM | 1311 m
   {
     id: "trip-2024-04-09-13488-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260931, lng: 19.022674 },
       { lat: 50.262601, lng: 19.023481 },
@@ -39298,7 +39027,7 @@ export const busPoints = [
   // Data: 2024-04-10 (07:28 - 07:42) | IN_TRAM | 1478 m
   {
     id: "trip-2024-04-10-13490-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255612, lng: 19.036434 },
       { lat: 50.25777, lng: 19.036226 },
@@ -39309,7 +39038,7 @@ export const busPoints = [
   // Data: 2024-04-10 (07:48 - 08:17) | IN_BUS | 11685 m
   {
     id: "trip-2024-04-10-13491-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260964, lng: 19.018848 },
       { lat: 50.2661, lng: 19.018304 },
@@ -39327,7 +39056,7 @@ export const busPoints = [
   // Data: 2024-04-10 (16:10 - 17:00) | IN_BUS | 12472 m
   {
     id: "trip-2024-04-10-13493-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301033, lng: 18.881577 },
       { lat: 50.314462, lng: 18.887148 },
@@ -39354,7 +39083,7 @@ export const busPoints = [
   // Data: 2024-04-10 (17:10 - 17:14) | IN_TRAM | 975 m
   {
     id: "trip-2024-04-10-13495-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259736, lng: 19.017595 },
       { lat: 50.259253, lng: 19.023184 },
@@ -39364,7 +39093,7 @@ export const busPoints = [
   // Data: 2024-04-10 (17:18 - 17:24) | IN_TRAM | 464 m
   {
     id: "trip-2024-04-10-13496-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25794, lng: 19.031005 },
       { lat: 50.255637, lng: 19.036459 },
@@ -39373,7 +39102,7 @@ export const busPoints = [
   // Data: 2024-04-11 (08:30 - 08:41) | IN_TRAM | 1308 m
   {
     id: "trip-2024-04-11-13497-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257635, lng: 19.036562 },
       { lat: 50.255637, lng: 19.036456 },
@@ -39386,7 +39115,7 @@ export const busPoints = [
   // Data: 2024-04-11 (08:45 - 09:06) | IN_BUS | 10890 m
   {
     id: "trip-2024-04-11-13498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260973, lng: 19.018988 },
       { lat: 50.262433, lng: 19.016057 },
@@ -39403,7 +39132,7 @@ export const busPoints = [
   // Data: 2024-04-11 (09:11 - 09:17) | IN_BUS | 2070 m
   {
     id: "trip-2024-04-11-13499-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301017, lng: 18.881775 },
       { lat: 50.293124, lng: 18.896133 },
@@ -39414,7 +39143,7 @@ export const busPoints = [
   // Data: 2024-04-11 (15:31 - 15:58) | IN_BUS | 14159 m
   {
     id: "trip-2024-04-11-13501-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31376, lng: 18.885725 },
       { lat: 50.302854, lng: 18.883961 },
@@ -39434,7 +39163,7 @@ export const busPoints = [
   // Data: 2024-04-11 (16:17 - 16:25) | IN_TRAM | 1261 m
   {
     id: "trip-2024-04-11-13503-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259378, lng: 19.021333 },
       { lat: 50.259672, lng: 19.017605 },
@@ -39445,7 +39174,7 @@ export const busPoints = [
   // Data: 2024-04-12 (07:56 - 08:09) | IN_BUS | 1434 m
   {
     id: "trip-2024-04-12-13504-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25564, lng: 19.036457 },
       { lat: 50.257361, lng: 19.034748 },
@@ -39456,7 +39185,7 @@ export const busPoints = [
   // Data: 2024-04-12 (08:20 - 08:44) | IN_BUS | 10078 m
   {
     id: "trip-2024-04-12-13505-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.267739, lng: 19.010373 },
       { lat: 50.270849, lng: 18.997028 },
@@ -39474,7 +39203,7 @@ export const busPoints = [
   // Data: 2024-04-12 (15:23 - 15:53) | IN_BUS | 11518 m
   {
     id: "trip-2024-04-12-13507-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300079, lng: 18.880671 },
       { lat: 50.296467, lng: 18.890187 },
@@ -39491,7 +39220,7 @@ export const busPoints = [
   // Data: 2024-04-12 (18:41 - 18:53) | IN_BUS | 2135 m
   {
     id: "trip-2024-04-12-13509-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255653, lng: 19.036467 },
       { lat: 50.259492, lng: 19.061052 },
@@ -39501,7 +39230,7 @@ export const busPoints = [
   // Data: 2024-04-12 (18:59 - 19:26) | IN_BUS | 9323 m
   {
     id: "trip-2024-04-12-13510-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259768, lng: 19.06423 },
       { lat: 50.264713, lng: 19.079912 },
@@ -39519,7 +39248,7 @@ export const busPoints = [
   // Data: 2024-04-13 (02:57 - 03:22) | IN_BUS | 10525 m
   {
     id: "trip-2024-04-13-13514-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2187, lng: 19.158157 },
       { lat: 50.216482, lng: 19.15742 },
@@ -39535,7 +39264,7 @@ export const busPoints = [
   // Data: 2024-04-15 (08:58 - 09:08) | IN_TRAM | 1425 m
   {
     id: "trip-2024-04-15-13520-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255634, lng: 19.036454 },
       { lat: 50.257842, lng: 19.03602 },
@@ -39546,7 +39275,7 @@ export const busPoints = [
   // Data: 2024-04-15 (09:16 - 09:58) | IN_BUS | 25281 m
   {
     id: "trip-2024-04-15-13521-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261877, lng: 19.016989 },
       { lat: 50.260898, lng: 19.018956 },
@@ -39568,7 +39297,7 @@ export const busPoints = [
   // Data: 2024-04-15 (11:22 - 12:07) | IN_BUS | 25682 m
   {
     id: "trip-2024-04-15-13524-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.288545, lng: 18.677439 },
       { lat: 50.286963, lng: 18.679392 },
@@ -39593,7 +39322,7 @@ export const busPoints = [
   // Data: 2024-04-15 (13:04 - 13:17) | IN_TRAM | 893 m
   {
     id: "trip-2024-04-15-13526-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259515, lng: 19.02239 },
       { lat: 50.257409, lng: 19.034495 },
@@ -39604,7 +39333,7 @@ export const busPoints = [
   // Data: 2024-04-16 (08:01 - 08:13) | IN_TRAM | 1281 m
   {
     id: "trip-2024-04-16-13527-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255625, lng: 19.036437 },
       { lat: 50.257703, lng: 19.032534 },
@@ -39615,7 +39344,7 @@ export const busPoints = [
   // Data: 2024-04-16 (08:25 - 08:45) | IN_BUS | 10396 m
   {
     id: "trip-2024-04-16-13528-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265599, lng: 19.015468 },
       { lat: 50.277833, lng: 18.957202 },
@@ -39631,7 +39360,7 @@ export const busPoints = [
   // Data: 2024-04-16 (08:50 - 08:56) | IN_BUS | 1882 m
   {
     id: "trip-2024-04-16-13529-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.302555, lng: 18.883753 },
       { lat: 50.314753, lng: 18.887166 },
@@ -39641,7 +39370,7 @@ export const busPoints = [
   // Data: 2024-04-16 (16:09 - 16:41) | IN_BUS | 13608 m
   {
     id: "trip-2024-04-16-13531-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318537, lng: 18.888165 },
       { lat: 50.315214, lng: 18.886865 },
@@ -39660,7 +39389,7 @@ export const busPoints = [
   // Data: 2024-04-16 (16:41 - 16:51) | IN_TRAM | 1258 m
   {
     id: "trip-2024-04-16-13532-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260476, lng: 19.021673 },
       { lat: 50.257412, lng: 19.034943 },
@@ -39670,7 +39399,7 @@ export const busPoints = [
   // Data: 2024-04-16 (19:26 - 19:41) | IN_TRAM | 3541 m
   {
     id: "trip-2024-04-16-13536-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26997, lng: 19.076001 },
       { lat: 50.259846, lng: 19.063849 },
@@ -39681,7 +39410,7 @@ export const busPoints = [
   // Data: 2024-04-17 (08:01 - 08:11) | IN_TRAM | 1502 m
   {
     id: "trip-2024-04-17-13537-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255537, lng: 19.036614 },
       { lat: 50.257425, lng: 19.036714 },
@@ -39692,7 +39421,7 @@ export const busPoints = [
   // Data: 2024-04-17 (08:27 - 08:52) | IN_BUS | 12600 m
   {
     id: "trip-2024-04-17-13538-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260944, lng: 19.018931 },
       { lat: 50.262086, lng: 19.016304 },
@@ -39709,7 +39438,7 @@ export const busPoints = [
   // Data: 2024-04-17 (08:54 - 09:03) | IN_BUS | 2054 m
   {
     id: "trip-2024-04-17-13539-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301305, lng: 18.881543 },
       { lat: 50.315579, lng: 18.887462 },
@@ -39719,7 +39448,7 @@ export const busPoints = [
   // Data: 2024-04-17 (15:45 - 16:01) | IN_BUS | 3906 m
   {
     id: "trip-2024-04-17-13540-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318606, lng: 18.888043 },
       { lat: 50.319583, lng: 18.881317 },
@@ -39734,7 +39463,7 @@ export const busPoints = [
   // Data: 2024-04-17 (16:08 - 16:30) | IN_BUS | 11287 m
   {
     id: "trip-2024-04-17-13541-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299387, lng: 18.881533 },
       { lat: 50.3021, lng: 18.894406 },
@@ -39750,7 +39479,7 @@ export const busPoints = [
   // Data: 2024-04-17 (16:30 - 16:40) | IN_TRAM | 1005 m
   {
     id: "trip-2024-04-17-13542-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259309, lng: 19.023079 },
       { lat: 50.261432, lng: 19.021799 },
@@ -39763,7 +39492,7 @@ export const busPoints = [
   // Data: 2024-04-18 (07:50 - 07:55) | IN_TRAM | 1139 m
   {
     id: "trip-2024-04-18-13544-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258166, lng: 19.035847 },
       { lat: 50.260325, lng: 19.020181 },
@@ -39772,7 +39501,7 @@ export const busPoints = [
   // Data: 2024-04-18 (08:10 - 08:31) | IN_BUS | 10705 m
   {
     id: "trip-2024-04-18-13545-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262015, lng: 19.016657 },
       { lat: 50.273766, lng: 18.965436 },
@@ -39785,7 +39514,7 @@ export const busPoints = [
   // Data: 2024-04-18 (08:37 - 08:45) | IN_BUS | 2023 m
   {
     id: "trip-2024-04-18-13546-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301019, lng: 18.881579 },
       { lat: 50.304876, lng: 18.885133 },
@@ -39796,7 +39525,7 @@ export const busPoints = [
   // Data: 2024-04-18 (15:26 - 15:59) | IN_BUS | 13375 m
   {
     id: "trip-2024-04-18-13547-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318555, lng: 18.888024 },
       { lat: 50.302813, lng: 18.885432 },
@@ -39812,7 +39541,7 @@ export const busPoints = [
   // Data: 2024-04-19 (08:15 - 08:23) | IN_TRAM | 1241 m
   {
     id: "trip-2024-04-19-13550-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256447, lng: 19.036138 },
       { lat: 50.26047, lng: 19.019932 },
@@ -39822,7 +39551,7 @@ export const busPoints = [
   // Data: 2024-04-19 (08:29 - 08:49) | IN_BUS | 10816 m
   {
     id: "trip-2024-04-19-13551-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260953, lng: 19.018919 },
       { lat: 50.263736, lng: 19.016787 },
@@ -39838,7 +39567,7 @@ export const busPoints = [
   // Data: 2024-04-19 (08:57 - 09:04) | IN_BUS | 1921 m
   {
     id: "trip-2024-04-19-13552-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301035, lng: 18.881614 },
       { lat: 50.30248, lng: 18.884199 },
@@ -39850,7 +39579,7 @@ export const busPoints = [
   // Data: 2024-04-19 (15:38 - 16:08) | IN_BUS | 13162 m
   {
     id: "trip-2024-04-19-13554-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318592, lng: 18.888143 },
       { lat: 50.314467, lng: 18.887111 },
@@ -39869,7 +39598,7 @@ export const busPoints = [
   // Data: 2024-04-19 (16:16 - 16:24) | IN_TRAM | 1097 m
   {
     id: "trip-2024-04-19-13555-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259261, lng: 19.023206 },
       { lat: 50.257277, lng: 19.035878 },
@@ -39879,7 +39608,7 @@ export const busPoints = [
   // Data: 2024-04-20 (00:46 - 01:15) | IN_BUS | 10410 m
   {
     id: "trip-2024-04-20-13560-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.219332, lng: 19.155911 },
       { lat: 50.216487, lng: 19.157343 },
@@ -39896,7 +39625,7 @@ export const busPoints = [
   // Data: 2024-04-23 (07:41 - 07:54) | IN_TRAM | 1611 m
   {
     id: "trip-2024-04-23-13567-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255667, lng: 19.036489 },
       { lat: 50.259669, lng: 19.035671 },
@@ -39908,7 +39637,7 @@ export const busPoints = [
   // Data: 2024-04-23 (08:04 - 08:26) | IN_BUS | 10024 m
   {
     id: "trip-2024-04-23-13568-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266438, lng: 19.010694 },
       { lat: 50.26101, lng: 19.018833 },
@@ -39926,7 +39655,7 @@ export const busPoints = [
   // Data: 2024-04-23 (08:38 - 08:44) | IN_BUS | 2004 m
   {
     id: "trip-2024-04-23-13569-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301681, lng: 18.881545 },
       { lat: 50.295676, lng: 18.880959 },
@@ -39937,7 +39666,7 @@ export const busPoints = [
   // Data: 2024-04-23 (15:31 - 16:12) | IN_BUS | 14563 m
   {
     id: "trip-2024-04-23-13571-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.313702, lng: 18.886481 },
       { lat: 50.293425, lng: 18.894348 },
@@ -39959,7 +39688,7 @@ export const busPoints = [
   // Data: 2024-04-23 (16:12 - 16:26) | IN_TRAM | 1228 m
   {
     id: "trip-2024-04-23-13572-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.261307, lng: 19.021764 },
       { lat: 50.259348, lng: 19.022689 },
@@ -39970,7 +39699,7 @@ export const busPoints = [
   // Data: 2024-04-24 (08:42 - 08:45) | IN_BUS | 1271 m
   {
     id: "trip-2024-04-24-13576-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257961, lng: 19.036124 },
       { lat: 50.260988, lng: 19.018882 },
@@ -39979,7 +39708,7 @@ export const busPoints = [
   // Data: 2024-04-24 (08:47 - 09:06) | IN_BUS | 10925 m
   {
     id: "trip-2024-04-24-13577-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26095, lng: 19.018699 },
       { lat: 50.266239, lng: 19.016299 },
@@ -39992,7 +39721,7 @@ export const busPoints = [
   // Data: 2024-04-24 (09:11 - 09:19) | IN_BUS | 2054 m
   {
     id: "trip-2024-04-24-13578-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300405, lng: 18.883342 },
       { lat: 50.299341, lng: 18.882384 },
@@ -40004,7 +39733,7 @@ export const busPoints = [
   // Data: 2024-04-24 (15:25 - 15:35) | IN_BUS | 2182 m
   {
     id: "trip-2024-04-24-13579-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318465, lng: 18.88786 },
       { lat: 50.327011, lng: 18.895294 },
@@ -40018,7 +39747,7 @@ export const busPoints = [
   // Data: 2024-04-24 (15:46 - 16:10) | IN_BUS | 11464 m
   {
     id: "trip-2024-04-24-13580-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300104, lng: 18.880716 },
       { lat: 50.296203, lng: 18.916022 },
@@ -40032,7 +39761,7 @@ export const busPoints = [
   // Data: 2024-04-24 (16:25 - 16:31) | IN_TRAM | 1109 m
   {
     id: "trip-2024-04-24-13582-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259245, lng: 19.02316 },
       { lat: 50.257512, lng: 19.036174 },
@@ -40042,7 +39771,7 @@ export const busPoints = [
   // Data: 2024-04-25 (08:45 - 09:03) | IN_BUS | 11044 m
   {
     id: "trip-2024-04-25-13584-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260945, lng: 19.018793 },
       { lat: 50.265116, lng: 19.018479 },
@@ -40054,7 +39783,7 @@ export const busPoints = [
   // Data: 2024-04-25 (09:11 - 09:17) | IN_BUS | 2126 m
   {
     id: "trip-2024-04-25-13585-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300335, lng: 18.883247 },
       { lat: 50.314336, lng: 18.887178 },
@@ -40064,7 +39793,7 @@ export const busPoints = [
   // Data: 2024-04-25 (15:25 - 15:37) | IN_BUS | 2173 m
   {
     id: "trip-2024-04-25-13586-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318589, lng: 18.887944 },
       { lat: 50.314077, lng: 18.885509 },
@@ -40075,7 +39804,7 @@ export const busPoints = [
   // Data: 2024-04-25 (15:41 - 16:13) | IN_BUS | 12581 m
   {
     id: "trip-2024-04-25-13587-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300139, lng: 18.880801 },
       { lat: 50.312804, lng: 18.882408 },
@@ -40094,7 +39823,7 @@ export const busPoints = [
   // Data: 2024-04-26 (07:49 - 08:00) | IN_TRAM | 1336 m
   {
     id: "trip-2024-04-26-13590-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255941, lng: 19.036738 },
       { lat: 50.26007, lng: 19.021365 },
@@ -40103,7 +39832,7 @@ export const busPoints = [
   // Data: 2024-04-26 (08:15 - 08:39) | IN_BUS | 10840 m
   {
     id: "trip-2024-04-26-13591-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260963, lng: 19.018862 },
       { lat: 50.26205, lng: 19.01634 },
@@ -40117,7 +39846,7 @@ export const busPoints = [
   // Data: 2024-04-26 (08:48 - 08:51) | IN_BUS | 1605 m
   {
     id: "trip-2024-04-26-13592-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.304725, lng: 18.883891 },
       { lat: 50.314879, lng: 18.88728 },
@@ -40127,7 +39856,7 @@ export const busPoints = [
   // Data: 2024-04-26 (12:40 - 13:09) | IN_BUS | 12334 m
   {
     id: "trip-2024-04-26-13596-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318503, lng: 18.888023 },
       { lat: 50.313477, lng: 18.882378 },
@@ -40147,7 +39876,7 @@ export const busPoints = [
   // Data: 2024-04-26 (13:18 - 13:27) | IN_TRAM | 1005 m
   {
     id: "trip-2024-04-26-13598-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259309, lng: 19.023079 },
       { lat: 50.259857, lng: 19.018326 },
@@ -40159,7 +39888,7 @@ export const busPoints = [
   // Data: 2024-04-28 (13:42 - 14:14) | IN_BUS | 8742 m
   {
     id: "trip-2024-04-28-13603-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259912, lng: 19.063569 },
       { lat: 50.255663, lng: 19.036337 },
@@ -40176,7 +39905,7 @@ export const busPoints = [
   // Data: 2024-05-03 (19:10 - 19:32) | IN_BUS | 14328 m
   {
     id: "trip-2024-05-03-13618-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221975, lng: 19.153927 },
       { lat: 50.204994, lng: 19.165734 },
@@ -40191,7 +39920,7 @@ export const busPoints = [
   // Data: 2024-05-03 (21:26 - 21:47) | IN_BUS | 14136 m
   {
     id: "trip-2024-05-03-13621-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243874, lng: 19.324066 },
       { lat: 50.239846, lng: 19.291791 },
@@ -40206,7 +39935,7 @@ export const busPoints = [
   // Data: 2024-05-05 (16:38 - 16:50) | IN_TRAM | 2094 m
   {
     id: "trip-2024-05-05-13626-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255667, lng: 19.036345 },
       { lat: 50.257868, lng: 19.035637 },
@@ -40218,7 +39947,7 @@ export const busPoints = [
   // Data: 2024-05-05 (16:54 - 17:16) | IN_BUS | 8756 m
   {
     id: "trip-2024-05-05-13627-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259781, lng: 19.064325 },
       { lat: 50.259137, lng: 19.07764 },
@@ -40234,7 +39963,7 @@ export const busPoints = [
   // Data: 2024-05-05 (19:20 - 19:41) | IN_BUS | 8881 m
   {
     id: "trip-2024-05-05-13631-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216431, lng: 19.157429 },
       { lat: 50.220146, lng: 19.155619 },
@@ -40249,7 +39978,7 @@ export const busPoints = [
   // Data: 2024-05-06 (08:58 - 09:08) | IN_BUS | 1486 m
   {
     id: "trip-2024-05-06-13633-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255651, lng: 19.036473 },
       { lat: 50.257885, lng: 19.027661 },
@@ -40260,7 +39989,7 @@ export const busPoints = [
   // Data: 2024-05-06 (09:16 - 09:57) | IN_BUS | 25814 m
   {
     id: "trip-2024-05-06-13634-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26098, lng: 19.018877 },
       { lat: 50.269442, lng: 19.002815 },
@@ -40283,7 +40012,7 @@ export const busPoints = [
   // Data: 2024-05-06 (11:59 - 12:40) | IN_BUS | 26042 m
   {
     id: "trip-2024-05-06-13637-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286706, lng: 18.678591 },
       { lat: 50.284738, lng: 18.690773 },
@@ -40307,7 +40036,7 @@ export const busPoints = [
   // Data: 2024-05-06 (16:24 - 16:35) | IN_TRAM | 1495 m
   {
     id: "trip-2024-05-06-13641-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256225, lng: 19.035921 },
       { lat: 50.257885, lng: 19.027661 },
@@ -40319,7 +40048,7 @@ export const busPoints = [
   // Data: 2024-05-06 (18:15 - 18:31) | IN_TRAM | 1155 m
   {
     id: "trip-2024-05-06-13642-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259362, lng: 19.022906 },
       { lat: 50.259452, lng: 19.018432 },
@@ -40331,7 +40060,7 @@ export const busPoints = [
   // Data: 2024-05-07 (07:26 - 07:40) | IN_BUS | 1961 m
   {
     id: "trip-2024-05-07-13645-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255651, lng: 19.036465 },
       { lat: 50.257632, lng: 19.040965 },
@@ -40343,7 +40072,7 @@ export const busPoints = [
   // Data: 2024-05-07 (07:49 - 08:09) | IN_BUS | 11456 m
   {
     id: "trip-2024-05-07-13646-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260791, lng: 19.019162 },
       { lat: 50.262016, lng: 19.016666 },
@@ -40359,7 +40088,7 @@ export const busPoints = [
   // Data: 2024-05-07 (08:25 - 08:33) | IN_BUS | 2046 m
   {
     id: "trip-2024-05-07-13647-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301006, lng: 18.881548 },
       { lat: 50.31472, lng: 18.887213 },
@@ -40369,7 +40098,7 @@ export const busPoints = [
   // Data: 2024-05-07 (13:46 - 14:02) | IN_BUS | 3966 m
   {
     id: "trip-2024-05-07-13648-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318657, lng: 18.888046 },
       { lat: 50.319894, lng: 18.872636 },
@@ -40383,7 +40112,7 @@ export const busPoints = [
   // Data: 2024-05-07 (14:06 - 14:28) | IN_BUS | 15511 m
   {
     id: "trip-2024-05-07-13649-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300277, lng: 18.883258 },
       { lat: 50.297334, lng: 18.835271 },
@@ -40398,7 +40127,7 @@ export const busPoints = [
   // Data: 2024-05-07 (17:07 - 17:58) | IN_BUS | 27545 m
   {
     id: "trip-2024-05-07-13651-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.291345, lng: 18.680474 },
       { lat: 50.287488, lng: 18.680249 },
@@ -40419,7 +40148,7 @@ export const busPoints = [
   // Data: 2024-05-08 (08:01 - 08:14) | IN_BUS | 1367 m
   {
     id: "trip-2024-05-08-13653-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256149, lng: 19.035929 },
       { lat: 50.257733, lng: 19.028553 },
@@ -40431,7 +40160,7 @@ export const busPoints = [
   // Data: 2024-05-08 (08:21 - 08:39) | IN_BUS | 10599 m
   {
     id: "trip-2024-05-08-13654-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262115, lng: 19.017688 },
       { lat: 50.260944, lng: 19.018831 },
@@ -40448,7 +40177,7 @@ export const busPoints = [
   // Data: 2024-05-08 (08:46 - 08:52) | IN_BUS | 1953 m
   {
     id: "trip-2024-05-08-13655-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301002, lng: 18.881713 },
       { lat: 50.293732, lng: 18.880603 },
@@ -40459,7 +40188,7 @@ export const busPoints = [
   // Data: 2024-05-08 (15:28 - 16:06) | IN_BUS | 15149 m
   {
     id: "trip-2024-05-08-13656-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318192, lng: 18.889186 },
       { lat: 50.314627, lng: 18.885977 },
@@ -40479,7 +40208,7 @@ export const busPoints = [
   // Data: 2024-05-09 (07:32 - 07:42) | IN_TRAM | 1349 m
   {
     id: "trip-2024-05-09-13660-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256029, lng: 19.035945 },
       { lat: 50.259986, lng: 19.021368 },
@@ -40489,7 +40218,7 @@ export const busPoints = [
   // Data: 2024-05-09 (07:57 - 08:23) | IN_BUS | 10975 m
   {
     id: "trip-2024-05-09-13661-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260963, lng: 19.018991 },
       { lat: 50.284707, lng: 18.942131 },
@@ -40504,7 +40233,7 @@ export const busPoints = [
   // Data: 2024-05-09 (14:47 - 14:55) | IN_BUS | 1985 m
   {
     id: "trip-2024-05-09-13662-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318443, lng: 18.888035 },
       { lat: 50.327086, lng: 18.894847 },
@@ -40517,7 +40246,7 @@ export const busPoints = [
   // Data: 2024-05-09 (15:19 - 15:39) | IN_BUS | 11120 m
   {
     id: "trip-2024-05-09-13663-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300743, lng: 18.881702 },
       { lat: 50.296696, lng: 18.918571 },
@@ -40530,7 +40259,7 @@ export const busPoints = [
   // Data: 2024-05-09 (15:45 - 15:49) | IN_BUS | 470 m
   {
     id: "trip-2024-05-09-13664-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259278, lng: 19.02297 },
       { lat: 50.258558, lng: 19.026717 },
@@ -40540,7 +40269,7 @@ export const busPoints = [
   // Data: 2024-05-10 (08:04 - 08:12) | IN_TRAM | 1145 m
   {
     id: "trip-2024-05-10-13669-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257281, lng: 19.035889 },
       { lat: 50.259434, lng: 19.022773 },
@@ -40550,7 +40279,7 @@ export const busPoints = [
   // Data: 2024-05-10 (08:16 - 08:34) | IN_BUS | 10936 m
   {
     id: "trip-2024-05-10-13670-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26095, lng: 19.018916 },
       { lat: 50.262629, lng: 19.016287 },
@@ -40563,7 +40292,7 @@ export const busPoints = [
   // Data: 2024-05-10 (08:37 - 08:45) | IN_BUS | 2101 m
   {
     id: "trip-2024-05-10-13671-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301005, lng: 18.881732 },
       { lat: 50.305008, lng: 18.885235 },
@@ -40574,7 +40303,7 @@ export const busPoints = [
   // Data: 2024-05-10 (14:34 - 14:39) | IN_BUS | 1648 m
   {
     id: "trip-2024-05-10-13673-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314459, lng: 18.886325 },
       { lat: 50.302983, lng: 18.912978 },
@@ -40584,7 +40313,7 @@ export const busPoints = [
   // Data: 2024-05-10 (14:53 - 15:13) | IN_BUS | 11056 m
   {
     id: "trip-2024-05-10-13674-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299628, lng: 18.88167 },
       { lat: 50.297418, lng: 18.915211 },
@@ -40598,7 +40327,7 @@ export const busPoints = [
   // Data: 2024-05-10 (15:13 - 15:24) | IN_TRAM | 1437 m
   {
     id: "trip-2024-05-10-13675-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264909, lng: 19.021946 },
       { lat: 50.260508, lng: 19.024009 },
@@ -40609,7 +40338,7 @@ export const busPoints = [
   // Data: 2024-05-11 (17:39 - 18:09) | IN_BUS | 11358 m
   {
     id: "trip-2024-05-11-13677-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256224, lng: 19.03617 },
       { lat: 50.259485, lng: 19.061149 },
@@ -40624,7 +40353,7 @@ export const busPoints = [
   // Data: 2024-05-11 (22:01 - 22:28) | IN_BUS | 12636 m
   {
     id: "trip-2024-05-11-13680-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216314, lng: 19.15735 },
       { lat: 50.216337, lng: 19.157494 },
@@ -40642,7 +40371,7 @@ export const busPoints = [
   // Data: 2024-05-13 (17:33 - 17:39) | IN_TRAM | 1096 m
   {
     id: "trip-2024-05-13-13686-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259444, lng: 19.022742 },
       { lat: 50.258031, lng: 19.035888 },
@@ -40652,7 +40381,7 @@ export const busPoints = [
   // Data: 2024-05-14 (07:37 - 08:05) | IN_BUS | 12146 m
   {
     id: "trip-2024-05-14-13688-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257127, lng: 19.035767 },
       { lat: 50.259931, lng: 19.02023 },
@@ -40667,7 +40396,7 @@ export const busPoints = [
   // Data: 2024-05-14 (08:11 - 08:24) | IN_BUS | 2083 m
   {
     id: "trip-2024-05-14-13689-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301027, lng: 18.881811 },
       { lat: 50.306779, lng: 18.885632 },
@@ -40678,7 +40407,7 @@ export const busPoints = [
   // Data: 2024-05-14 (15:08 - 15:14) | IN_BUS | 1656 m
   {
     id: "trip-2024-05-14-13691-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314412, lng: 18.887055 },
       { lat: 50.295975, lng: 18.881168 },
@@ -40688,7 +40417,7 @@ export const busPoints = [
   // Data: 2024-05-14 (15:21 - 15:45) | IN_BUS | 11297 m
   {
     id: "trip-2024-05-14-13692-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300096, lng: 18.88073 },
       { lat: 50.300085, lng: 18.880726 },
@@ -40705,7 +40434,7 @@ export const busPoints = [
   // Data: 2024-05-14 (15:53 - 16:01) | IN_TRAM | 1019 m
   {
     id: "trip-2024-05-14-13694-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25926, lng: 19.023515 },
       { lat: 50.258068, lng: 19.031014 },
@@ -40715,7 +40444,7 @@ export const busPoints = [
   // Data: 2024-05-15 (08:27 - 08:51) | IN_BUS | 11049 m
   {
     id: "trip-2024-05-15-13696-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260973, lng: 19.018834 },
       { lat: 50.2623, lng: 19.015903 },
@@ -40730,7 +40459,7 @@ export const busPoints = [
   // Data: 2024-05-15 (08:56 - 09:05) | IN_BUS | 2472 m
   {
     id: "trip-2024-05-15-13697-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30098, lng: 18.881593 },
       { lat: 50.303454, lng: 18.882383 },
@@ -40744,7 +40473,7 @@ export const busPoints = [
   // Data: 2024-05-15 (15:19 - 16:00) | IN_BUS | 13159 m
   {
     id: "trip-2024-05-15-13698-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314369, lng: 18.885679 },
       { lat: 50.318457, lng: 18.887917 },
@@ -40764,7 +40493,7 @@ export const busPoints = [
   // Data: 2024-05-16 (08:04 - 08:11) | IN_TRAM | 1253 m
   {
     id: "trip-2024-05-16-13700-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256149, lng: 19.035929 },
       { lat: 50.257733, lng: 19.028553 },
@@ -40775,7 +40504,7 @@ export const busPoints = [
   // Data: 2024-05-16 (08:19 - 08:48) | IN_BUS | 10778 m
   {
     id: "trip-2024-05-16-13701-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.263487, lng: 19.016847 },
       { lat: 50.260961, lng: 19.018718 },
@@ -40793,7 +40522,7 @@ export const busPoints = [
   // Data: 2024-05-16 (15:08 - 15:49) | IN_BUS | 14668 m
   {
     id: "trip-2024-05-16-13703-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.327086, lng: 18.894847 },
       { lat: 50.31844, lng: 18.887852 },
@@ -40815,7 +40544,7 @@ export const busPoints = [
   // Data: 2024-05-16 (15:58 - 16:06) | IN_TRAM | 965 m
   {
     id: "trip-2024-05-16-13705-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259433, lng: 19.022763 },
       { lat: 50.257419, lng: 19.03531 },
@@ -40825,7 +40554,7 @@ export const busPoints = [
   // Data: 2024-05-17 (07:46 - 07:57) | IN_TRAM | 1347 m
   {
     id: "trip-2024-05-17-13707-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255666, lng: 19.036451 },
       { lat: 50.259501, lng: 19.02232 },
@@ -40835,7 +40564,7 @@ export const busPoints = [
   // Data: 2024-05-17 (08:19 - 08:36) | IN_BUS | 10868 m
   {
     id: "trip-2024-05-17-13708-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260936, lng: 19.018767 },
       { lat: 50.267474, lng: 19.008621 },
@@ -40847,7 +40576,7 @@ export const busPoints = [
   // Data: 2024-05-17 (08:46 - 08:54) | IN_BUS | 2082 m
   {
     id: "trip-2024-05-17-13709-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300979, lng: 18.881742 },
       { lat: 50.303526, lng: 18.885925 },
@@ -40859,7 +40588,7 @@ export const busPoints = [
   // Data: 2024-05-17 (15:09 - 15:49) | IN_BUS | 13589 m
   {
     id: "trip-2024-05-17-13710-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318659, lng: 18.888112 },
       { lat: 50.3134, lng: 18.886813 },
@@ -40880,7 +40609,7 @@ export const busPoints = [
   // Data: 2024-05-17 (15:49 - 16:01) | IN_TRAM | 1882 m
   {
     id: "trip-2024-05-17-13711-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.264602, lng: 19.01953 },
       { lat: 50.262378, lng: 19.022825 },
@@ -40892,7 +40621,7 @@ export const busPoints = [
   // Data: 2024-05-17 (18:38 - 18:47) | IN_TRAM | 2007 m
   {
     id: "trip-2024-05-17-13713-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257489, lng: 19.036182 },
       { lat: 50.259614, lng: 19.05684 },
@@ -40903,7 +40632,7 @@ export const busPoints = [
   // Data: 2024-05-17 (18:59 - 19:19) | IN_BUS | 8073 m
   {
     id: "trip-2024-05-17-13714-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259747, lng: 19.063987 },
       { lat: 50.25355, lng: 19.090547 },
@@ -40917,7 +40646,7 @@ export const busPoints = [
   // Data: 2024-05-20 (09:29 - 09:41) | IN_BUS | 1365 m
   {
     id: "trip-2024-05-20-13722-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255654, lng: 19.036471 },
       { lat: 50.257738, lng: 19.032339 },
@@ -40928,7 +40657,7 @@ export const busPoints = [
   // Data: 2024-05-20 (09:51 - 10:29) | IN_BUS | 25636 m
   {
     id: "trip-2024-05-20-13723-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262061, lng: 19.016389 },
       { lat: 50.282026, lng: 18.950661 },
@@ -40948,7 +40677,7 @@ export const busPoints = [
   // Data: 2024-05-20 (11:27 - 12:08) | IN_BUS | 28418 m
   {
     id: "trip-2024-05-20-13726-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.28699, lng: 18.67798 },
       { lat: 50.286603, lng: 18.678863 },
@@ -40971,7 +40700,7 @@ export const busPoints = [
   // Data: 2024-05-21 (07:31 - 07:39) | IN_TRAM | 1235 m
   {
     id: "trip-2024-05-21-13728-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256108, lng: 19.036435 },
       { lat: 50.258091, lng: 19.036293 },
@@ -40983,7 +40712,7 @@ export const busPoints = [
   // Data: 2024-05-21 (07:45 - 08:06) | IN_BUS | 10458 m
   {
     id: "trip-2024-05-21-13729-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.264613, lng: 19.018559 },
       { lat: 50.260959, lng: 19.018723 },
@@ -40996,7 +40725,7 @@ export const busPoints = [
   // Data: 2024-05-21 (08:12 - 08:19) | IN_BUS | 2049 m
   {
     id: "trip-2024-05-21-13730-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30116, lng: 18.882126 },
       { lat: 50.294928, lng: 18.881436 },
@@ -41007,7 +40736,7 @@ export const busPoints = [
   // Data: 2024-05-21 (14:49 - 14:57) | IN_BUS | 2102 m
   {
     id: "trip-2024-05-21-13731-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318391, lng: 18.88779 },
       { lat: 50.314495, lng: 18.885822 },
@@ -41018,7 +40747,7 @@ export const busPoints = [
   // Data: 2024-05-21 (15:05 - 15:26) | IN_BUS | 11201 m
   {
     id: "trip-2024-05-21-13732-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299567, lng: 18.881568 },
       { lat: 50.302097, lng: 18.898394 },
@@ -41031,7 +40760,7 @@ export const busPoints = [
   // Data: 2024-05-21 (15:29 - 15:35) | IN_TRAM | 1111 m
   {
     id: "trip-2024-05-21-13734-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259284, lng: 19.023274 },
       { lat: 50.257953, lng: 19.03595 },
@@ -41041,7 +40770,7 @@ export const busPoints = [
   // Data: 2024-05-22 (08:06 - 08:14) | IN_BUS | 1366 m
   {
     id: "trip-2024-05-22-13739-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255899, lng: 19.036555 },
       { lat: 50.257785, lng: 19.03197 },
@@ -41052,7 +40781,7 @@ export const busPoints = [
   // Data: 2024-05-22 (08:22 - 08:41) | IN_BUS | 11026 m
   {
     id: "trip-2024-05-22-13740-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261536, lng: 19.017445 },
       { lat: 50.264818, lng: 19.018528 },
@@ -41066,7 +40795,7 @@ export const busPoints = [
   // Data: 2024-05-22 (08:45 - 08:53) | IN_BUS | 2039 m
   {
     id: "trip-2024-05-22-13741-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301016, lng: 18.881731 },
       { lat: 50.302928, lng: 18.885508 },
@@ -41077,7 +40806,7 @@ export const busPoints = [
   // Data: 2024-05-22 (15:28 - 15:36) | IN_BUS | 2216 m
   {
     id: "trip-2024-05-22-13742-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318451, lng: 18.887876 },
       { lat: 50.304814, lng: 18.883454 },
@@ -41088,7 +40817,7 @@ export const busPoints = [
   // Data: 2024-05-22 (15:56 - 16:13) | IN_BUS | 9941 m
   {
     id: "trip-2024-05-22-13743-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300099, lng: 18.880788 },
       { lat: 50.301876, lng: 18.893752 },
@@ -41101,7 +40830,7 @@ export const busPoints = [
   // Data: 2024-05-23 (08:28 - 08:51) | IN_BUS | 12635 m
   {
     id: "trip-2024-05-23-13748-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257525, lng: 19.036321 },
       { lat: 50.262009, lng: 19.016418 },
@@ -41117,7 +40846,7 @@ export const busPoints = [
   // Data: 2024-05-23 (08:52 - 09:02) | IN_BUS | 687 m
   {
     id: "trip-2024-05-23-13749-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301011, lng: 18.881791 },
       { lat: 50.307127, lng: 18.880394 },
@@ -41129,7 +40858,7 @@ export const busPoints = [
   // Data: 2024-05-23 (15:10 - 15:18) | IN_BUS | 1989 m
   {
     id: "trip-2024-05-23-13751-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314449, lng: 18.88656 },
       { lat: 50.318173, lng: 18.889134 },
@@ -41142,7 +40871,7 @@ export const busPoints = [
   // Data: 2024-05-23 (15:18 - 15:50) | IN_BUS | 11517 m
   {
     id: "trip-2024-05-23-13752-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300087, lng: 18.880788 },
       { lat: 50.293799, lng: 18.89411 },
@@ -41159,7 +40888,7 @@ export const busPoints = [
   // Data: 2024-05-23 (15:50 - 16:04) | IN_TRAM | 845 m
   {
     id: "trip-2024-05-23-13753-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2616, lng: 19.021967 },
       { lat: 50.259284, lng: 19.023212 },
@@ -41171,7 +40900,7 @@ export const busPoints = [
   // Data: 2024-05-24 (08:34 - 08:46) | IN_TRAM | 1491 m
   {
     id: "trip-2024-05-24-13754-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255965, lng: 19.036375 },
       { lat: 50.257948, lng: 19.035984 },
@@ -41182,7 +40911,7 @@ export const busPoints = [
   // Data: 2024-05-24 (08:56 - 09:22) | IN_BUS | 10405 m
   {
     id: "trip-2024-05-24-13755-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265637, lng: 19.018641 },
       { lat: 50.260993, lng: 19.018751 },
@@ -41198,7 +40927,7 @@ export const busPoints = [
   // Data: 2024-05-24 (09:37 - 09:43) | IN_BUS | 2004 m
   {
     id: "trip-2024-05-24-13756-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300961, lng: 18.882481 },
       { lat: 50.318613, lng: 18.888181 },
@@ -41207,7 +40936,7 @@ export const busPoints = [
   // Data: 2024-05-24 (15:28 - 16:04) | IN_BUS | 13861 m
   {
     id: "trip-2024-05-24-13757-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318601, lng: 18.888002 },
       { lat: 50.302629, lng: 18.8853 },
@@ -41225,7 +40954,7 @@ export const busPoints = [
   // Data: 2024-05-24 (16:10 - 16:16) | IN_TRAM | 900 m
   {
     id: "trip-2024-05-24-13758-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259147, lng: 19.024884 },
       { lat: 50.257352, lng: 19.035284 },
@@ -41235,7 +40964,7 @@ export const busPoints = [
   // Data: 2024-05-24 (19:05 - 19:17) | IN_TRAM | 2162 m
   {
     id: "trip-2024-05-24-13759-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256045, lng: 19.035859 },
       { lat: 50.257724, lng: 19.036956 },
@@ -41247,7 +40976,7 @@ export const busPoints = [
   // Data: 2024-05-24 (19:27 - 19:50) | IN_BUS | 8195 m
   {
     id: "trip-2024-05-24-13760-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25979, lng: 19.064223 },
       { lat: 50.252661, lng: 19.087922 },
@@ -41261,7 +40990,7 @@ export const busPoints = [
   // Data: 2024-05-25 (03:09 - 03:28) | IN_BUS | 9247 m
   {
     id: "trip-2024-05-25-13763-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.215705, lng: 19.155811 },
       { lat: 50.222801, lng: 19.153541 },
@@ -41277,7 +41006,7 @@ export const busPoints = [
   // Data: 2024-05-25 (03:32 - 03:38) | IN_TRAM | 1535 m
   {
     id: "trip-2024-05-25-13764-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259342, lng: 19.054817 },
       { lat: 50.257432, lng: 19.035598 },
@@ -41287,7 +41016,7 @@ export const busPoints = [
   // Data: 2024-05-27 (07:39 - 08:05) | IN_BUS | 11644 m
   {
     id: "trip-2024-05-27-13773-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258224, lng: 19.030622 },
       { lat: 50.260973, lng: 19.018847 },
@@ -41303,7 +41032,7 @@ export const busPoints = [
   // Data: 2024-05-27 (08:18 - 08:26) | IN_BUS | 2024 m
   {
     id: "trip-2024-05-27-13774-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301048, lng: 18.884959 },
       { lat: 50.300523, lng: 18.882925 },
@@ -41314,7 +41043,7 @@ export const busPoints = [
   // Data: 2024-05-27 (15:01 - 15:09) | IN_BUS | 1522 m
   {
     id: "trip-2024-05-27-13776-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314291, lng: 18.887146 },
       { lat: 50.302433, lng: 18.88205 },
@@ -41324,7 +41053,7 @@ export const busPoints = [
   // Data: 2024-05-27 (15:17 - 15:43) | IN_BUS | 11168 m
   {
     id: "trip-2024-05-27-13777-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.302629, lng: 18.8853 },
       { lat: 50.299748, lng: 18.881848 },
@@ -41341,7 +41070,7 @@ export const busPoints = [
   // Data: 2024-05-28 (08:15 - 08:29) | IN_TRAM | 1897 m
   {
     id: "trip-2024-05-28-13785-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255696, lng: 19.036419 },
       { lat: 50.258138, lng: 19.039575 },
@@ -41352,7 +41081,7 @@ export const busPoints = [
   // Data: 2024-05-28 (08:29 - 08:48) | IN_BUS | 10961 m
   {
     id: "trip-2024-05-28-13786-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260913, lng: 19.018797 },
       { lat: 50.263003, lng: 19.016625 },
@@ -41368,7 +41097,7 @@ export const busPoints = [
   // Data: 2024-05-28 (08:59 - 09:07) | IN_BUS | 2106 m
   {
     id: "trip-2024-05-28-13787-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300258, lng: 18.883187 },
       { lat: 50.302106, lng: 18.884437 },
@@ -41379,7 +41108,7 @@ export const busPoints = [
   // Data: 2024-05-28 (16:12 - 16:16) | IN_BUS | 1435 m
   {
     id: "trip-2024-05-28-13788-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.313322, lng: 18.886988 },
       { lat: 50.302629, lng: 18.8853 },
@@ -41389,7 +41118,7 @@ export const busPoints = [
   // Data: 2024-05-28 (16:23 - 16:41) | IN_BUS | 10029 m
   {
     id: "trip-2024-05-28-13789-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301027, lng: 18.881595 },
       { lat: 50.302983, lng: 18.912978 },
@@ -41403,7 +41132,7 @@ export const busPoints = [
   // Data: 2024-05-28 (17:30 - 17:45) | IN_TRAM | 1177 m
   {
     id: "trip-2024-05-28-13791-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.267258, lng: 19.011768 },
       { lat: 50.272115, lng: 19.004845 },
@@ -41416,7 +41145,7 @@ export const busPoints = [
   // Data: 2024-05-28 (17:55 - 18:07) | IN_TRAM | 1492 m
   {
     id: "trip-2024-05-28-13792-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259693, lng: 19.017754 },
       { lat: 50.257431, lng: 19.035349 },
@@ -41426,7 +41155,7 @@ export const busPoints = [
   // Data: 2024-05-29 (08:36 - 08:46) | IN_TRAM | 1301 m
   {
     id: "trip-2024-05-29-13796-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257481, lng: 19.036076 },
       { lat: 50.260224, lng: 19.021182 },
@@ -41436,7 +41165,7 @@ export const busPoints = [
   // Data: 2024-05-29 (08:46 - 09:03) | IN_BUS | 10737 m
   {
     id: "trip-2024-05-29-13797-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260961, lng: 19.018711 },
       { lat: 50.265829, lng: 19.016258 },
@@ -41450,7 +41179,7 @@ export const busPoints = [
   // Data: 2024-05-29 (09:11 - 09:21) | IN_BUS | 2039 m
   {
     id: "trip-2024-05-29-13798-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300996, lng: 18.881558 },
       { lat: 50.302629, lng: 18.8853 },
@@ -41461,7 +41190,7 @@ export const busPoints = [
   // Data: 2024-05-29 (16:38 - 17:09) | IN_BUS | 13527 m
   {
     id: "trip-2024-05-29-13800-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314298, lng: 18.886948 },
       { lat: 50.302106, lng: 18.884437 },
@@ -41479,7 +41208,7 @@ export const busPoints = [
   // Data: 2024-05-29 (17:17 - 17:25) | IN_TRAM | 1163 m
   {
     id: "trip-2024-05-29-13801-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259295, lng: 19.023276 },
       { lat: 50.257516, lng: 19.036991 },
@@ -41489,7 +41218,7 @@ export const busPoints = [
   // Data: 2024-05-31 (19:30 - 20:38) | IN_BUS | 36163 m
   {
     id: "trip-2024-05-31-13813-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.06833, lng: 19.949039 },
       { lat: 50.067964, lng: 19.949845 },
@@ -41518,7 +41247,7 @@ export const busPoints = [
   // Data: 2024-06-01 (16:41 - 17:32) | IN_BUS | 30505 m
   {
     id: "trip-2024-06-01-13819-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 49.835869, lng: 19.936373 },
       { lat: 49.877944, lng: 19.881325 },
@@ -41539,7 +41268,7 @@ export const busPoints = [
   // Data: 2024-06-04 (08:04 - 08:38) | IN_BUS | 12248 m
   {
     id: "trip-2024-06-04-13833-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258091, lng: 19.036293 },
       { lat: 50.257756, lng: 19.028336 },
@@ -41557,7 +41286,7 @@ export const busPoints = [
   // Data: 2024-06-04 (08:48 - 08:56) | IN_BUS | 4029 m
   {
     id: "trip-2024-06-04-13834-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301097, lng: 18.882584 },
       { lat: 50.300534, lng: 18.88783 },
@@ -41569,7 +41298,7 @@ export const busPoints = [
   // Data: 2024-06-05 (07:51 - 07:58) | IN_TRAM | 1278 m
   {
     id: "trip-2024-06-05-13840-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257612, lng: 19.036135 },
       { lat: 50.259709, lng: 19.021934 },
@@ -41579,7 +41308,7 @@ export const busPoints = [
   // Data: 2024-06-05 (08:04 - 08:24) | IN_BUS | 10808 m
   {
     id: "trip-2024-06-05-13841-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260894, lng: 19.018982 },
       { lat: 50.268094, lng: 19.006193 },
@@ -41592,7 +41321,7 @@ export const busPoints = [
   // Data: 2024-06-05 (08:38 - 08:48) | IN_BUS | 2366 m
   {
     id: "trip-2024-06-05-13842-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300975, lng: 18.882121 },
       { lat: 50.303727, lng: 18.884147 },
@@ -41604,7 +41333,7 @@ export const busPoints = [
   // Data: 2024-06-05 (15:31 - 16:06) | IN_BUS | 10293 m
   {
     id: "trip-2024-06-05-13843-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301433, lng: 18.881141 },
       { lat: 50.318258, lng: 18.888898 },
@@ -41619,7 +41348,7 @@ export const busPoints = [
   // Data: 2024-06-05 (16:31 - 16:50) | IN_TRAM | 2855 m
   {
     id: "trip-2024-06-05-13844-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.269318, lng: 19.005425 },
       { lat: 50.269068, lng: 19.003052 },
@@ -41633,7 +41362,7 @@ export const busPoints = [
   // Data: 2024-06-06 (09:14 - 09:47) | IN_BUS | 11453 m
   {
     id: "trip-2024-06-06-13847-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261928, lng: 19.016766 },
       { lat: 50.26094, lng: 19.018873 },
@@ -41653,7 +41382,7 @@ export const busPoints = [
   // Data: 2024-06-06 (15:38 - 15:46) | IN_BUS | 2197 m
   {
     id: "trip-2024-06-06-13848-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318648, lng: 18.889346 },
       { lat: 50.311906, lng: 18.881784 },
@@ -41664,7 +41393,7 @@ export const busPoints = [
   // Data: 2024-06-06 (15:54 - 16:17) | IN_BUS | 11424 m
   {
     id: "trip-2024-06-06-13849-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300394, lng: 18.881422 },
       { lat: 50.302704, lng: 18.884854 },
@@ -41680,7 +41409,7 @@ export const busPoints = [
   // Data: 2024-06-07 (08:06 - 08:34) | IN_BUS | 12415 m
   {
     id: "trip-2024-06-07-13855-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257879, lng: 19.035961 },
       { lat: 50.257598, lng: 19.031579 },
@@ -41695,7 +41424,7 @@ export const busPoints = [
   // Data: 2024-06-07 (08:38 - 08:46) | IN_BUS | 2056 m
   {
     id: "trip-2024-06-07-13856-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300813, lng: 18.88193 },
       { lat: 50.302704, lng: 18.884854 },
@@ -41706,7 +41435,7 @@ export const busPoints = [
   // Data: 2024-06-07 (14:42 - 15:32) | IN_BUS | 14078 m
   {
     id: "trip-2024-06-07-13857-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318481, lng: 18.888184 },
       { lat: 50.318654, lng: 18.889342 },
@@ -41728,7 +41457,7 @@ export const busPoints = [
   // Data: 2024-06-08 (13:11 - 13:39) | IN_TRAM | 2046 m
   {
     id: "trip-2024-06-08-13862-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259019, lng: 19.020968 },
       { lat: 50.262071, lng: 19.019334 },
@@ -41741,7 +41470,7 @@ export const busPoints = [
   // Data: 2024-06-09 (13:20 - 13:59) | IN_TRAM | 4630 m
   {
     id: "trip-2024-06-09-13867-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255992, lng: 19.03633 },
       { lat: 50.259536, lng: 19.018871 },
@@ -41757,7 +41486,7 @@ export const busPoints = [
   // Data: 2024-06-11 (08:01 - 08:09) | IN_TRAM | 1334 m
   {
     id: "trip-2024-06-11-13877-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255934, lng: 19.036361 },
       { lat: 50.259415, lng: 19.022169 },
@@ -41767,7 +41496,7 @@ export const busPoints = [
   // Data: 2024-06-11 (08:16 - 08:48) | IN_BUS | 12879 m
   {
     id: "trip-2024-06-11-13878-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260985, lng: 19.018794 },
       { lat: 50.267456, lng: 19.011583 },
@@ -41785,7 +41514,7 @@ export const busPoints = [
   // Data: 2024-06-11 (14:32 - 14:42) | IN_BUS | 1675 m
   {
     id: "trip-2024-06-11-13880-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314593, lng: 18.886892 },
       { lat: 50.31288, lng: 18.885338 },
@@ -41796,7 +41525,7 @@ export const busPoints = [
   // Data: 2024-06-11 (14:52 - 15:25) | IN_BUS | 15533 m
   {
     id: "trip-2024-06-11-13881-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299388, lng: 18.882237 },
       { lat: 50.291489, lng: 18.786412 },
@@ -41813,7 +41542,7 @@ export const busPoints = [
   // Data: 2024-06-11 (17:35 - 18:15) | IN_BUS | 26188 m
   {
     id: "trip-2024-06-11-13883-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286884, lng: 18.677926 },
       { lat: 50.281583, lng: 18.697799 },
@@ -41834,7 +41563,7 @@ export const busPoints = [
   // Data: 2024-06-11 (18:15 - 18:28) | IN_TRAM | 1098 m
   {
     id: "trip-2024-06-11-13884-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260343, lng: 19.02229 },
       { lat: 50.258482, lng: 19.02808 },
@@ -41845,7 +41574,7 @@ export const busPoints = [
   // Data: 2024-06-12 (08:17 - 08:25) | IN_TRAM | 1167 m
   {
     id: "trip-2024-06-12-13885-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255953, lng: 19.036441 },
       { lat: 50.258133, lng: 19.030333 },
@@ -41855,7 +41584,7 @@ export const busPoints = [
   // Data: 2024-06-12 (08:33 - 08:53) | IN_BUS | 10682 m
   {
     id: "trip-2024-06-12-13886-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260915, lng: 19.018671 },
       { lat: 50.270043, lng: 19.001239 },
@@ -41870,7 +41599,7 @@ export const busPoints = [
   // Data: 2024-06-12 (09:00 - 09:08) | IN_BUS | 2119 m
   {
     id: "trip-2024-06-12-13887-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300394, lng: 18.883128 },
       { lat: 50.302405, lng: 18.884646 },
@@ -41881,7 +41610,7 @@ export const busPoints = [
   // Data: 2024-06-12 (16:15 - 16:25) | IN_TRAM | 1160 m
   {
     id: "trip-2024-06-12-13889-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259479, lng: 19.020055 },
       { lat: 50.258653, lng: 19.026263 },
@@ -41892,7 +41621,7 @@ export const busPoints = [
   // Data: 2024-06-13 (08:04 - 08:15) | IN_BUS | 1631 m
   {
     id: "trip-2024-06-13-13893-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256224, lng: 19.035483 },
       { lat: 50.25928, lng: 19.035904 },
@@ -41903,7 +41632,7 @@ export const busPoints = [
   // Data: 2024-06-13 (08:19 - 08:35) | IN_BUS | 10929 m
   {
     id: "trip-2024-06-13-13894-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260963, lng: 19.018814 },
       { lat: 50.276349, lng: 18.958524 },
@@ -41916,7 +41645,7 @@ export const busPoints = [
   // Data: 2024-06-13 (08:39 - 08:46) | IN_BUS | 1990 m
   {
     id: "trip-2024-06-13-13895-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301045, lng: 18.881695 },
       { lat: 50.296799, lng: 18.878252 },
@@ -41928,7 +41657,7 @@ export const busPoints = [
   // Data: 2024-06-13 (14:42 - 15:06) | IN_BUS | 3860 m
   {
     id: "trip-2024-06-13-13896-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318701, lng: 18.889457 },
       { lat: 50.32559, lng: 18.893805 },
@@ -41943,7 +41672,7 @@ export const busPoints = [
   // Data: 2024-06-13 (15:14 - 15:37) | IN_BUS | 11333 m
   {
     id: "trip-2024-06-13-13897-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300213, lng: 18.880853 },
       { lat: 50.296922, lng: 18.917232 },
@@ -41957,7 +41686,7 @@ export const busPoints = [
   // Data: 2024-06-13 (15:37 - 15:47) | IN_TRAM | 1097 m
   {
     id: "trip-2024-06-13-13898-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.26016, lng: 19.022081 },
       { lat: 50.257868, lng: 19.035637 },
@@ -41967,7 +41696,7 @@ export const busPoints = [
   // Data: 2024-06-14 (08:16 - 08:27) | IN_TRAM | 1529 m
   {
     id: "trip-2024-06-14-13905-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255662, lng: 19.036481 },
       { lat: 50.257598, lng: 19.03609 },
@@ -41978,7 +41707,7 @@ export const busPoints = [
   // Data: 2024-06-14 (08:33 - 08:49) | IN_BUS | 10591 m
   {
     id: "trip-2024-06-14-13906-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.265527, lng: 19.018043 },
       { lat: 50.265988, lng: 19.011377 },
@@ -41992,7 +41721,7 @@ export const busPoints = [
   // Data: 2024-06-14 (08:57 - 09:05) | IN_BUS | 2005 m
   {
     id: "trip-2024-06-14-13907-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30093, lng: 18.882588 },
       { lat: 50.295825, lng: 18.88206 },
@@ -42003,7 +41732,7 @@ export const busPoints = [
   // Data: 2024-06-14 (14:52 - 14:58) | IN_BUS | 1989 m
   {
     id: "trip-2024-06-14-13908-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318252, lng: 18.889236 },
       { lat: 50.31123, lng: 18.887796 },
@@ -42014,7 +41743,7 @@ export const busPoints = [
   // Data: 2024-06-14 (15:06 - 15:26) | IN_BUS | 11623 m
   {
     id: "trip-2024-06-14-13909-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299914, lng: 18.881034 },
       { lat: 50.302545, lng: 18.899703 },
@@ -42029,7 +41758,7 @@ export const busPoints = [
   // Data: 2024-06-14 (15:28 - 15:30) | IN_BUS | 351 m
   {
     id: "trip-2024-06-14-13910-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259298, lng: 19.023072 },
       { lat: 50.258353, lng: 19.02779 },
@@ -42038,7 +41767,7 @@ export const busPoints = [
   // Data: 2024-06-14 (17:50 - 17:58) | IN_TRAM | 2767 m
   {
     id: "trip-2024-06-14-13912-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257868, lng: 19.035637 },
       { lat: 50.255628, lng: 19.036447 },
@@ -42050,7 +41779,7 @@ export const busPoints = [
   // Data: 2024-06-14 (18:06 - 18:26) | IN_BUS | 8752 m
   {
     id: "trip-2024-06-14-13913-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259757, lng: 19.063962 },
       { lat: 50.255675, lng: 19.03648 },
@@ -42069,7 +41798,7 @@ export const busPoints = [
   // Data: 2024-06-15 (00:29 - 00:53) | IN_BUS | 11164 m
   {
     id: "trip-2024-06-15-13918-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223388, lng: 19.15284 },
       { lat: 50.230902, lng: 19.144051 },
@@ -42088,7 +41817,7 @@ export const busPoints = [
   // Data: 2024-06-15 (14:06 - 14:15) | IN_TRAM | 1524 m
   {
     id: "trip-2024-06-15-13920-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255678, lng: 19.036524 },
       { lat: 50.257629, lng: 19.036846 },
@@ -42099,7 +41828,7 @@ export const busPoints = [
   // Data: 2024-06-15 (14:23 - 14:29) | IN_BUS | 1769 m
   {
     id: "trip-2024-06-15-13921-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259399, lng: 19.061249 },
       { lat: 50.255644, lng: 19.036426 },
@@ -42112,7 +41841,7 @@ export const busPoints = [
   // Data: 2024-06-16 (14:33 - 14:42) | IN_TRAM | 1810 m
   {
     id: "trip-2024-06-16-13926-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257962, lng: 19.037166 },
       { lat: 50.258904, lng: 19.062558 },
@@ -42123,7 +41852,7 @@ export const busPoints = [
   // Data: 2024-06-16 (14:54 - 15:14) | IN_BUS | 8424 m
   {
     id: "trip-2024-06-16-13927-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260233, lng: 19.063309 },
       { lat: 50.253756, lng: 19.097189 },
@@ -42136,7 +41865,7 @@ export const busPoints = [
   // Data: 2024-06-16 (23:18 - 23:36) | IN_BUS | 9285 m
   {
     id: "trip-2024-06-16-13932-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.225117, lng: 19.150674 },
       { lat: 50.22345, lng: 19.152824 },
@@ -42150,7 +41879,7 @@ export const busPoints = [
   // Data: 2024-06-18 (08:18 - 08:34) | IN_BUS | 11110 m
   {
     id: "trip-2024-06-18-13938-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262438, lng: 19.016538 },
       { lat: 50.26488, lng: 19.018501 },
@@ -42165,7 +41894,7 @@ export const busPoints = [
   // Data: 2024-06-18 (08:38 - 08:45) | IN_BUS | 2010 m
   {
     id: "trip-2024-06-18-13939-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300601, lng: 18.881488 },
       { lat: 50.302629, lng: 18.8853 },
@@ -42176,7 +41905,7 @@ export const busPoints = [
   // Data: 2024-06-18 (15:12 - 15:26) | IN_BUS | 4840 m
   {
     id: "trip-2024-06-18-13940-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31858, lng: 18.888067 },
       { lat: 50.298592, lng: 18.881493 },
@@ -42188,7 +41917,7 @@ export const busPoints = [
   // Data: 2024-06-18 (15:35 - 15:55) | IN_TRAM | 11265 m
   {
     id: "trip-2024-06-18-13941-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.300381, lng: 18.881355 },
       { lat: 50.296791, lng: 18.888535 },
@@ -42203,7 +41932,7 @@ export const busPoints = [
   // Data: 2024-06-18 (16:01 - 16:05) | IN_TRAM | 926 m
   {
     id: "trip-2024-06-18-13942-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.2595, lng: 19.022684 },
       { lat: 50.257971, lng: 19.031057 },
@@ -42213,7 +41942,7 @@ export const busPoints = [
   // Data: 2024-06-19 (08:34 - 08:49) | IN_BUS | 10680 m
   {
     id: "trip-2024-06-19-13948-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260939, lng: 19.018882 },
       { lat: 50.283493, lng: 18.944688 },
@@ -42224,7 +41953,7 @@ export const busPoints = [
   // Data: 2024-06-19 (08:57 - 09:02) | IN_TRAM | 2690 m
   {
     id: "trip-2024-06-19-13949-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.31434, lng: 18.8872 },
       { lat: 50.300959, lng: 18.881735 },
@@ -42237,7 +41966,7 @@ export const busPoints = [
   // Data: 2024-06-20 (07:38 - 08:05) | IN_BUS | 11871 m
   {
     id: "trip-2024-06-20-13953-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257929, lng: 19.035833 },
       { lat: 50.261188, lng: 19.019993 },
@@ -42251,7 +41980,7 @@ export const busPoints = [
   // Data: 2024-06-20 (08:17 - 08:21) | IN_BUS | 2060 m
   {
     id: "trip-2024-06-20-13954-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300863, lng: 18.881696 },
       { lat: 50.318706, lng: 18.889421 },
@@ -42260,7 +41989,7 @@ export const busPoints = [
   // Data: 2024-06-20 (08:21 - 15:43) | IN_BUS | 5437 m
   {
     id: "trip-2024-06-20-13955-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318203, lng: 18.888277 },
       { lat: 50.318706, lng: 18.889421 },
@@ -42280,7 +42009,7 @@ export const busPoints = [
   // Data: 2024-06-20 (15:47 - 16:11) | IN_BUS | 12151 m
   {
     id: "trip-2024-06-20-13956-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30056, lng: 18.88103 },
       { lat: 50.300123, lng: 18.880765 },
@@ -42294,7 +42023,7 @@ export const busPoints = [
   // Data: 2024-06-20 (16:17 - 16:19) | IN_BUS | 497 m
   {
     id: "trip-2024-06-20-13957-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258076, lng: 19.030602 },
       { lat: 50.255649, lng: 19.036477 },
@@ -42303,7 +42032,7 @@ export const busPoints = [
   // Data: 2024-06-21 (07:53 - 08:01) | IN_TRAM | 1196 m
   {
     id: "trip-2024-06-21-13961-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257026, lng: 19.035765 },
       { lat: 50.260323, lng: 19.020285 },
@@ -42313,7 +42042,7 @@ export const busPoints = [
   // Data: 2024-06-21 (08:17 - 08:37) | IN_BUS | 10994 m
   {
     id: "trip-2024-06-21-13962-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261524, lng: 19.017526 },
       { lat: 50.264866, lng: 19.018592 },
@@ -42326,7 +42055,7 @@ export const busPoints = [
   // Data: 2024-06-21 (08:39 - 08:47) | IN_BUS | 2058 m
   {
     id: "trip-2024-06-21-13963-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301102, lng: 18.882556 },
       { lat: 50.31696, lng: 18.888635 },
@@ -42336,7 +42065,7 @@ export const busPoints = [
   // Data: 2024-06-21 (15:04 - 15:22) | IN_BUS | 1223 m
   {
     id: "trip-2024-06-21-13965-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314872, lng: 18.886498 },
       { lat: 50.323648, lng: 18.889459 },
@@ -42354,7 +42083,7 @@ export const busPoints = [
   // Data: 2024-06-21 (15:26 - 15:47) | IN_BUS | 11781 m
   {
     id: "trip-2024-06-21-13966-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300112, lng: 18.880891 },
       { lat: 50.302928, lng: 18.885508 },
@@ -42370,7 +42099,7 @@ export const busPoints = [
   // Data: 2024-06-21 (15:55 - 16:02) | IN_TRAM | 988 m
   {
     id: "trip-2024-06-21-13967-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259315, lng: 19.022977 },
       { lat: 50.257733, lng: 19.028553 },
@@ -42381,7 +42110,7 @@ export const busPoints = [
   // Data: 2024-06-21 (18:57 - 19:24) | IN_BUS | 10382 m
   {
     id: "trip-2024-06-21-13969-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257683, lng: 19.037226 },
       { lat: 50.259415, lng: 19.061168 },
@@ -42397,7 +42126,7 @@ export const busPoints = [
   // Data: 2024-06-22 (02:21 - 02:44) | IN_BUS | 11118 m
   {
     id: "trip-2024-06-22-13974-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216427, lng: 19.157401 },
       { lat: 50.242148, lng: 19.135366 },
@@ -42413,7 +42142,7 @@ export const busPoints = [
   // Data: 2024-06-24 (07:38 - 07:44) | IN_TRAM | 1254 m
   {
     id: "trip-2024-06-24-13985-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257418, lng: 19.03539 },
       { lat: 50.260076, lng: 19.021398 },
@@ -42423,7 +42152,7 @@ export const busPoints = [
   // Data: 2024-06-24 (07:50 - 08:34) | IN_BUS | 25755 m
   {
     id: "trip-2024-06-24-13986-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.266319, lng: 19.0187 },
       { lat: 50.285841, lng: 18.931449 },
@@ -42445,7 +42174,7 @@ export const busPoints = [
   // Data: 2024-06-24 (09:58 - 10:36) | IN_BUS | 25033 m
   {
     id: "trip-2024-06-24-13989-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.285206, lng: 18.683758 },
       { lat: 50.280889, lng: 18.719917 },
@@ -42463,7 +42192,7 @@ export const busPoints = [
   // Data: 2024-06-24 (10:42 - 10:55) | IN_TRAM | 1569 m
   {
     id: "trip-2024-06-24-13990-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259305, lng: 19.023106 },
       { lat: 50.257905, lng: 19.031174 },
@@ -42475,7 +42204,7 @@ export const busPoints = [
   // Data: 2024-06-25 (14:17 - 14:28) | IN_TRAM | 1341 m
   {
     id: "trip-2024-06-25-13995-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255656, lng: 19.036474 },
       { lat: 50.257584, lng: 19.033017 },
@@ -42486,7 +42215,7 @@ export const busPoints = [
   // Data: 2024-06-25 (14:32 - 15:19) | IN_BUS | 25558 m
   {
     id: "trip-2024-06-25-13996-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261511, lng: 19.017363 },
       { lat: 50.269236, lng: 19.004823 },
@@ -42507,7 +42236,7 @@ export const busPoints = [
   // Data: 2024-06-25 (18:08 - 18:52) | IN_BUS | 24714 m
   {
     id: "trip-2024-06-25-13999-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.284352, lng: 18.683058 },
       { lat: 50.28694, lng: 18.677908 },
@@ -42531,7 +42260,7 @@ export const busPoints = [
   // Data: 2024-06-26 (07:37 - 07:46) | IN_TRAM | 1242 m
   {
     id: "trip-2024-06-26-14004-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257939, lng: 19.035903 },
       { lat: 50.257798, lng: 19.032053 },
@@ -42541,7 +42270,7 @@ export const busPoints = [
   // Data: 2024-06-26 (08:02 - 08:29) | IN_BUS | 13433 m
   {
     id: "trip-2024-06-26-14005-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260896, lng: 19.018953 },
       { lat: 50.263437, lng: 19.016578 },
@@ -42560,7 +42289,7 @@ export const busPoints = [
   // Data: 2024-06-26 (15:12 - 15:24) | IN_BUS | 504 m
   {
     id: "trip-2024-06-26-14006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318372, lng: 18.88772 },
       { lat: 50.313853, lng: 18.887026 },
@@ -42571,7 +42300,7 @@ export const busPoints = [
   // Data: 2024-06-26 (15:39 - 15:50) | IN_BUS | 10125 m
   {
     id: "trip-2024-06-26-14007-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300142, lng: 18.880738 },
       { lat: 50.287751, lng: 18.876443 },
@@ -42584,7 +42313,7 @@ export const busPoints = [
   // Data: 2024-06-26 (15:56 - 16:15) | IN_TRAM | 7096 m
   {
     id: "trip-2024-06-26-14008-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.267541, lng: 19.009244 },
       { lat: 50.259565, lng: 19.019721 },
@@ -42596,7 +42325,7 @@ export const busPoints = [
   // Data: 2024-06-27 (07:41 - 07:51) | IN_TRAM | 1315 m
   {
     id: "trip-2024-06-27-14013-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256031, lng: 19.036294 },
       { lat: 50.25945, lng: 19.022903 },
@@ -42606,7 +42335,7 @@ export const busPoints = [
   // Data: 2024-06-27 (08:00 - 08:20) | IN_BUS | 10752 m
   {
     id: "trip-2024-06-27-14014-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261837, lng: 19.016842 },
       { lat: 50.260961, lng: 19.019037 },
@@ -42623,7 +42352,7 @@ export const busPoints = [
   // Data: 2024-06-27 (08:39 - 08:47) | IN_BUS | 2122 m
   {
     id: "trip-2024-06-27-14015-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300382, lng: 18.883159 },
       { lat: 50.30233, lng: 18.885092 },
@@ -42634,7 +42363,7 @@ export const busPoints = [
   // Data: 2024-06-27 (15:14 - 15:45) | IN_BUS | 14717 m
   {
     id: "trip-2024-06-27-14017-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314274, lng: 18.886926 },
       { lat: 50.307791, lng: 18.884405 },
@@ -42653,7 +42382,7 @@ export const busPoints = [
   // Data: 2024-06-27 (17:43 - 17:49) | IN_TRAM | 1698 m
   {
     id: "trip-2024-06-27-14021-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258049, lng: 19.040358 },
       { lat: 50.259824, lng: 19.058951 },
@@ -42663,7 +42392,7 @@ export const busPoints = [
   // Data: 2024-06-27 (18:00 - 18:22) | IN_BUS | 8931 m
   {
     id: "trip-2024-06-27-14022-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259857, lng: 19.063961 },
       { lat: 50.25345, lng: 19.089248 },
@@ -42677,7 +42406,7 @@ export const busPoints = [
   // Data: 2024-06-27 (21:59 - 22:36) | IN_BUS | 518 m
   {
     id: "trip-2024-06-27-14026-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.228059, lng: 19.146044 },
       { lat: 50.22785, lng: 19.141398 },
@@ -42692,7 +42421,7 @@ export const busPoints = [
   // Data: 2024-06-27 (22:38 - 22:46) | IN_BUS | 3062 m
   {
     id: "trip-2024-06-27-14027-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26052, lng: 19.06316 },
       { lat: 50.259889, lng: 19.06357 },
@@ -42705,7 +42434,7 @@ export const busPoints = [
   // Data: 2024-06-28 (08:05 - 08:15) | IN_TRAM | 1411 m
   {
     id: "trip-2024-06-28-14029-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256043, lng: 19.036288 },
       { lat: 50.25764, lng: 19.032633 },
@@ -42715,7 +42444,7 @@ export const busPoints = [
   // Data: 2024-06-28 (08:31 - 08:49) | IN_BUS | 10654 m
   {
     id: "trip-2024-06-28-14030-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261825, lng: 19.016958 },
       { lat: 50.27054, lng: 18.998401 },
@@ -42727,7 +42456,7 @@ export const busPoints = [
   // Data: 2024-06-28 (08:59 - 09:07) | IN_BUS | 2100 m
   {
     id: "trip-2024-06-28-14031-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300742, lng: 18.882205 },
       { lat: 50.296859, lng: 18.901727 },
@@ -42739,7 +42468,7 @@ export const busPoints = [
   // Data: 2024-06-28 (13:27 - 13:37) | IN_BUS | 2126 m
   {
     id: "trip-2024-06-28-14032-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31846, lng: 18.887943 },
       { lat: 50.314999, lng: 18.887086 },
@@ -42750,7 +42479,7 @@ export const busPoints = [
   // Data: 2024-06-28 (13:50 - 14:10) | IN_BUS | 11326 m
   {
     id: "trip-2024-06-28-14033-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.3009, lng: 18.882071 },
       { lat: 50.293425, lng: 18.894348 },
@@ -42764,7 +42493,7 @@ export const busPoints = [
   // Data: 2024-06-28 (14:16 - 14:22) | IN_TRAM | 952 m
   {
     id: "trip-2024-06-28-14034-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259299, lng: 19.023183 },
       { lat: 50.257421, lng: 19.03386 },
@@ -42774,7 +42503,7 @@ export const busPoints = [
   // Data: 2024-06-29 (01:51 - 02:20) | IN_BUS | 10862 m
   {
     id: "trip-2024-06-29-14041-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261807, lng: 19.036789 },
       { lat: 50.2616, lng: 19.052442 },
@@ -42791,7 +42520,7 @@ export const busPoints = [
   // Data: 2024-06-29 (02:58 - 03:23) | IN_BUS | 10482 m
   {
     id: "trip-2024-06-29-14043-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223387, lng: 19.152804 },
       { lat: 50.241532, lng: 19.137558 },
@@ -42808,7 +42537,7 @@ export const busPoints = [
   // Data: 2024-06-30 (18:27 - 18:32) | IN_TRAM | 1811 m
   {
     id: "trip-2024-06-30-14051-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257852, lng: 19.039052 },
       { lat: 50.25969, lng: 19.056394 },
@@ -42818,7 +42547,7 @@ export const busPoints = [
   // Data: 2024-06-30 (18:36 - 18:54) | IN_BUS | 8380 m
   {
     id: "trip-2024-06-30-14052-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259777, lng: 19.064152 },
       { lat: 50.253263, lng: 19.086347 },
@@ -42834,7 +42563,7 @@ export const busPoints = [
   // Data: 2024-07-01 (07:56 - 08:08) | IN_TRAM | 1471 m
   {
     id: "trip-2024-07-01-14057-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25566, lng: 19.036478 },
       { lat: 50.257945, lng: 19.03596 },
@@ -42846,7 +42575,7 @@ export const busPoints = [
   // Data: 2024-07-01 (08:16 - 08:48) | IN_BUS | 11279 m
   {
     id: "trip-2024-07-01-14058-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.262904, lng: 19.016256 },
       { lat: 50.26089, lng: 19.018963 },
@@ -42865,7 +42594,7 @@ export const busPoints = [
   // Data: 2024-07-01 (15:32 - 15:58) | IN_BUS | 12830 m
   {
     id: "trip-2024-07-01-14060-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.313842, lng: 18.88545 },
       { lat: 50.305172, lng: 18.886073 },
@@ -42883,7 +42612,7 @@ export const busPoints = [
   // Data: 2024-07-01 (16:02 - 16:10) | IN_TRAM | 1066 m
   {
     id: "trip-2024-07-01-14061-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259268, lng: 19.023451 },
       { lat: 50.257445, lng: 19.036093 },
@@ -42893,7 +42622,7 @@ export const busPoints = [
   // Data: 2024-07-02 (08:27 - 08:33) | IN_TRAM | 1254 m
   {
     id: "trip-2024-07-02-14064-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255733, lng: 19.03649 },
       { lat: 50.260583, lng: 19.023563 },
@@ -42903,7 +42632,7 @@ export const busPoints = [
   // Data: 2024-07-02 (08:48 - 09:13) | IN_BUS | 10754 m
   {
     id: "trip-2024-07-02-14065-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260891, lng: 19.018821 },
       { lat: 50.26851, lng: 19.006872 },
@@ -42922,7 +42651,7 @@ export const busPoints = [
   // Data: 2024-07-02 (15:50 - 16:03) | IN_BUS | 2779 m
   {
     id: "trip-2024-07-02-14066-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318713, lng: 18.888451 },
       { lat: 50.302106, lng: 18.884437 },
@@ -42934,7 +42663,7 @@ export const busPoints = [
   // Data: 2024-07-02 (16:09 - 16:33) | IN_BUS | 12565 m
   {
     id: "trip-2024-07-02-14067-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300278, lng: 18.880996 },
       { lat: 50.296771, lng: 18.918124 },
@@ -42948,7 +42677,7 @@ export const busPoints = [
   // Data: 2024-07-03 (08:13 - 08:26) | IN_TRAM | 1454 m
   {
     id: "trip-2024-07-03-14072-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256333, lng: 19.036344 },
       { lat: 50.257772, lng: 19.032143 },
@@ -42958,7 +42687,7 @@ export const busPoints = [
   // Data: 2024-07-03 (08:32 - 08:50) | IN_BUS | 11246 m
   {
     id: "trip-2024-07-03-14073-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261543, lng: 19.017549 },
       { lat: 50.264187, lng: 19.02121 },
@@ -42973,7 +42702,7 @@ export const busPoints = [
   // Data: 2024-07-03 (09:06 - 09:12) | IN_BUS | 2030 m
   {
     id: "trip-2024-07-03-14074-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300927, lng: 18.881567 },
       { lat: 50.302106, lng: 18.884437 },
@@ -42984,7 +42713,7 @@ export const busPoints = [
   // Data: 2024-07-03 (14:42 - 15:12) | IN_BUS | 13387 m
   {
     id: "trip-2024-07-03-14076-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314608, lng: 18.886461 },
       { lat: 50.305172, lng: 18.886073 },
@@ -43004,7 +42733,7 @@ export const busPoints = [
   // Data: 2024-07-04 (11:26 - 11:36) | IN_BUS | 224 m
   {
     id: "trip-2024-07-04-14081-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.242682, lng: 19.036317 },
       { lat: 50.246939, lng: 19.029272 },
@@ -43016,7 +42745,7 @@ export const busPoints = [
   // Data: 2024-07-04 (12:35 - 13:38) | IN_BUS | 28068 m
   {
     id: "trip-2024-07-04-14083-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258313, lng: 19.036949 },
       { lat: 50.25878, lng: 19.028289 },
@@ -43043,7 +42772,7 @@ export const busPoints = [
   // Data: 2024-07-04 (15:14 - 15:52) | IN_BUS | 26071 m
   {
     id: "trip-2024-07-04-14085-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.286513, lng: 18.677509 },
       { lat: 50.281917, lng: 18.705721 },
@@ -43067,7 +42796,7 @@ export const busPoints = [
   // Data: 2024-07-04 (15:59 - 16:16) | IN_BUS | 3253 m
   {
     id: "trip-2024-07-04-14086-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26808, lng: 19.00621 },
       { lat: 50.2666, lng: 19.003819 },
@@ -43082,7 +42811,7 @@ export const busPoints = [
   // Data: 2024-07-05 (08:04 - 08:16) | IN_TRAM | 1414 m
   {
     id: "trip-2024-07-05-14090-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256173, lng: 19.035846 },
       { lat: 50.25788, lng: 19.029655 },
@@ -43093,7 +42822,7 @@ export const busPoints = [
   // Data: 2024-07-05 (08:30 - 08:46) | IN_BUS | 10886 m
   {
     id: "trip-2024-07-05-14091-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260925, lng: 19.018879 },
       { lat: 50.264635, lng: 19.018727 },
@@ -43106,7 +42835,7 @@ export const busPoints = [
   // Data: 2024-07-05 (08:58 - 09:08) | IN_BUS | 2108 m
   {
     id: "trip-2024-07-05-14092-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300899, lng: 18.882593 },
       { lat: 50.31836, lng: 18.887682 },
@@ -43117,7 +42846,7 @@ export const busPoints = [
   // Data: 2024-07-05 (14:17 - 14:40) | IN_BUS | 12848 m
   {
     id: "trip-2024-07-05-14094-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.313791, lng: 18.886436 },
       { lat: 50.299938, lng: 18.880961 },
@@ -43130,7 +42859,7 @@ export const busPoints = [
   // Data: 2024-07-05 (17:47 - 18:13) | IN_BUS | 11684 m
   {
     id: "trip-2024-07-05-14097-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261578, lng: 19.036831 },
       { lat: 50.261683, lng: 19.041523 },
@@ -43149,7 +42878,7 @@ export const busPoints = [
   // Data: 2024-07-06 (12:56 - 13:41) | IN_TRAM | 14064 m
   {
     id: "trip-2024-07-06-14101-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.284563, lng: 19.18499 },
       { lat: 50.285923, lng: 19.192535 },
@@ -43174,7 +42903,7 @@ export const busPoints = [
   // Data: 2024-07-07 (12:37 - 12:44) | IN_TRAM | 1103 m
   {
     id: "trip-2024-07-07-14112-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257445, lng: 19.033288 },
       { lat: 50.259454, lng: 19.022941 },
@@ -43184,7 +42913,7 @@ export const busPoints = [
   // Data: 2024-07-07 (14:07 - 15:03) | IN_BUS | 28360 m
   {
     id: "trip-2024-07-07-14114-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.070118, lng: 19.945161 },
       { lat: 50.068125, lng: 19.949159 },
@@ -43209,7 +42938,7 @@ export const busPoints = [
   // Data: 2024-07-28 (02:56 - 03:23) | IN_BUS | 10683 m
   {
     id: "trip-2024-07-28-14259-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216508, lng: 19.15734 },
       { lat: 50.221581, lng: 19.154575 },
@@ -43223,7 +42952,7 @@ export const busPoints = [
   // Data: 2024-07-28 (17:46 - 17:52) | IN_TRAM | 1893 m
   {
     id: "trip-2024-07-28-14262-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25799, lng: 19.036024 },
       { lat: 50.259263, lng: 19.055114 },
@@ -43233,7 +42962,7 @@ export const busPoints = [
   // Data: 2024-07-28 (17:56 - 18:12) | IN_BUS | 7188 m
   {
     id: "trip-2024-07-28-14263-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25978, lng: 19.064003 },
       { lat: 50.266195, lng: 19.084953 },
@@ -43247,7 +42976,7 @@ export const busPoints = [
   // Data: 2024-08-04 (15:17 - 15:25) | IN_TRAM | 1521 m
   {
     id: "trip-2024-08-04-14308-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258054, lng: 19.039914 },
       { lat: 50.259563, lng: 19.058547 },
@@ -43257,7 +42986,7 @@ export const busPoints = [
   // Data: 2024-08-04 (15:37 - 15:57) | IN_BUS | 8956 m
   {
     id: "trip-2024-08-04-14310-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25888, lng: 19.06252 },
       { lat: 50.258837, lng: 19.069282 },
@@ -43271,7 +43000,7 @@ export const busPoints = [
   // Data: 2024-08-04 (22:29 - 22:43) | IN_BUS | 7748 m
   {
     id: "trip-2024-08-04-14315-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.221636, lng: 19.063124 },
       { lat: 50.228808, lng: 19.145572 },
@@ -43283,7 +43012,7 @@ export const busPoints = [
   // Data: 2024-08-04 (22:45 - 23:14) | IN_BUS | 10912 m
   {
     id: "trip-2024-08-04-14316-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216318, lng: 19.157478 },
       { lat: 50.218592, lng: 19.156437 },
@@ -43301,7 +43030,7 @@ export const busPoints = [
   // Data: 2024-08-05 (08:14 - 08:25) | IN_TRAM | 1453 m
   {
     id: "trip-2024-08-05-14318-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255663, lng: 19.036472 },
       { lat: 50.257455, lng: 19.036024 },
@@ -43314,7 +43043,7 @@ export const busPoints = [
   // Data: 2024-08-05 (08:30 - 08:50) | IN_BUS | 10810 m
   {
     id: "trip-2024-08-05-14319-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260943, lng: 19.018943 },
       { lat: 50.266524, lng: 19.004265 },
@@ -43327,7 +43056,7 @@ export const busPoints = [
   // Data: 2024-08-05 (08:58 - 09:06) | IN_BUS | 1936 m
   {
     id: "trip-2024-08-05-14320-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30102, lng: 18.885017 },
       { lat: 50.301027, lng: 18.882063 },
@@ -43339,7 +43068,7 @@ export const busPoints = [
   // Data: 2024-08-05 (16:10 - 16:35) | IN_BUS | 11008 m
   {
     id: "trip-2024-08-05-14322-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301015, lng: 18.881802 },
       { lat: 50.314479, lng: 18.886893 },
@@ -43354,7 +43083,7 @@ export const busPoints = [
   // Data: 2024-08-06 (08:18 - 08:28) | IN_TRAM | 1328 m
   {
     id: "trip-2024-08-06-14331-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257854, lng: 19.036034 },
       { lat: 50.257725, lng: 19.032125 },
@@ -43366,7 +43095,7 @@ export const busPoints = [
   // Data: 2024-08-06 (09:15 - 09:34) | IN_BUS | 11215 m
   {
     id: "trip-2024-08-06-14332-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260943, lng: 19.018759 },
       { lat: 50.262046, lng: 19.016299 },
@@ -43383,7 +43112,7 @@ export const busPoints = [
   // Data: 2024-08-06 (09:41 - 09:49) | IN_BUS | 2106 m
   {
     id: "trip-2024-08-06-14333-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300456, lng: 18.882979 },
       { lat: 50.314271, lng: 18.887077 },
@@ -43393,7 +43122,7 @@ export const busPoints = [
   // Data: 2024-08-06 (15:51 - 15:59) | IN_BUS | 2069 m
   {
     id: "trip-2024-08-06-14334-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318548, lng: 18.889116 },
       { lat: 50.305622, lng: 18.883394 },
@@ -43404,7 +43133,7 @@ export const busPoints = [
   // Data: 2024-08-06 (16:07 - 16:25) | IN_BUS | 10996 m
   {
     id: "trip-2024-08-06-14335-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300042, lng: 18.88117 },
       { lat: 50.291753, lng: 18.926097 },
@@ -43417,7 +43146,7 @@ export const busPoints = [
   // Data: 2024-08-06 (16:38 - 16:48) | IN_TRAM | 1293 m
   {
     id: "trip-2024-08-06-14337-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258125, lng: 19.019074 },
       { lat: 50.255891, lng: 19.026113 },
@@ -43430,7 +43159,7 @@ export const busPoints = [
   // Data: 2024-08-07 (08:43 - 09:05) | IN_BUS | 12303 m
   {
     id: "trip-2024-08-07-14340-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257504, lng: 19.036227 },
       { lat: 50.260965, lng: 19.018718 },
@@ -43444,7 +43173,7 @@ export const busPoints = [
   // Data: 2024-08-07 (09:13 - 09:20) | IN_BUS | 2022 m
   {
     id: "trip-2024-08-07-14341-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300946, lng: 18.881682 },
       { lat: 50.312943, lng: 18.886891 },
@@ -43454,7 +43183,7 @@ export const busPoints = [
   // Data: 2024-08-07 (15:23 - 16:03) | IN_BUS | 13057 m
   {
     id: "trip-2024-08-07-14342-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299937, lng: 18.881759 },
       { lat: 50.318901, lng: 18.889554 },
@@ -43478,7 +43207,7 @@ export const busPoints = [
   // Data: 2024-08-08 (08:20 - 08:23) | IN_BUS | 798 m
   {
     id: "trip-2024-08-08-14347-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258046, lng: 19.031028 },
       { lat: 50.258814, lng: 19.026621 },
@@ -43488,7 +43217,7 @@ export const busPoints = [
   // Data: 2024-08-08 (08:29 - 08:49) | IN_BUS | 11065 m
   {
     id: "trip-2024-08-08-14348-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260961, lng: 19.018835 },
       { lat: 50.268199, lng: 19.006955 },
@@ -43503,7 +43232,7 @@ export const busPoints = [
   // Data: 2024-08-08 (08:59 - 09:08) | IN_BUS | 221 m
   {
     id: "trip-2024-08-08-14349-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300999, lng: 18.88189 },
       { lat: 50.30102, lng: 18.885013 },
@@ -43516,7 +43245,7 @@ export const busPoints = [
   // Data: 2024-08-08 (14:45 - 14:59) | IN_BUS | 2052 m
   {
     id: "trip-2024-08-08-14350-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31867, lng: 18.889337 },
       { lat: 50.323648, lng: 18.889459 },
@@ -43528,7 +43257,7 @@ export const busPoints = [
   // Data: 2024-08-08 (15:03 - 15:27) | IN_BUS | 11539 m
   {
     id: "trip-2024-08-08-14351-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299945, lng: 18.881119 },
       { lat: 50.302471, lng: 18.898156 },
@@ -43543,7 +43272,7 @@ export const busPoints = [
   // Data: 2024-08-09 (08:24 - 08:49) | IN_BUS | 11676 m
   {
     id: "trip-2024-08-09-14357-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258248, lng: 19.030954 },
       { lat: 50.258747, lng: 19.026182 },
@@ -43561,7 +43290,7 @@ export const busPoints = [
   // Data: 2024-08-09 (09:01 - 09:09) | IN_BUS | 2042 m
   {
     id: "trip-2024-08-09-14358-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300998, lng: 18.881787 },
       { lat: 50.30233, lng: 18.885092 },
@@ -43572,7 +43301,7 @@ export const busPoints = [
   // Data: 2024-08-09 (15:13 - 15:41) | IN_BUS | 13148 m
   {
     id: "trip-2024-08-09-14359-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314529, lng: 18.886378 },
       { lat: 50.303003, lng: 18.885062 },
@@ -43587,7 +43316,7 @@ export const busPoints = [
   // Data: 2024-08-09 (15:48 - 16:00) | IN_TRAM | 1529 m
   {
     id: "trip-2024-08-09-14361-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259037, lng: 19.017639 },
       { lat: 50.255826, lng: 19.0272 },
@@ -43599,7 +43328,7 @@ export const busPoints = [
   // Data: 2024-08-10 (19:09 - 19:22) | IN_TRAM | 2172 m
   {
     id: "trip-2024-08-10-14368-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25554, lng: 19.036652 },
       { lat: 50.2577, lng: 19.037645 },
@@ -43612,7 +43341,7 @@ export const busPoints = [
   // Data: 2024-08-10 (19:30 - 19:52) | IN_BUS | 8678 m
   {
     id: "trip-2024-08-10-14369-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259745, lng: 19.064035 },
       { lat: 50.252959, lng: 19.088132 },
@@ -43627,7 +43356,7 @@ export const busPoints = [
   // Data: 2024-08-11 (00:43 - 00:45) | IN_BUS | 700 m
   {
     id: "trip-2024-08-11-14373-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.217048, lng: 19.157302 },
       { lat: 50.222864, lng: 19.153521 },
@@ -43636,7 +43365,7 @@ export const busPoints = [
   // Data: 2024-08-11 (00:59 - 01:21) | IN_BUS | 9789 m
   {
     id: "trip-2024-08-11-14374-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22406, lng: 19.151503 },
       { lat: 50.242261, lng: 19.135024 },
@@ -43649,7 +43378,7 @@ export const busPoints = [
   // Data: 2024-08-12 (08:18 - 08:30) | IN_TRAM | 1496 m
   {
     id: "trip-2024-08-12-14380-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25616, lng: 19.035884 },
       { lat: 50.257975, lng: 19.036025 },
@@ -43661,7 +43390,7 @@ export const busPoints = [
   // Data: 2024-08-12 (08:40 - 09:06) | IN_BUS | 10713 m
   {
     id: "trip-2024-08-12-14381-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260963, lng: 19.018827 },
       { lat: 50.266139, lng: 19.010485 },
@@ -43678,7 +43407,7 @@ export const busPoints = [
   // Data: 2024-08-12 (15:33 - 15:39) | IN_BUS | 1560 m
   {
     id: "trip-2024-08-12-14382-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314551, lng: 18.887194 },
       { lat: 50.305548, lng: 18.881847 },
@@ -43689,7 +43418,7 @@ export const busPoints = [
   // Data: 2024-08-12 (15:57 - 16:14) | IN_BUS | 11378 m
   {
     id: "trip-2024-08-12-14383-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300628, lng: 18.881215 },
       { lat: 50.297919, lng: 18.881524 },
@@ -43704,7 +43433,7 @@ export const busPoints = [
   // Data: 2024-08-13 (08:28 - 08:36) | IN_TRAM | 1321 m
   {
     id: "trip-2024-08-13-14389-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257732, lng: 19.036206 },
       { lat: 50.258105, lng: 19.029279 },
@@ -43715,7 +43444,7 @@ export const busPoints = [
   // Data: 2024-08-13 (08:46 - 09:04) | IN_BUS | 10773 m
   {
     id: "trip-2024-08-13-14390-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261978, lng: 19.016514 },
       { lat: 50.261562, lng: 19.019756 },
@@ -43732,7 +43461,7 @@ export const busPoints = [
   // Data: 2024-08-13 (09:12 - 09:17) | IN_BUS | 1910 m
   {
     id: "trip-2024-08-13-14391-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.302181, lng: 18.883991 },
       { lat: 50.313774, lng: 18.886575 },
@@ -43742,7 +43471,7 @@ export const busPoints = [
   // Data: 2024-08-13 (15:11 - 15:22) | IN_BUS | 2011 m
   {
     id: "trip-2024-08-13-14392-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318514, lng: 18.888527 },
       { lat: 50.30966, lng: 18.885208 },
@@ -43755,7 +43484,7 @@ export const busPoints = [
   // Data: 2024-08-13 (15:32 - 15:55) | IN_BUS | 10944 m
   {
     id: "trip-2024-08-13-14393-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.303003, lng: 18.885062 },
       { lat: 50.301263, lng: 18.881104 },
@@ -43773,7 +43502,7 @@ export const busPoints = [
   // Data: 2024-08-14 (08:25 - 08:31) | IN_BUS | 1303 m
   {
     id: "trip-2024-08-14-14396-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257615, lng: 19.036532 },
       { lat: 50.258931, lng: 19.027397 },
@@ -43784,7 +43513,7 @@ export const busPoints = [
   // Data: 2024-08-14 (08:46 - 09:11) | IN_BUS | 11017 m
   {
     id: "trip-2024-08-14-14397-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260937, lng: 19.018874 },
       { lat: 50.262299, lng: 19.016076 },
@@ -43800,7 +43529,7 @@ export const busPoints = [
   // Data: 2024-08-14 (14:58 - 15:24) | IN_BUS | 11387 m
   {
     id: "trip-2024-08-14-14399-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300251, lng: 18.880834 },
       { lat: 50.31455, lng: 18.887131 },
@@ -43816,7 +43545,7 @@ export const busPoints = [
   // Data: 2024-08-14 (16:31 - 16:42) | IN_BUS | 1407 m
   {
     id: "trip-2024-08-14-14401-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258215, lng: 19.018729 },
       { lat: 50.256078, lng: 19.023899 },
@@ -43828,7 +43557,7 @@ export const busPoints = [
   // Data: 2024-08-14 (22:52 - 23:12) | IN_BUS | 9046 m
   {
     id: "trip-2024-08-14-14407-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.229258, lng: 19.144891 },
       { lat: 50.242114, lng: 19.135561 },
@@ -43843,7 +43572,7 @@ export const busPoints = [
   // Data: 2024-08-15 (10:44 - 12:15) | IN_BUS | 10916 m
   {
     id: "trip-2024-08-15-14410-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.258051, lng: 19.036728 },
       { lat: 50.259307, lng: 19.05778 },
@@ -43876,7 +43605,7 @@ export const busPoints = [
   // Data: 2024-08-17 (17:38 - 18:22) | IN_BUS | 3996 m
   {
     id: "trip-2024-08-17-14419-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26149, lng: 19.03802 },
       { lat: 50.259369, lng: 19.057379 },
@@ -43895,7 +43624,7 @@ export const busPoints = [
   // Data: 2024-08-18 (02:55 - 03:23) | IN_BUS | 11936 m
   {
     id: "trip-2024-08-18-14423-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.205492, lng: 19.15754 },
       { lat: 50.216435, lng: 19.157296 },
@@ -43911,7 +43640,7 @@ export const busPoints = [
   // Data: 2024-08-19 (08:26 - 08:34) | IN_BUS | 1428 m
   {
     id: "trip-2024-08-19-14426-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.256378, lng: 19.036419 },
       { lat: 50.25862, lng: 19.026284 },
@@ -43921,7 +43650,7 @@ export const busPoints = [
   // Data: 2024-08-19 (08:46 - 09:04) | IN_BUS | 10878 m
   {
     id: "trip-2024-08-19-14427-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260978, lng: 19.018735 },
       { lat: 50.268097, lng: 19.010498 },
@@ -43934,7 +43663,7 @@ export const busPoints = [
   // Data: 2024-08-19 (09:06 - 09:12) | IN_BUS | 2056 m
   {
     id: "trip-2024-08-19-14428-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301077, lng: 18.882589 },
       { lat: 50.315791, lng: 18.887457 },
@@ -43944,7 +43673,7 @@ export const busPoints = [
   // Data: 2024-08-19 (15:35 - 15:51) | IN_BUS | 1843 m
   {
     id: "trip-2024-08-19-14430-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318796, lng: 18.889313 },
       { lat: 50.305622, lng: 18.883394 },
@@ -43957,7 +43686,7 @@ export const busPoints = [
   // Data: 2024-08-19 (15:58 - 16:14) | IN_BUS | 10980 m
   {
     id: "trip-2024-08-19-14431-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30121, lng: 18.881819 },
       { lat: 50.296991, lng: 18.91629 },
@@ -43970,7 +43699,7 @@ export const busPoints = [
   // Data: 2024-08-20 (08:26 - 09:01) | IN_BUS | 12132 m
   {
     id: "trip-2024-08-20-14436-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257411, lng: 19.033344 },
       { lat: 50.264193, lng: 19.017738 },
@@ -43993,7 +43722,7 @@ export const busPoints = [
   // Data: 2024-08-20 (09:25 - 09:31) | IN_BUS | 2072 m
   {
     id: "trip-2024-08-20-14438-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.336586, lng: 18.897972 },
       { lat: 50.327587, lng: 18.89286 },
@@ -44004,7 +43733,7 @@ export const busPoints = [
   // Data: 2024-08-20 (15:37 - 16:15) | IN_BUS | 14025 m
   {
     id: "trip-2024-08-20-14439-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318236, lng: 18.889239 },
       { lat: 50.314553, lng: 18.886249 },
@@ -44027,7 +43756,7 @@ export const busPoints = [
   // Data: 2024-08-21 (08:19 - 08:49) | IN_BUS | 11261 m
   {
     id: "trip-2024-08-21-14444-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260995, lng: 19.018866 },
       { lat: 50.257779, lng: 19.036617 },
@@ -44046,7 +43775,7 @@ export const busPoints = [
   // Data: 2024-08-21 (08:51 - 08:57) | IN_BUS | 1710 m
   {
     id: "trip-2024-08-21-14445-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300936, lng: 18.881746 },
       { lat: 50.302629, lng: 18.8853 },
@@ -44057,7 +43786,7 @@ export const busPoints = [
   // Data: 2024-08-21 (15:43 - 15:59) | IN_BUS | 3947 m
   {
     id: "trip-2024-08-21-14447-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318925, lng: 18.889434 },
       { lat: 50.326862, lng: 18.894192 },
@@ -44071,7 +43800,7 @@ export const busPoints = [
   // Data: 2024-08-21 (16:07 - 16:22) | IN_BUS | 10999 m
   {
     id: "trip-2024-08-21-14448-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300052, lng: 18.881111 },
       { lat: 50.302629, lng: 18.8853 },
@@ -44087,7 +43816,7 @@ export const busPoints = [
   // Data: 2024-08-22 (08:26 - 08:34) | IN_BUS | 1353 m
   {
     id: "trip-2024-08-22-14452-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257842, lng: 19.037326 },
       { lat: 50.258411, lng: 19.027017 },
@@ -44098,7 +43827,7 @@ export const busPoints = [
   // Data: 2024-08-22 (08:46 - 09:04) | IN_BUS | 11147 m
   {
     id: "trip-2024-08-22-14453-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261212, lng: 19.017786 },
       { lat: 50.268658, lng: 19.011055 },
@@ -44111,7 +43840,7 @@ export const busPoints = [
   // Data: 2024-08-22 (09:10 - 09:19) | IN_BUS | 2045 m
   {
     id: "trip-2024-08-22-14454-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301004, lng: 18.881728 },
       { lat: 50.326862, lng: 18.894192 },
@@ -44122,7 +43851,7 @@ export const busPoints = [
   // Data: 2024-08-22 (15:09 - 15:17) | IN_BUS | 2168 m
   {
     id: "trip-2024-08-22-14455-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318835, lng: 18.889199 },
       { lat: 50.314287, lng: 18.886659 },
@@ -44133,7 +43862,7 @@ export const busPoints = [
   // Data: 2024-08-22 (15:22 - 15:43) | IN_BUS | 11042 m
   {
     id: "trip-2024-08-22-14456-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300292, lng: 18.880876 },
       { lat: 50.301016, lng: 18.885013 },
@@ -44149,7 +43878,7 @@ export const busPoints = [
   // Data: 2024-08-23 (08:13 - 08:21) | IN_BUS | 1288 m
   {
     id: "trip-2024-08-23-14461-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257541, lng: 19.036161 },
       { lat: 50.258482, lng: 19.02808 },
@@ -44160,7 +43889,7 @@ export const busPoints = [
   // Data: 2024-08-23 (08:32 - 08:53) | IN_BUS | 11174 m
   {
     id: "trip-2024-08-23-14462-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260967, lng: 19.018861 },
       { lat: 50.262493, lng: 19.016125 },
@@ -44177,7 +43906,7 @@ export const busPoints = [
   // Data: 2024-08-23 (08:57 - 09:05) | IN_BUS | 1983 m
   {
     id: "trip-2024-08-23-14463-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300986, lng: 18.881869 },
       { lat: 50.313195, lng: 18.887004 },
@@ -44187,7 +43916,7 @@ export const busPoints = [
   // Data: 2024-08-23 (15:08 - 15:18) | IN_BUS | 1785 m
   {
     id: "trip-2024-08-23-14465-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.315423, lng: 18.886854 },
       { lat: 50.314601, lng: 18.886479 },
@@ -44199,7 +43928,7 @@ export const busPoints = [
   // Data: 2024-08-23 (15:21 - 15:37) | IN_BUS | 11037 m
   {
     id: "trip-2024-08-23-14466-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300206, lng: 18.880888 },
       { lat: 50.301582, lng: 18.885568 },
@@ -44212,7 +43941,7 @@ export const busPoints = [
   // Data: 2024-08-26 (17:15 - 17:34) | IN_BUS | 7964 m
   {
     id: "trip-2024-08-26-14478-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223891, lng: 19.152126 },
       { lat: 50.230214, lng: 19.144455 },
@@ -44227,7 +43956,7 @@ export const busPoints = [
   // Data: 2024-08-26 (17:39 - 17:49) | IN_BUS | 2240 m
   {
     id: "trip-2024-08-26-14479-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259846, lng: 19.063818 },
       { lat: 50.257814, lng: 19.036012 },
@@ -44237,7 +43966,7 @@ export const busPoints = [
   // Data: 2024-08-27 (08:02 - 08:12) | IN_BUS | 1239 m
   {
     id: "trip-2024-08-27-14481-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257603, lng: 19.036389 },
       { lat: 50.25775, lng: 19.031976 },
@@ -44248,7 +43977,7 @@ export const busPoints = [
   // Data: 2024-08-27 (08:16 - 08:34) | IN_BUS | 11146 m
   {
     id: "trip-2024-08-27-14482-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260963, lng: 19.018867 },
       { lat: 50.265853, lng: 19.018522 },
@@ -44262,7 +43991,7 @@ export const busPoints = [
   // Data: 2024-08-27 (08:45 - 08:51) | IN_BUS | 458 m
   {
     id: "trip-2024-08-27-14483-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31441, lng: 18.88717 },
       { lat: 50.300919, lng: 18.881727 },
@@ -44274,7 +44003,7 @@ export const busPoints = [
   // Data: 2024-08-27 (15:52 - 15:58) | IN_BUS | 2041 m
   {
     id: "trip-2024-08-27-14484-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318294, lng: 18.889134 },
       { lat: 50.313973, lng: 18.887099 },
@@ -44284,7 +44013,7 @@ export const busPoints = [
   // Data: 2024-08-27 (16:08 - 16:27) | IN_BUS | 11616 m
   {
     id: "trip-2024-08-27-14485-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301004, lng: 18.881753 },
       { lat: 50.292291, lng: 18.91101 },
@@ -44299,7 +44028,7 @@ export const busPoints = [
   // Data: 2024-08-28 (07:34 - 07:53) | IN_TRAM | 1718 m
   {
     id: "trip-2024-08-28-14489-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255654, lng: 19.036469 },
       { lat: 50.258162, lng: 19.037841 },
@@ -44311,7 +44040,7 @@ export const busPoints = [
   // Data: 2024-08-28 (08:01 - 08:22) | IN_BUS | 11008 m
   {
     id: "trip-2024-08-28-14490-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260968, lng: 19.018858 },
       { lat: 50.266052, lng: 19.016914 },
@@ -44324,7 +44053,7 @@ export const busPoints = [
   // Data: 2024-08-28 (08:38 - 08:45) | IN_BUS | 2040 m
   {
     id: "trip-2024-08-28-14491-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300925, lng: 18.881881 },
       { lat: 50.314331, lng: 18.887116 },
@@ -44334,7 +44063,7 @@ export const busPoints = [
   // Data: 2024-08-28 (16:09 - 16:14) | IN_BUS | 1547 m
   {
     id: "trip-2024-08-28-14493-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.314323, lng: 18.886504 },
       { lat: 50.312052, lng: 18.888868 },
@@ -44345,7 +44074,7 @@ export const busPoints = [
   // Data: 2024-08-28 (16:18 - 16:40) | IN_BUS | 11298 m
   {
     id: "trip-2024-08-28-14494-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300204, lng: 18.881159 },
       { lat: 50.301128, lng: 18.894228 },
@@ -44360,7 +44089,7 @@ export const busPoints = [
   // Data: 2024-08-29 (07:50 - 08:27) | IN_BUS | 14036 m
   {
     id: "trip-2024-08-29-14496-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255654, lng: 19.03647 },
       { lat: 50.257953, lng: 19.035919 },
@@ -44378,7 +44107,7 @@ export const busPoints = [
   // Data: 2024-08-29 (15:01 - 15:09) | IN_BUS | 522 m
   {
     id: "trip-2024-08-29-14498-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318607, lng: 18.888116 },
       { lat: 50.314357, lng: 18.886658 },
@@ -44389,7 +44118,7 @@ export const busPoints = [
   // Data: 2024-08-29 (15:18 - 15:35) | IN_BUS | 10621 m
   {
     id: "trip-2024-08-29-14499-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300258, lng: 18.880914 },
       { lat: 50.293199, lng: 18.895687 },
@@ -44404,7 +44133,7 @@ export const busPoints = [
   // Data: 2024-08-29 (15:45 - 15:55) | IN_BUS | 2994 m
   {
     id: "trip-2024-08-29-14500-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26425, lng: 19.018316 },
       { lat: 50.261397, lng: 19.037105 },
@@ -44416,7 +44145,7 @@ export const busPoints = [
   // Data: 2024-08-30 (07:48 - 07:56) | IN_TRAM | 1191 m
   {
     id: "trip-2024-08-30-14504-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257479, lng: 19.036029 },
       { lat: 50.260116, lng: 19.021274 },
@@ -44426,7 +44155,7 @@ export const busPoints = [
   // Data: 2024-08-30 (08:02 - 08:28) | IN_BUS | 10571 m
   {
     id: "trip-2024-08-30-14505-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26123, lng: 19.017835 },
       { lat: 50.266052, lng: 19.016914 },
@@ -44443,7 +44172,7 @@ export const busPoints = [
   // Data: 2024-08-30 (23:21 - 23:50) | IN_BUS | 10876 m
   {
     id: "trip-2024-08-30-14517-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216412, lng: 19.157317 },
       { lat: 50.242417, lng: 19.135014 },
@@ -44459,7 +44188,7 @@ export const busPoints = [
   // Data: 2024-09-02 (09:24 - 09:45) | IN_BUS | 4808 m
   {
     id: "trip-2024-09-02-14523-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.251008, lng: 19.033776 },
       { lat: 50.251135, lng: 19.029314 },
@@ -44472,7 +44201,7 @@ export const busPoints = [
   // Data: 2024-09-02 (10:40 - 11:22) | IN_BUS | 6598 m
   {
     id: "trip-2024-09-02-14525-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.227824, lng: 18.981857 },
       { lat: 50.226877, lng: 18.994317 },
@@ -44491,7 +44220,7 @@ export const busPoints = [
   // Data: 2024-09-07 (00:29 - 00:54) | IN_BUS | 10356 m
   {
     id: "trip-2024-09-07-14563-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216358, lng: 19.157485 },
       { lat: 50.241082, lng: 19.13824 },
@@ -44508,7 +44237,7 @@ export const busPoints = [
   // Data: 2024-09-16 (09:01 - 09:25) | IN_BUS | 4486 m
   {
     id: "trip-2024-09-16-14617-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.304416, lng: 18.924024 },
       { lat: 50.306648, lng: 18.913038 },
@@ -44523,7 +44252,7 @@ export const busPoints = [
   // Data: 2024-09-16 (15:11 - 15:38) | IN_BUS | 5383 m
   {
     id: "trip-2024-09-16-14618-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318672, lng: 18.889326 },
       { lat: 50.307126, lng: 18.883697 },
@@ -44539,7 +44268,7 @@ export const busPoints = [
   // Data: 2024-09-24 (10:43 - 13:18) | IN_BUS | 69456 m
   {
     id: "trip-2024-09-24-14662-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 7.876253, lng: 80.651049 },
       { lat: 7.864925, lng: 80.651077 },
@@ -44575,7 +44304,7 @@ export const busPoints = [
   // Data: 2024-09-30 (10:51 - 12:05) | IN_BUS | 43412 m
   {
     id: "trip-2024-09-30-14692-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 6.006411, lng: 80.767644 },
       { lat: 6.008693, lng: 80.768378 },
@@ -44605,7 +44334,7 @@ export const busPoints = [
   // Data: 2024-09-30 (15:05 - 15:29) | IN_BUS | 10726 m
   {
     id: "trip-2024-09-30-14697-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 5.9489, lng: 80.456367 },
       { lat: 5.947192, lng: 80.458234 },
@@ -44620,7 +44349,7 @@ export const busPoints = [
   // Data: 2024-09-30 (15:35 - 16:19) | IN_BUS | 27019 m
   {
     id: "trip-2024-09-30-14698-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 5.943817, lng: 80.549502 },
       { lat: 5.943394, lng: 80.54968 },
@@ -44644,7 +44373,7 @@ export const busPoints = [
   // Data: 2024-10-02 (15:17 - 15:25) | IN_BUS | 3331 m
   {
     id: "trip-2024-10-02-14708-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 6.020389, lng: 80.247751 },
       { lat: 6.007904, lng: 80.252152 },
@@ -44654,7 +44383,7 @@ export const busPoints = [
   // Data: 2024-10-15 (17:00 - 17:12) | IN_BUS | 1737 m
   {
     id: "trip-2024-10-15-14798-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259211, lng: 19.035878 },
       { lat: 50.25747, lng: 19.033332 },
@@ -44666,7 +44395,7 @@ export const busPoints = [
   // Data: 2024-11-01 (17:12 - 17:29) | IN_BUS | 3703 m
   {
     id: "trip-2024-11-01-14887-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.268917, lng: 19.170915 },
       { lat: 50.275604, lng: 19.175786 },
@@ -44680,7 +44409,7 @@ export const busPoints = [
   // Data: 2024-11-17 (03:00 - 03:23) | IN_BUS | 9996 m
   {
     id: "trip-2024-11-17-14959-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223476, lng: 19.152816 },
       { lat: 50.23255, lng: 19.143216 },
@@ -44698,7 +44427,7 @@ export const busPoints = [
   // Data: 2024-11-22 (07:49 - 08:11) | IN_BUS | 2824 m
   {
     id: "trip-2024-11-22-14984-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.255016, lng: 19.038782 },
       { lat: 50.252916, lng: 19.040338 },
@@ -44714,7 +44443,7 @@ export const busPoints = [
   // Data: 2024-11-22 (08:15 - 08:35) | IN_BUS | 11371 m
   {
     id: "trip-2024-11-22-14986-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261038, lng: 19.018638 },
       { lat: 50.262096, lng: 19.016353 },
@@ -44729,7 +44458,7 @@ export const busPoints = [
   // Data: 2024-11-22 (08:44 - 08:52) | IN_BUS | 2028 m
   {
     id: "trip-2024-11-22-14987-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300823, lng: 18.88156 },
       { lat: 50.304871, lng: 18.887858 },
@@ -44740,7 +44469,7 @@ export const busPoints = [
   // Data: 2024-11-22 (15:30 - 15:40) | IN_BUS | 2623 m
   {
     id: "trip-2024-11-22-14988-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318773, lng: 18.889322 },
       { lat: 50.313897, lng: 18.886995 },
@@ -44753,7 +44482,7 @@ export const busPoints = [
   // Data: 2024-11-22 (15:46 - 16:08) | IN_TRAM | 11644 m
   {
     id: "trip-2024-11-22-14989-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.300114, lng: 18.880773 },
       { lat: 50.296711, lng: 18.900626 },
@@ -44767,7 +44496,7 @@ export const busPoints = [
   // Data: 2024-11-25 (07:41 - 07:50) | IN_BUS | 1631 m
   {
     id: "trip-2024-11-25-15003-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25147, lng: 19.031974 },
       { lat: 50.251548, lng: 19.03034 },
@@ -44780,7 +44509,7 @@ export const busPoints = [
   // Data: 2024-11-25 (08:02 - 08:28) | IN_BUS | 11408 m
   {
     id: "trip-2024-11-25-15004-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26158, lng: 19.017513 },
       { lat: 50.264555, lng: 19.018499 },
@@ -44797,7 +44526,7 @@ export const busPoints = [
   // Data: 2024-11-25 (16:11 - 16:27) | IN_BUS | 5439 m
   {
     id: "trip-2024-11-25-15005-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318203, lng: 18.888277 },
       { lat: 50.30059, lng: 18.88101 },
@@ -44806,7 +44535,7 @@ export const busPoints = [
   // Data: 2024-11-25 (16:31 - 16:48) | IN_BUS | 11454 m
   {
     id: "trip-2024-11-25-15006-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30059, lng: 18.88101 },
       { lat: 50.265332, lng: 19.017829 },
@@ -44815,7 +44544,7 @@ export const busPoints = [
   // Data: 2024-11-25 (17:01 - 17:10) | IN_TRAM | 1651 m
   {
     id: "trip-2024-11-25-15008-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259575, lng: 19.017551 },
       { lat: 50.257983, lng: 19.040056 },
@@ -44824,7 +44553,7 @@ export const busPoints = [
   // Data: 2024-11-26 (07:50 - 07:58) | IN_TRAM | 1569 m
   {
     id: "trip-2024-11-26-15011-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258075, lng: 19.040035 },
       { lat: 50.25967, lng: 19.0188 },
@@ -44833,7 +44562,7 @@ export const busPoints = [
   // Data: 2024-11-26 (08:16 - 08:34) | IN_BUS | 11037 m
   {
     id: "trip-2024-11-26-15012-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260979, lng: 19.018877 },
       { lat: 50.264789, lng: 19.018607 },
@@ -44845,7 +44574,7 @@ export const busPoints = [
   // Data: 2024-11-26 (08:16 - 08:34) | IN_BUS | 12104 m
   {
     id: "trip-2024-11-26-15013-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261052, lng: 19.01878 },
       { lat: 50.260979, lng: 19.018877 },
@@ -44859,7 +44588,7 @@ export const busPoints = [
   // Data: 2024-11-26 (08:37 - 08:47) | IN_BUS | 2003 m
   {
     id: "trip-2024-11-26-15014-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301054, lng: 18.881875 },
       { lat: 50.31483, lng: 18.887156 },
@@ -44871,7 +44600,7 @@ export const busPoints = [
   // Data: 2024-11-26 (16:10 - 16:20) | IN_BUS | 2099 m
   {
     id: "trip-2024-11-26-15015-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318172, lng: 18.889135 },
       { lat: 50.299977, lng: 18.881582 },
@@ -44880,7 +44609,7 @@ export const busPoints = [
   // Data: 2024-11-26 (16:32 - 16:49) | IN_BUS | 10097 m
   {
     id: "trip-2024-11-26-15016-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300129, lng: 18.880775 },
       { lat: 50.296173, lng: 18.917707 },
@@ -44892,7 +44621,7 @@ export const busPoints = [
   // Data: 2024-11-26 (16:55 - 17:31) | IN_BUS | 4360 m
   {
     id: "trip-2024-11-26-15017-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.267943, lng: 19.006632 },
       { lat: 50.266326, lng: 19.018736 },
@@ -44910,7 +44639,7 @@ export const busPoints = [
   // Data: 2024-11-27 (07:35 - 07:45) | IN_TRAM | 1082 m
   {
     id: "trip-2024-11-27-15019-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257269, lng: 19.032914 },
       { lat: 50.260149, lng: 19.02071 },
@@ -44920,7 +44649,7 @@ export const busPoints = [
   // Data: 2024-11-27 (07:45 - 08:13) | IN_BUS | 11556 m
   {
     id: "trip-2024-11-27-15020-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260906, lng: 19.018901 },
       { lat: 50.262001, lng: 19.016585 },
@@ -44936,7 +44665,7 @@ export const busPoints = [
   // Data: 2024-11-27 (16:07 - 16:24) | IN_BUS | 4154 m
   {
     id: "trip-2024-11-27-15021-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318496, lng: 18.887963 },
       { lat: 50.322406, lng: 18.873265 },
@@ -44949,7 +44678,7 @@ export const busPoints = [
   // Data: 2024-11-27 (16:28 - 16:50) | IN_BUS | 11216 m
   {
     id: "trip-2024-11-27-15022-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300842, lng: 18.881404 },
       { lat: 50.29774, lng: 18.922292 },
@@ -44962,7 +44691,7 @@ export const busPoints = [
   // Data: 2024-11-28 (07:52 - 08:01) | IN_TRAM | 1536 m
   {
     id: "trip-2024-11-28-15025-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258138, lng: 19.039429 },
       { lat: 50.257742, lng: 19.032364 },
@@ -44973,7 +44702,7 @@ export const busPoints = [
   // Data: 2024-11-28 (08:01 - 08:20) | IN_BUS | 11114 m
   {
     id: "trip-2024-11-28-15026-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260962, lng: 19.018818 },
       { lat: 50.262063, lng: 19.016295 },
@@ -44987,7 +44716,7 @@ export const busPoints = [
   // Data: 2024-11-28 (08:40 - 08:46) | IN_BUS | 2051 m
   {
     id: "trip-2024-11-28-15028-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301012, lng: 18.882112 },
       { lat: 50.318828, lng: 18.88947 },
@@ -44996,7 +44725,7 @@ export const busPoints = [
   // Data: 2024-11-28 (15:51 - 15:59) | IN_BUS | 2061 m
   {
     id: "trip-2024-11-28-15029-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318907, lng: 18.889396 },
       { lat: 50.301069, lng: 18.881588 },
@@ -45005,7 +44734,7 @@ export const busPoints = [
   // Data: 2024-11-28 (16:15 - 16:51) | IN_BUS | 11879 m
   {
     id: "trip-2024-11-28-15030-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300243, lng: 18.880984 },
       { lat: 50.296168, lng: 18.92369 },
@@ -45019,7 +44748,7 @@ export const busPoints = [
   // Data: 2024-11-28 (16:57 - 17:03) | IN_TRAM | 1199 m
   {
     id: "trip-2024-11-28-15031-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259318, lng: 19.02336 },
       { lat: 50.257857, lng: 19.040043 },
@@ -45028,7 +44757,7 @@ export const busPoints = [
   // Data: 2024-11-29 (07:53 - 08:05) | IN_TRAM | 1278 m
   {
     id: "trip-2024-11-29-15038-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257607, lng: 19.036912 },
       { lat: 50.257962, lng: 19.039992 },
@@ -45040,7 +44769,7 @@ export const busPoints = [
   // Data: 2024-11-29 (08:16 - 08:32) | IN_BUS | 11108 m
   {
     id: "trip-2024-11-29-15039-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260988, lng: 19.018837 },
       { lat: 50.262525, lng: 19.016147 },
@@ -45054,7 +44783,7 @@ export const busPoints = [
   // Data: 2024-11-29 (08:38 - 08:46) | IN_BUS | 2097 m
   {
     id: "trip-2024-11-29-15040-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301069, lng: 18.884997 },
       { lat: 50.300982, lng: 18.881871 },
@@ -45066,7 +44795,7 @@ export const busPoints = [
   // Data: 2024-11-29 (13:33 - 13:41) | IN_BUS | 1955 m
   {
     id: "trip-2024-11-29-15041-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318102, lng: 18.889138 },
       { lat: 50.31461, lng: 18.887158 },
@@ -45078,7 +44807,7 @@ export const busPoints = [
   // Data: 2024-11-29 (13:53 - 14:43) | IN_BUS | 14240 m
   {
     id: "trip-2024-11-29-15042-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.26425, lng: 19.018048 },
       { lat: 50.299795, lng: 18.881733 },
@@ -45098,7 +44827,7 @@ export const busPoints = [
   // Data: 2024-12-18 (07:22 - 07:31) | IN_TRAM | 1251 m
   {
     id: "trip-2024-12-18-15132-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256157, lng: 19.03629 },
       { lat: 50.260195, lng: 19.020931 },
@@ -45107,7 +44836,7 @@ export const busPoints = [
   // Data: 2024-12-18 (07:45 - 08:03) | IN_BUS | 11378 m
   {
     id: "trip-2024-12-18-15133-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261007, lng: 19.018875 },
       { lat: 50.262028, lng: 19.01639 },
@@ -45121,7 +44850,7 @@ export const busPoints = [
   // Data: 2024-12-18 (08:08 - 08:16) | IN_BUS | 2611 m
   {
     id: "trip-2024-12-18-15134-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301073, lng: 18.885013 },
       { lat: 50.301102, lng: 18.88167 },
@@ -45134,7 +44863,7 @@ export const busPoints = [
   // Data: 2024-12-18 (15:32 - 15:40) | IN_BUS | 1952 m
   {
     id: "trip-2024-12-18-15135-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318041, lng: 18.889183 },
       { lat: 50.301141, lng: 18.881863 },
@@ -45143,7 +44872,7 @@ export const busPoints = [
   // Data: 2024-12-18 (16:03 - 16:23) | IN_BUS | 11202 m
   {
     id: "trip-2024-12-18-15136-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300208, lng: 18.88089 },
       { lat: 50.294598, lng: 18.923093 },
@@ -45157,7 +44886,7 @@ export const busPoints = [
   // Data: 2024-12-19 (07:33 - 07:46) | IN_TRAM | 1432 m
   {
     id: "trip-2024-12-19-15138-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255854, lng: 19.036671 },
       { lat: 50.257935, lng: 19.035949 },
@@ -45168,7 +44897,7 @@ export const busPoints = [
   // Data: 2024-12-19 (08:00 - 08:21) | IN_BUS | 11411 m
   {
     id: "trip-2024-12-19-15139-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.260993, lng: 19.018877 },
       { lat: 50.262121, lng: 19.016296 },
@@ -45182,7 +44911,7 @@ export const busPoints = [
   // Data: 2024-12-19 (08:24 - 08:32) | IN_BUS | 2009 m
   {
     id: "trip-2024-12-19-15140-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.301126, lng: 18.881685 },
       { lat: 50.31618, lng: 18.887587 },
@@ -45192,7 +44921,7 @@ export const busPoints = [
   // Data: 2024-12-19 (16:28 - 16:47) | IN_BUS | 11301 m
   {
     id: "trip-2024-12-19-15143-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300103, lng: 18.881046 },
       { lat: 50.292378, lng: 18.928535 },
@@ -45205,7 +44934,7 @@ export const busPoints = [
   // Data: 2025-01-17 (16:24 - 16:36) | IN_TRAM | 1510 m
   {
     id: "trip-2025-01-17-15242-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257484, lng: 19.040249 },
       { lat: 50.256163, lng: 19.036417 },
@@ -45215,7 +44944,7 @@ export const busPoints = [
   // Data: 2025-01-19 (02:56 - 03:20) | IN_BUS | 10703 m
   {
     id: "trip-2025-01-19-15251-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.216762, lng: 19.157323 },
       { lat: 50.21718, lng: 19.156964 },
@@ -45232,7 +44961,7 @@ export const busPoints = [
   // Data: 2025-01-24 (15:42 - 16:12) | IN_BUS | 14071 m
   {
     id: "trip-2025-01-24-15270-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318492, lng: 18.891361 },
       { lat: 50.314324, lng: 18.887045 },
@@ -45244,7 +44973,7 @@ export const busPoints = [
   // Data: 2025-03-17 (09:36 - 10:13) | IN_BUS | 14823 m
   {
     id: "trip-2025-03-17-15471-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30383, lng: 19.187779 },
       { lat: 50.290708, lng: 19.17921 },
@@ -45262,7 +44991,7 @@ export const busPoints = [
   // Data: 2025-03-17 (11:55 - 12:24) | IN_BUS | 11529 m
   {
     id: "trip-2025-03-17-15477-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.303822, lng: 19.187786 },
       { lat: 50.295732, lng: 19.183627 },
@@ -45279,7 +45008,7 @@ export const busPoints = [
   // Data: 2025-03-17 (13:58 - 14:43) | IN_BUS | 14174 m
   {
     id: "trip-2025-03-17-15481-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261792, lng: 19.036841 },
       { lat: 50.267928, lng: 19.058025 },
@@ -45298,7 +45027,7 @@ export const busPoints = [
   // Data: 2025-05-09 (19:10 - 19:14) | IN_BUS | 1124 m
   {
     id: "trip-2025-05-09-15722-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.22365, lng: 19.160248 },
       { lat: 50.221786, lng: 19.154241 },
@@ -45308,7 +45037,7 @@ export const busPoints = [
   // Data: 2025-05-18 (19:07 - 19:15) | IN_TRAM | 2198 m
   {
     id: "trip-2025-05-18-15764-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258572, lng: 19.017662 },
       { lat: 50.258044, lng: 19.036418 },
@@ -45320,7 +45049,7 @@ export const busPoints = [
   // Data: 2025-06-06 (21:02 - 21:19) | IN_BUS | 3048 m
   {
     id: "trip-2025-06-06-15854-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.244876, lng: 19.032698 },
       { lat: 50.243504, lng: 19.043528 },
@@ -45334,7 +45063,7 @@ export const busPoints = [
   // Data: 2025-06-26 (16:00 - 16:02) | IN_BUS | 543 m
   {
     id: "trip-2025-06-26-15950-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.319053, lng: 18.88936 },
       { lat: 50.314371, lng: 18.88721 },
@@ -45343,7 +45072,7 @@ export const busPoints = [
   // Data: 2025-07-12 (20:33 - 20:45) | IN_TRAM | 2936 m
   {
     id: "trip-2025-07-12-16026-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.258303, lng: 19.014855 },
       { lat: 50.258279, lng: 19.017454 },
@@ -45356,7 +45085,7 @@ export const busPoints = [
   // Data: 2025-07-15 (16:05 - 16:11) | IN_TRAM | 692 m
   {
     id: "trip-2025-07-15-16039-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257681, lng: 19.037303 },
       { lat: 50.25751, lng: 19.033249 },
@@ -45366,7 +45095,7 @@ export const busPoints = [
   // Data: 2025-08-09 (19:26 - 19:44) | IN_BUS | 2809 m
   {
     id: "trip-2025-08-09-16163-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.223572, lng: 19.152881 },
       { lat: 50.2371, lng: 19.140891 },
@@ -45376,7 +45105,7 @@ export const busPoints = [
   // Data: 2025-08-11 (09:04 - 09:32) | IN_BUS | 27263 m
   {
     id: "trip-2025-08-11-16174-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243327, lng: 19.136825 },
       { lat: 50.251106, lng: 19.108632 },
@@ -45392,7 +45121,7 @@ export const busPoints = [
   // Data: 2025-08-28 (16:38 - 16:50) | IN_TRAM | 760 m
   {
     id: "trip-2025-08-28-16257-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257718, lng: 19.036752 },
       { lat: 50.257531, lng: 19.032431 },
@@ -45403,7 +45132,7 @@ export const busPoints = [
   // Data: 2025-09-29 (11:06 - 12:22) | IN_BUS | 28107 m
   {
     id: "trip-2025-09-29-16417-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: -8.520651, lng: 115.497239 },
       { lat: -8.536599, lng: 115.492703 },
@@ -45417,7 +45146,7 @@ export const busPoints = [
   // Data: 2025-11-13 (18:42 - 18:56) | IN_TRAM | 1478 m
   {
     id: "trip-2025-11-13-16635-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256085, lng: 19.036256 },
       { lat: 50.259977, lng: 19.022707 },
@@ -45427,7 +45156,7 @@ export const busPoints = [
   // Data: 2025-11-13 (20:01 - 20:16) | IN_TRAM | 1594 m
   {
     id: "trip-2025-11-13-16636-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.262008, lng: 19.021796 },
       { lat: 50.259284, lng: 19.021177 },
@@ -45438,7 +45167,7 @@ export const busPoints = [
   // Data: 2025-11-20 (18:42 - 18:55) | IN_TRAM | 1499 m
   {
     id: "trip-2025-11-20-16661-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255389, lng: 19.036334 },
       { lat: 50.257468, lng: 19.036088 },
@@ -45449,7 +45178,7 @@ export const busPoints = [
   // Data: 2025-12-04 (18:43 - 18:54) | IN_TRAM | 1233 m
   {
     id: "trip-2025-12-04-16722-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255714, lng: 19.0365 },
       { lat: 50.259923, lng: 19.022612 },
@@ -45459,7 +45188,7 @@ export const busPoints = [
   // Data: 2026-01-08 (18:44 - 18:48) | IN_TRAM | 835 m
   {
     id: "trip-2026-01-08-16859-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257898, lng: 19.031046 },
       { lat: 50.259855, lng: 19.022741 },
@@ -45469,7 +45198,7 @@ export const busPoints = [
   // Data: 2026-01-15 (20:03 - 20:17) | IN_BUS | 1240 m
   {
     id: "trip-2026-01-15-16888-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259426, lng: 19.022454 },
       { lat: 50.261954, lng: 19.021616 },
@@ -45482,7 +45211,7 @@ export const busPoints = [
   // Data: 2026-01-22 (18:35 - 18:50) | IN_TRAM | 1623 m
   {
     id: "trip-2026-01-22-16919-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255154, lng: 19.037354 },
       { lat: 50.257894, lng: 19.036047 },
@@ -45493,7 +45222,7 @@ export const busPoints = [
   // Data: 2026-01-22 (20:16 - 20:24) | IN_TRAM | 1093 m
   {
     id: "trip-2026-01-22-16921-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25927, lng: 19.023253 },
       { lat: 50.257611, lng: 19.035903 },
@@ -45503,7 +45232,7 @@ export const busPoints = [
   // Data: 2026-01-29 (18:38 - 18:52) | IN_TRAM | 1467 m
   {
     id: "trip-2026-01-29-16949-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256309, lng: 19.035459 },
       { lat: 50.255211, lng: 19.035643 },
@@ -45515,7 +45244,7 @@ export const busPoints = [
   // Data: 2026-01-29 (20:18 - 20:31) | IN_TRAM | 1355 m
   {
     id: "trip-2026-01-29-16951-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260529, lng: 19.021871 },
       { lat: 50.259065, lng: 19.023907 },
@@ -45526,7 +45255,7 @@ export const busPoints = [
   // Data: 2026-02-02 (10:23 - 10:34) | IN_BUS | 3785 m
   {
     id: "trip-2026-02-02-16972-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.24369, lng: 19.081924 },
       { lat: 50.243901, lng: 19.085625 },
@@ -45539,7 +45268,7 @@ export const busPoints = [
   // Data: 2026-02-02 (10:37 - 10:45) | IN_TRAM | 1999 m
   {
     id: "trip-2026-02-02-16973-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260288, lng: 19.063345 },
       { lat: 50.258554, lng: 19.046194 },
@@ -45549,7 +45278,7 @@ export const busPoints = [
   // Data: 2026-02-04 (15:05 - 15:09) | IN_TRAM | 759 m
   {
     id: "trip-2026-02-04-16981-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.257693, lng: 19.036206 },
       { lat: 50.258638, lng: 19.046781 },
@@ -45558,7 +45287,7 @@ export const busPoints = [
   // Data: 2026-02-04 (15:21 - 15:35) | IN_BUS | 3754 m
   {
     id: "trip-2026-02-04-16982-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259723, lng: 19.047148 },
       { lat: 50.251165, lng: 19.047511 },
@@ -45570,7 +45299,7 @@ export const busPoints = [
   // Data: 2026-02-07 (12:04 - 12:20) | IN_BUS | 7008 m
   {
     id: "trip-2026-02-07-16998-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.243581, lng: 19.08219 },
       { lat: 50.254461, lng: 19.061711 },
@@ -45583,7 +45312,7 @@ export const busPoints = [
   // Data: 2026-02-10 (15:38 - 15:43) | IN_TRAM | 849 m
   {
     id: "trip-2026-02-10-17007-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25752, lng: 19.036218 },
       { lat: 50.259654, lng: 19.047678 },
@@ -45592,7 +45321,7 @@ export const busPoints = [
   // Data: 2026-02-10 (15:48 - 16:12) | IN_BUS | 3641 m
   {
     id: "trip-2026-02-10-17008-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.259447, lng: 19.046937 },
       { lat: 50.253133, lng: 19.047793 },
@@ -45606,7 +45335,7 @@ export const busPoints = [
   // Data: 2026-02-25 (14:16 - 14:22) | IN_BUS | 731 m
   {
     id: "trip-2026-02-25-17076-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.312716, lng: 18.885477 },
       { lat: 50.318818, lng: 18.88924 },
@@ -45615,7 +45344,7 @@ export const busPoints = [
   // Data: 2026-03-02 (15:55 - 16:03) | IN_BUS | 2067 m
   {
     id: "trip-2026-03-02-17098-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.318692, lng: 18.890333 },
       { lat: 50.301043, lng: 18.881918 },
@@ -45624,7 +45353,7 @@ export const busPoints = [
   // Data: 2026-03-02 (16:09 - 16:41) | IN_BUS | 11803 m
   {
     id: "trip-2026-03-02-17099-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.300393, lng: 18.880979 },
       { lat: 50.29699, lng: 18.916301 },
@@ -45638,7 +45367,7 @@ export const busPoints = [
   // Data: 2026-03-02 (16:41 - 16:52) | IN_TRAM | 1344 m
   {
     id: "trip-2026-03-02-17100-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.260449, lng: 19.02139 },
       { lat: 50.257566, lng: 19.036691 },
@@ -45648,7 +45377,7 @@ export const busPoints = [
   // Data: 2026-03-03 (08:01 - 08:11) | IN_TRAM | 1407 m
   {
     id: "trip-2026-03-03-17101-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.255626, lng: 19.036466 },
       { lat: 50.258001, lng: 19.035904 },
@@ -45658,7 +45387,7 @@ export const busPoints = [
   // Data: 2026-03-03 (08:16 - 08:46) | IN_BUS | 12340 m
   {
     id: "trip-2026-03-03-17102-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.267045, lng: 19.016455 },
       { lat: 50.260477, lng: 19.019964 },
@@ -45673,7 +45402,7 @@ export const busPoints = [
   // Data: 2026-03-03 (16:14 - 16:20) | IN_BUS | 1588 m
   {
     id: "trip-2026-03-03-17105-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.31396, lng: 18.886965 },
       { lat: 50.30543, lng: 18.881704 },
@@ -45683,7 +45412,7 @@ export const busPoints = [
   // Data: 2026-03-03 (16:30 - 16:51) | IN_BUS | 11430 m
   {
     id: "trip-2026-03-03-17106-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.299859, lng: 18.881518 },
       { lat: 50.297035, lng: 18.915685 },
@@ -45696,7 +45425,7 @@ export const busPoints = [
   // Data: 2026-03-03 (16:54 - 17:02) | IN_TRAM | 1111 m
   {
     id: "trip-2026-03-03-17107-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.259351, lng: 19.023352 },
       { lat: 50.257276, lng: 19.035863 },
@@ -45706,7 +45435,7 @@ export const busPoints = [
   // Data: 2026-03-06 (07:47 - 07:56) | IN_TRAM | 1277 m
   {
     id: "trip-2026-03-06-17112-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256937, lng: 19.035767 },
       { lat: 50.26012, lng: 19.021515 },
@@ -45716,7 +45445,7 @@ export const busPoints = [
   // Data: 2026-03-06 (08:01 - 08:18) | IN_BUS | 11114 m
   {
     id: "trip-2026-03-06-17113-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261064, lng: 19.018467 },
       { lat: 50.264853, lng: 19.01764 },
@@ -45728,7 +45457,7 @@ export const busPoints = [
   // Data: 2026-03-06 (08:22 - 08:30) | IN_BUS | 2125 m
   {
     id: "trip-2026-03-06-17114-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.30131, lng: 18.882599 },
       { lat: 50.302819, lng: 18.885181 },
@@ -45739,7 +45468,7 @@ export const busPoints = [
   // Data: 2026-03-09 (15:50 - 16:17) | IN_TRAM | 13873 m
   {
     id: "trip-2026-03-09-17136-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.319165, lng: 18.888195 },
       { lat: 50.30435, lng: 18.885002 },
@@ -45753,7 +45482,7 @@ export const busPoints = [
   // Data: 2026-03-11 (22:09 - 22:20) | IN_BUS | 2297 m
   {
     id: "trip-2026-03-11-17153-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.261006, lng: 19.018935 },
       { lat: 50.262661, lng: 19.016403 },
@@ -45764,7 +45493,7 @@ export const busPoints = [
   // Data: 2026-04-10 (17:13 - 17:27) | IN_TRAM | 1543 m
   {
     id: "trip-2026-04-10-17292-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.256461, lng: 19.035867 },
       { lat: 50.257711, lng: 19.032445 },
@@ -45775,7 +45504,7 @@ export const busPoints = [
   // Data: 2026-05-01 (16:25 - 16:53) | IN_BUS | 10786 m
   {
     id: "trip-2026-05-01-17408-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.257853, lng: 19.035926 },
       { lat: 50.259363, lng: 19.055021 },
@@ -45790,7 +45519,7 @@ export const busPoints = [
   // Data: 2026-07-20 (23:06 - 23:32) | IN_BUS | 9544 m
   {
     id: "trip-2026-07-20-17831-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.518475, lng: 16.25203 },
       { lat: 43.53468, lng: 16.297238 },
@@ -45802,7 +45531,7 @@ export const busPoints = [
   // Data: 2026-07-22 (08:15 - 08:37) | IN_BUS | 9056 m
   {
     id: "trip-2026-07-22-17835-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.553505, lng: 16.353267 },
       { lat: 43.548732, lng: 16.326049 },
@@ -45813,7 +45542,7 @@ export const busPoints = [
   // Data: 2026-07-24 (00:16 - 01:03) | IN_BUS | 11498 m
   {
     id: "trip-2026-07-24-17852-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.51453, lng: 16.44298 },
       { lat: 43.519788, lng: 16.456553 },
@@ -45825,7 +45554,7 @@ export const busPoints = [
   // Data: 2026-07-25 (10:22 - 11:23) | IN_BUS | 14608 m
   {
     id: "trip-2026-07-25-17860-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.553662, lng: 16.355074 },
       { lat: 43.552629, lng: 16.374703 },
@@ -45839,7 +45568,7 @@ export const busPoints = [
   // Data: 2026-07-25 (17:54 - 18:54) | IN_BUS | 14103 m
   {
     id: "trip-2026-07-25-17865-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.51453, lng: 16.44298 },
       { lat: 43.519573, lng: 16.449004 },
@@ -45853,7 +45582,7 @@ export const busPoints = [
   // Data: 2026-07-25 (19:13 - 19:36) | IN_BUS | 4902 m
   {
     id: "trip-2026-07-25-17866-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 43.553653, lng: 16.353829 },
       { lat: 43.551105, lng: 16.335671 },
@@ -45863,7 +45592,7 @@ export const busPoints = [
   // Data: 2026-08-30 (08:57 - 09:03) | IN_TRAM | 1315 m
   {
     id: "trip-2026-08-30-18076-in_tram",
-    typ: "n",
+    typ: "ll",
     path: [
       { lat: 50.25789, lng: 19.036947 },
       { lat: 50.259517, lng: 19.018739 },
@@ -45872,7 +45601,7 @@ export const busPoints = [
   // Data: 2026-09-26 (17:19 - 17:40) | IN_BUS | 10821 m
   {
     id: "trip-2026-09-26-18217-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 40.468635, lng: -3.569212 },
       { lat: 40.46327, lng: -3.571621 },
@@ -45886,7 +45615,7 @@ export const busPoints = [
   // Data: 2026-09-27 (11:33 - 11:59) | IN_BUS | 4496 m
   {
     id: "trip-2026-09-27-18228-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 40.406739, lng: -3.688728 },
       { lat: 40.416415, lng: -3.68893 },
@@ -45900,7 +45629,7 @@ export const busPoints = [
   // Data: 2026-09-27 (14:13 - 14:36) | IN_BUS | 3008 m
   {
     id: "trip-2026-09-27-18230-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 40.433873, lng: -3.717759 },
       { lat: 40.4281, lng: -3.714271 },
@@ -45912,7 +45641,7 @@ export const busPoints = [
   // Data: 2026-09-27 (16:44 - 17:01) | IN_BUS | 9741 m
   {
     id: "trip-2026-09-27-18235-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 40.438386, lng: -3.67611 },
       { lat: 40.448404, lng: -3.651303 },
@@ -45925,7 +45654,7 @@ export const busPoints = [
   // Data: 2026-10-11 (15:43 - 16:15) | IN_BUS | 10793 m
   {
     id: "trip-2026-10-11-18330-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.25629, lng: 19.035658 },
       { lat: 50.259602, lng: 19.061441 },
@@ -45942,7 +45671,7 @@ export const busPoints = [
   // Data: 2026-11-04 (16:37 - 17:04) | IN_BUS | 2897 m
   {
     id: "trip-2026-11-04-18451-in_bus",
-    typ: "n",
+    typ: "d",
     path: [
       { lat: 50.2674, lng: 19.008616 },
       { lat: 50.269864, lng: 19.00561 },

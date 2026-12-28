@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import rawCsv from "../../scripts/data/normalized_risk.csv?raw";
+import rawCsv from "../../scripts/data/risks/normalized_risk.csv?raw";
 import type {
   MonthCode,
   StayOption,

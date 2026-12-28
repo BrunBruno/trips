@@ -5,8 +5,8 @@ import os
 # === KONFIGURACJA ===
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Zmień nazwę pliku, jeśli ma rozszerzenie np. 'path.txt' lub 'path.js'
-INPUT_FILE = os.path.join(BASE_DIR, 'data', 'path.txt')
-OUTPUT_FILE = os.path.join(BASE_DIR, 'data', 'path_shifted.txt')
+INPUT_FILE = os.path.join(BASE_DIR, 'data/shifts', 'path.txt')
+OUTPUT_FILE = os.path.join(BASE_DIR, 'data/shifts', 'path_shifted.txt')
 
 # Twój punkt referencyjny (blisko punktu startowego)
 REF_POINT = { 'lat': 50.254738, 'lng': 18.973875 }  # <-- PODAJ SWÓJ PUNKT

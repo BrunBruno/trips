@@ -7,7 +7,7 @@ from typing import Any, Dict, List, Optional, Tuple
 
 # Ścieżki względne względem lokalizacji skryptu (folder scripts/)
 BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "data"
+DATA_DIR = BASE_DIR / "data" / "timeline"
 INPUT_FILE = DATA_DIR / "Timeline.json"
 
 # Konfiguracja filtrowania
@@ -19,13 +19,13 @@ CAR_LONG_DISTANCE_METERS = 20000 # Próg podziału tras samochodowych (20 km)
 # Aktywne są tylko trasy samochodowe (podzielone na krótkie i długie).
 # Pozostałe typy są zakomentowane, żeby nie nadpisywać/tworzyć innych plików.
 OUTPUT_CONFIG: Dict[str, Tuple[str, str]] = {
-    # "car_short": ("points-car-short.ts", "carShortPoints"),
-    # "car_long": ("points-car-long.ts", "carLongPoints"),
-    "l": ("points-train.ts", "trainPoints"),
-    "n": ("points-bus.ts", "busPoints"),
-    "d": ("points-ferry.ts", "ferryPoints"),
-    "c": ("points-flight.ts", "flightPoints"),
-    "w": ("points-walk.ts", "walkPoints"),
+    "car_short": ("points-car-short.ts", "carShortPoints"),
+    "car_long": ("points-car-long.ts", "carLongPoints"),
+    # "l": ("points-train.ts", "trainPoints"),
+    # "n": ("points-bus.ts", "busPoints"),
+    # "d": ("points-ferry.ts", "ferryPoints"),
+    # "c": ("points-flight.ts", "flightPoints"),
+    # "w": ("points-walk.ts", "walkPoints"),
 }
 
 

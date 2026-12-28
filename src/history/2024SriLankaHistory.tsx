@@ -50,7 +50,7 @@ export const SRI_LANKA_HISTORY: MyHistory[] = [
       type: "bus",
     },
     sleep: {
-      name: "Thilina Homestay",
+      name: "Tropical Garden Homestay",
       styles: { left: "unset", right: "0" },
     },
     //prettier-ignore
@@ -63,12 +63,12 @@ export const SRI_LANKA_HISTORY: MyHistory[] = [
       "4": "[CMB] Bandaranaike International Airport",
       "6": "Dambulla Cave Temple",
       "8": "Sri Lankan Elephant",
-      "122": "Thilina Homestay",
+      "122": "Tropical Garden Homestay",
     },
     //prettier-ignore
     position: {
       points: [
-        { lat: 7.985997, lng: 80.772929, cap: "Thilina Homestay", typ: "n", imgs: [122, 8] },
+        { lat: 7.985997, lng: 80.772929, cap: "Tropical Garden Homestay", typ: "n", imgs: [122, 8] },
         { lat: 7.855159, lng: 80.650570, cap: "Świątynia Dambulla", imgs: [6, 121] },
         { lat: 7.966569, lng: 80.761795, cap: "Skała Pidurangala", imgs: [7] },
       ],
@@ -566,7 +566,7 @@ export const SRI_LANKA_TRANSPORT: Position = {
 export const SRI_LANKA_SLEEP: Position = {
   //prettier-ignore
   points: [
-    { lat: 7.985997, lng: 80.772929, cap: "Thilina Homestay", typ: "n" },
+    { lat: 7.985997, lng: 80.772929, cap: "Tropical Garden Homestay", typ: "n" },
     { lat: 7.284181, lng: 80.634797, cap: "OneView Chalet", typ: "n" },
     { lat: 6.864301, lng: 81.051951, cap: "On Rock Home", typ: "n" },
     { lat: 6.410096, lng: 80.794699, cap: "Nice View Safari", typ: "n" },
