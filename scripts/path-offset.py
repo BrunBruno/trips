@@ -9,7 +9,7 @@ INPUT_FILE = os.path.join(BASE_DIR, 'data/shifts', 'path.txt')
 OUTPUT_FILE = os.path.join(BASE_DIR, 'data/shifts', 'path_shifted.txt')
 
 # Twój punkt referencyjny (blisko punktu startowego)
-REF_POINT = { 'lat': 50.254738, 'lng': 18.973875 }  # <-- PODAJ SWÓJ PUNKT
+REF_POINT = { 'lat': 50.103321, 'lng': 19.836328 }  # <-- PODAJ SWÓJ PUNKT
 
 # === FUNKCJE POMOCNICZE (Konwersja GPS <-> Metry) ===
 R = 6378137.0  # Promień Ziemi w metrach

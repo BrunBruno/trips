@@ -10,8 +10,9 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
 
 INPUT_FILES = [
-    DATA_DIR / "timeline" / "points-car-short.ts",
-    DATA_DIR / "timeline" / "points-car-long.ts",
+    # DATA_DIR / "timeline" / "points-car-short.ts",
+    # DATA_DIR / "timeline" / "points-car-long.ts",
+    BASE_DIR.parent / "src" / "global-maps" / "routes" / "data-bm" / "points-bus.ts"
 ]
 
 # Konfiguracja analizy
