@@ -8,6 +8,7 @@ from typing import Any, Dict, List, Tuple
 # Ścieżki spójne z Twoimi pozostałymi skryptami
 BASE_DIR = Path(__file__).resolve().parent
 DATA_DIR = BASE_DIR / "data"
+LAST_RANK = 200
 
 INPUT_FILES = [
     # DATA_DIR / "timeline" / "points-car-short.ts",
@@ -17,9 +18,7 @@ INPUT_FILES = [
 
 # Konfiguracja analizy
 CLUSTER_RADIUS_METERS = 300  # Promień łączenia bliskich punktów w jedno miejsce
-MIN_VISITS = 3               # Pokaż tylko miejsca z co najmniej tyloma startami/końcami
-TOP_PLACES = 25              # Ile najczęstszych miejsc wypisać
-TOP_PAIRS = 20               # Ile najczęstszych par A <-> B wypisać
+TOP_PAIRS = 100               # Liczba najczęstszych par A <-> B do wypisania (X)
 
 
 def haversine_meters(
@@ -97,7 +96,6 @@ def assign_to_cluster(
     if best_idx != -1:
         cl = clusters[best_idx]
         n = cl["count"]
-        # Aktualizuj średni środek klastra (centroid)
         cl["center"] = (
             (cl["center"][0] * n + point[0]) / (n + 1),
             (cl["center"][1] * n + point[1]) / (n + 1),
@@ -114,7 +112,6 @@ def main() -> None:
 
     for file_path in INPUT_FILES:
         loaded = parse_route_endpoints(file_path)
-        print(f"Wczytano {len(loaded):4d} tras z {file_path.name}")
         all_endpoints.extend(loaded)
 
     if not all_endpoints:
@@ -128,45 +125,18 @@ def main() -> None:
         idx_a = assign_to_cluster(start, clusters, CLUSTER_RADIUS_METERS)
         idx_b = assign_to_cluster(end, clusters, CLUSTER_RADIUS_METERS)
 
-        # Ignoruj pętle w obrębie tego samego klastra przy zliczaniu par
         if idx_a != idx_b:
             pair_key = (min(idx_a, idx_b), max(idx_a, idx_b))
             pair_counter[pair_key] += 1
 
-    # Posortuj klastry po liczbie wystąpień (start + koniec)
-    ranked_clusters = sorted(
-        [(idx, cl) for idx, cl in enumerate(clusters) if cl["count"] >= MIN_VISITS],
-        key=lambda item: item[1]["count"],
-        reverse=True,
-    )
-
-    print(f"\n=== TOP MIEJSCA (promień: {CLUSTER_RADIUS_METERS} m, min. {MIN_VISITS} wizyt) ===")
-    print(f"Łącznie znaleziono {len(clusters)} unikalnych miejsc.\n")
-
-    for rank, (orig_idx, cl) in enumerate(ranked_clusters[:TOP_PLACES], start=1):
-        lat = round(cl["center"][0], 6)
-        lng = round(cl["center"][1], 6)
-        gmaps = f"https://www.google.com/maps?q={lat},{lng}"
-        print(
-            f"{rank:2d}. [#{orig_idx:<3d}] {cl['count']:4d} tras  |  ({lat}, {lng})  |  {gmaps}"
-        )
-
-    print(f"\n=== TOP PARY A <-> B ===")
+    print(f"=== GOTOWY SZABLON DO TARGET_PAIRS (TOP {TOP_PAIRS} PAR) ===")
+    print("TARGET_PAIRS = [")
     for rank, ((idx_a, idx_b), count) in enumerate(
         pair_counter.most_common(TOP_PAIRS), start=1
     ):
         a_lat, a_lng = round(clusters[idx_a]["center"][0], 6), round(clusters[idx_a]["center"][1], 6)
         b_lat, b_lng = round(clusters[idx_b]["center"][0], 6), round(clusters[idx_b]["center"][1], 6)
-        print(
-            f"{rank:2d}. {count:4d} tras  |  #{idx_a} ({a_lat}, {a_lng})  <->  #{idx_b} ({b_lat}, {b_lng})"
-        )
-
-    print("\n=== GOTOWY SZABLON DO TARGET_PAIRS (TOP 5 PAR) ===")
-    print("TARGET_PAIRS = [")
-    for rank, ((idx_a, idx_b), count) in enumerate(pair_counter.most_common(5), start=1):
-        a_lat, a_lng = round(clusters[idx_a]["center"][0], 6), round(clusters[idx_a]["center"][1], 6)
-        b_lat, b_lng = round(clusters[idx_b]["center"][0], 6), round(clusters[idx_b]["center"][1], 6)
-        print(f'    {{"name": "pair-{rank}", "a": ({a_lat}, {a_lng}), "b": ({b_lat}, {b_lng})}},  # {count} tras')
+        print(f'    {{"name": "pair-{LAST_RANK + rank}", "a": ({a_lat}, {a_lng}), "b": ({b_lat}, {b_lng})}},  # {count} tras')
     print("]")
 
 

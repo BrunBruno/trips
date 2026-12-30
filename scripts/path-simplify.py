@@ -12,6 +12,7 @@ DEFAULT_FILES = [
     # ROOT_DIR / "src" / "global-maps" / "routes" / "silesia-car.ts",
     # ROOT_DIR / "src" / "global-maps" / "routes" / "pl" / "pl-train.ts",
     ROOT_DIR / "src" / "global-maps" / "routes" / "pl" / "pl-busses.ts",
+    ROOT_DIR / "src" / "global-maps" / "routes" / "pl" / "pl-tram.ts",
     # ROOT_DIR / "src" / "global-maps" / "routes" / "eu" / "eu-train.ts",
     # ROOT_DIR / "src" / "global-maps" / "routes" / "eu" / "eu-busses.ts",
     # ROOT_DIR / "src" / "global-maps" / "routes" / "world" / "norway-routes.ts",

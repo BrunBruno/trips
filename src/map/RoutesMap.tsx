@@ -28,8 +28,10 @@ import "./map-styles.css";
 import type { Trip } from "../global-maps/routes/trips";
 import GetSvg from "../svg/svg/GetSvg";
 
-const SHOW_SELECTED_ROUTE_COORDS = true;
+// CONFIG
+const SHOW_SELECTED_ROUTE_COORDS = false;
 const SHOW_ROUTE_ENDPOINTS = false;
+
 const API_KEY = import.meta.env.VITE_GOOGLE_MAPS_API_KEY;
 const MAP_ID = import.meta.env.VITE_GOOGLE_MAPS_MAP_ID || "DEMO_MAP_ID";
 
@@ -449,6 +451,10 @@ function MapContent({
       });
 
       const clickListener = polyline.addListener("click", () => {
+        // if (route.id) {
+        //   navigator.clipboard?.writeText(route.id).catch(() => {});
+        // }
+
         setSelectedRoute((prev) => {
           const isSame = prev?.id === routeKey;
           onSelectRouteIdRef.current(isSame ? null : routeKey);

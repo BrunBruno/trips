@@ -1,14 +1,6 @@
-import { trainPoints } from "./data-mb/points-train";
-import { trainPoints as trainPoints2 } from "./data-bm/points-train";
-import { busPoints } from "./data-mb/points-bus";
-import { carLongPoints } from "./data-mb/points-car-long";
-import { carShortPoints } from "./data-mb/points-car-short";
-import { carLongPoints as carLongPoints2 } from "./data-bm/points-car-long";
-import { carShortPoints as carShortPoints2 } from "./data-bm/points-car-short";
-
+import type { RoutePoint } from "../../map/map-types";
 import { euTrainRoutes } from "./eu/eu-train";
 import { plTrainRoutes } from "./pl/pl-train";
-import { toDoPoints } from "./to-to";
 import { norwayRoutes } from "./world/norway-routes";
 import { sriLankaRoutes } from "./world/sri-lanka-routes";
 import { baliRoutes } from "./world/bali-routes";
@@ -17,12 +9,8 @@ import { mauritiusRoutesMap } from "./world/mauritius-routes";
 import { euBussesRoutes } from "./eu/eu-busses";
 import { plBussesRoutes } from "./pl/pl-busses";
 import { plCarRoutes } from "./pl/pl-car";
-import { mbPoints } from "./to-do/mb";
-import { walkPoints } from "./data-mb/points-walk";
 import { filteredPoints } from "./filters/filters";
 import { plTramRoutes } from "./pl/pl-tram";
-
-import type { RoutePoint } from "../../map/map-types";
 
 export const routesMap: RoutePoint[] = [
   // ...mbPoints,
@@ -35,19 +23,17 @@ export const routesMap: RoutePoint[] = [
   // ...trainPoints,
   // ...trainPoints2,
   //
-  // ...plCarRoutes,
-  // ...plTrainRoutes,
+  ...plCarRoutes,
+  ...plTrainRoutes,
   ...plBussesRoutes,
   ...plTramRoutes,
-  // ...euTrainRoutes,
-  // ...euBussesRoutes,
-  // ...mauritiusRoutesMap,
-  // ...baliRoutes,
-  // ...creteRoutes,
-  // ...sriLankaRoutes,
-  // ...norwayRoutes,
-  //
-  // ...ferryRoutes,
+  ...euTrainRoutes,
+  ...euBussesRoutes,
+  ...mauritiusRoutesMap,
+  ...baliRoutes,
+  ...creteRoutes,
+  ...sriLankaRoutes,
+  ...norwayRoutes,
   // ...flightRoutes,
   //
   ...filteredPoints,
